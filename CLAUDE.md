@@ -326,66 +326,96 @@ FastMCP handles exceptions and communicates errors to client.
 
 ## DOCUMENTATION STRUCTURE
 
-### README.md (root level)
-- Server name and one-liner
-- Installation instructions
-- Quick start (how to run server)
-- Environment variables
-- NO link to central DOCS.md (doesn't exist)
+### Hierarchy
 
-### DOCS.md (module level only)
-Each domain folder in src/ has its own DOCS.md documenting its modules.
+```
+Project/           -> README.md (tree + [See DOCS.md] links)
+└── src/domain/    -> DOCS.md (module-level docs)
+    └── subdir/    -> DOCS.md (function-level tables, if applicable)
+```
+
+**Principle:** README stops where DOCS begins. No redundancy.
+
+---
+
+### README.md (root level)
+
+**Purpose:** High-level overview with tree linking to DOCS.md
+
+**Required Sections:**
+
+#### 1. Title + Description
+Server name as H1, one-liner description.
+
+#### 2. Directory Structure
+Tree showing root-level files AND directories with `[See DOCS.md]` links:
+
+```
+ServerName/
+    server.py
+    README.md
+    CLAUDE.md
+    requirements.txt
+    .mcp.json
+    src/domain/                          [See DOCS.md](src/domain/DOCS.md)
+```
+
+**Rule:** Only root-level files. Module details belong in DOCS.md.
+
+#### 3. Setup
+Installation and registration instructions.
+
+#### 4. Environment Variables
+Table with variable descriptions.
+
+---
+
+### DOCS.md (directory level)
+
+**Purpose:** Module-level documentation per domain folder.
 
 **Location:** src/domain_name/DOCS.md
 
-**Content:**
-- Documents ALL files in that domain folder
-- Python modules with function descriptions
-- Configuration files with purpose and settings
-- NO project-wide structure (that's in README.md)
+**Required Sections:**
 
-**Structure:**
+#### 1. Title + Description
+Domain name as H1, one-liner purpose.
+
+#### 2. Directory Structure (optional)
+Tree showing files in directory. Subdirectories get `[See DOCS.md]` links.
+
+#### 3. Module Documentation
+Per module (`## module_name.py`) with Purpose/Input/Output:
 
 ```markdown
-# Domain Name
+## search_posts.py
 
-One-liner describing this domain's purpose.
-
-## module_one.py
-
-**Purpose:** WHY this module exists
-**Input:** What parameters it receives
-**Output:** What structure it returns
-
-### workflow_function()
-Main orchestrator. Coordinates data fetching and formatting.
-
-### helper_function()
-Performs specific operation. Describes what it does.
-
-## module_two.py
-
-**Purpose:** WHY this module exists
-**Input:** What parameters it receives
-**Output:** What structure it returns
-
-### workflow_function()
-Main orchestrator for this module.
-
-## settings.yml
-
-**Purpose:** Configuration for this domain.
-
-Prose description of settings. Explains each configuration section and its purpose.
+**Purpose:** Global search across all Reddit posts.
+**Input:** Query string, sort option, time filter, limit.
+**Output:** Formatted text listing of matching posts.
 ```
 
 **Rules:**
-- DOCS.md lives in module directories, NOT in project root
-- Documents only files in that specific directory
-- Python modules: functions get ### headers
-- Config files: prose description of purpose and settings
-- Prose text only (no bullet lists)
+- NO function-level documentation at this level
+- Purpose/Input/Output per module only
 - Describe WHAT not HOW
+
+---
+
+### DOCS.md (subdirectory level, if applicable)
+
+**Purpose:** Function-level documentation for helper modules.
+
+**Format:** Tables with Function | Description columns.
+
+```markdown
+## tree.py
+
+| Function | Description |
+|----------|-------------|
+| `build_tree()` | Build tree from DataFrame |
+| `extract_nodes()` | Get all nodes as flat list |
+```
 
 ---
 

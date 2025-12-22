@@ -2,9 +2,19 @@
 
 MCP server for searching Reddit posts and retrieving comments (read-only).
 
-## Prerequisites
+## Directory Structure
 
-- Python 3.11+
+```
+Reddit/
+    server.py
+    README.md
+    CLAUDE.md
+    requirements.txt
+    .mcp.json
+    API/
+        Endpoints.md
+    src/reddit/                          [See DOCS.md](src/reddit/DOCS.md)
+```
 
 ## Setup
 
@@ -19,14 +29,6 @@ pip install -r requirements.txt
 ```bash
 claude mcp add-json reddit "$(cat .mcp.json | jq '.mcpServers.reddit')"
 ```
-
-## Tools
-
-**search_posts** - Search posts across all of Reddit
-
-**search_subreddit** - Search posts within a specific subreddit
-
-**get_post_comments** - Get a post with its comment tree
 
 ## Environment Variables
 
