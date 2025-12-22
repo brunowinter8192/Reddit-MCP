@@ -44,5 +44,7 @@ src/reddit/
 ## get_post_comments.py
 
 **Purpose:** Retrieve post details and comment tree.
-**Input:** Subreddit, post ID, sort option, limit, depth.
+**Input:** Subreddit, post ID, sort option, limit, depth, filter_spam.
 **Output:** Formatted text with post content and indented comment tree.
+
+**filter_spam:** Filters AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed] comments, and distinguished (mod/admin) comments.

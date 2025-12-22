@@ -18,6 +18,27 @@ SORT_MAP = {
     "qa": "qa"
 }
 
+SPAM_AUTHORS = {"AutoModerator", "[deleted]", "AutoMod"}
+SPAM_SUFFIXES = ("_bot", "Bot", "-bot")
+
+
+# Check if comment is spam/bot
+def is_spam_comment(comment_data: dict) -> bool:
+    author = comment_data.get("author", "")
+    body = comment_data.get("body", "")
+    distinguished = comment_data.get("distinguished")
+
+    if author in SPAM_AUTHORS:
+        return True
+    if author.endswith(SPAM_SUFFIXES):
+        return True
+    if body in ("[removed]", "[deleted]", ""):
+        return True
+    if distinguished is not None:
+        return True
+
+    return False
+
 
 # ORCHESTRATOR
 def get_post_comments_workflow(
@@ -25,11 +46,12 @@ def get_post_comments_workflow(
     post_id: str,
     sort_by: str = "best",
     limit: int = 50,
-    depth: int = DEFAULT_DEPTH
+    depth: int = DEFAULT_DEPTH,
+    filter_spam: bool = False
 ) -> list[TextContent]:
     api_sort = SORT_MAP.get(sort_by, "confidence")
     raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH))
-    formatted = format_post_with_comments(raw_data, depth)
+    formatted = format_post_with_comments(raw_data, depth, filter_spam)
     return [TextContent(type="text", text=formatted)]
 
 
@@ -50,7 +72,7 @@ def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, dep
 
 
 # Format post details and comment tree
-def format_post_with_comments(raw_data: list, max_depth: int) -> str:
+def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool = False) -> str:
     if not raw_data or len(raw_data) < 2:
         return "Post not found."
 
@@ -74,13 +96,13 @@ def format_post_with_comments(raw_data: list, max_depth: int) -> str:
     comments_listing = raw_data[1].get("data", {}).get("children", [])
     lines.append("---\nCOMMENTS:\n")
 
-    flatten_comments(comments_listing, lines, 0, max_depth)
+    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam)
 
     return "\n".join(lines)
 
 
 # Recursively flatten comment tree with indentation
-def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int):
+def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False):
     if current_depth > max_depth:
         return
 
@@ -89,6 +111,10 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
             continue
 
         c = comment.get("data", {})
+
+        if filter_spam and is_spam_comment(c):
+            continue
+
         indent = "  " * current_depth
         author = c.get("author", "[deleted]")
         score = c.get("score", 0)
@@ -104,4 +130,4 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
         replies = c.get("replies")
         if replies and isinstance(replies, dict):
             reply_children = replies.get("data", {}).get("children", [])
-            flatten_comments(reply_children, lines, current_depth + 1, max_depth)
+            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam)

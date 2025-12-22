@@ -7,6 +7,23 @@ Long-term thinking. Brutal honesty. No overengineering.
 
 ---
 
+## SOURCES OF TRUTH
+
+**CRITICAL:** Before implementing API-related features, ALWAYS verify against these sources.
+
+| Source | Purpose | Location |
+|--------|---------|----------|
+| Endpoints.md | Request parameters, URL patterns | `/API/Endpoints.md` |
+| Reddit Wiki | Response schemas, object fields | https://github.com/reddit-archive/reddit/wiki/json |
+| Existing Code | Currently used fields, patterns | `src/reddit/*.py` |
+
+**Verification Order:**
+1. Check existing code for patterns
+2. Verify fields against Reddit Wiki
+3. Cross-reference with Endpoints.md for request structure
+
+---
+
 ## CRITICAL STANDARDS
 
 - NO comments inside function bodies (only function header comments + section markers)

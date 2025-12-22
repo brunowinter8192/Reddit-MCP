@@ -60,10 +60,11 @@ def get_post_comments(
         Field(description="Sort comments by: best (Reddit algorithm), top (highest score), new (recent), controversial, old (oldest first), qa (Q&A format)")
     ] = "best",
     limit: Annotated[int, Field(description="Max comments to return (1-500)")] = 50,
-    depth: Annotated[int, Field(description="Reply nesting depth (1-10)")] = 3
+    depth: Annotated[int, Field(description="Reply nesting depth (1-10)")] = 3,
+    filter_spam: Annotated[bool, Field(description="Filter out bot/AutoMod comments")] = False
 ) -> list[TextContent]:
     """Use when user wants to read a specific post and its discussion. Good for understanding context, reading detailed answers, or exploring community responses."""
-    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth)
+    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam)
 
 
 if __name__ == "__main__":
