@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "reddit": {
+      "command": "/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/fastmcp",
+      "args": ["run", "/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/server.py"],
+      "env": {
+        "REDDIT_USER_AGENT": "${REDDIT_USER_AGENT}"
+      }
+    }
+  }
+}

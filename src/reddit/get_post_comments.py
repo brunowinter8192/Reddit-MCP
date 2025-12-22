@@ -1,0 +1,107 @@
+# INFRASTRUCTURE
+import requests
+from mcp.types import TextContent
+
+from src.reddit.auth import get_headers
+
+API_BASE = "https://www.reddit.com"
+MAX_LIMIT = 500
+MAX_DEPTH = 10
+DEFAULT_DEPTH = 3
+
+SORT_MAP = {
+    "best": "confidence",
+    "top": "top",
+    "new": "new",
+    "controversial": "controversial",
+    "old": "old",
+    "qa": "qa"
+}
+
+
+# ORCHESTRATOR
+def get_post_comments_workflow(
+    subreddit: str,
+    post_id: str,
+    sort_by: str = "best",
+    limit: int = 50,
+    depth: int = DEFAULT_DEPTH
+) -> list[TextContent]:
+    api_sort = SORT_MAP.get(sort_by, "confidence")
+    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH))
+    formatted = format_post_with_comments(raw_data, depth)
+    return [TextContent(type="text", text=formatted)]
+
+
+# FUNCTIONS
+
+# Fetch post and comments from Reddit API
+def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, depth: int) -> list:
+    url = f"{API_BASE}/r/{subreddit}/comments/{post_id}.json"
+    params = {
+        "sort": sort,
+        "limit": limit,
+        "depth": depth,
+        "raw_json": 1
+    }
+    response = requests.get(url, headers=get_headers(), params=params)
+    response.raise_for_status()
+    return response.json()
+
+
+# Format post details and comment tree
+def format_post_with_comments(raw_data: list, max_depth: int) -> str:
+    if not raw_data or len(raw_data) < 2:
+        return "Post not found."
+
+    lines = []
+
+    post_listing = raw_data[0].get("data", {}).get("children", [])
+    if post_listing:
+        p = post_listing[0].get("data", {})
+        lines.append("POST:")
+        lines.append(f"Title: {p.get('title', 'N/A')}")
+        lines.append(f"Subreddit: r/{p.get('subreddit', 'N/A')}")
+        lines.append(f"Author: u/{p.get('author', 'N/A')}")
+        lines.append(f"Score: {p.get('score', 0)} | Comments: {p.get('num_comments', 0)}")
+        lines.append(f"URL: {p.get('url', 'N/A')}")
+
+        selftext = p.get("selftext", "")
+        if selftext:
+            lines.append(f"\n{selftext}")
+        lines.append("")
+
+    comments_listing = raw_data[1].get("data", {}).get("children", [])
+    lines.append("---\nCOMMENTS:\n")
+
+    flatten_comments(comments_listing, lines, 0, max_depth)
+
+    return "\n".join(lines)
+
+
+# Recursively flatten comment tree with indentation
+def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int):
+    if current_depth > max_depth:
+        return
+
+    for comment in comments:
+        if comment.get("kind") != "t1":
+            continue
+
+        c = comment.get("data", {})
+        indent = "  " * current_depth
+        author = c.get("author", "[deleted]")
+        score = c.get("score", 0)
+        body = c.get("body", "")
+
+        if body:
+            body_preview = body[:500] + "..." if len(body) > 500 else body
+            lines.append(f"{indent}[{score}] u/{author}:")
+            for body_line in body_preview.split("\n"):
+                lines.append(f"{indent}  {body_line}")
+            lines.append("")
+
+        replies = c.get("replies")
+        if replies and isinstance(replies, dict):
+            reply_children = replies.get("data", {}).get("children", [])
+            flatten_comments(reply_children, lines, current_depth + 1, max_depth)
