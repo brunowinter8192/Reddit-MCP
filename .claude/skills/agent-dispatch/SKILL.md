@@ -9,8 +9,8 @@ description: (project)
 
 | Agent | Model | Purpose | Output |
 |-------|-------|---------|--------|
-| search-specialist-thesis | Haiku | Codebase exploration, file search | FILE/LINES/RELEVANT |
-| reddit-search | Haiku | Reddit community research | SUMMARY/FINDINGS/POSTS |
+| code-investigate-specialist | Haiku | Codebase exploration, file search | FILE/LINES/RELEVANT |
+| reddit-search | Haiku | Find actionable threads (tutorials, workflows, tips) | URLs + "What can user DO/LEARN?" |
 
 ## How to Prompt
 
@@ -46,16 +46,42 @@ description: (project)
 **BAD:**
 - "Search Reddit for Python"
 - "Find discussions about X"
+- "What's new with Claude Code?" (leads to announcements/news)
 
 **GOOD:**
-- "Find community consensus on FastAPI vs Flask for REST APIs. Check r/python and r/webdev. Time: year, Sort: top"
-- "Research common complaints about library X. Search error messages and issues. Get comments from top posts."
+- "Find tutorials and workflows for Claude Code MCP setup"
+- "Find tips for using Claude Code hooks effectively"
+- "Find how-tos for Claude Code skills/plugins"
 
 **Pattern:**
-1. Clear research question
+1. Clear research question focused on ACTIONABLE content
 2. Suggested subreddits (if known)
 3. Time filter + sort preference
-4. Depth: "Get comments from promising posts"
+4. Emphasize: "Only tutorials, how-tos, workflows, tips"
+
+## After reddit-search Returns
+
+**Main Agent MUST filter results:**
+
+1. **Check each URL's "Why"** - Does it answer "What can user DO/LEARN?"
+2. **Discard non-actionable:**
+   - ❌ Announcements ("X is now available")
+   - ❌ Incidents ("X deleted my files")
+   - ❌ Memes/drama
+   - ❌ Pure news
+3. **Keep only actionable:**
+   - ✅ Tutorials/How-Tos
+   - ✅ Workflows to replicate
+   - ✅ Features to try
+   - ✅ Tips/Tricks
+
+**If <3 actionable URLs remain:** Re-run agent with stricter prompt:
+- "Previous results had too many announcements/news. Find ONLY tutorials and how-tos."
+
+**Rank remaining URLs by:**
+1. Actionability (can user try this?)
+2. Learning value (does user learn something new?)
+3. Relevance to research question
 
 ## When to Use Agent
 
