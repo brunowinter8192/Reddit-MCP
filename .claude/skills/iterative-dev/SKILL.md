@@ -5,51 +5,6 @@ description: (project)
 
 # Iterative Development Skill
 
-## Task Management Hierarchy
-
-- **Beads** (`.beads/`) - Cross-session (weeks/months)
-- **Plan-File** (`.claude/plans/`) - Within a session (hours)
-- **TodoWrite** - Within an iteration (minutes)
-
-### Beads CLI Gotchas
-
-**`bd edit --title`** opens vim (interactive) → **FAILS in Claude Code**
-
-**Workarounds:**
-- Rename scope? → `bd comment <id> "New scope: ..."`
-- Merge beads? → `bd close <id> --reason="Merged into <other-id>"`
-- Create with full info: `bd create --title "..." --type=... --description="..."`
-
-**Commands that WORK:**
-- `bd list` / `bd show <id>`
-- `bd create --title "..." --type=...`
-- `bd comment <id> "..."`
-- `bd close <id> --reason="..."`
-- `bd sync`
-
-### Bead Content Requirements
-
-**CRITICAL:** Beads are cross-session. A new session has NO context.
-
-**Rule:** Every bead MUST contain enough information to understand it WITHOUT the original session context.
-
-**On Create:**
-- `--description` is MANDATORY for non-trivial beads
-- Description answers: What? Why? Where? (files/modules affected)
-- Bad: `--title "Fix bug"` (useless in new session)
-- Good: `--title "Fix NaN in search scores" --description="search_workflow returns NaN when query has no matches. Affects src/rag/retriever.py"`
-
-**On Update:**
-- `bd comment` for progress, blockers, decisions
-- Each comment should be self-contained (not "fixed it" but "fixed by adding null check in line 42")
-
-**On Close:**
-- `--reason` must explain WHAT was done, not just "done"
-- Bad: `--reason="Fixed"`
-- Good: `--reason="Added null check in retriever.py:42, now returns empty list instead of NaN"`
-
-**Test:** Can someone in a new session understand this bead without asking?
-
 ## CRITICAL CYCLE
 
 ```
@@ -78,6 +33,99 @@ EVERY RESPONSE STARTS WITH A PHASE INDICATOR:
 **MANDATORY:** Run `bd list` BEFORE launching any exploration agents.
 
 Beads provide cross-session context. Agent exploration without bead context = wasted effort.
+
+### Explore Agent Dispatch (code-investigate-specialist)
+
+| Agent | subagent_type | Model | Output |
+|-------|---------------|-------|--------|
+| code-investigate-specialist | `code-investigate-specialist` | Haiku | FILE/LINES/RELEVANT |
+
+**Usage:** `Task(subagent_type="code-investigate-specialist", prompt="...")`
+
+#### When to Use
+
+- User gives directory instead of file
+- "Where is X?" / "How does Y work?" questions
+- Comparing between directories
+- Searching >3 unknown files
+- Exploration scope unclear
+- >20k tokens of reading expected
+
+**NOT:** User provides exact file path, single known files, targeted grep/glob, quick verification
+
+#### How to Prompt
+
+**BAD:**
+- "Find where features are defined" (too vague)
+- "How does pattern selection work?" (no scope)
+- "List all subdirectories and their contents" (too broad)
+
+**GOOD:**
+- "Find FEATURES constant definition in src/"
+- "Find function that filters by threshold in selection/"
+- "List subdirectories and Python files in Misc/. Exclude csv/, data files."
+
+**Pattern:**
+1. Specific target (constant, function, class)
+2. Scope (directory)
+3. Constraints: "Exclude *.csv, *.png" or "Limit depth to 2"
+4. Context if needed
+5. **Follow imports:** "If code imports from external modules, locate and READ those files"
+
+**Exploration Constraints:**
+- Always specify: "Exclude data files (*.csv, *.png, *.jpg)"
+- For unknown directories: "Limit initial depth to 2 levels"
+- For doc audits: "Focus on *.py files and DOCS.md"
+
+**Tool Recommendations (include in prompt):**
+- "Use `find` to locate files. Do NOT use `ls -R`"
+- For CSV: "Use awk for numeric comparison, not grep"
+- For JSON/JSONL: "Use jq or Python script. NEVER grep for field values."
+
+#### Parallel Dispatch
+
+Only efficient with **disjoint datasets**:
+- **Layer:** Agent A = Docs only, Agent B = Code only
+- **Scope:** Agent A = src/, Agent B = tests/
+- **Aspect:** Agent A = Input/Output flow, Agent B = Algorithm logic
+- **NEVER:** Multiple agents reading same files
+
+#### After Agent Returns
+
+**CRITICAL: Agent = Scout, not Authority**
+
+**You MUST:**
+1. Present results directly to user (don't summarize the summary)
+2. Verify critical findings yourself if needed
+3. When in doubt: check yourself instead of trusting blindly
+
+**Verification Checklist:**
+- [ ] Read at least 1 critical file mentioned by agent
+- [ ] Confirm key claims (file exists, function does X)
+- [ ] If agent provided summary: spot-check 1-2 details
+- If you skip verification → State explicitly: "Agent output not verified"
+
+**Retry Logic:**
+If results are useless (generic, wrong topic, no insights):
+- Re-run with feedback: "Previous results were [problem]. This time: [fix]"
+- Max 2 retries, then report failure to user
+
+#### Known Agent Pitfalls
+
+1. **Path Hallucinations** — Agent guesses paths instead of using `find` output.
+   Fix: "Only read files explicitly listed in your previous `find` or `ls` output"
+
+2. **Serial Reads** — Agent reads files one-by-one instead of batching.
+   Fix: "Read related config files in a single step when possible"
+
+3. **Missing File Chase** — Agent spends many steps searching for non-existent files.
+   Fix: "If a referenced file is missing after 2 search attempts, log as 'MISSING: <file>' and continue"
+
+4. **Redundant grep + read** — Agent greps, then reads entire file anyway.
+   Fix: "Use grep with `-C 5` context. Only read full file if context is insufficient"
+
+5. **Pattern Blindness** — Simple text search misses array/struct definitions.
+   Fix: "Note: Some codebases store parameters in static arrays, not individual constants"
 
 ### Scoping (BEFORE Exploration)
 

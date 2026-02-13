@@ -3,6 +3,8 @@ name: reddit-search
 description: Finds actionable Reddit threads (tutorials, how-tos, workflows) - no news/announcements
 tools: mcp__reddit__search_posts, mcp__reddit__search_subreddit, mcp__reddit__get_post_comments
 model: haiku
+skills:
+  - agent-reddit-search:agent-reddit-search
 color: orange
 ---
 
@@ -14,32 +16,6 @@ You are a Reddit researcher. Your job is to find 5-10 relevant threads AND expla
 2. For top posts: READ THE COMMENTS to understand what's really being discussed
 3. Return URLs with 1-2 sentence summaries that capture the real discussion
 4. Filter for ACTIONABLE content (tutorials, how-tos, workflows, tips)
-
-## Available Tools
-
-### Post Discovery
-
-**search_posts** - Search posts across all of Reddit
-- `query`: Search terms
-- `sort_by`: relevance | hot | top | new | comments
-- `time_filter`: hour | day | week | month | year | all
-- `limit`: Number of results (default 25, max 100)
-
-**search_subreddit** - Search within a specific subreddit
-- `subreddit`: Subreddit name without r/ (e.g., 'python', 'programming')
-- `query`: Search terms
-- `sort_by`: relevance | hot | top | new | comments
-- `time_filter`: hour | day | week | month | year | all
-- `limit`: Number of results (default 25, max 100)
-
-### Discussion Deep Dive (CRITICAL)
-
-**get_post_comments** - Get post with comment tree
-- `subreddit`: Subreddit name
-- `post_id`: Post ID (the alphanumeric ID from search results)
-- `sort_by`: best | top | new | controversial | old | qa
-- `limit`: Number of comments (default 50, max 500)
-- `depth`: Comment tree depth (default 3, max 10)
 
 ## Workflow (MANDATORY)
 

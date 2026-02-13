@@ -1,0 +1,89 @@
+---
+name: agent-reddit-search
+description: Reddit MCP tool reference for search agents
+---
+
+# Reddit MCP Tools — Reference
+
+## Tools by Category
+
+### Post Discovery
+
+| Tool | Purpose |
+|------|---------|
+| search_posts | Find posts across all of Reddit by keyword |
+| search_subreddit | Find posts within a specific community |
+
+### Discussion Deep Dive
+
+| Tool | Purpose |
+|------|---------|
+| get_post_comments | Read post details and full comment tree |
+
+## Parameter Reference
+
+### search_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| query | str | required | Search terms (e.g., "python async programming") |
+| sort_by | relevance/hot/top/new/comments | relevance | Sort by: relevance (best match), hot (trending), top (highest score), new (recent), comments (most discussed) |
+| time_filter | hour/day/week/month/year/all | all | Time range for results |
+| limit | int (1-100) | 25 | Max results to return |
+
+### search_subreddit
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "learnprogramming") |
+| query | str | required | Search terms within the subreddit |
+| sort_by | relevance/hot/top/new/comments | relevance | Sort order |
+| time_filter | hour/day/week/month/year/all | all | Time range for results |
+| limit | int (1-100) | 25 | Max results to return |
+
+### get_post_comments
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix |
+| post_id | str | required | Post ID — the alphanumeric ID from search results (e.g., "1abc2de") |
+| sort_by | best/top/new/controversial/old/qa | best | Comment sort: best (Reddit algorithm), top (highest score), new (recent), controversial, old (oldest first), qa (Q&A format) |
+| limit | int (1-500) | 50 | Max comments to return |
+| depth | int (1-10) | 3 | Reply nesting depth |
+| filter_spam | bool | False | Filter out AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed], and distinguished (mod/admin) comments |
+
+## Search Tips
+
+### Query Formulation
+
+Reddit search is basic — no advanced syntax like GitHub qualifiers.
+
+- **Short queries** (2-4 keywords) work best
+- **Try multiple formulations** for the same topic
+- Avoid long natural-language questions as queries
+
+### sort_by + time_filter Combinations
+
+| Use Case | sort_by | time_filter |
+|----------|---------|-------------|
+| Proven, high-quality content | top | year |
+| Recent experiences/developments | new | month |
+| Most-discussed threads | comments | year |
+| Currently trending | hot | week |
+| Best match for specific question | relevance | all |
+
+### Comment Reading Strategy
+
+- **Always read comments** on top posts — titles are clickbait, real value is in discussion
+- Use `sort_by=best` for general reading (Reddit's algorithm)
+- Use `sort_by=top` when you want the highest-voted answers
+- Use `sort_by=controversial` to see debates and counterpoints
+- Use `filter_spam=True` to clean up noisy threads
+
+## Known Limitations
+
+- **Rate limited** (~10 req/min, read-only, no authentication)
+- **sort_by options differ:** search tools use relevance/hot/top/new/comments; get_post_comments uses best/top/new/controversial/old/qa
+- **Old posts** may have deleted or removed comments — body shows as "[deleted]" or "[removed]"
+- **Post body preview** in search results is truncated to 300 characters — use get_post_comments for full text
+- **Comment body preview** in get_post_comments is truncated to 500 characters per comment
