@@ -414,10 +414,8 @@ Example: `Thesis_Final-e0m: Fixed MIN_ERROR_THRESHOLD by adjusting selection log
 
 #### 6. Improvements
 
-**CRITICAL:** Every improvement MUST reference a Stellschraube from project CLAUDE.md.
+**CRITICAL:** Every improvement MUST reference an Automation File (see Automation Framework in global CLAUDE.md and AUTOMATION FILES section in project CLAUDE.md).
 Improvements without concrete target path are not actionable → reject.
-
-→ **See project CLAUDE.md for available Stellschrauben and paths.**
 
 ##### 6.1 Content Improvements (Code/Docs)
 
@@ -428,7 +426,7 @@ Prioritization:
 
 **Handling in IMPROVE Phase:**
 - Code (*.py, *.yml, etc.) → **Bead** (needs own PLAN→IMPLEMENT→RECAP cycle)
-- Docs/README/Stellschrauben → **Direct Edit** in IMPROVE
+- Docs/README/Automation Files → **Direct Edit** in IMPROVE
 
 ##### 6.2 Process Improvements
 
@@ -438,7 +436,7 @@ Prioritization (by OUTCOME):
 - **Optional:** Minor process inefficiencies
 
 **Handling in IMPROVE Phase:**
-- Stellschrauben (Skills, Commands, Agents, Hooks) → **Direct Edit** in IMPROVE
+- Automation Files (Skills, Commands, Agents, Hooks) → **Direct Edit** in IMPROVE
 - Docs/README → **Direct Edit** in IMPROVE
 - Code → **Bead**
 
@@ -470,14 +468,14 @@ After report:
 When user gives ANY remark:
 1. **Analyze:** What went wrong? What could be better?
 2. **Propose:** Concrete improvement
-3. **Locate:** WHERE the improvement would happen (Stellschraube from CLAUDE.md)
+3. **Locate:** WHERE the improvement would happen (Automation File from CLAUDE.md)
 
 **Output Format:**
 ```
 Remark: [User's remark]
 Analysis: [What went wrong]
 Improvement: [Concrete change]
-Location: [Stellschraube + file path from CLAUDE.md]
+Location: [Automation File + file path from CLAUDE.md]
 ```
 
 **The Goal:** Every remark → concrete improvement proposal with exact location.
@@ -503,7 +501,7 @@ Location: [Stellschraube + file path from CLAUDE.md]
 1. Read plan file "## Improvements" section
 2. For each improvement (see 6.1/6.2 Handling):
    - **Code?** → `bd create --title "..." --type=...`
-   - **Docs/README/Stellschrauben?** → Direct Edit (Edit, Write)
+   - **Docs/README/Automation Files?** → Direct Edit (Edit, Write)
 3. Handle Beads (from RECAP Section 5):
    - Create: `bd create --title "..." --type=...`
    - Update: `bd comment <id> "..."`

@@ -512,3 +512,17 @@ claude mcp list
 Scripts in `debug/` folders (root-level or per-module) are exempt from CLAUDE.md compliance requirements.
 
 All other code must follow these standards strictly.
+
+---
+
+## AUTOMATION FILES
+
+Inventory of all automation files in this project. Referenced by iterative-dev SKILL.md for improvements.
+
+| Type | File | Purpose |
+|------|------|---------|
+| Skill (Orchestrator) | `.claude/skills/iterative-dev/SKILL.md` | PLAN-IMPLEMENT-RECAP-IMPROVE-CLOSING cycle |
+| Skill (Domain) | `.claude/skills/reddit/SKILL.md` | Reddit MCP strategy + subagent dispatch |
+| Skill (Subagent) | `.claude/skills/agent-reddit-search/SKILL.md` | Tool reference for reddit-search agent |
+| Agent | `.claude/agents/reddit-search.md` | Reddit research subagent (search + comments) |
+| Agent | `.claude/agents/explore-specialist.md` | Codebase exploration subagent |

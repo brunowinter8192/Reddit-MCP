@@ -94,6 +94,8 @@ Focus on: Tutorials, real-world experiences, common pitfalls
 2. Verify summary matches actual comment sentiment
 3. Never present agent summaries without at least 1 verification
 
+**Limitation:** Subagent tool-call parameters (e.g., whether `filter_spam=True` was set) are NOT visible to you. You cannot verify parameter usage from output alone. Verification only via: (a) your own MCP calls with the same parameters, (b) user-provided agent logs.
+
 ## Search Tips
 
 - **Reddit search is weak** — use short, keyword-focused queries (2-4 words)
