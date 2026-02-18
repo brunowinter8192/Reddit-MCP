@@ -523,6 +523,7 @@ Inventory of all automation files in this project. Referenced by iterative-dev S
 |------|------|---------|
 | Skill (Orchestrator) | `.claude/skills/iterative-dev/SKILL.md` | PLAN-IMPLEMENT-RECAP-IMPROVE-CLOSING cycle |
 | Skill (Domain) | `.claude/skills/reddit/SKILL.md` | Reddit MCP strategy + subagent dispatch |
+| Skill (Domain) | `.claude/skills/RAG/SKILL.md` | RAG search over indexed documents (Reddit API docs) |
 | Skill (Subagent) | `.claude/skills/agent-reddit-search/SKILL.md` | Tool reference for reddit-search agent |
 | Agent | `.claude/agents/reddit-search.md` | Reddit research subagent (search + comments) |
-| Agent | `.claude/agents/explore-specialist.md` | Codebase exploration subagent |
+| Agent | `.claude/agents/code-investigate-specialist.md` | Codebase exploration subagent |

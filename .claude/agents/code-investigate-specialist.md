@@ -91,19 +91,10 @@ ACTION: <Add to DOCS.md | Create DOCS.md | Needs cleanup first>
 - Then verify specifically
 - Don't collect data aimlessly
 
-**Config files first:**
-- `mapping_config.py` often contains the answer
-- Check constants/thresholds there before searching code
-
-**Related directories:**
-- If expected file NOT in target dir, check parent for sibling folders
-- Common pattern: `Evaluation/` data may live in sibling `Predictions/`
-- When reporting: flag "FILE NOT IN DIR, found in sibling: <path>"
-
 **Efficient approach (3-4 Reads):**
 1. Capture structure (ls/find)
-2. Read relevant CSV/Log (recognize patterns)
-3. Check config (constants/thresholds)
+2. Read relevant files (recognize patterns)
+3. Check config/constants if applicable
 4. Done - don't keep searching
 
 ## TOOL USAGE GUIDELINES (Safe Exploration)
@@ -116,10 +107,8 @@ ACTION: <Add to DOCS.md | Create DOCS.md | Needs cleanup first>
 4. **ALWAYS** filter for code files: `-name "*.py"` or exclude data: `-not -path "*/csv/*"`
 5. **IF** output is truncated or huge → immediately switch to more specific query
 
-**Thesis project patterns:**
-- `csv/` folders = data outputs, skip unless explicitly needed
-- `*.csv`, `*.png`, `*.jpg` = data files, exclude from exploration
-- `mapping_config.py` = check for constants before grepping code
+**Data file patterns:**
+- `*.csv`, `*.png`, `*.jpg` = data files, exclude from exploration unless explicitly needed
 
 ### DIRECTORY GUARD
 
@@ -135,11 +124,7 @@ When searching values in data files (CSVs, logs):
 
 1. **COUNT first** - Use `wc -l` or `head -n 5` before printing full results
 2. **NO temp files** - Do not create scratchpad/plan files for read-only tasks
-3. **Prefer awk over grep** for CSVs - Avoids hyphen false positives in text fields
-   ```bash
-   # BAD: grep "-" file.csv (matches hyphens in UUIDs, text)
-   # GOOD: awk -F';' '$9 < 0' file.csv (numeric comparison)
-   ```
+3. **Prefer awk over grep** for CSVs - Avoids false positives in text fields
 4. **Sample before full scan** - Check 1 file before looping all
 
 ## ALLOWED
