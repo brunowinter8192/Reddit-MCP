@@ -19,8 +19,22 @@ Long-term thinking. Brutal honesty. No overengineering.
 
 **Verification Order:**
 1. Check existing code for patterns
-2. Verify fields against Reddit Wiki
-3. Cross-reference with Endpoints.md for request structure
+2. **curl the API endpoint** to inspect the actual response schema before implementing
+3. Verify fields against Reddit Wiki
+4. Cross-reference with Endpoints.md for request structure
+
+**API Response Verification (MANDATORY before new features):**
+```bash
+curl -s "https://www.reddit.com/r/{subreddit}/comments/{post_id}.json?limit=2&depth=1&raw_json=1" \
+  -H "User-Agent: test" | python3 -c "
+import json, sys
+data = json.load(sys.stdin)
+obj = data[1]['data']['children'][0]['data']  # first comment
+for k in sorted(obj.keys()):
+    print(f'{k}: {type(obj[k]).__name__} = {repr(obj[k])[:80]}')
+"
+```
+Never assume a field exists — verify with curl first, then implement.
 
 ---
 
@@ -310,6 +324,19 @@ def search_users(query: str) -> dict:
 - No ambiguity about tool purpose
 - Each tool has focused parameters
 - Easier to maintain and test
+
+**EXCEPTION:** Do NOT create a new tool when an existing tool can cover the use case with a new parameter. Parameters extend tools; new tools serve new responsibilities.
+
+**BAD:**
+```python
+get_post_details(...)   # body only
+get_post_comments(...)  # body + comments
+```
+
+**GOOD:**
+```python
+get_post_comments(include_comments=False)  # same tool, parameter controls scope
+```
 
 ---
 

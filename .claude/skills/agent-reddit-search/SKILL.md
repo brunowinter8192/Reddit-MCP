@@ -51,6 +51,8 @@ description: Reddit MCP tool reference for search agents
 | limit | int (1-500) | 50 | Max comments to return |
 | depth | int (1-10) | 3 | Reply nesting depth |
 | filter_spam | bool | False | Filter out AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed], and distinguished (mod/admin) comments |
+| min_score | int | 0 | Minimum comment score to include (0 = no filter). Use 3-5 to cut low-quality noise |
+| min_length | int | 0 | Minimum comment body length in characters (0 = no filter). Use 20-50 to filter "Thanks!", "Following" |
 
 ## Search Tips
 

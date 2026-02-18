@@ -61,10 +61,12 @@ def get_post_comments(
     ] = "best",
     limit: Annotated[int, Field(description="Max comments to return (1-500)")] = 50,
     depth: Annotated[int, Field(description="Reply nesting depth (1-10)")] = 3,
-    filter_spam: Annotated[bool, Field(description="Filter out bot/AutoMod comments")] = False
+    filter_spam: Annotated[bool, Field(description="Filter out bot/AutoMod comments")] = False,
+    min_score: Annotated[int, Field(description="Minimum comment score to include (filters low-quality). 0 = no filter")] = 0,
+    min_length: Annotated[int, Field(description="Minimum comment length in characters (filters 'Thanks!', 'Following'). 0 = no filter")] = 0
 ) -> list[TextContent]:
     """Use when user wants to read a specific post and its discussion. Good for understanding context, reading detailed answers, or exploring community responses."""
-    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam)
+    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam, min_score, min_length)
 
 
 if __name__ == "__main__":

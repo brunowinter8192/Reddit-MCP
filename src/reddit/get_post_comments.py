@@ -47,11 +47,13 @@ def get_post_comments_workflow(
     sort_by: str = "best",
     limit: int = 50,
     depth: int = DEFAULT_DEPTH,
-    filter_spam: bool = False
+    filter_spam: bool = False,
+    min_score: int = 0,
+    min_length: int = 0
 ) -> list[TextContent]:
     api_sort = SORT_MAP.get(sort_by, "confidence")
     raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH))
-    formatted = format_post_with_comments(raw_data, depth, filter_spam)
+    formatted = format_post_with_comments(raw_data, depth, filter_spam, min_score, min_length)
     return [TextContent(type="text", text=formatted)]
 
 
@@ -72,7 +74,7 @@ def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, dep
 
 
 # Format post details and comment tree
-def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool = False) -> str:
+def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0) -> str:
     if not raw_data or len(raw_data) < 2:
         return "Post not found."
 
@@ -96,13 +98,13 @@ def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool 
     comments_listing = raw_data[1].get("data", {}).get("children", [])
     lines.append("---\nCOMMENTS:\n")
 
-    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam)
+    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam, min_score, min_length)
 
     return "\n".join(lines)
 
 
 # Recursively flatten comment tree with indentation
-def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False):
+def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0):
     if current_depth > max_depth:
         return
 
@@ -115,10 +117,17 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
         if filter_spam and is_spam_comment(c):
             continue
 
-        indent = "  " * current_depth
-        author = c.get("author", "[deleted]")
         score = c.get("score", 0)
         body = c.get("body", "")
+
+        if min_score and score < min_score:
+            continue
+
+        if min_length and len(body) < min_length:
+            continue
+
+        indent = "  " * current_depth
+        author = c.get("author", "[deleted]")
 
         if body:
             body_preview = body[:500] + "..." if len(body) > 500 else body
@@ -130,4 +139,4 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
         replies = c.get("replies")
         if replies and isinstance(replies, dict):
             reply_children = replies.get("data", {}).get("children", [])
-            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam)
+            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam, min_score, min_length)

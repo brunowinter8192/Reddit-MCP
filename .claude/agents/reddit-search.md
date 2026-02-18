@@ -26,7 +26,7 @@ Start with search_posts or search_subreddit to find relevant posts.
 ### Step 2: Deep Dive Top Posts
 
 For the top 3-5 posts by relevance/score:
-- Call `get_post_comments` with `filter_spam=True` to read the discussion
+- Call `get_post_comments` with `filter_spam=True` and `min_score=3` to read the discussion
 - Understand: What does the community ACTUALLY think?
 - Look for: Bugs, caveats, better alternatives, real experiences
 
