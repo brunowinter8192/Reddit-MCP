@@ -37,7 +37,10 @@ src/reddit/
 
 **Purpose:** Shared formatting utilities for post data.
 **Input:** Raw API response dict.
-**Output:** Human-readable text listing of posts.
+**Output:** Human-readable text listing of posts with relative timestamps and crosspost deduplication.
+
+**time_ago:** Converts `created_utc` (Unix float) to relative time string (e.g., `2h ago`, `3d ago`, `1y ago`). Used by both search and comments output.
+**dedup_posts:** Groups posts by `(title, author)`, keeps highest-scoring post per group. Duplicates shown as `(also in: r/X, r/Y)` annotation on the subreddit line. Header shows count of removed duplicates.
 
 ## search_posts.py
 
@@ -55,7 +58,7 @@ src/reddit/
 
 **Purpose:** Retrieve post details and comment tree.
 **Input:** Subreddit, post ID, sort option, limit, depth, filter_spam, min_score, min_length.
-**Output:** Formatted text with post content and indented comment tree.
+**Output:** Formatted text with post content (incl. relative timestamp) and indented comment tree with `[score | time] u/Author:` format.
 
 **filter_spam:** Filters AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed] comments, and distinguished (mod/admin) comments.
 **min_score:** Minimum comment score to include (0 = no filter). Filters low-quality noise.

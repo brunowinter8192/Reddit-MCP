@@ -23,7 +23,19 @@ Long-term thinking. Brutal honesty. No overengineering.
 3. Verify fields against Reddit Wiki
 4. Cross-reference with Endpoints.md for request structure
 
-**API Response Verification (MANDATORY before new features):**
+**API Response Verification — HARD BLOCKER:**
+
+**STOP. Do NOT write code that uses an API field until you have seen it in a real curl response.**
+
+This is not optional. This is not "check if you have time". This is a gate:
+- Planning to use `created_utc`? → curl first, confirm it exists and check its type
+- Planning to use `link_flair_text`? → curl first, confirm it's not null/missing
+- Planning to add a new formatter? → curl the endpoint, inspect the full response shape
+
+**Workflow:** curl → see the field → confirm type → THEN implement.
+**Without curl proof:** Do not proceed. Ask user for guidance instead.
+
+**curl Template (comments endpoint):**
 ```bash
 curl -s "https://www.reddit.com/r/{subreddit}/comments/{post_id}.json?limit=2&depth=1&raw_json=1" \
   -H "User-Agent: test" | python3 -c "
@@ -34,7 +46,18 @@ for k in sorted(obj.keys()):
     print(f'{k}: {type(obj[k]).__name__} = {repr(obj[k])[:80]}')
 "
 ```
-Never assume a field exists — verify with curl first, then implement.
+
+**curl Template (search/listing endpoint):**
+```bash
+curl -s "https://www.reddit.com/r/{subreddit}/hot.json?limit=1&raw_json=1" \
+  -H "User-Agent: test" | python3 -c "
+import json, sys
+data = json.load(sys.stdin)
+obj = data['data']['children'][0]['data']  # first post
+for k in sorted(obj.keys()):
+    print(f'{k}: {type(obj[k]).__name__} = {repr(obj[k])[:80]}')
+"
+```
 
 ---
 

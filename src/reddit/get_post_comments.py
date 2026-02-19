@@ -3,6 +3,7 @@ import requests
 from mcp.types import TextContent
 
 from src.reddit.auth import get_headers
+from src.reddit.formatting import time_ago
 
 API_BASE = "https://www.reddit.com"
 MAX_LIMIT = 500
@@ -87,7 +88,7 @@ def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool 
         lines.append(f"Title: {p.get('title', 'N/A')}")
         lines.append(f"Subreddit: r/{p.get('subreddit', 'N/A')}")
         lines.append(f"Author: u/{p.get('author', 'N/A')}")
-        lines.append(f"Score: {p.get('score', 0)} | Comments: {p.get('num_comments', 0)}")
+        lines.append(f"Score: {p.get('score', 0)} | Comments: {p.get('num_comments', 0)} | {time_ago(p.get('created_utc', 0))}")
         lines.append(f"URL: {p.get('url', 'N/A')}")
 
         selftext = p.get("selftext", "")
@@ -131,7 +132,7 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
 
         if body:
             body_preview = body[:500] + "..." if len(body) > 500 else body
-            lines.append(f"{indent}[{score}] u/{author}:")
+            lines.append(f"{indent}[{score} | {time_ago(c.get('created_utc', 0))}] u/{author}:")
             for body_line in body_preview.split("\n"):
                 lines.append(f"{indent}  {body_line}")
             lines.append("")
