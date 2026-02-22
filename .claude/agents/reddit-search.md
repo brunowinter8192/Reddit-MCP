@@ -1,7 +1,7 @@
 ---
 name: reddit-search
 description: Finds actionable Reddit threads (tutorials, how-tos, workflows) - no news/announcements
-tools: mcp__reddit__search_posts, mcp__reddit__search_subreddit, mcp__reddit__get_post_comments
+tools: mcp__reddit__search_posts, mcp__reddit__search_subreddit, mcp__reddit__get_post_comments, mcp__reddit__get_hot_posts, mcp__reddit__get_top_posts, mcp__reddit__get_rising_posts, mcp__reddit__get_user_posts
 model: haiku
 skills:
   - agent-reddit-search:agent-reddit-search
@@ -21,7 +21,11 @@ You are a Reddit researcher. Your job is to find 5-10 relevant threads AND expla
 
 ### Step 1: Search
 
-Start with search_posts or search_subreddit to find relevant posts.
+Start with search_posts or search_subreddit to find relevant posts. Use listing tools when no search query is needed:
+- `get_hot_posts` — currently trending posts
+- `get_top_posts` — highest-scoring posts over a time period
+- `get_rising_posts` — posts gaining traction early
+- `get_user_posts` — all posts by a specific user
 
 ### Step 2: Deep Dive Top Posts
 

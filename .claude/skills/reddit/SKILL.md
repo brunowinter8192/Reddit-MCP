@@ -20,7 +20,18 @@ Two fundamentally different search modes:
   The user has no specific target. Use broader queries, try multiple subreddits, skim many posts before deep-diving.
   Example: "What does Reddit think about X?" → search_posts with several query variations, skim titles/scores, deep-dive top 3.
 
-**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory.
+- **Browsing** (user wants to see what's hot, no specific query):
+  No search query needed. Use listing tools to see posts in a subreddit without a search query.
+  - `get_hot_posts` — currently trending posts
+  - `get_top_posts` — highest-scoring posts over a time period (use time_filter to control range)
+  - `get_rising_posts` — posts gaining traction early (real-time, no time filter)
+  Example: "What's trending in r/python?" → get_hot_posts. "Best posts this month?" → get_top_posts with time_filter=month.
+
+- **User research** (user wants to see a specific user's posts):
+  Use `get_user_posts` to fetch all posts by a Reddit user.
+  Example: "What has u/spez posted?" → get_user_posts with username="spez".
+
+**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" → user research.
 
 ## Tool Selection
 
@@ -29,6 +40,10 @@ Two fundamentally different search modes:
 | Find discussions on a topic | search_posts | get_post_comments |
 | Find community-specific advice | search_subreddit | get_post_comments |
 | Understand community opinion | search_posts | get_post_comments (top 3-5) |
+| Browse trending in a subreddit | get_hot_posts | get_post_comments |
+| Best posts over a time period | get_top_posts | get_post_comments |
+| Early-stage rising content | get_rising_posts | get_post_comments |
+| See a user's post history | get_user_posts | get_post_comments |
 | Deep dive into a thread | get_post_comments | — |
 
 ## Subagent Dispatch (reddit-search)

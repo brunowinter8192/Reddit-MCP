@@ -13,6 +13,10 @@ description: Reddit MCP tool reference for search agents
 |------|---------|
 | search_posts | Find posts across all of Reddit by keyword |
 | search_subreddit | Find posts within a specific community |
+| get_hot_posts | Browse currently trending posts in a subreddit (no query needed) |
+| get_top_posts | Highest-scoring posts in a subreddit over a time period |
+| get_rising_posts | Posts gaining traction early in a subreddit (real-time) |
+| get_user_posts | All submitted posts by a specific Reddit user |
 
 ### Discussion Deep Dive
 
@@ -38,6 +42,37 @@ description: Reddit MCP tool reference for search agents
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "learnprogramming") |
 | query | str | required | Search terms within the subreddit |
 | sort_by | relevance/hot/top/new/comments | relevance | Sort order |
+| time_filter | hour/day/week/month/year/all | all | Time range for results |
+| limit | int (1-100) | 25 | Max results to return |
+
+### get_hot_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
+| limit | int (1-100) | 25 | Max results to return |
+
+### get_top_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
+| time_filter | hour/day/week/month/year/all | week | Time period for top posts |
+| limit | int (1-100) | 25 | Max results to return |
+
+### get_rising_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
+| limit | int (1-100) | 25 | Max results to return |
+
+### get_user_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| username | str | required | Reddit username without u/ prefix (e.g., "spez", "AutoModerator") |
+| sort_by | hot/new/top/controversial | new | Sort user's posts |
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
 | limit | int (1-100) | 25 | Max results to return |
 
@@ -72,6 +107,10 @@ Reddit search is basic — no advanced syntax like GitHub qualifiers.
 | Recent experiences/developments | new | month |
 | Most-discussed threads | comments | year |
 | Currently trending | hot | week |
+| Browse trending (no query) | get_hot_posts | — |
+| Best posts over a time period | get_top_posts | time_filter=week/month/year |
+| Early-rising content | get_rising_posts | — |
+| User's post history | get_user_posts | sort_by=new, time_filter=all |
 | Best match for specific question | relevance | all |
 
 ### Comment Reading Strategy

@@ -10,6 +10,10 @@ load_dotenv()
 from src.reddit.search_posts import search_posts_workflow
 from src.reddit.search_subreddit import search_subreddit_workflow
 from src.reddit.get_post_comments import get_post_comments_workflow
+from src.reddit.get_hot_posts import get_hot_posts_workflow
+from src.reddit.get_top_posts import get_top_posts_workflow
+from src.reddit.get_rising_posts import get_rising_posts_workflow
+from src.reddit.get_user_posts import get_user_posts_workflow
 
 mcp = FastMCP("Reddit")
 
@@ -67,6 +71,54 @@ def get_post_comments(
 ) -> list[TextContent]:
     """Use when user wants to read a specific post and its discussion. Good for understanding context, reading detailed answers, or exploring community responses."""
     return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam, min_score, min_length)
+
+
+@mcp.tool
+def get_hot_posts(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to see what's currently trending in a subreddit without a specific search query. Good for discovering popular discussions, getting a pulse on community activity, or browsing current topics."""
+    return get_hot_posts_workflow(subreddit, limit)
+
+
+@mcp.tool
+def get_top_posts(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    time_filter: Annotated[
+        Literal["hour", "day", "week", "month", "year", "all"],
+        Field(description="Time period: hour (last 60min), day (last 24h), week (last 7d), month (last 30d), year (last 365d), all (all time)")
+    ] = "week",
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants the highest-scoring posts from a subreddit over a specific time period. Good for finding best content, popular tutorials, landmark discussions, or all-time classics."""
+    return get_top_posts_workflow(subreddit, time_filter, limit)
+
+
+@mcp.tool
+def get_rising_posts(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to discover posts gaining traction early. Good for finding emerging discussions, new content before it goes viral, or early-stage community reactions."""
+    return get_rising_posts_workflow(subreddit, limit)
+
+
+@mcp.tool
+def get_user_posts(
+    username: Annotated[str, Field(description="Reddit username without u/ prefix (e.g., 'spez', 'AutoModerator')")],
+    sort_by: Annotated[
+        Literal["hot", "new", "top", "controversial"],
+        Field(description="Sort by: hot (trending), new (most recent), top (highest score), controversial (divisive)")
+    ] = "new",
+    time_filter: Annotated[
+        Literal["hour", "day", "week", "month", "year", "all"],
+        Field(description="Time range: hour, day, week, month, year, or all (no limit)")
+    ] = "all",
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to see all posts by a specific Reddit user. Good for researching a user's contributions, finding an author's other work, or tracking a developer's posting history."""
+    return get_user_posts_workflow(username, sort_by, time_filter, limit)
 
 
 if __name__ == "__main__":

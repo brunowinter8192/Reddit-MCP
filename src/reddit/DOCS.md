@@ -11,6 +11,10 @@ All requests via `https://www.reddit.com` (no OAuth, read-only).
 | search_posts | GET | `/search.json` | search_posts.py |
 | search_subreddit | GET | `/r/{subreddit}/search.json` | search_subreddit.py |
 | get_post_comments | GET | `/r/{subreddit}/comments/{post_id}.json` | get_post_comments.py |
+| get_hot_posts | GET | `/r/{subreddit}/hot.json` | get_hot_posts.py |
+| get_top_posts | GET | `/r/{subreddit}/top.json` | get_top_posts.py |
+| get_rising_posts | GET | `/r/{subreddit}/rising.json` | get_rising_posts.py |
+| get_user_posts | GET | `/user/{username}/submitted.json` | get_user_posts.py |
 
 ## Directory Structure
 
@@ -23,6 +27,10 @@ src/reddit/
     search_posts.py
     search_subreddit.py
     get_post_comments.py
+    get_hot_posts.py
+    get_top_posts.py
+    get_rising_posts.py
+    get_user_posts.py
 ```
 
 ## Module Documentation
@@ -53,6 +61,30 @@ src/reddit/
 **Purpose:** Search within a specific subreddit only.
 **Input:** Subreddit name, query string, sort option, time filter, limit.
 **Output:** Formatted text listing of matching posts with metadata.
+
+## get_hot_posts.py
+
+**Purpose:** Fetch currently trending posts from a subreddit (no search query needed).
+**Input:** Subreddit name, limit.
+**Output:** Formatted text listing of hot posts with metadata.
+
+## get_top_posts.py
+
+**Purpose:** Fetch highest-scoring posts from a subreddit over a specific time period.
+**Input:** Subreddit name, time filter (hour/day/week/month/year/all), limit.
+**Output:** Formatted text listing of top posts with metadata.
+
+## get_rising_posts.py
+
+**Purpose:** Fetch posts gaining traction early in a subreddit (real-time, no time filter).
+**Input:** Subreddit name, limit.
+**Output:** Formatted text listing of rising posts with metadata.
+
+## get_user_posts.py
+
+**Purpose:** Fetch all submitted posts by a specific Reddit user.
+**Input:** Username, sort option, time filter, limit.
+**Output:** Formatted text listing of user's posts with metadata.
 
 ## get_post_comments.py
 

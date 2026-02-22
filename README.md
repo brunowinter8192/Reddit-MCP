@@ -1,6 +1,6 @@
 # Reddit MCP Server
 
-MCP server for searching Reddit posts and retrieving comments (read-only).
+MCP server for searching, browsing, and analyzing Reddit content (read-only).
 
 ## Directory Structure
 
