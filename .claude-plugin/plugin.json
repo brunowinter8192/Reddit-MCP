@@ -1,0 +1,20 @@
+{
+  "name": "reddit",
+  "version": "1.0.0",
+  "description": "Reddit MCP server - search, browse, and analyze Reddit content (read-only)",
+  "author": {
+    "name": "Bruno Winter"
+  },
+  "keywords": ["reddit", "search", "mcp", "social-media"],
+  "skills": ["./skills/reddit/", "./skills/agent-reddit-search/"],
+  "agents": ["./agents/reddit-search.md"],
+  "mcpServers": {
+    "reddit": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/mcp-start.sh",
+      "args": [],
+      "env": {
+        "REDDIT_USER_AGENT": "RedditMCP/1.0"
+      }
+    }
+  }
+}

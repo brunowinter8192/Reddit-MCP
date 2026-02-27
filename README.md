@@ -7,6 +7,7 @@ MCP server for searching, browsing, and analyzing Reddit content (read-only).
 ```
 Reddit/
     server.py
+    mcp-start.sh
     README.md
     CLAUDE.md
     requirements.txt
@@ -14,6 +15,14 @@ Reddit/
     API/
         Endpoints.md
     src/reddit/                          [See DOCS.md](src/reddit/DOCS.md)
+    .claude-plugin/
+        plugin.json
+        marketplace.json
+    skills/                              (plugin distribution, synced via pre-commit hook)
+        reddit/
+        agent-reddit-search/
+    agents/                              (plugin distribution, synced via pre-commit hook)
+        reddit-search.md
 ```
 
 ## Setup

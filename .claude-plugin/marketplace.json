@@ -1,0 +1,17 @@
+{
+  "name": "brunowinter-plugins",
+  "owner": {
+    "name": "Bruno Winter"
+  },
+  "plugins": [
+    {
+      "name": "reddit-mcp",
+      "source": {
+        "source": "github",
+        "repo": "brunowinter8192/Reddit"
+      },
+      "description": "Reddit MCP server - search, browse, and analyze Reddit content (read-only)",
+      "version": "1.0.0"
+    }
+  ]
+}
