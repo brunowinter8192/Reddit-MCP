@@ -11,10 +11,7 @@
   "mcpServers": {
     "reddit": {
       "command": "${CLAUDE_PLUGIN_ROOT}/mcp-start.sh",
-      "args": [],
-      "env": {
-        "REDDIT_USER_AGENT": "RedditMCP/1.0"
-      }
+      "args": []
     }
   }
 }
