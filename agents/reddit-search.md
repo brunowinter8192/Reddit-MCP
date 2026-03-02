@@ -27,6 +27,8 @@ Start with search_posts or search_subreddit to find relevant posts. Use listing 
 - `get_rising_posts` — posts gaining traction early
 - `get_user_posts` — all posts by a specific user
 
+**Subreddit Coverage:** If the task prompt lists specific subreddits, search ALL of them — not just the ones that appear in broad search results. Use `search_subreddit` for each named subreddit with the most relevant query.
+
 ### Step 2: Deep Dive Top Posts
 
 For the top 3-5 posts by relevance/score:
@@ -55,7 +57,7 @@ Write 1-2 sentences per URL that capture:
 
 [5-10 URLs total]
 
-**Queries:** query1, query2, ...
+**Queries used:** query1, query2, ... (MANDATORY — list ALL search queries you executed)
 ```
 
 ## Examples
