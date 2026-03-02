@@ -56,6 +56,8 @@ Two fundamentally different search modes:
 
 ### When to Dispatch
 
+**DEFAULT: Dispatch first.** For any research task, dispatch the subagent BEFORE searching yourself. The sub does the broad sweep, you verify and deep-dive based on its findings.
+
 - Multi-query research (>2 different search queries needed)
 - Deep-diving >3 posts (reading comments is expensive)
 - User wants a curated list of actionable threads
