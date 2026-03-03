@@ -7,6 +7,12 @@ description: Reddit MCP tool reference for search agents
 
 ## Tools by Category
 
+### Subreddit Discovery
+
+| Tool | Purpose |
+|------|---------|
+| search_subreddits | Find relevant subreddit communities by topic (subscriber count, description) |
+
 ### Post Discovery
 
 | Tool | Purpose |
@@ -16,6 +22,7 @@ description: Reddit MCP tool reference for search agents
 | get_hot_posts | Browse currently trending posts in a subreddit (no query needed) |
 | get_top_posts | Highest-scoring posts in a subreddit over a time period |
 | get_rising_posts | Posts gaining traction early in a subreddit (real-time) |
+| get_new_posts | Most recent posts in a subreddit (chronological, no query needed) |
 | get_user_posts | All submitted posts by a specific Reddit user |
 
 ### Discussion Deep Dive
@@ -67,6 +74,21 @@ description: Reddit MCP tool reference for search agents
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
 | limit | int (1-100) | 25 | Max results to return |
 
+### get_new_posts
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
+| limit | int (1-100) | 25 | Max results to return |
+
+### search_subreddits
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| query | str | required | Search query to find subreddits (e.g., "machine learning", "rust programming") |
+| sort_by | relevance/activity | relevance | Sort by: relevance (best match), activity (most active) |
+| limit | int (1-100) | 25 | Max results to return |
+
 ### get_user_posts
 
 | Parameter | Type | Default | Description |
@@ -93,10 +115,12 @@ description: Reddit MCP tool reference for search agents
 
 ### Query Formulation
 
-Reddit search is basic — no advanced syntax like GitHub qualifiers.
+Reddit search is basic and degrades rapidly with 3+ keywords.
 
-- **Short queries** (2-4 keywords) work best
-- **Try multiple formulations** for the same topic
+- **Start with 1-2 keywords** — the absolute minimum to describe the topic
+- **Add keywords ONLY if first search returns too many irrelevant results** — not preemptively
+- **Prefer `search_subreddit` over `search_posts`** — right subreddit + 1 keyword > global + 3 keywords
+- **Try synonyms as separate searches** — don't combine into one query
 - Avoid long natural-language questions as queries
 
 ### sort_by + time_filter Combinations
@@ -110,6 +134,8 @@ Reddit search is basic — no advanced syntax like GitHub qualifiers.
 | Browse trending (no query) | get_hot_posts | — |
 | Best posts over a time period | get_top_posts | time_filter=week/month/year |
 | Early-rising content | get_rising_posts | — |
+| Latest posts (chronological) | get_new_posts | — |
+| Find communities for a topic | search_subreddits | sort_by=relevance |
 | User's post history | get_user_posts | sort_by=new, time_filter=all |
 | Best match for specific question | relevance | all |
 

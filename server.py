@@ -12,8 +12,10 @@ from src.reddit.search_subreddit import search_subreddit_workflow
 from src.reddit.get_post_comments import get_post_comments_workflow
 from src.reddit.get_hot_posts import get_hot_posts_workflow
 from src.reddit.get_top_posts import get_top_posts_workflow
+from src.reddit.get_new_posts import get_new_posts_workflow
 from src.reddit.get_rising_posts import get_rising_posts_workflow
 from src.reddit.get_user_posts import get_user_posts_workflow
+from src.reddit.search_subreddits import search_subreddits_workflow
 
 mcp = FastMCP("Reddit")
 
@@ -102,6 +104,28 @@ def get_rising_posts(
 ) -> list[TextContent]:
     """Use when user wants to discover posts gaining traction early. Good for finding emerging discussions, new content before it goes viral, or early-stage community reactions."""
     return get_rising_posts_workflow(subreddit, limit)
+
+
+@mcp.tool
+def get_new_posts(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to see the most recent posts in a subreddit. Good for monitoring new discussions, catching fresh content before it trends, or tracking recent activity."""
+    return get_new_posts_workflow(subreddit, limit)
+
+
+@mcp.tool
+def search_subreddits(
+    query: Annotated[str, Field(description="Search query to find subreddits (e.g., 'machine learning', 'rust programming')")],
+    sort_by: Annotated[
+        Literal["relevance", "activity"],
+        Field(description="Sort by: relevance (best match), activity (most active)")
+    ] = "relevance",
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to find relevant subreddit communities for a topic. Good for discovering where discussions happen, finding niche communities, or identifying the best subreddit to search in."""
+    return search_subreddits_workflow(query, sort_by, limit)
 
 
 @mcp.tool

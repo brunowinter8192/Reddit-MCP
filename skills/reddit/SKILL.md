@@ -5,9 +5,21 @@ description: Reddit search strategy and tool usage
 
 # Reddit MCP Tools — Search Strategy
 
-## Search Strategy
+## Research Workflow
 
-Two fundamentally different search modes:
+### Discovery-First Pattern
+
+For any research task where subreddits are NOT already known:
+
+```
+1. DISCOVER — search_subreddits("topic") → identify relevant communities
+2. SEARCH — search_subreddit / search_posts in those communities
+3. DEEP DIVE — get_post_comments on top results
+```
+
+**Skip Discovery when:** User specifies subreddits ("search in r/python") or the community is obvious.
+
+### Search Modes
 
 - **Targeted search** (user wants specific discussion, answer, or experience):
   The user has context. Use precise, short queries. Use `search_subreddit` if the community is known. Always read comments on top results — titles are clickbait, value is in the discussion.
@@ -21,36 +33,57 @@ Two fundamentally different search modes:
   Example: "What does Reddit think about X?" → search_posts with several query variations, skim titles/scores, deep-dive top 3.
 
 - **Browsing** (user wants to see what's hot, no specific query):
-  No search query needed. Use listing tools to see posts in a subreddit without a search query.
-  - `get_hot_posts` — currently trending posts
-  - `get_top_posts` — highest-scoring posts over a time period (use time_filter to control range)
-  - `get_rising_posts` — posts gaining traction early (real-time, no time filter)
-  Example: "What's trending in r/python?" → get_hot_posts. "Best posts this month?" → get_top_posts with time_filter=month.
+  No search query needed. Use listing tools directly.
 
 - **User research** (user wants to see a specific user's posts):
   Use `get_user_posts` to fetch all posts by a Reddit user.
-  Example: "What has u/spez posted?" → get_user_posts with username="spez".
 
-**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" → user research.
+**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" → user research. "Where do people discuss X?" → discovery first.
+
+## Query Strategy
+
+Reddit search is weak. Systematic reformulation is essential.
+
+**Minimum:** 2-3 query variations per research task.
+
+**Techniques:**
+- **Synonyms:** auth → authentication → login → sign-in
+- **Abstraction levels:** specific ("FastAPI JWT") → broad ("Python API auth")
+- **Community language:** technical ("rate limiting") → casual ("API throttling")
+- **Problem framing:** "how to X" → "X not working" → "best X library"
+
+**When queries fail:** Don't repeat the same keywords. Change abstraction level or try a different subreddit. After 3 failed reformulations → ask user for better keywords.
 
 ## Tool Selection
 
 | Goal | Primary Tool | Secondary |
 |------|-------------|-----------|
+| Discover communities for a topic | search_subreddits | search_subreddit |
 | Find discussions on a topic | search_posts | get_post_comments |
 | Find community-specific advice | search_subreddit | get_post_comments |
 | Understand community opinion | search_posts | get_post_comments (top 3-5) |
 | Browse trending in a subreddit | get_hot_posts | get_post_comments |
 | Best posts over a time period | get_top_posts | get_post_comments |
 | Early-stage rising content | get_rising_posts | get_post_comments |
+| Latest posts in a subreddit | get_new_posts | get_post_comments |
 | See a user's post history | get_user_posts | get_post_comments |
 | Deep dive into a thread | get_post_comments | — |
+
+### Listing Tool Decision Tree
+
+| Question | Tool |
+|----------|------|
+| What's currently trending? | `get_hot_posts` |
+| What was best in time period X? | `get_top_posts` (with time_filter) |
+| What's gaining traction right now? | `get_rising_posts` |
+| What's brand new? | `get_new_posts` |
+| Which communities exist for topic X? | `search_subreddits` |
 
 ## Subagent Dispatch (reddit-search)
 
 | Agent | subagent_type | Model | Output |
 |-------|---------------|-------|--------|
-| reddit-search | `reddit-search` | Haiku | URLs + 1-2 sentence summaries |
+| reddit-search | `reddit-search` | Haiku | Structured results: Subreddit + Post ID + Summary |
 
 **Usage:** `Task(subagent_type="reddit-search", prompt="...")`
 
@@ -72,14 +105,15 @@ Two fundamentally different search modes:
 ### Workflow: Dispatch First → Verify
 
 **1. Dispatch (subagent)**
-- Include: research question, suggested subreddits, time filter, sort preference
+- Include: research question, suggested subreddits (or "discover relevant communities"), time filter, sort preference
+- Include query variations to try
 - Agent searches + reads comments + filters for actionable content
-- Agent returns: URLs with summaries capturing actual community discussion
+- Agent returns: structured results with explicit Subreddit + Post ID per result
 
 **2. Verify (you)**
-- Spot-check at least 1 post: call `get_post_comments` yourself
+- Pick 1-2 results from agent output
+- Call `get_post_comments(subreddit="X", post_id="Y")` using the explicit fields from agent output
 - Verify the summary matches actual discussion tone
-- Check URLs are valid (subreddit + post_id format)
 
 **3. Present to user**
 - Include verified results
@@ -96,8 +130,14 @@ Two fundamentally different search modes:
 Research: Best practices for FastAPI authentication
 
 Suggested subreddits: FastAPI, Python, webdev
+(or: Discover relevant subreddits first)
 Time filter: year
 Sort: top (for proven content)
+
+Query variations to try:
+- "fastapi authentication"
+- "python api auth jwt"
+- "fastapi login tutorial"
 
 Focus on: Tutorials, real-world experiences, common pitfalls
 ```
@@ -107,16 +147,17 @@ Focus on: Tutorials, real-world experiences, common pitfalls
 **Agent = Scout, not Authority**
 
 **You MUST:**
-1. Spot-check at least 1 URL by calling `get_post_comments`
-2. Verify summary matches actual comment sentiment
-3. Never present agent summaries without at least 1 verification
+1. Read agent output — each result has `Subreddit: X | Post ID: Y`
+2. Call `get_post_comments(subreddit="X", post_id="Y")` on at least 1 result
+3. Verify summary matches actual comment sentiment
+4. Never present agent summaries without at least 1 verification
 
 **Limitation:** Subagent tool-call parameters (e.g., whether `filter_spam=True` was set) are NOT visible to you. You cannot verify parameter usage from output alone. Verification only via: (a) your own MCP calls with the same parameters, (b) user-provided agent logs.
 
 ## Search Tips
 
 - **Reddit search is weak** — use short, keyword-focused queries (2-4 words)
-- **Try multiple formulations** — same topic, different keywords
+- **Try multiple formulations** — same topic, different keywords (see Query Strategy)
 - `sort_by=top` + `time_filter=year` → proven, high-quality content
 - `sort_by=new` → recent developments, latest experiences
 - `sort_by=comments` → most-discussed threads (often most useful)

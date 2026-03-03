@@ -14,7 +14,9 @@ All requests via `https://www.reddit.com` (no OAuth, read-only).
 | get_hot_posts | GET | `/r/{subreddit}/hot.json` | get_hot_posts.py |
 | get_top_posts | GET | `/r/{subreddit}/top.json` | get_top_posts.py |
 | get_rising_posts | GET | `/r/{subreddit}/rising.json` | get_rising_posts.py |
+| get_new_posts | GET | `/r/{subreddit}/new.json` | get_new_posts.py |
 | get_user_posts | GET | `/user/{username}/submitted.json` | get_user_posts.py |
+| search_subreddits | GET | `/subreddits/search.json` | search_subreddits.py |
 
 ## Directory Structure
 
@@ -30,7 +32,9 @@ src/reddit/
     get_hot_posts.py
     get_top_posts.py
     get_rising_posts.py
+    get_new_posts.py
     get_user_posts.py
+    search_subreddits.py
 ```
 
 ## Module Documentation
@@ -80,11 +84,23 @@ src/reddit/
 **Input:** Subreddit name, limit.
 **Output:** Formatted text listing of rising posts with metadata.
 
+## get_new_posts.py
+
+**Purpose:** Fetch the most recent posts from a subreddit (chronological, no search query).
+**Input:** Subreddit name, limit.
+**Output:** Formatted text listing of newest posts with metadata.
+
 ## get_user_posts.py
 
 **Purpose:** Fetch all submitted posts by a specific Reddit user.
 **Input:** Username, sort option, time filter, limit.
 **Output:** Formatted text listing of user's posts with metadata.
+
+## search_subreddits.py
+
+**Purpose:** Search for subreddit communities by topic (name, title, description).
+**Input:** Query string, sort option (relevance/activity), limit.
+**Output:** Formatted text listing of matching subreddits with subscriber count, description, and creation date.
 
 ## get_post_comments.py
 

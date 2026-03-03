@@ -1,0 +1,60 @@
+# INFRASTRUCTURE
+import requests
+from mcp.types import TextContent
+
+from src.reddit.auth import get_headers
+from src.reddit.formatting import time_ago
+
+API_BASE = "https://www.reddit.com"
+MAX_LIMIT = 100
+
+
+# ORCHESTRATOR
+def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> list[TextContent]:
+    raw_data = fetch_subreddit_search(query, sort_by, min(limit, MAX_LIMIT))
+    formatted = format_subreddits(raw_data)
+    return [TextContent(type="text", text=formatted)]
+
+
+# FUNCTIONS
+
+# Fetch subreddit search results
+def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
+    url = f"{API_BASE}/subreddits/search.json"
+    params = {
+        "q": query,
+        "sort": sort_by,
+        "limit": limit,
+        "raw_json": 1
+    }
+    response = requests.get(url, headers=get_headers(), params=params)
+    response.raise_for_status()
+    return response.json()
+
+
+# Format subreddit search results into readable text
+def format_subreddits(raw_data: dict) -> str:
+    subreddits = raw_data.get("data", {}).get("children", [])
+
+    if not subreddits:
+        return "No subreddits found."
+
+    lines = [f"Found {len(subreddits)} subreddits:\n"]
+
+    for item in subreddits:
+        s = item.get("data", {})
+        lines.append("---")
+        lines.append(f"Name: r/{s.get('display_name', 'N/A')}")
+        lines.append(f"Title: {s.get('title', 'N/A')}")
+        lines.append(f"Subscribers: {s.get('subscribers', 0):,}")
+        lines.append(f"Created: {time_ago(s.get('created_utc', 0))}")
+        nsfw = " [NSFW]" if s.get("over18") else ""
+        lines.append(f"Type: {s.get('subreddit_type', 'public')}{nsfw}")
+
+        description = s.get("public_description", "")
+        if description:
+            preview = description[:300] + "..." if len(description) > 300 else description
+            lines.append(f"Description: {preview}")
+        lines.append("")
+
+    return "\n".join(lines)
