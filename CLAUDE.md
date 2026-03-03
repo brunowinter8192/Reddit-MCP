@@ -486,6 +486,25 @@ Per module (`## module_name.py`) with Purpose/Input/Output:
 
 ---
 
+## MCP Server Process
+
+**Server name:** `reddit` (via plugin `reddit@brunowinter-plugins`)
+**Process runs from:** `~/.claude/plugins/cache/brunowinter-plugins/reddit/1.0.0/`
+
+**Find running server:**
+```bash
+ps aux | grep "fastmcp.*reddit" | grep -v grep
+```
+
+**Kill server (force restart):**
+```bash
+pkill -f "fastmcp.*reddit"
+```
+
+After kill: next CC session auto-starts the server with fresh code from cache.
+
+---
+
 ## CLAUDE CODE INTEGRATION (.mcp.json)
 
 **CRITICAL:** Each MCP server needs .mcp.json for Claude Code registration.
