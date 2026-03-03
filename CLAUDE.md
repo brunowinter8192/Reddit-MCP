@@ -580,3 +580,21 @@ Inventory of all automation files in this project. Referenced by iterative-dev S
 | Plugin Manifest | `.claude-plugin/marketplace.json` | Marketplace metadata |
 | Plugin Script | `mcp-start.sh` | Startup script (venv bootstrap + fastmcp) |
 | Plugin Distribution | `skills/`, `agents/` | Copies synced from `.claude/` via pre-commit hook |
+
+### Agent Tool Name Convention
+
+**CRITICAL:** Agent frontmatter `tools:` must use full plugin-prefixed names.
+
+- **Correct:** `mcp__plugin_reddit_reddit__search_posts`
+- **Wrong:** `mcp__reddit__search_posts` (this is the .mcp.json format, not plugin)
+
+**Format:** YAML list with `-` prefix, not comma-separated.
+
+```yaml
+tools:
+  - mcp__plugin_reddit_reddit__search_posts
+  - mcp__plugin_reddit_reddit__get_post_comments
+```
+
+**Why:** Mismatched tool names = agent gets 0 tool access = hallucinated output.
+**Reference:** `github/agents/github-search.md` for correct format.
