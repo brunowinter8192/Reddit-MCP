@@ -1,7 +1,14 @@
 ---
 name: reddit-search
 description: Finds actionable Reddit threads (tutorials, how-tos, workflows) - no news/announcements
-tools: mcp__reddit__search_posts, mcp__reddit__search_subreddit, mcp__reddit__get_post_comments, mcp__reddit__get_hot_posts, mcp__reddit__get_top_posts, mcp__reddit__get_rising_posts, mcp__reddit__get_user_posts
+tools:
+  - mcp__plugin_reddit_reddit__search_posts
+  - mcp__plugin_reddit_reddit__search_subreddit
+  - mcp__plugin_reddit_reddit__get_post_comments
+  - mcp__plugin_reddit_reddit__get_hot_posts
+  - mcp__plugin_reddit_reddit__get_top_posts
+  - mcp__plugin_reddit_reddit__get_rising_posts
+  - mcp__plugin_reddit_reddit__get_user_posts
 model: haiku
 skills:
   - agent-reddit-search:agent-reddit-search
