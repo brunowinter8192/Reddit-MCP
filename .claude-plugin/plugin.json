@@ -6,7 +6,7 @@
     "name": "Bruno Winter"
   },
   "keywords": ["reddit", "search", "mcp", "social-media"],
-  "skills": ["./skills/reddit/", "./skills/agent-reddit-search/"],
+  "skills": ["./skills/reddit/", "./skills/agent-reddit-search/", "./skills/reddit-commenting/"],
   "agents": ["./agents/reddit-search.md"],
   "mcpServers": {
     "reddit": {
