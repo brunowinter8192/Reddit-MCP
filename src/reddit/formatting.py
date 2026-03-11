@@ -72,3 +72,60 @@ def format_posts(raw_data: dict) -> str:
         lines.append("")
 
     return "\n".join(lines)
+
+
+# Transform raw API response into clean comment list
+def format_comments(raw_data: dict) -> str:
+    comments = raw_data.get("data", {}).get("children", [])
+
+    if not comments:
+        return "No comments found."
+
+    lines = [f"Found {len(comments)} comments:\n"]
+
+    for item in comments:
+        c = item.get("data", {})
+        body = c.get("body", "")
+        preview = body[:300] + "..." if len(body) > 300 else body
+
+        lines.append("---")
+        lines.append(f"Subreddit: r/{c.get('subreddit', 'N/A')}")
+        lines.append(f"Post: {c.get('link_title', 'N/A')}")
+        lines.append(f"Score: {c.get('score', 0)} | {time_ago(c.get('created_utc', 0))}")
+        lines.append(f"ID: {c.get('id', 'N/A')}")
+        lines.append(f"Permalink: https://reddit.com{c.get('permalink', '')}")
+        lines.append(f"Text: {preview}")
+        lines.append("")
+
+    return "\n".join(lines)
+
+
+# Transform raw inbox/messages API response into clean message list
+def format_messages(raw_data: dict) -> str:
+    messages = raw_data.get("data", {}).get("children", [])
+
+    if not messages:
+        return "No messages found."
+
+    lines = [f"Found {len(messages)} messages:\n"]
+
+    for item in messages:
+        m = item.get("data", {})
+        body = m.get("body", "")
+        preview = body[:300] + "..." if len(body) > 300 else body
+        unread = "UNREAD" if m.get("new") else "read"
+        msg_type = item.get("kind", "unknown")
+
+        lines.append("---")
+        lines.append(f"[{unread}] [{msg_type}]")
+        lines.append(f"From: u/{m.get('author', 'N/A')} | To: u/{m.get('dest', 'N/A')}")
+        if m.get("subreddit"):
+            lines.append(f"Subreddit: r/{m.get('subreddit')}")
+        lines.append(f"Subject: {m.get('subject', 'N/A')}")
+        lines.append(f"Score: {m.get('score', 0)} | {time_ago(m.get('created_utc', 0))}")
+        if m.get("context"):
+            lines.append(f"Context: https://reddit.com{m.get('context')}")
+        lines.append(f"Text: {preview}")
+        lines.append("")
+
+    return "\n".join(lines)

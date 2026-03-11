@@ -578,6 +578,16 @@ claude mcp list
 
 ---
 
+## BROWSER SESSION
+
+**CRITICAL:** Never start a manual headed Chrome instance (`REDDIT_HEADED=1`) while the MCP server is running.
+
+- pydoll uses a shared session directory (`~/.reddit-mcp/session/`) and a single Chrome debug port
+- A second Chrome instance on the same session dir kills the MCP server's connection
+- For profile checks, shadowban verification, or any browser-based inspection: use the API tools (`get_user_comments`, `get_user_posts`) instead of opening a browser
+
+---
+
 ## WRITE OPERATIONS TESTING
 
 **CRITICAL:** When testing write operations (POST /api/comment, POST /api/del, or any future write endpoint):

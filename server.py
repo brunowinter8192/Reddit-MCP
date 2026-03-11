@@ -17,7 +17,10 @@ from src.reddit.get_rising_posts import get_rising_posts_workflow
 from src.reddit.get_user_posts import get_user_posts_workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
 from src.reddit.reply_to_post import reply_to_post_workflow
+from src.reddit.reply_to_comment import reply_to_comment_workflow
 from src.reddit.delete_comment import delete_comment_workflow
+from src.reddit.get_user_comments import get_user_comments_workflow
+from src.reddit.get_inbox import get_inbox_workflow
 
 mcp = FastMCP("Reddit")
 
@@ -166,6 +169,46 @@ async def delete_comment(
 ) -> list[TextContent]:
     """Use when user wants to delete their own comment. Only for fixing mistakes (typos, wrong post). Safety net only."""
     return await delete_comment_workflow(comment_id)
+
+
+@mcp.tool
+def get_user_comments(
+    username: Annotated[str, Field(description="Reddit username without u/ prefix (e.g., 'spez', 'AutoModerator')")],
+    sort_by: Annotated[
+        Literal["hot", "new", "top", "controversial"],
+        Field(description="Sort by: hot (trending), new (most recent), top (highest score), controversial (divisive)")
+    ] = "new",
+    time_filter: Annotated[
+        Literal["hour", "day", "week", "month", "year", "all"],
+        Field(description="Time range: hour, day, week, month, year, or all (no limit)")
+    ] = "all",
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to see comments by a specific Reddit user. Good for checking own comment visibility, reviewing comment history, monitoring replies to own comments, or researching a user's discussion style."""
+    return get_user_comments_workflow(username, sort_by, time_filter, limit)
+
+
+@mcp.tool
+async def reply_to_comment(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    comment_id: Annotated[str, Field(description="Comment ID36 to reply to (e.g., 'mf5yekr' from get_post_comments or get_user_comments)")],
+    text: Annotated[str, Field(description="Reply text in markdown format")],
+    confirm: Annotated[bool, Field(description="False = dry run (preview only), True = actually post the reply")] = False
+) -> list[TextContent]:
+    """Use when user wants to reply to a specific comment in a Reddit thread. Only works in whitelisted tech subreddits. Default is dry-run mode (preview) — set confirm=True to actually post."""
+    return await reply_to_comment_workflow(subreddit, comment_id, text, confirm)
+
+
+@mcp.tool
+async def get_inbox(
+    where: Annotated[
+        Literal["inbox", "unread", "sent"],
+        Field(description="Which messages: inbox (all received), unread (new only), sent (sent by you)")
+    ] = "inbox",
+    limit: Annotated[int, Field(description="Max results to return (1-100)")] = 25
+) -> list[TextContent]:
+    """Use when user wants to check their Reddit inbox for comment replies, direct messages, or mentions. Good for monitoring responses to posted comments, tracking conversations, or checking unread notifications."""
+    return await get_inbox_workflow(where, limit)
 
 
 if __name__ == "__main__":

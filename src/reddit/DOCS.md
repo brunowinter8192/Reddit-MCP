@@ -16,6 +16,7 @@ Reddit API integration for searching, browsing, and commenting.
 | get_rising_posts | GET | `/r/{subreddit}/rising.json` | get_rising_posts.py |
 | get_new_posts | GET | `/r/{subreddit}/new.json` | get_new_posts.py |
 | get_user_posts | GET | `/user/{username}/submitted.json` | get_user_posts.py |
+| get_user_comments | GET | `/user/{username}/comments.json` | get_user_comments.py |
 | search_subreddits | GET | `/subreddits/search.json` | search_subreddits.py |
 
 ### Write (OAuth Bearer via `https://oauth.reddit.com`, browser session auth)
@@ -23,7 +24,9 @@ Reddit API integration for searching, browsing, and commenting.
 | MCP Tool | HTTP Method | Endpoint | Module |
 |----------|-------------|----------|--------|
 | reply_to_post | POST | `/api/comment` | reply_to_post.py |
+| reply_to_comment | POST | `/api/comment` | reply_to_comment.py |
 | delete_comment | POST | `/api/del` | delete_comment.py |
+| get_inbox | GET | `/message/{where}` | get_inbox.py |
 
 ## Directory Structure
 
@@ -45,7 +48,10 @@ src/reddit/
     get_user_posts.py
     search_subreddits.py
     reply_to_post.py
+    reply_to_comment.py
     delete_comment.py
+    get_user_comments.py
+    get_inbox.py
 ```
 
 ## Module Documentation
@@ -76,6 +82,8 @@ src/reddit/
 
 **time_ago:** Converts `created_utc` (Unix float) to relative time string (e.g., `2h ago`, `3d ago`, `1y ago`). Used by both search and comments output.
 **dedup_posts:** Groups posts by `(title, author)`, keeps highest-scoring post per group. Duplicates shown as `(also in: r/X, r/Y)` annotation on the subreddit line. Header shows count of removed duplicates.
+**format_comments:** Formats user comment listings with body (truncated 300 chars), score, subreddit, link_title, permalink, relative timestamp.
+**format_messages:** Formats inbox/message listings with unread/read status, message type (kind), author, dest, subject, subreddit, context permalink, body (truncated 300 chars).
 
 ## search_posts.py
 
@@ -145,6 +153,27 @@ src/reddit/
 
 **Subreddit whitelist:** Only allows commenting in predefined tech subreddits. Blocked subreddits return error with allowed list.
 **Dry-run default:** confirm=False returns preview without posting. confirm=True posts the comment.
+
+## get_user_comments.py
+
+**Purpose:** Fetch all comments by a specific Reddit user.
+**Input:** Username, sort option, time filter, limit.
+**Output:** Formatted text listing of user's comments with body, score, subreddit, parent post title, and permalink.
+
+## reply_to_comment.py
+
+**Purpose:** Reply to a specific comment via OAuth API.
+**Input:** Subreddit, comment ID, reply text, confirm flag (dry-run default).
+**Output:** Success info with comment ID and permalink, or dry-run preview.
+
+**Subreddit whitelist:** Same as reply_to_post.py. Only allows replying in predefined tech subreddits.
+**thing_id prefix:** Uses `t1_{comment_id}` (comment) instead of `t3_{post_id}` (post). Same `/api/comment` endpoint.
+
+## get_inbox.py
+
+**Purpose:** Fetch Reddit inbox messages (comment replies, DMs, mentions) via OAuth API.
+**Input:** Where (inbox/unread/sent), limit.
+**Output:** Formatted text listing of messages with read/unread status, author, subject, body, and context link.
 
 ## delete_comment.py
 
