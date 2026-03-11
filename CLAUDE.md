@@ -503,6 +503,8 @@ pkill -f "fastmcp.*reddit"
 
 After kill: next CC session auto-starts the server with fresh code from cache.
 
+**mcp-start.sh dependency sync:** The startup script checks if `requirements.txt` changed since last venv setup by diffing against a saved copy in `.venv/.requirements.sha`. If changed, it runs `pip install -q -r requirements.txt` automatically. This prevents "module not found" crashes when new dependencies are added. Pattern should be used in all MCP plugin startup scripts.
+
 ---
 
 ## CLAUDE CODE INTEGRATION (.mcp.json)

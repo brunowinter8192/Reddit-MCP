@@ -71,10 +71,12 @@ def get_post_comments(
     depth: Annotated[int, Field(description="Reply nesting depth (1-10)")] = 3,
     filter_spam: Annotated[bool, Field(description="Filter out bot/AutoMod comments")] = False,
     min_score: Annotated[int, Field(description="Minimum comment score to include (filters low-quality). 0 = no filter")] = 0,
-    min_length: Annotated[int, Field(description="Minimum comment length in characters (filters 'Thanks!', 'Following'). 0 = no filter")] = 0
+    min_length: Annotated[int, Field(description="Minimum comment length in characters (filters 'Thanks!', 'Following'). 0 = no filter")] = 0,
+    comment_id: Annotated[str, Field(description="ID36 of a specific comment to focus on (e.g., 'o9ore6w'). Shows full comment text + reply chain without truncation")] = "",
+    context: Annotated[int, Field(description="Number of parent comments to show when using comment_id (0-8)")] = 0
 ) -> list[TextContent]:
-    """Use when user wants to read a specific post and its discussion. Good for understanding context, reading detailed answers, or exploring community responses."""
-    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam, min_score, min_length)
+    """Use when user wants to read a specific post and its discussion. Good for understanding context, reading detailed answers, or exploring community responses. Use comment_id to focus on a single comment thread with full text."""
+    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam, min_score, min_length, comment_id, context)
 
 
 @mcp.tool

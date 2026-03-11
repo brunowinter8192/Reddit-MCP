@@ -50,18 +50,21 @@ def get_post_comments_workflow(
     depth: int = DEFAULT_DEPTH,
     filter_spam: bool = False,
     min_score: int = 0,
-    min_length: int = 0
+    min_length: int = 0,
+    comment_id: str = "",
+    context: int = 0
 ) -> list[TextContent]:
     api_sort = SORT_MAP.get(sort_by, "confidence")
-    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH))
-    formatted = format_post_with_comments(raw_data, depth, filter_spam, min_score, min_length)
+    focus_mode = bool(comment_id)
+    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH), comment_id, context)
+    formatted = format_post_with_comments(raw_data, depth, filter_spam, min_score, min_length, focus_mode)
     return [TextContent(type="text", text=formatted)]
 
 
 # FUNCTIONS
 
 # Fetch post and comments from Reddit API
-def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, depth: int) -> list:
+def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, depth: int, comment_id: str = "", context: int = 0) -> list:
     url = f"{API_BASE}/r/{subreddit}/comments/{post_id}.json"
     params = {
         "sort": sort,
@@ -69,13 +72,16 @@ def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, dep
         "depth": depth,
         "raw_json": 1
     }
+    if comment_id:
+        params["comment"] = comment_id
+        params["context"] = min(context, 8)
     response = requests.get(url, headers=get_headers(), params=params)
     response.raise_for_status()
     return response.json()
 
 
 # Format post details and comment tree
-def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0) -> str:
+def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0, focus_mode: bool = False) -> str:
     if not raw_data or len(raw_data) < 2:
         return "Post not found."
 
@@ -99,13 +105,13 @@ def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool 
     comments_listing = raw_data[1].get("data", {}).get("children", [])
     lines.append("---\nCOMMENTS:\n")
 
-    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam, min_score, min_length)
+    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam, min_score, min_length, focus_mode)
 
     return "\n".join(lines)
 
 
 # Recursively flatten comment tree with indentation
-def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0):
+def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0, focus_mode: bool = False):
     if current_depth > max_depth:
         return
 
@@ -131,13 +137,13 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
         author = c.get("author", "[deleted]")
 
         if body:
-            body_preview = body[:500] + "..." if len(body) > 500 else body
+            body_display = body if focus_mode else (body[:500] + "..." if len(body) > 500 else body)
             lines.append(f"{indent}[{score} | {time_ago(c.get('created_utc', 0))}] u/{author}:")
-            for body_line in body_preview.split("\n"):
+            for body_line in body_display.split("\n"):
                 lines.append(f"{indent}  {body_line}")
             lines.append("")
 
         replies = c.get("replies")
         if replies and isinstance(replies, dict):
             reply_children = replies.get("data", {}).get("children", [])
-            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam, min_score, min_length)
+            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam, min_score, min_length, focus_mode)

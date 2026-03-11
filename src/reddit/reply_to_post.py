@@ -8,7 +8,7 @@ from src.reddit.client import (
 
 ALLOWED_SUBREDDITS = {
     "machinelearning",
-    "artificialintelligence",
+    "artificial",
     "localllama",
     "langchain",
     "webscraping",
@@ -34,6 +34,7 @@ ALLOWED_SUBREDDITS = {
     "claudeai",
     "chatgpt",
     "stablediffusion",
+    "claudecode",
 }
 
 

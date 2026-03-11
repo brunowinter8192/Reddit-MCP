@@ -127,9 +127,11 @@ src/reddit/
 
 ## get_post_comments.py
 
-**Purpose:** Retrieve post details and comment tree.
-**Input:** Subreddit, post ID, sort option, limit, depth, filter_spam, min_score, min_length.
-**Output:** Formatted text with post content (incl. relative timestamp) and indented comment tree with `[score | time] u/Author:` format.
+**Purpose:** Retrieve post details and comment tree. Supports focus mode for single comment threads.
+**Input:** Subreddit, post ID, sort option, limit, depth, filter_spam, min_score, min_length, comment_id (optional), context (optional).
+**Output:** Formatted text with post content (incl. relative timestamp) and indented comment tree with `[score | time] u/Author:` format. Comment bodies truncated at 500 chars in overview mode, full text in focus mode (when comment_id is set).
+
+**Focus mode:** When `comment_id` is set (ID36 of a comment), the API returns only that comment and its reply chain. No truncation applied. `context` (0-8) controls how many parent comments are shown.
 
 **filter_spam:** Filters AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed] comments, and distinguished (mod/admin) comments.
 **min_score:** Minimum comment score to include (0 = no filter). Filters low-quality noise.
