@@ -576,6 +576,16 @@ claude mcp list
 
 ---
 
+## WRITE OPERATIONS TESTING
+
+**CRITICAL:** When testing write operations (POST /api/comment, POST /api/del, or any future write endpoint):
+
+- **ALWAYS ask the user** which post/subreddit to use for testing
+- **NEVER use random post IDs** — the comment is posted under the user's real account
+- **Prefer user's own posts** or dedicated test subreddits (e.g., r/test)
+
+---
+
 ## COMPLIANCE
 
 Scripts in `debug/` folders (root-level or per-module) are exempt from CLAUDE.md compliance requirements.

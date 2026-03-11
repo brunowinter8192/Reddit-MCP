@@ -62,6 +62,8 @@ Write 1-2 sentences per URL that capture:
 
 **Every result MUST include explicit `Subreddit` and `Post ID` fields.** The main agent uses these to verify your findings via `get_post_comments(subreddit="X", post_id="Y")`. Without these fields, your output is useless.
 
+**URL field:** Always the Reddit post URL — constructed from Subreddit and Post ID: `https://www.reddit.com/r/<Subreddit>/comments/<Post ID>/`. Never a URL found within the post content (e.g., a HuggingFace link shared in the post). The URL field is for the Reddit thread, not for what the thread links to.
+
 ```
 **Results:**
 

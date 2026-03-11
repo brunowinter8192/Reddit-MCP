@@ -1,6 +1,6 @@
 # Reddit MCP Server
 
-MCP server for searching, browsing, and analyzing Reddit content (read-only).
+MCP server for searching, browsing, and commenting on Reddit content.
 
 ## Directory Structure
 
@@ -43,8 +43,9 @@ claude mcp add-json reddit "$(cat .mcp.json | jq '.mcpServers.reddit')"
 
 | Variable | Description |
 |----------|-------------|
-| REDDIT_USER_AGENT | Custom user agent string (optional) |
+| REDDIT_USER_AGENT | Custom user agent string for read-only API (optional) |
+| REDDIT_HEADED | Set to any value to show browser window during login (optional) |
 
 ## Rate Limits
 
-Read-only API has lower rate limits (~10 requests/minute). For heavy usage, consider applying for official API access at https://www.reddit.com/wiki/api
+Read-only API has lower rate limits (~10 requests/minute). Write operations use OAuth via browser session (separate rate limits).

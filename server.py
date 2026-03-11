@@ -16,6 +16,8 @@ from src.reddit.get_new_posts import get_new_posts_workflow
 from src.reddit.get_rising_posts import get_rising_posts_workflow
 from src.reddit.get_user_posts import get_user_posts_workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
+from src.reddit.reply_to_post import reply_to_post_workflow
+from src.reddit.delete_comment import delete_comment_workflow
 
 mcp = FastMCP("Reddit")
 
@@ -143,6 +145,25 @@ def get_user_posts(
 ) -> list[TextContent]:
     """Use when user wants to see all posts by a specific Reddit user. Good for researching a user's contributions, finding an author's other work, or tracking a developer's posting history."""
     return get_user_posts_workflow(username, sort_by, time_filter, limit)
+
+
+@mcp.tool
+async def reply_to_post(
+    subreddit: Annotated[str, Field(description="Subreddit name without r/ prefix (e.g., 'python', 'machinelearning')")],
+    post_id: Annotated[str, Field(description="Reddit post ID (e.g., '1abc2de' from search results)")],
+    text: Annotated[str, Field(description="Comment text in markdown format")],
+    confirm: Annotated[bool, Field(description="False = dry run (preview only), True = actually post the comment")] = False
+) -> list[TextContent]:
+    """Use when user wants to post a comment on a Reddit post. Only works in whitelisted tech subreddits. Default is dry-run mode (preview) — set confirm=True to actually post."""
+    return await reply_to_post_workflow(subreddit, post_id, text, confirm)
+
+
+@mcp.tool
+async def delete_comment(
+    comment_id: Annotated[str, Field(description="Comment ID to delete (e.g., 'o9rkt43' from reply_to_post results)")]
+) -> list[TextContent]:
+    """Use when user wants to delete their own comment. Only for fixing mistakes (typos, wrong post). Safety net only."""
+    return await delete_comment_workflow(comment_id)
 
 
 if __name__ == "__main__":

@@ -1,10 +1,10 @@
 # Reddit Module
 
-Reddit API integration for searching posts and retrieving comments.
+Reddit API integration for searching, browsing, and commenting.
 
 ## API Endpoints
 
-All requests via `https://www.reddit.com` (no OAuth, read-only).
+### Read (no OAuth, via `https://www.reddit.com`)
 
 | MCP Tool | HTTP Method | Endpoint | Module |
 |----------|-------------|----------|--------|
@@ -18,6 +18,13 @@ All requests via `https://www.reddit.com` (no OAuth, read-only).
 | get_user_posts | GET | `/user/{username}/submitted.json` | get_user_posts.py |
 | search_subreddits | GET | `/subreddits/search.json` | search_subreddits.py |
 
+### Write (OAuth Bearer via `https://oauth.reddit.com`, browser session auth)
+
+| MCP Tool | HTTP Method | Endpoint | Module |
+|----------|-------------|----------|--------|
+| reply_to_post | POST | `/api/comment` | reply_to_post.py |
+| delete_comment | POST | `/api/del` | delete_comment.py |
+
 ## Directory Structure
 
 ```
@@ -25,6 +32,8 @@ src/reddit/
     DOCS.md
     __init__.py
     auth.py
+    browser.py
+    client.py
     formatting.py
     search_posts.py
     search_subreddit.py
@@ -35,6 +44,8 @@ src/reddit/
     get_new_posts.py
     get_user_posts.py
     search_subreddits.py
+    reply_to_post.py
+    delete_comment.py
 ```
 
 ## Module Documentation
@@ -44,6 +55,18 @@ src/reddit/
 **Purpose:** HTTP header builder for read-only Reddit API requests.
 **Input:** Optional REDDIT_USER_AGENT environment variable.
 **Output:** Headers dict with User-Agent for API requests.
+
+## browser.py
+
+**Purpose:** Browser session management via pydoll (Chrome automation). Handles login persistence and anti-detection.
+**Input:** REDDIT_HEADED environment variable (optional, shows browser window when set).
+**Output:** Authenticated browser tab with persistent session in `~/.reddit-mcp/session/`.
+
+## client.py
+
+**Purpose:** Shared auth utilities for write operations. Extracts OAuth Bearer token from browser cookies.
+**Input:** Authenticated browser tab.
+**Output:** token_v2 (Bearer token) and auth headers for `oauth.reddit.com` API calls.
 
 ## formatting.py
 
@@ -111,3 +134,18 @@ src/reddit/
 **filter_spam:** Filters AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed] comments, and distinguished (mod/admin) comments.
 **min_score:** Minimum comment score to include (0 = no filter). Filters low-quality noise.
 **min_length:** Minimum comment body length in characters (0 = no filter). Filters "Thanks!", "Following" etc.
+
+## reply_to_post.py
+
+**Purpose:** Post a comment on a Reddit post via OAuth API.
+**Input:** Subreddit, post ID, comment text, confirm flag (dry-run default).
+**Output:** Success info with comment ID and permalink, or dry-run preview.
+
+**Subreddit whitelist:** Only allows commenting in predefined tech subreddits. Blocked subreddits return error with allowed list.
+**Dry-run default:** confirm=False returns preview without posting. confirm=True posts the comment.
+
+## delete_comment.py
+
+**Purpose:** Delete own comment via OAuth API.
+**Input:** Comment ID.
+**Output:** Success confirmation.
