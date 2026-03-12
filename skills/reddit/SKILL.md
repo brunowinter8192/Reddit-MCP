@@ -177,6 +177,16 @@ Focus on: Tutorials, real-world experiences, common pitfalls
 - depth=3 default handles most discussions
 - Increase depth for deeply nested technical debates
 
+## Ecosystem Thinking bei Community-Recherche
+
+When exploring Reddit discussions about tools, patterns, or architectural concepts:
+- Evaluate applicability across the user's ENTIRE plugin ecosystem, not just the current repo
+- User has 5+ MCP plugins (Reddit, GitHub, RAG, SearXNG, Arxiv) with growing infrastructure
+- A Reddit post about "MCP tool-calling alternatives" potentially affects ALL plugins
+- Do NOT dismiss concepts as "not relevant for us" because the current repo isn't directly affected
+- Instead ask: "Is this relevant only for this project or across your setup?"
+- Concrete failure (2026-03-12): Dismissed MCP code-execution pattern as "we're on the tool side, not the runtime side" — user correctly pointed out that the LLM IS the runtime side. Then proposed a single-repo fix when the problem was cross-server orchestration.
+
 ## Known Limitations
 
 - **Rate limited** (~10 req/min, read-only, no authentication)
