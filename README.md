@@ -21,6 +21,8 @@ Reddit/
     skills/                              (plugin distribution, synced via pre-commit hook)
         reddit/
         agent-reddit-search/
+        reddit-commenting/
+            examples/
     agents/                              (plugin distribution, synced via pre-commit hook)
         reddit-search.md
 ```

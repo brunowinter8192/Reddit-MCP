@@ -11,6 +11,7 @@ tools:
   - mcp__plugin_reddit_reddit__get_new_posts
   - mcp__plugin_reddit_reddit__get_user_posts
   - mcp__plugin_reddit_reddit__search_subreddits
+  - mcp__plugin_reddit_reddit__get_user_comments
 model: haiku
 skills:
   - agent-reddit-search:agent-reddit-search

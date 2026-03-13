@@ -24,6 +24,7 @@ description: Reddit MCP tool reference for search agents
 | get_rising_posts | Posts gaining traction early in a subreddit (real-time) |
 | get_new_posts | Most recent posts in a subreddit (chronological, no query needed) |
 | get_user_posts | All submitted posts by a specific Reddit user |
+| get_user_comments | All comments by a specific Reddit user (discussion style, expertise) |
 
 ### Discussion Deep Dive
 
@@ -98,6 +99,15 @@ description: Reddit MCP tool reference for search agents
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
 | limit | int (1-100) | 25 | Max results to return |
 
+### get_user_comments
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| username | str | required | Reddit username without u/ prefix (e.g., "spez", "AutoModerator") |
+| sort_by | hot/new/top/controversial | new | Sort user's comments |
+| time_filter | hour/day/week/month/year/all | all | Time range for results |
+| limit | int (1-100) | 25 | Max results to return |
+
 ### get_post_comments
 
 | Parameter | Type | Default | Description |
@@ -149,6 +159,7 @@ Reddit search is basic and degrades rapidly with 3+ keywords.
 
 ## Known Limitations
 
+- **Integer parameters MUST be numbers, not strings.** `limit=25` is correct, `limit="25"` causes a validation error. Same for `depth`, `min_score`, `min_length`, `context`. Never quote numeric values.
 - **Rate limited** (~10 req/min, read-only, no authentication)
 - **sort_by options differ:** search tools use relevance/hot/top/new/comments; get_post_comments uses best/top/new/controversial/old/qa
 - **Old posts** may have deleted or removed comments — body shows as "[deleted]" or "[removed]"

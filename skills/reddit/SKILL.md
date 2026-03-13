@@ -35,10 +35,10 @@ For any research task where subreddits are NOT already known:
 - **Browsing** (user wants to see what's hot, no specific query):
   No search query needed. Use listing tools directly.
 
-- **User research** (user wants to see a specific user's posts):
-  Use `get_user_posts` to fetch all posts by a Reddit user.
+- **User research** (user wants to see a specific user's activity):
+  Use `get_user_posts` to fetch all posts by a Reddit user. Use `get_user_comments` to see their comment history (discussion style, expertise areas, comment scores).
 
-**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" → user research. "Where do people discuss X?" → discovery first.
+**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" / "What does u/X comment on?" → user research. "Where do people discuss X?" → discovery first.
 
 ## Query Strategy
 
@@ -67,6 +67,7 @@ Reddit search is weak. Systematic reformulation is essential.
 | Early-stage rising content | get_rising_posts | get_post_comments |
 | Latest posts in a subreddit | get_new_posts | get_post_comments |
 | See a user's post history | get_user_posts | get_post_comments |
+| See a user's comment history | get_user_comments | get_post_comments |
 | Deep dive into a thread | get_post_comments | — |
 
 ### Listing Tool Decision Tree

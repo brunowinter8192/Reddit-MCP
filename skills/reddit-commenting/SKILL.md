@@ -98,6 +98,8 @@ Present assessment to user. User decides angle for the comment.
 
 ### Phase 4: DRAFT
 
+Read some files from [examples/](examples/) to calibrate tone and length before writing.
+
 Write first draft applying Anti-Slop rules.
 
 Present draft to user. Expect 3-7 iterations. Common user feedback patterns:
@@ -132,6 +134,12 @@ Primary targets for commenting (from ALLOWED_SUBREDDITS whitelist):
 | Infra | selfhosted, homelab |
 
 User can request any subreddit from the whitelist. If a subreddit is not whitelisted, inform user and suggest adding it to `src/reddit/reply_to_post.py` ALLOWED_SUBREDDITS.
+
+---
+
+## Reference Comments
+
+Before drafting, read [examples/](examples/) for tone and length calibration. Each file has the thread context, the posted comment, and why it works.
 
 ---
 
