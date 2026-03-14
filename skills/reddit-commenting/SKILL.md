@@ -1,6 +1,6 @@
 # Reddit Commenting Skill
 
-Activate when user wants to find and comment on Reddit threads.
+Activate when user has identified a Reddit thread and wants to write a comment. Thread discovery happens via the reddit skill, not here.
 
 ---
 
@@ -15,6 +15,8 @@ NEVER reference the user's GitHub repos, projects, or profiles. Real name is on 
 Every comment gives something to the community. Share experience, answer a question, ask a meaningful follow-up. No shitposting, no empty praise, no hot takes without substance.
 
 ### Anti-Slop (Writing Rules)
+
+**Maximum 3 sentences per comment.** Nobody reads more than that on Reddit.
 
 Every sentence brings NEW information. If a sentence restates what the previous one said in different words, delete it.
 
@@ -37,50 +39,7 @@ Every sentence brings NEW information. If a sentence restates what the previous 
 
 ## Workflow
 
-### Phase 1: SCAN
-
-Scan target subreddits for commentable threads.
-
-**Dispatch reddit-search subagent** for broad scan:
-```
-Research: Find commentable threads in r/{subreddit}
-
-Focus on: Questions with technical context, project showcases with code/links, setup descriptions, strategy discussions, "How do you..." threads.
-
-EXCLUDE: Rants, memes, praise without substance, engagement bait, bug reports, news without discussion, achievement posts without links.
-
-Sort: new (for fresh threads where commenting still matters)
-Limit: 15-20 posts
-
-Return: Title, Score, Comments count, Post ID, Subreddit, selftext preview
-```
-
-**Or scan directly** with MCP tools when checking 1-2 specific subreddits:
-- `get_hot_posts` for trending threads
-- `get_new_posts` for fresh threads (better for commenting, discussion still forming)
-
-### Phase 2: FILTER
-
-Present scan results to user. For each post, quick assessment:
-
-**INCLUDE signals:**
-- Question mark in title
-- selftext > 200 chars (author put effort in)
-- num_comments > 3 (discussion exists)
-- Flair: Question, Discussion, Tutorial, Showcase
-- "How do you", "What's your", "Has anyone" patterns
-- GitHub/project links in selftext
-
-**EXCLUDE signals:**
-- selftext empty or < 50 chars (low effort, link-only, image post)
-- Flair: Bug, Meme, Meta, Rant
-- "Just wanted to share", "Am I the only one", "Unpopular opinion"
-- Score > 500 with < 20 comments (viral but shallow)
-- Title is a statement without invitation to discuss
-
-User picks which thread(s) to pursue.
-
-### Phase 3: READ
+### Phase 1: READ
 
 Read the selected thread in detail.
 
@@ -96,7 +55,7 @@ Read the selected thread in detail.
 
 Present assessment to user. User decides angle for the comment.
 
-### Phase 4: DRAFT
+### Phase 2: DRAFT
 
 Read some files from [examples/](examples/) to calibrate tone and length before writing.
 
@@ -110,7 +69,7 @@ Present draft to user. Expect 3-7 iterations. Common user feedback patterns:
 
 After each round of feedback, present updated draft. Don't explain changes, just show the new version.
 
-### Phase 5: POST
+### Phase 3: POST
 
 1. `reply_to_post(subreddit, post_id, text, confirm=False)` for dry-run preview
 2. User confirms the preview looks right
@@ -147,8 +106,6 @@ Before drafting, read [examples/](examples/) for tone and length calibration. Ea
 
 | Phase | Tool | Purpose |
 |-------|------|---------|
-| SCAN | `get_hot_posts` | Trending threads |
-| SCAN | `get_new_posts` | Fresh threads |
 | READ | `get_post_comments` | Overview (truncated at 500 chars) |
 | READ | `get_post_comments` + `comment_id` | Focus mode (full text, reply chain) |
 | POST | `reply_to_post` + `confirm=False` | Dry-run preview |
