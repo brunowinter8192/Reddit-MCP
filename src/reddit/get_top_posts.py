@@ -11,6 +11,7 @@ MAX_LIMIT = 100
 
 # ORCHESTRATOR
 def get_top_posts_workflow(subreddit: str, time_filter: str = "week", limit: int = 25) -> list[TextContent]:
+    limit = max(limit, 10)  # Floor: agent can go higher, never lower
     raw_data = fetch_top_posts(subreddit, time_filter, min(limit, MAX_LIMIT))
     formatted = format_posts(raw_data)
     return [TextContent(type="text", text=formatted)]

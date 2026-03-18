@@ -7,7 +7,7 @@ from src.reddit.formatting import time_ago
 
 API_BASE = "https://www.reddit.com"
 MAX_LIMIT = 500
-MAX_DEPTH = 10
+MAX_DEPTH = 50
 DEFAULT_DEPTH = 3
 
 SORT_MAP = {
@@ -54,6 +54,8 @@ def get_post_comments_workflow(
     comment_id: str = "",
     context: int = 0
 ) -> list[TextContent]:
+    limit = max(limit, 25)  # Floor: agent can go higher, never lower
+    depth = max(depth, 20)  # Floor: agent can go higher, never lower
     api_sort = SORT_MAP.get(sort_by, "confidence")
     focus_mode = bool(comment_id)
     raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), min(depth, MAX_DEPTH), comment_id, context)

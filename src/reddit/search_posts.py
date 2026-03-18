@@ -17,6 +17,7 @@ def search_posts_workflow(
     time_filter: str = "all",
     limit: int = 25
 ) -> list[TextContent]:
+    limit = max(limit, 10)  # Floor: agent can go higher, never lower
     raw_data = fetch_search_results(query, sort_by, time_filter, min(limit, MAX_LIMIT))
     formatted = format_posts(raw_data)
     return [TextContent(type="text", text=formatted)]

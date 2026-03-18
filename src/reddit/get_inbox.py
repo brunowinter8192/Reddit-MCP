@@ -14,6 +14,7 @@ MAX_LIMIT = 100
 async def get_inbox_workflow(where: str = "inbox", limit: int = 25) -> list[TextContent]:
     tab = await get_authenticated_tab()
     token = await get_token_v2(tab)
+    limit = max(limit, 10)  # Floor: agent can go higher, never lower
     raw_data = fetch_messages(token, where, min(limit, MAX_LIMIT))
     formatted = format_messages(raw_data)
     return [TextContent(type="text", text=formatted)]

@@ -11,6 +11,7 @@ MAX_LIMIT = 100
 
 # ORCHESTRATOR
 def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> list[TextContent]:
+    limit = max(limit, 5)  # Floor: agent can go higher, never lower
     raw_data = fetch_subreddit_search(query, sort_by, min(limit, MAX_LIMIT))
     formatted = format_subreddits(raw_data)
     return [TextContent(type="text", text=formatted)]
