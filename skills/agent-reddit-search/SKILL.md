@@ -41,7 +41,7 @@ description: Reddit MCP tool reference for search agents
 | query | str | required | Search terms (e.g., "python async programming") |
 | sort_by | relevance/hot/top/new/comments | relevance | Sort by: relevance (best match), hot (trending), top (highest score), new (recent), comments (most discussed) |
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### search_subreddit
 
@@ -51,14 +51,14 @@ description: Reddit MCP tool reference for search agents
 | query | str | required | Search terms within the subreddit |
 | sort_by | relevance/hot/top/new/comments | relevance | Sort order |
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_hot_posts
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_top_posts
 
@@ -66,21 +66,21 @@ description: Reddit MCP tool reference for search agents
 |-----------|------|---------|-------------|
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
 | time_filter | hour/day/week/month/year/all | week | Time period for top posts |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_rising_posts
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_new_posts
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
 | subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "machinelearning") |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### search_subreddits
 
@@ -88,7 +88,7 @@ description: Reddit MCP tool reference for search agents
 |-----------|------|---------|-------------|
 | query | str | required | Search query to find subreddits (e.g., "machine learning", "rust programming") |
 | sort_by | relevance/activity | relevance | Sort by: relevance (best match), activity (most active) |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (5-100) | 25 | Max results to return (floor: 5) |
 
 ### get_user_posts
 
@@ -97,7 +97,7 @@ description: Reddit MCP tool reference for search agents
 | username | str | required | Reddit username without u/ prefix (e.g., "spez", "AutoModerator") |
 | sort_by | hot/new/top/controversial | new | Sort user's posts |
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_user_comments
 
@@ -106,7 +106,7 @@ description: Reddit MCP tool reference for search agents
 | username | str | required | Reddit username without u/ prefix (e.g., "spez", "AutoModerator") |
 | sort_by | hot/new/top/controversial | new | Sort user's comments |
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
-| limit | int (1-100) | 25 | Max results to return |
+| limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
 ### get_post_comments
 
@@ -115,8 +115,8 @@ description: Reddit MCP tool reference for search agents
 | subreddit | str | required | Subreddit name without r/ prefix |
 | post_id | str | required | Post ID — the alphanumeric ID from search results (e.g., "1abc2de") |
 | sort_by | best/top/new/controversial/old/qa | best | Comment sort: best (Reddit algorithm), top (highest score), new (recent), controversial, old (oldest first), qa (Q&A format) |
-| limit | int (1-500) | 50 | Max comments to return |
-| depth | int (1-10) | 3 | Reply nesting depth |
+| limit | int (25-500) | 50 | Max comments to return (floor: 25) |
+| depth | int (20-50) | 20 | Reply nesting depth (floor: 20) |
 | filter_spam | bool | False | Filter out AutoModerator, bots (*_bot, *Bot, *-bot), [deleted]/[removed], and distinguished (mod/admin) comments |
 | min_score | int | 0 | Minimum comment score to include (0 = no filter). Use 3-5 to cut low-quality noise |
 | min_length | int | 0 | Minimum comment body length in characters (0 = no filter). Use 20-50 to filter "Thanks!", "Following" |
@@ -156,6 +156,10 @@ Reddit search is basic and degrades rapidly with 3+ keywords.
 - Use `sort_by=top` when you want the highest-voted answers
 - Use `sort_by=controversial` to see debates and counterpoints
 - Use `filter_spam=True` to clean up noisy threads
+
+## Server-Side Guardrails
+
+The server enforces minimum values (floors) on `limit` and `depth` parameters. Values below the floor are silently raised. You do not need to worry about setting values too low — the server corrects them.
 
 ## Known Limitations
 

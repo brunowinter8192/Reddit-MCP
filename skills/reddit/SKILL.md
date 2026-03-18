@@ -165,18 +165,23 @@ Focus on: Tutorials, real-world experiences, common pitfalls
 - **Always read comments** — post titles are clickbait, real value is in discussion
 - **Subreddit matters** — r/python vs r/learnpython have very different content quality
 
-## Result Limits
+## Server-Side Guardrails
 
-**search_posts / search_subreddit:**
-- Fetch: 10-25 results
-- Deep dive (get_post_comments): Top 3-5 by relevance/score
-- Skim rest: Only for outliers or alternative perspectives
+The server enforces minimum values (floors) and caps. Agent cannot go below floors — values are silently corrected.
 
-**get_post_comments:**
-- limit=50 sufficient for most threads
-- Increase to 100-200 for threads with 100+ comments
-- depth=3 default handles most discussions
-- Increase depth for deeply nested technical debates
+| Tool | Parameter | Floor | Cap |
+|------|-----------|-------|-----|
+| search_posts | limit | 10 | 100 |
+| search_subreddit | limit | 10 | 100 |
+| search_subreddits | limit | 5 | 100 |
+| get_hot/top/new/rising_posts | limit | 10 | 100 |
+| get_user_posts/comments | limit | 10 | 100 |
+| get_post_comments | limit | 25 | 500 |
+| get_post_comments | depth | 20 | 50 |
+
+**Result Strategy:**
+- Search tools: fetch 10-25 results, deep dive (get_post_comments) on top 3-5 by relevance/score
+- get_post_comments: default floors (limit=25, depth=20) handle most threads. Increase limit to 100-200 for threads with 100+ comments.
 
 ## Ecosystem Thinking bei Community-Recherche
 
