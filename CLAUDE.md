@@ -2,14 +2,13 @@
 
 Reddit API integration for searching, browsing, and commenting.
 
-## Sources of Truth
+## Sources
 
-| Source | Purpose | Location |
-|--------|---------|----------|
-| Endpoints.md | Request parameters, URL patterns | `API/Endpoints.md` |
-| Reddit Wiki | Response schemas, object fields | https://github.com/reddit-archive/reddit/wiki/json |
-| Existing Code | Currently used fields, patterns | `src/reddit/*.py` |
-| RAG Collection | Reddit REST API structures | Collection: `Reddit` |
+See [sources/sources.md](sources/sources.md).
+
+## Pipeline Components
+
+### Key Files
 
 ## Project Structure
 
@@ -19,6 +18,8 @@ Reddit/
 ├── mcp-start.sh
 ├── requirements.txt
 ├── README.md                       → [Setup & External Docs](README.md)
+├── decisions/
 ├── src/
 │   └── reddit/                     → [DOCS.md](src/reddit/DOCS.md)
+├── dev/
 ```
