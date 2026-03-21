@@ -55,15 +55,13 @@ def get_post_comments(
     post_id: str,
     sort_by: Literal["best", "top", "new", "controversial", "old", "qa"] = "best",
     limit: int = 50,
-    depth: int = 3,
     filter_spam: bool = False,
-    min_score: int = 0,
     min_length: int = 0,
     comment_id: str = "",
     context: int = 0
 ) -> list[TextContent]:
     """Read post and comment tree."""
-    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, depth, filter_spam, min_score, min_length, comment_id, context)
+    return get_post_comments_workflow(subreddit, post_id, sort_by, limit, filter_spam, min_length, comment_id, context)
 
 
 @mcp.tool
