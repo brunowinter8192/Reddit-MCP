@@ -24,7 +24,7 @@ from src.reddit.get_inbox import get_inbox_workflow
 mcp = FastMCP("Reddit")
 
 
-# TOOLS
+# FUNCTIONS
 
 @mcp.tool
 def search_posts(

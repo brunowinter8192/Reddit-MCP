@@ -1,5 +1,6 @@
 # INFRASTRUCTURE
 import asyncio
+import logging
 import os
 import subprocess
 from pathlib import Path
@@ -52,6 +53,7 @@ def build_options() -> ChromiumOptions:
 
 # Kill stale Chrome processes using our session dir
 def kill_stale_chrome():
+    logging.info("kill_stale_chrome: killing stale Chrome processes")
     subprocess.run(
         ["pkill", "-f", f"user-data-dir={SESSION_DIR}"],
         capture_output=True,
@@ -62,6 +64,7 @@ def kill_stale_chrome():
 async def get_browser_tab():
     global _browser, _tab
     if _browser is None:
+        logging.info("get_browser_tab: starting new browser")
         kill_stale_chrome()
         _browser = Chrome(build_options())
         _tab = await _browser.start()
@@ -70,6 +73,7 @@ async def get_browser_tab():
 
 # Check if Reddit session is active
 async def check_login(tab) -> bool:
+    logging.info("check_login: verifying Reddit session")
     await tab.go_to(FEED_URL, timeout=15)
     current = await tab.current_url
     return not any(marker in current.lower() for marker in LOGIN_REDIRECT_MARKERS)
@@ -78,20 +82,21 @@ async def check_login(tab) -> bool:
 # Wait for manual login in headed browser
 async def wait_for_login(tab):
     await tab.go_to(LOGIN_URL, timeout=15)
-    print("Waiting for manual Reddit login...")
+    logging.info("Waiting for manual Reddit login...")
     elapsed = 0
     while elapsed < LOGIN_TIMEOUT:
         await asyncio.sleep(LOGIN_POLL_INTERVAL)
         elapsed += LOGIN_POLL_INTERVAL
         current = await tab.current_url
         if not any(marker in current.lower() for marker in LOGIN_REDIRECT_MARKERS):
-            print("Login successful.")
+            logging.info("Login successful.")
             return
     raise TimeoutError(f"Reddit login not completed within {LOGIN_TIMEOUT}s")
 
 
 # Ensure tab is logged in, trigger manual login if needed
 async def ensure_logged_in(tab):
+    logging.info("ensure_logged_in: checking session state")
     if not await check_login(tab):
         await wait_for_login(tab)
 

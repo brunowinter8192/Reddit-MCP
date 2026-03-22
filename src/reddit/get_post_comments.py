@@ -1,4 +1,5 @@
 # INFRASTRUCTURE
+import logging
 import requests
 from mcp.types import TextContent
 
@@ -23,6 +24,28 @@ SPAM_AUTHORS = {"AutoModerator", "[deleted]", "AutoMod"}
 SPAM_SUFFIXES = ("_bot", "Bot", "-bot")
 
 
+# ORCHESTRATOR
+def get_post_comments_workflow(
+    subreddit: str,
+    post_id: str,
+    sort_by: str = "best",
+    limit: int = 50,
+    filter_spam: bool = False,
+    min_length: int = 0,
+    comment_id: str = "",
+    context: int = 0
+) -> list[TextContent]:
+    logging.info(f"get_post_comments: subreddit={subreddit}, post_id={post_id}, sort_by={sort_by}, limit={limit}")
+    limit = max(limit, 25)
+    api_sort = SORT_MAP.get(sort_by, "confidence")
+    focus_mode = bool(comment_id)
+    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), DEPTH, comment_id, context)
+    formatted = format_post_with_comments(raw_data, DEPTH, filter_spam, MIN_SCORE, min_length, focus_mode)
+    return [TextContent(type="text", text=formatted)]
+
+
+# FUNCTIONS
+
 # Check if comment is spam/bot
 def is_spam_comment(comment_data: dict) -> bool:
     author = comment_data.get("author", "")
@@ -41,30 +64,10 @@ def is_spam_comment(comment_data: dict) -> bool:
     return False
 
 
-# ORCHESTRATOR
-def get_post_comments_workflow(
-    subreddit: str,
-    post_id: str,
-    sort_by: str = "best",
-    limit: int = 50,
-    filter_spam: bool = False,
-    min_length: int = 0,
-    comment_id: str = "",
-    context: int = 0
-) -> list[TextContent]:
-    limit = max(limit, 25)  # Floor: agent can go higher, never lower
-    api_sort = SORT_MAP.get(sort_by, "confidence")
-    focus_mode = bool(comment_id)
-    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), DEPTH, comment_id, context)
-    formatted = format_post_with_comments(raw_data, DEPTH, filter_spam, MIN_SCORE, min_length, focus_mode)
-    return [TextContent(type="text", text=formatted)]
-
-
-# FUNCTIONS
-
 # Fetch post and comments from Reddit API
 def fetch_post_comments(subreddit: str, post_id: str, sort: str, limit: int, depth: int, comment_id: str = "", context: int = 0) -> list:
     url = f"{API_BASE}/r/{subreddit}/comments/{post_id}.json"
+    logging.info(f"GET {url}")
     params = {
         "sort": sort,
         "limit": limit,
@@ -137,7 +140,7 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
 
         if body:
             body_display = body if focus_mode else (body[:500] + "..." if len(body) > 500 else body)
-            lines.append(f"{indent}[{score} | {time_ago(c.get('created_utc', 0))}] u/{author}:")
+            lines.append(f"{indent}[{score} | {time_ago(c.get('created_utc', 0))}] u/{author} (id:{c.get('id', '')}):")
             for body_line in body_display.split("\n"):
                 lines.append(f"{indent}  {body_line}")
             lines.append("")

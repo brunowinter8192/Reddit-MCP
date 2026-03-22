@@ -1,4 +1,5 @@
 # INFRASTRUCTURE
+import logging
 import requests
 from mcp.types import TextContent
 
@@ -12,9 +13,10 @@ MAX_LIMIT = 100
 
 # ORCHESTRATOR
 async def get_inbox_workflow(where: str = "inbox", limit: int = 25) -> list[TextContent]:
+    logging.info(f"get_inbox: where={where}, limit={limit}")
     tab = await get_authenticated_tab()
     token = await get_token_v2(tab)
-    limit = max(limit, 10)  # Floor: agent can go higher, never lower
+    limit = max(limit, 10)
     raw_data = fetch_messages(token, where, min(limit, MAX_LIMIT))
     formatted = format_messages(raw_data)
     return [TextContent(type="text", text=formatted)]
@@ -25,6 +27,7 @@ async def get_inbox_workflow(where: str = "inbox", limit: int = 25) -> list[Text
 # Fetch messages from inbox/unread/sent
 def fetch_messages(token: str, where: str, limit: int) -> dict:
     url = f"{OAUTH_BASE}/message/{where}"
+    logging.info(f"GET {url}")
     headers = build_auth_headers(token)
     params = {"limit": limit, "raw_json": 1}
     response = requests.get(url, headers=headers, params=params)

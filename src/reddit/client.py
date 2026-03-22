@@ -3,6 +3,39 @@ from src.reddit.browser import get_browser_tab, ensure_logged_in
 
 OAUTH_BASE = "https://oauth.reddit.com"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+API_BASE = "https://www.reddit.com"
+MAX_LIMIT = 100
+
+ALLOWED_SUBREDDITS = {
+    "machinelearning",
+    "artificial",
+    "localllama",
+    "langchain",
+    "webscraping",
+    "scrapy",
+    "selenium",
+    "playwright",
+    "learnmachinelearning",
+    "deeplearning",
+    "datascience",
+    "algotrading",
+    "quantfinance",
+    "rag",
+    "vectordatabase",
+    "postgresql",
+    "python",
+    "learnpython",
+    "django",
+    "fastapi",
+    "selfhosted",
+    "homelab",
+    "ollama",
+    "openai",
+    "claudeai",
+    "chatgpt",
+    "stablediffusion",
+    "claudecode",
+}
 
 
 # FUNCTIONS

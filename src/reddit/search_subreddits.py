@@ -1,17 +1,18 @@
 # INFRASTRUCTURE
+import logging
 import requests
 from mcp.types import TextContent
 
 from src.reddit.auth import get_headers
 from src.reddit.formatting import time_ago
-
-API_BASE = "https://www.reddit.com"
-MAX_LIMIT = 100
+# From client.py: Shared read-only API constants
+from src.reddit.client import API_BASE, MAX_LIMIT
 
 
 # ORCHESTRATOR
 def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> list[TextContent]:
-    limit = max(limit, 5)  # Floor: agent can go higher, never lower
+    logging.info(f"search_subreddits: query={query}, sort_by={sort_by}, limit={limit}")
+    limit = max(limit, 5)
     raw_data = fetch_subreddit_search(query, sort_by, min(limit, MAX_LIMIT))
     formatted = format_subreddits(raw_data)
     return [TextContent(type="text", text=formatted)]
@@ -22,6 +23,7 @@ def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: in
 # Fetch subreddit search results
 def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
     url = f"{API_BASE}/subreddits/search.json"
+    logging.info(f"GET {url}")
     params = {
         "q": query,
         "sort": sort_by,

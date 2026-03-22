@@ -13,18 +13,11 @@ Reddit/
     requirements.txt
     .mcp.json
     API/
-        Endpoints.md
-    src/reddit/                          [See DOCS.md](src/reddit/DOCS.md)
-    .claude-plugin/
-        plugin.json
-        marketplace.json
-    skills/                              (plugin distribution, synced via pre-commit hook)
-        reddit/
-        agent-reddit-search/
-        reddit-commenting/
-            examples/
-    agents/                              (plugin distribution, synced via pre-commit hook)
-        reddit-search.md
+    src/                                 → [DOCS.md](src/DOCS.md)
+    decisions/
+    sources/
+    skills/
+    agents/
 ```
 
 ## Setup

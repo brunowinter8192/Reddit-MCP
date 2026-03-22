@@ -1,17 +1,18 @@
 # INFRASTRUCTURE
+import logging
 import requests
 from mcp.types import TextContent
 
 from src.reddit.auth import get_headers
 from src.reddit.formatting import format_comments
-
-API_BASE = "https://www.reddit.com"
-MAX_LIMIT = 100
+# From client.py: Shared read-only API constants
+from src.reddit.client import API_BASE, MAX_LIMIT
 
 
 # ORCHESTRATOR
 def get_user_comments_workflow(username: str, sort_by: str = "new", time_filter: str = "all", limit: int = 25) -> list[TextContent]:
-    limit = max(limit, 10)  # Floor: agent can go higher, never lower
+    logging.info(f"get_user_comments: username={username}, sort_by={sort_by}, time_filter={time_filter}, limit={limit}")
+    limit = max(limit, 10)
     raw_data = fetch_user_comments(username, sort_by, time_filter, min(limit, MAX_LIMIT))
     formatted = format_comments(raw_data)
     return [TextContent(type="text", text=formatted)]
@@ -22,6 +23,7 @@ def get_user_comments_workflow(username: str, sort_by: str = "new", time_filter:
 # Fetch comments by a specific user
 def fetch_user_comments(username: str, sort_by: str, time_filter: str, limit: int) -> dict:
     url = f"{API_BASE}/user/{username}/comments.json"
+    logging.info(f"GET {url}")
     params = {"sort": sort_by, "t": time_filter, "limit": limit, "raw_json": 1}
     response = requests.get(url, headers=get_headers(), params=params)
     response.raise_for_status()

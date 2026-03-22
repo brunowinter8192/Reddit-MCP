@@ -1,41 +1,12 @@
 # INFRASTRUCTURE
+import logging
 import requests
 from mcp.types import TextContent
 
 from src.reddit.client import (
     OAUTH_BASE, get_authenticated_tab, get_token_v2, build_auth_headers,
+    ALLOWED_SUBREDDITS,
 )
-
-ALLOWED_SUBREDDITS = {
-    "machinelearning",
-    "artificial",
-    "localllama",
-    "langchain",
-    "webscraping",
-    "scrapy",
-    "selenium",
-    "playwright",
-    "learnmachinelearning",
-    "deeplearning",
-    "datascience",
-    "algotrading",
-    "quantfinance",
-    "rag",
-    "vectordatabase",
-    "postgresql",
-    "python",
-    "learnpython",
-    "django",
-    "fastapi",
-    "selfhosted",
-    "homelab",
-    "ollama",
-    "openai",
-    "claudeai",
-    "chatgpt",
-    "stablediffusion",
-    "claudecode",
-}
 
 
 # ORCHESTRATOR
@@ -45,8 +16,10 @@ async def reply_to_comment_workflow(
     text: str,
     confirm: bool = False,
 ) -> list[TextContent]:
+    logging.info(f"reply_to_comment: subreddit={subreddit}, comment_id={comment_id}, confirm={confirm}")
     subreddit_lower = subreddit.lower()
     if subreddit_lower not in ALLOWED_SUBREDDITS:
+        logging.warning(f"reply_to_comment: blocked subreddit {subreddit}")
         return [TextContent(
             type="text",
             text=f"BLOCKED: r/{subreddit} is not in the allowed subreddit list.\n"
@@ -54,6 +27,7 @@ async def reply_to_comment_workflow(
         )]
 
     if not confirm:
+        logging.info("reply_to_comment: dry-run, confirm=False")
         return [TextContent(
             type="text",
             text=f"DRY RUN — Preview:\n"
@@ -74,6 +48,7 @@ async def reply_to_comment_workflow(
 # Submit reply to a comment via Reddit OAuth API
 def post_reply(token: str, comment_id: str, text: str) -> dict:
     url = f"{OAUTH_BASE}/api/comment"
+    logging.info(f"POST {url}")
     headers = build_auth_headers(token)
     data = {
         "thing_id": f"t1_{comment_id}",
