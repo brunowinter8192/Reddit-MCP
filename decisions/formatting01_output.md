@@ -6,7 +6,7 @@
 
 ## Evidenz
 
-No benchmarks run.
+Crosspost dedup research with real examples (same-author multi-sub posts): `dev/formatting/01_crosspost_research.md`. Decision: client-side title+author dedup in `format_posts()` over Reddit `/duplicates/` API (covers self-posts, no N+1 calls).
 
 ## Recommendation (SOLL)
 

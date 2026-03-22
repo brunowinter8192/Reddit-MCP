@@ -101,5 +101,6 @@ Reddit/
 ├── src/
 │   └── reddit/                     → [DOCS.md](src/reddit/DOCS.md)
 └── dev/                            → Dev research and investigation modules
-    └── crosspost-research.md
+    └── formatting/
+        └── 01_crosspost_research.md
 ```
