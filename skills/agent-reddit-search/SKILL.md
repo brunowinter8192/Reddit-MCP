@@ -32,6 +32,64 @@ description: Reddit MCP tool reference for search agents
 |------|---------|
 | get_post_comments | Read post details and full comment tree |
 
+## Research Workflow
+
+### Discovery-First Pattern
+
+For any research task where subreddits are NOT already known:
+
+```
+1. DISCOVER — search_subreddits("topic") → identify relevant communities
+2. SEARCH — search_subreddit / search_posts in those communities
+3. DEEP DIVE — get_post_comments on top results
+```
+
+**Skip Discovery when:** User specifies subreddits ("search in r/python") or the community is obvious.
+
+### Search Modes
+
+- **Targeted search** (specific discussion, answer, or experience):
+  Use precise, short queries. Use `search_subreddit` if the community is known. Always read comments on top results — titles are clickbait, value is in the discussion.
+  1. `search_subreddit` with known subreddit, or `search_posts` for broad search
+  2. Check top 3-5 results by score
+  3. `get_post_comments` on the most relevant posts
+  4. Only after 2-3 failed query reformulations → report as NOT FOUND
+
+- **Exploratory search** (landscape, opinions, trends):
+  Use broader queries, try multiple subreddits, skim many posts before deep-diving.
+
+- **Browsing** (what's hot, no specific query):
+  No search query needed. Use listing tools directly.
+
+- **User research** (specific user's activity):
+  Use `get_user_posts` for post history. Use `get_user_comments` for comment history (discussion style, expertise areas, scores).
+
+**Detection:** "Find discussion about X" → targeted. "What does Reddit think about X?" → exploratory. "What's hot in r/X?" → browsing. "What has u/X posted?" → user research. "Where do people discuss X?" → discovery first.
+
+### Listing Tool Decision Tree
+
+| Question | Tool |
+|----------|------|
+| What's currently trending? | `get_hot_posts` |
+| What was best in time period X? | `get_top_posts` (with time_filter) |
+| What's gaining traction right now? | `get_rising_posts` |
+| What's brand new? | `get_new_posts` |
+| Which communities exist for topic X? | `search_subreddits` |
+
+### Query Strategy
+
+Reddit search is weak. Systematic reformulation is essential.
+
+**Minimum:** 2-3 query variations per research task.
+
+**Techniques:**
+- **Synonyms:** auth → authentication → login → sign-in
+- **Abstraction levels:** specific ("FastAPI JWT") → broad ("Python API auth")
+- **Community language:** technical ("rate limiting") → casual ("API throttling")
+- **Problem framing:** "how to X" → "X not working" → "best X library"
+
+**When queries fail:** Don't repeat the same keywords. Change abstraction level or try a different subreddit. After 3 failed reformulations → report as NOT FOUND with queries attempted.
+
 ## Parameter Reference
 
 ### search_posts
@@ -159,7 +217,21 @@ Reddit search is basic and degrades rapidly with 3+ keywords.
 
 ## Server-Side Guardrails
 
-The server enforces minimum values (floors) on `limit` and `depth` parameters. Values below the floor are silently raised. You do not need to worry about setting values too low — the server corrects them.
+The server enforces minimum values (floors) and caps. Values below the floor are silently raised.
+
+| Tool | Parameter | Floor | Cap |
+|------|-----------|-------|-----|
+| search_posts | limit | 10 | 100 |
+| search_subreddit | limit | 10 | 100 |
+| search_subreddits | limit | 5 | 100 |
+| get_hot/top/new/rising_posts | limit | 10 | 100 |
+| get_user_posts/comments | limit | 10 | 100 |
+| get_post_comments | limit | 25 | 500 |
+| get_post_comments | depth | 20 | 50 |
+
+**Result Strategy:**
+- Search tools: fetch 10-25 results, deep dive (get_post_comments) on top 3-5 by relevance/score
+- get_post_comments: default floors (limit=25, depth=20) handle most threads. Increase limit to 100-200 for threads with 100+ comments.
 
 ## Known Limitations
 
