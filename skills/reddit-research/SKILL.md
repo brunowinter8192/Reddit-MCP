@@ -16,11 +16,26 @@ Only then switch to commenting workflow:
 
 Reference comments for tone calibration: [examples/](examples/)
 
-## MCP Tools
+## CLI Tools
 
-| Tool | Purpose |
-|------|---------|
-| `reply_to_post` + `confirm=True` | Post top-level comment |
-| `reply_to_comment` + `confirm=True` | Reply to a comment |
-| `get_user_comments` | Check own comment history |
-| `get_inbox` | Check for replies |
+```bash
+# Post top-level comment (omit --confirm for dry-run preview)
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
+  reply_to_post <subreddit> <post_id> "<text>" --confirm
+
+# Reply to a comment
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
+  reply_to_comment <subreddit> <comment_id> "<text>" --confirm
+
+# Check own comment history
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
+  get_user_comments <username>
+
+# Check for replies
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
+  get_inbox --where inbox
+```

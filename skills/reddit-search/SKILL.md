@@ -5,6 +5,55 @@ description: Reddit research — tool reference, workflows, and report formats
 
 # Reddit Research — Skill
 
+## CLI Invocation
+
+All tools are invoked via the Bash tool using absolute paths:
+
+```
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py <cmd> [args]
+```
+
+### Quick Reference — All 14 Tools
+
+```bash
+# Subreddit Discovery
+python cli.py search_subreddits "machine learning"
+python cli.py search_subreddits "rust programming" --sort-by activity
+
+# Post Discovery
+python cli.py search_posts "fastapi authentication" --sort-by top --time-filter year --limit 25
+python cli.py search_subreddit python "async programming" --sort-by relevance
+python cli.py get_hot_posts machinelearning --limit 25
+python cli.py get_top_posts python --time-filter month --limit 25
+python cli.py get_rising_posts programming
+python cli.py get_new_posts learnpython --limit 10
+
+# User Research
+python cli.py get_user_posts spez --sort-by new --time-filter all
+python cli.py get_user_comments AutoModerator --sort-by top
+
+# Discussion Deep Dive
+python cli.py get_post_comments python 1abc2de --sort-by best --limit 50 --filter-spam
+python cli.py get_post_comments ClaudeAI 1pvcjfr --min-length 20 --limit 100
+
+# Write Operations (require browser session in ~/.reddit-mcp/session/)
+python cli.py reply_to_post python abc123 "Great post!" --confirm
+python cli.py reply_to_comment python def456 "Thanks!" --confirm
+python cli.py delete_comment ghi789
+python cli.py get_inbox --where inbox --limit 25
+```
+
+**Always use the full absolute paths** when invoking from the Bash tool:
+
+```bash
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
+  search_posts "fastapi auth" --sort-by top --time-filter year
+```
+
+On error: the CLI prints to stderr and exits non-zero. Write tools require a valid browser session.
+
 ## Tools by Category
 
 ### Subreddit Discovery
