@@ -1,6 +1,6 @@
 ---
 name: reddit-search
-description: Reddit research — tool reference, workflows, and report formats
+description: See ~/.claude/shared-rules/global/cli-skills.md
 ---
 
 # Reddit Research — Skill
