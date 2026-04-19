@@ -1,6 +1,6 @@
 ---
 name: reddit-commenting
-description: Reddit commenting workflow and tone calibration
+description: See ~/.claude/shared-rules/global/cli-skills.md
 ---
 
 # Reddit Commenting Skill
@@ -18,24 +18,18 @@ Reference comments for tone calibration: [examples/](examples/)
 
 ## CLI Tools
 
+Invoked via the `reddit-cli` wrapper (installed at `~/.local/bin/reddit-cli`, in PATH):
+
 ```bash
 # Post top-level comment (omit --confirm for dry-run preview)
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
-  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
-  reply_to_post <subreddit> <post_id> "<text>" --confirm
+reddit-cli reply_to_post <subreddit> <post_id> "<text>" --confirm
 
 # Reply to a comment
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
-  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
-  reply_to_comment <subreddit> <comment_id> "<text>" --confirm
+reddit-cli reply_to_comment <subreddit> <comment_id> "<text>" --confirm
 
 # Check own comment history
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
-  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
-  get_user_comments <username>
+reddit-cli get_user_comments <username>
 
 # Check for replies
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
-  /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/cli.py \
-  get_inbox --where inbox
+reddit-cli get_inbox --where inbox
 ```
