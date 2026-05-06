@@ -1,6 +1,5 @@
 ---
 name: reddit-search
-description: See ~/.claude/shared-rules/global/cli-skills.md
 ---
 
 # Reddit Research — Skill

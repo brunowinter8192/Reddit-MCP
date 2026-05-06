@@ -1,6 +1,5 @@
 ---
 name: reddit-commenting
-description: See ~/.claude/shared-rules/global/cli-skills.md
 ---
 
 # Reddit Commenting Skill
