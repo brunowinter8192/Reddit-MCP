@@ -1,0 +1,74 @@
+# dev/meta_tool_probe/
+
+## Purpose
+
+End-to-end probe suite for the planned `reddit-cli ask` meta-tool. Each script in this directory runs a full pipeline pass: fetch posts from Reddit's raw API → write per-post Markdown → index into an ephemeral RAG collection → search → report. Goal is empirical measurement of what the meta-tool's actual pipeline looks like at different fetch volumes, with timing per stage so bottlenecks are visible.
+
+## Modules
+
+### 01_index_and_search.py (362 LOC)
+
+**Purpose:** Five-stage end-to-end probe for one query across all 5 `search_posts` sort modes. Fetches posts directly from Reddit's `/search.json`, strips to 10 fields, writes per-post Markdown, indexes into a temporary RAG collection via `workflow.py index-dir --force`, runs `rag-cli search_hybrid`, and writes a structured report. `LIMIT` constant controls posts per sort mode (set low for timing characterisation, high for recall evaluation). Emits `[TIMING]` lines to stdout before/after each stage.
+
+**Reads:** `QUERY`, `SORT_MODES`, `LIMIT` module-level constants; Reddit `/search.json` API via `requests`; `workflow.py` stdout for chunk count; `rag-cli search_hybrid` stdout for search results.
+**Writes:** Per-post MDs to `/tmp/reddit_meta_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_meta_probe/` (NOT committed, ephemeral); report MD to `01_index_and_search_reports/<YYYY-MM-DD>_<query-slug>.md` (IS committed).
+**Called by:** Manual invocation only. Must be run with the Reddit project's `.venv` Python (has `requests`).
+**Calls out:** `requests` (external, Reddit project `.venv`); `workflow.py index-dir` via subprocess (RAG project); `rag-cli` via subprocess (RAG project).
+
+## Usage
+
+```bash
+# Run with the Reddit project's venv (requires requests + cross-project RAG subprocess)
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python \
+    dev/meta_tool_probe/01_index_and_search.py
+```
+
+Edit `LIMIT` in the constants block to control fetch volume:
+- `LIMIT = 5` → ~20 deduped posts, ~119 chunks, ~130s total (indexing dominates)
+- `LIMIT = 100` → ~400+ deduped posts, ~2500 chunks, estimated ~25–30 min total
+
+## CLI Flags
+
+None. All parameters are module-level constants: `QUERY`, `SORT_MODES`, `LIMIT`, `COLLECTION`.
+
+## Expected Output
+
+Console (with `[TIMING]` lines):
+```
+[TIMING] Stage 1 fetch: start
+=== Stage 1: Fetch (5 modes, limit=5) ===
+  relevance: N returned, N new → N unique total
+  ...
+[TIMING] Stage 1 fetch: done in X.XXs
+[TIMING] Stage 2 write_markdown: start
+...
+[TIMING] Stage 3 index: done in X.XXs   ← bottleneck: dense embedding per chunk
+[TIMING] Stage 4 search: done in X.XXs
+Done. Report: dev/meta_tool_probe/01_index_and_search_reports/<date>_<slug>.md
+```
+
+Report MD (`01_index_and_search_reports/<YYYY-MM-DD>_<query-slug>.md`):
+- Run Configuration (query, sort modes, limit, pipeline description)
+- Fetch Stats (dedup count, selftext distribution, total bytes)
+- Indexing Stats (duration, files, chunks, avg chunks/post)
+- RAG Search Results top-12 (score, source post metadata, full chunk content)
+- Distinct Post Coverage table
+- Observations (score range, diversity, ground-truth post presence)
+
+## Known Findings (from 2026-05-26 run, LIMIT=5)
+
+**Timing (20 posts, 119 chunks):**
+
+| Stage | Duration |
+|---|---|
+| Stage 1 fetch (5 API calls + 1s sleep each) | 10.68s |
+| Stage 2 write markdown (20 files) | ~0s |
+| Stage 3 index (chunk + embed 119 chunks) | 128.3s |
+| Stage 4 search (rag-cli search_hybrid) | 3.45s |
+| Stage 5 report | ~0s |
+
+**Indexing is the bottleneck** — 128s for 20 posts / 119 chunks (avg 6.0 chunks/post, ~1.08s/chunk embedding latency on Qwen3-8B). Scales linearly: 400 posts ≈ 2400 chunks ≈ ~43 min. This rules out synchronous per-request indexing for the meta-tool at limit=100; pre-indexing or batch-async required.
+
+**Search quality (LIMIT=5, small collection):** 12 results from 7 distinct posts. Score cliff between results 6 and 7 (0.973 → 0.804) and again between 7 and 8 (0.804 → 0.298) — results 8–10 are near-duplicate chunks of posts already ranked 2–4. Implicit ground-truth post `1tfjja8` not in collection (not fetched at LIMIT=5) and therefore absent from results — expected.
+
+**`relevance` mode returned 0 posts at LIMIT=5** — API returned empty for this query/mode/limit combination. Not a script bug; confirmed by per-mode count in stdout. Needs verification at higher limits.
