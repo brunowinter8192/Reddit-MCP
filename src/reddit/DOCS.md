@@ -41,9 +41,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### client.py (64 LOC)
+### client.py (66 LOC)
 
-**Purpose:** Shared constants and OAuth auth utilities. Provides `API_BASE`, `MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to all workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules.
+**Purpose:** Shared constants and OAuth auth utilities. Provides `API_BASE`, `MAX_LIMIT`, `COMMENTS_MAX_LIMIT`, `INBOX_MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules.
 **Reads:** browser session via `browser.py`; Reddit cookies for token extraction.
 **Writes:** nothing.
 **Called by:** all 14 workflow modules (`search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
@@ -81,7 +81,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### get_post_comments.py (151 LOC)
+### get_post_comments.py (150 LOC)
 
 **Purpose:** Retrieves post details and comment tree; supports focus mode for a single comment subtree.
 **Reads:** `www.reddit.com/r/{sub}/comments/{id}.json` (GET). Optional `comment_id` for focus mode; `context` (0-8) for parent depth.
@@ -191,7 +191,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### get_inbox.py (35 LOC)
+### get_inbox.py (33 LOC)
 
 **Purpose:** Fetches Reddit inbox messages (replies, DMs, mentions) via OAuth API.
 **Reads:** `oauth.reddit.com/message/{where}` (GET); bearer token from browser session.
