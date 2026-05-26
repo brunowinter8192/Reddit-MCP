@@ -106,15 +106,17 @@ def format_post_with_comments(raw_data: list, max_depth: int, filter_spam: bool 
     comments_listing = raw_data[1].get("data", {}).get("children", [])
     lines.append("---\nCOMMENTS:\n")
 
-    flatten_comments(comments_listing, lines, 0, max_depth, filter_spam, min_score, min_length, focus_mode)
+    lines.extend(flatten_comments(comments_listing, 0, max_depth, filter_spam, min_score, min_length, focus_mode))
 
     return "\n".join(lines)
 
 
 # Recursively flatten comment tree with indentation
-def flatten_comments(comments: list, lines: list, current_depth: int, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0, focus_mode: bool = False):
+def flatten_comments(comments: list, current_depth: int, max_depth: int, filter_spam: bool = False, min_score: int = 0, min_length: int = 0, focus_mode: bool = False) -> list[str]:
     if current_depth > max_depth:
-        return
+        return []
+
+    lines = []
 
     for comment in comments:
         if comment.get("kind") != "t1":
@@ -147,4 +149,6 @@ def flatten_comments(comments: list, lines: list, current_depth: int, max_depth:
         replies = c.get("replies")
         if replies and isinstance(replies, dict):
             reply_children = replies.get("data", {}).get("children", [])
-            flatten_comments(reply_children, lines, current_depth + 1, max_depth, filter_spam, min_score, min_length, focus_mode)
+            lines.extend(flatten_comments(reply_children, current_depth + 1, max_depth, filter_spam, min_score, min_length, focus_mode))
+
+    return lines
