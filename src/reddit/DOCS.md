@@ -81,7 +81,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### get_post_comments.py (150 LOC)
+### get_post_comments.py (154 LOC)
 
 **Purpose:** Retrieves post details and comment tree; supports focus mode for a single comment subtree.
 **Reads:** `www.reddit.com/r/{sub}/comments/{id}.json` (GET). Optional `comment_id` for focus mode; `context` (0-8) for parent depth.
