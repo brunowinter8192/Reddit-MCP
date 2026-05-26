@@ -1,0 +1,9 @@
+{
+  "collection": "Reddit-docs",
+  "include": [
+    "DOCS.md",
+    "decisions/*.md",
+    "sources/*.md",
+    "src/**/DOCS.md"
+  ]
+}

@@ -1,6 +1,6 @@
 # src/
 
-Package root for the Reddit MCP domain. Contains the `reddit` domain package and the top-level package marker.
+Package root for the Reddit CLI domain. Contains the `reddit` domain package and the top-level package marker.
 
 ## Documentation Tree
 
