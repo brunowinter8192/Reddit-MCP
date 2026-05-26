@@ -15,24 +15,42 @@ Probe suite that measures actual payload sizes, item counts, latencies, and cras
 **Called by:** Manual invocation only.
 **Calls out:** `re`, `statistics`, `subprocess`, `sys`, `time`, `datetime`, `pathlib` — all stdlib, no external dependencies.
 
+### 02_probe_search_dedup.py (285 LOC)
+
+**Purpose:** Quantifies unique-post yield when running `search_posts` across all 5 sort modes (`relevance`, `hot`, `top`, `new`, `comments`) at `--limit 100` per query. 7 queries × 5 modes = 35 calls. Computes per-query union, pairwise mode overlaps (10 pairs via C(5,2)), exclusive contribution per mode, and cross-query aggregates. Informs fan-out sizing for the `reddit-cli ask` meta-tool.
+
+**Reads:** Module-level constants (`QUERIES`, `SORT_MODES`, `LIMIT`); `search_posts` CLI output via subprocess.
+**Writes:** Per-call raw output to `/tmp/api_limits_probe/02_<query-id>__<mode>.txt` (NOT committed); timestamped report MD to `02_probe_search_dedup_reports/<YYYY-MM-DD>_search_dedup.md` (IS committed).
+**Called by:** Manual invocation only.
+**Calls out:** `itertools`, `re`, `statistics`, `subprocess`, `sys`, `time`, `datetime`, `pathlib` — all stdlib, no external dependencies.
+
 ## Usage
 
 ```bash
+# Payload probe (10 tools, ~66 calls, ~3–4 min)
 python3 dev/api_limits/01_probe_payload.py
+
+# Search dedup probe (search_posts × 5 modes, 35 calls, ~100–120 s)
+python3 dev/api_limits/02_probe_search_dedup.py
 ```
 
-Runs sequentially through ~66 reddit-cli calls. Total wallclock ~3–4 minutes (~1.5s avg latency per call + 1s sleep between). Reddit's 60-calls/minute rate limit is respected by the per-call sleep.
+Both scripts use `sys.executable` / venv-discovery to call `cli.py`. Rate-limit cushion: 1s sleep between every call.
 
 ## CLI Flags
 
-None. Test inputs are module-level constants — edit `QUERIES`, `SUBREDDITS`, `USERS`, `POSTS`, or `COMMENT_FILTER_VARIANTS` at the top of the script to change the input stack.
+None. Test inputs are module-level constants in each script — edit the constants block at the top to change the input stack.
 
 ## Expected Output
 
-- Console: per-tool progress line as the probe runs (`probe_search_posts ...`), then per-input result lines (`q='claude': 96 (1.91s)`)
-- `01_probe_payload_reports/<YYYY-MM-DD>_max_payload.md`: full report with summary table per tool, per-call detail table per tool, verified findings section, and Meta-Tool fan-out implications
+**01_probe_payload.py:**
+- Console: per-tool progress line (`probe_search_posts ...`), then per-input result lines (`q='claude': 96 (1.91s)`)
+- `01_probe_payload_reports/<YYYY-MM-DD>_max_payload.md`: summary table per tool, per-call detail, verified findings, fan-out implications
 
-The report is the persistent artifact. Re-running on a different date produces a new timestamped report alongside existing ones — historical comparison is part of the design.
+**02_probe_search_dedup.py:**
+- Console: per-query progress with one line per sort mode (`relevance: 96 posts (2.3s)`)
+- `02_probe_search_dedup_reports/<YYYY-MM-DD>_search_dedup.md`: summary table per query (counts + union + all-5 intersection), cross-mode overlap tables (10 mode-pairs per query), exclusive-contribution aggregates, fan-out implications
+
+Both report directories are committed; raw `/tmp/api_limits_probe/` output is not. Re-running on a new date appends a new timestamped report — historical comparison is part of the design.
 
 ## Known Findings (from 2026-05-26 run)
 
