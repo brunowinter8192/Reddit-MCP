@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
+# INFRASTRUCTURE
 import os
 import sys
 
-# Ensure src.reddit.* imports resolve regardless of working directory
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import argparse
@@ -24,14 +24,28 @@ from src.reddit.delete_comment import delete_comment_workflow
 from src.reddit.get_inbox import get_inbox_workflow
 
 
+# ORCHESTRATOR
+
+# Build argument parser, dispatch subcommand, print result
 def main():
     parser = argparse.ArgumentParser(
         prog="cli.py",
         description="Reddit CLI — 14 tools for searching, browsing, and interacting with Reddit."
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
+    build_search_parsers(sub)
+    build_feed_parsers(sub)
+    build_user_parsers(sub)
+    build_write_parsers(sub)
+    args = parser.parse_args()
+    result = dispatch_search(args) or dispatch_feed(args) or dispatch_user(args) or dispatch_write(args)
+    print(result[0].text)
 
-    # ── search_posts ──────────────────────────────────────────────────────────
+
+# FUNCTIONS
+
+# Register search and content-retrieval subcommands
+def build_search_parsers(sub):
     p = sub.add_parser("search_posts", help="Search Reddit posts globally.")
     p.add_argument("query", help="Search terms (e.g., 'python async programming')")
     p.add_argument("--sort-by", dest="sort_by",
@@ -42,7 +56,6 @@ def main():
                    default="all")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── search_subreddit ──────────────────────────────────────────────────────
     p = sub.add_parser("search_subreddit", help="Search posts within a subreddit.")
     p.add_argument("subreddit", help="Subreddit name without r/ prefix")
     p.add_argument("query", help="Search terms within the subreddit")
@@ -54,7 +67,6 @@ def main():
                    default="all")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── get_post_comments ─────────────────────────────────────────────────────
     p = sub.add_parser("get_post_comments", help="Read post and full comment tree.")
     p.add_argument("subreddit", help="Subreddit name without r/ prefix")
     p.add_argument("post_id", help="Post ID (alphanumeric, e.g., '1abc2de')")
@@ -69,30 +81,6 @@ def main():
     p.add_argument("--context", type=int, default=0,
                    help="Parent context levels when using --comment-id")
 
-    # ── get_hot_posts ─────────────────────────────────────────────────────────
-    p = sub.add_parser("get_hot_posts", help="Trending posts in a subreddit.")
-    p.add_argument("subreddit")
-    p.add_argument("--limit", type=int, default=25)
-
-    # ── get_top_posts ─────────────────────────────────────────────────────────
-    p = sub.add_parser("get_top_posts", help="Top-scored posts in a subreddit.")
-    p.add_argument("subreddit")
-    p.add_argument("--time-filter", dest="time_filter",
-                   choices=["hour", "day", "week", "month", "year", "all"],
-                   default="week")
-    p.add_argument("--limit", type=int, default=25)
-
-    # ── get_rising_posts ──────────────────────────────────────────────────────
-    p = sub.add_parser("get_rising_posts", help="Rising posts in a subreddit.")
-    p.add_argument("subreddit")
-    p.add_argument("--limit", type=int, default=25)
-
-    # ── get_new_posts ─────────────────────────────────────────────────────────
-    p = sub.add_parser("get_new_posts", help="Newest posts in a subreddit.")
-    p.add_argument("subreddit")
-    p.add_argument("--limit", type=int, default=25)
-
-    # ── search_subreddits ─────────────────────────────────────────────────────
     p = sub.add_parser("search_subreddits", help="Find subreddit communities by topic.")
     p.add_argument("query", help="Topic to find subreddits for")
     p.add_argument("--sort-by", dest="sort_by",
@@ -100,7 +88,31 @@ def main():
                    default="relevance")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── get_user_posts ────────────────────────────────────────────────────────
+
+# Register subreddit feed listing subcommands
+def build_feed_parsers(sub):
+    p = sub.add_parser("get_hot_posts", help="Trending posts in a subreddit.")
+    p.add_argument("subreddit")
+    p.add_argument("--limit", type=int, default=25)
+
+    p = sub.add_parser("get_top_posts", help="Top-scored posts in a subreddit.")
+    p.add_argument("subreddit")
+    p.add_argument("--time-filter", dest="time_filter",
+                   choices=["hour", "day", "week", "month", "year", "all"],
+                   default="week")
+    p.add_argument("--limit", type=int, default=25)
+
+    p = sub.add_parser("get_rising_posts", help="Rising posts in a subreddit.")
+    p.add_argument("subreddit")
+    p.add_argument("--limit", type=int, default=25)
+
+    p = sub.add_parser("get_new_posts", help="Newest posts in a subreddit.")
+    p.add_argument("subreddit")
+    p.add_argument("--limit", type=int, default=25)
+
+
+# Register user-scoped subcommands
+def build_user_parsers(sub):
     p = sub.add_parser("get_user_posts", help="Posts submitted by a Reddit user.")
     p.add_argument("username", help="Reddit username without u/ prefix")
     p.add_argument("--sort-by", dest="sort_by",
@@ -111,7 +123,6 @@ def main():
                    default="all")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── get_user_comments ─────────────────────────────────────────────────────
     p = sub.add_parser("get_user_comments", help="Comments by a Reddit user.")
     p.add_argument("username", help="Reddit username without u/ prefix")
     p.add_argument("--sort-by", dest="sort_by",
@@ -122,7 +133,9 @@ def main():
                    default="all")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── reply_to_post ─────────────────────────────────────────────────────────
+
+# Register write and authenticated subcommands
+def build_write_parsers(sub):
     p = sub.add_parser("reply_to_post", help="Post a top-level comment on a Reddit post.")
     p.add_argument("subreddit")
     p.add_argument("post_id")
@@ -130,7 +143,6 @@ def main():
     p.add_argument("--confirm", action="store_true", default=False,
                    help="Actually post (omit for dry-run preview)")
 
-    # ── reply_to_comment ──────────────────────────────────────────────────────
     p = sub.add_parser("reply_to_comment", help="Reply to an existing Reddit comment.")
     p.add_argument("subreddit")
     p.add_argument("comment_id")
@@ -138,77 +150,73 @@ def main():
     p.add_argument("--confirm", action="store_true", default=False,
                    help="Actually post (omit for dry-run preview)")
 
-    # ── delete_comment ────────────────────────────────────────────────────────
     p = sub.add_parser("delete_comment", help="Delete own comment.")
     p.add_argument("comment_id")
 
-    # ── get_inbox ─────────────────────────────────────────────────────────────
     p = sub.add_parser("get_inbox", help="Check Reddit inbox.")
     p.add_argument("--where", choices=["inbox", "unread", "sent"], default="inbox")
     p.add_argument("--limit", type=int, default=25)
 
-    # ── Dispatch ──────────────────────────────────────────────────────────────
-    args = parser.parse_args()
 
+# Dispatch search and content-retrieval subcommands
+def dispatch_search(args):
     if args.cmd == "search_posts":
-        result = search_posts_workflow(args.query, args.sort_by, args.time_filter, args.limit)
-
-    elif args.cmd == "search_subreddit":
-        result = search_subreddit_workflow(
+        return search_posts_workflow(args.query, args.sort_by, args.time_filter, args.limit)
+    if args.cmd == "search_subreddit":
+        return search_subreddit_workflow(
             args.subreddit, args.query, args.sort_by, args.time_filter, args.limit
         )
-
-    elif args.cmd == "get_post_comments":
-        result = get_post_comments_workflow(
+    if args.cmd == "get_post_comments":
+        return get_post_comments_workflow(
             args.subreddit, args.post_id, args.sort_by, args.limit,
             args.filter_spam, args.min_length, args.comment_id, args.context
         )
+    if args.cmd == "search_subreddits":
+        return search_subreddits_workflow(args.query, args.sort_by, args.limit)
+    return None
 
-    elif args.cmd == "get_hot_posts":
-        result = get_hot_posts_workflow(args.subreddit, args.limit)
 
-    elif args.cmd == "get_top_posts":
-        result = get_top_posts_workflow(args.subreddit, args.time_filter, args.limit)
+# Dispatch subreddit feed subcommands
+def dispatch_feed(args):
+    if args.cmd == "get_hot_posts":
+        return get_hot_posts_workflow(args.subreddit, args.limit)
+    if args.cmd == "get_top_posts":
+        return get_top_posts_workflow(args.subreddit, args.time_filter, args.limit)
+    if args.cmd == "get_rising_posts":
+        return get_rising_posts_workflow(args.subreddit, args.limit)
+    if args.cmd == "get_new_posts":
+        return get_new_posts_workflow(args.subreddit, args.limit)
+    return None
 
-    elif args.cmd == "get_rising_posts":
-        result = get_rising_posts_workflow(args.subreddit, args.limit)
 
-    elif args.cmd == "get_new_posts":
-        result = get_new_posts_workflow(args.subreddit, args.limit)
-
-    elif args.cmd == "search_subreddits":
-        result = search_subreddits_workflow(args.query, args.sort_by, args.limit)
-
-    elif args.cmd == "get_user_posts":
-        result = get_user_posts_workflow(
+# Dispatch user-scoped subcommands
+def dispatch_user(args):
+    if args.cmd == "get_user_posts":
+        return get_user_posts_workflow(
             args.username, args.sort_by, args.time_filter, args.limit
         )
-
-    elif args.cmd == "get_user_comments":
-        result = get_user_comments_workflow(
+    if args.cmd == "get_user_comments":
+        return get_user_comments_workflow(
             args.username, args.sort_by, args.time_filter, args.limit
         )
+    return None
 
-    elif args.cmd == "reply_to_post":
-        result = asyncio.run(
+
+# Dispatch write and authenticated subcommands
+def dispatch_write(args):
+    if args.cmd == "reply_to_post":
+        return asyncio.run(
             reply_to_post_workflow(args.subreddit, args.post_id, args.text, args.confirm)
         )
-
-    elif args.cmd == "reply_to_comment":
-        result = asyncio.run(
+    if args.cmd == "reply_to_comment":
+        return asyncio.run(
             reply_to_comment_workflow(args.subreddit, args.comment_id, args.text, args.confirm)
         )
-
-    elif args.cmd == "delete_comment":
-        result = asyncio.run(delete_comment_workflow(args.comment_id))
-
-    elif args.cmd == "get_inbox":
-        result = asyncio.run(get_inbox_workflow(args.where, args.limit))
-
-    else:
-        parser.error(f"Unknown command: {args.cmd}")
-
-    print(result[0].text)
+    if args.cmd == "delete_comment":
+        return asyncio.run(delete_comment_workflow(args.comment_id))
+    if args.cmd == "get_inbox":
+        return asyncio.run(get_inbox_workflow(args.where, args.limit))
+    return None
 
 
 if __name__ == "__main__":
