@@ -6,5 +6,5 @@
     "name": "Bruno Winter"
   },
   "keywords": ["reddit", "research", "cli", "social-media"],
-  "skills": ["./skills/reddit-search/", "./skills/reddit-research/"]
+  "skills": ["./skills/reddit-search/"]
 }
