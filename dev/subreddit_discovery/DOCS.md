@@ -30,6 +30,7 @@ No fix in production code — that decision is downstream of this investigation.
 | Multi-word topic queries (`context window`, `/btw`) yield empty across all three endpoints | Unverified — probe ran; review report | These are post-topic terms, not community names |
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
 | Oberbegriff-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
+| Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
 
 ## Scripts
 
@@ -58,3 +59,15 @@ Usage (from worktree root):
 ```
 
 Writes report to `02_probe_oberbegriff_top20_reports/<YYYY-MM-DD>_initial.md`.
+
+### 03_probe_native_relevance_top20.py
+
+Identical to `02_probe_oberbegriff_top20.py` except: no subscriber re-sort. Takes the first 20 items from `/subreddits/search` in Reddit's native relevance order. Tests whether Reddit's internal ranking gives cleaner top-20 than our post-hoc subscriber sort.
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/03_probe_native_relevance_top20.py
+```
+
+Writes report to `03_probe_native_relevance_top20_reports/<YYYY-MM-DD>_initial.md`.
