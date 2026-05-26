@@ -29,6 +29,7 @@ No fix in production code — that decision is downstream of this investigation.
 | `/api/subreddit_autocomplete_v2` returns subscriber-ranked top hits — good for picking 3–5 best candidates | Unverified — probe ran; review report | Doc spec: fuzzy match, typo correction, subscriber-ranked |
 | Multi-word topic queries (`context window`, `/btw`) yield empty across all three endpoints | Unverified — probe ran; review report | These are post-topic terms, not community names |
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
+| Oberbegriff-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 
 ## Scripts
 
@@ -45,3 +46,15 @@ Usage (from worktree root):
 ```
 
 Writes report to `dev/subreddit_discovery/01_probe_endpoint_compare_reports/<YYYY-MM-DD>_initial.md`.
+
+### 02_probe_oberbegriff_top20.py
+
+Single-endpoint probe — `/subreddits/search` only — using Oberbegriff (broader umbrella term) instead of the literal user query as search input. 7 calls (one per query), sorted by subscribers descending, top-20 captured per query. Tests whether umbrella-term discovery cleans up the noise that literal-query discovery produced in probe 1.
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/02_probe_oberbegriff_top20.py
+```
+
+Writes report to `02_probe_oberbegriff_top20_reports/<YYYY-MM-DD>_initial.md`.
