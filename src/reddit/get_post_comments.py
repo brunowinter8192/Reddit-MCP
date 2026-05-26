@@ -4,10 +4,9 @@ import requests
 from mcp.types import TextContent
 
 from src.reddit.auth import get_headers
+from src.reddit.client import API_BASE, COMMENTS_MAX_LIMIT
 from src.reddit.formatting import time_ago
 
-API_BASE = "https://www.reddit.com"
-MAX_LIMIT = 500
 DEPTH = 5
 MIN_SCORE = 3
 
@@ -39,7 +38,7 @@ def get_post_comments_workflow(
     limit = max(limit, 25)
     api_sort = SORT_MAP.get(sort_by, "confidence")
     focus_mode = bool(comment_id)
-    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, MAX_LIMIT), DEPTH, comment_id, context)
+    raw_data = fetch_post_comments(subreddit, post_id, api_sort, min(limit, COMMENTS_MAX_LIMIT), DEPTH, comment_id, context)
     formatted = format_post_with_comments(raw_data, DEPTH, filter_spam, MIN_SCORE, min_length, focus_mode)
     return [TextContent(type="text", text=formatted)]
 
