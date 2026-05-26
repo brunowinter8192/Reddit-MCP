@@ -26,7 +26,7 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Builds the User-Agent header dict for read-only Reddit API requests.
 **Reads:** `REDDIT_USER_AGENT` env var (optional); falls back to `MCP-Reddit/1.0 (Read-Only)`.
 **Writes:** nothing.
-**Called by:** `search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`
+**Called by:** `search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`
 **Calls out:** none (stdlib only)
 
 ---
@@ -46,7 +46,7 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Shared constants and OAuth auth utilities. Provides `API_BASE`, `MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to all workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules.
 **Reads:** browser session via `browser.py`; Reddit cookies for token extraction.
 **Writes:** nothing.
-**Called by:** all 14 workflow modules (`search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
+**Called by:** 13 workflow modules — all except `get_post_comments.py` (which defines its own `API_BASE`, `MAX_LIMIT=500`, `DEPTH`, `MIN_SCORE` locally for its higher comment-tree limits): `search_posts.py`, `search_subreddit.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`
 **Calls out:** none (stdlib only; browser.py is an internal dependency)
 
 ---
