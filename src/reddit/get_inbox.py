@@ -4,11 +4,9 @@ import requests
 from mcp.types import TextContent
 
 from src.reddit.client import (
-    OAUTH_BASE, get_authenticated_tab, get_token_v2, build_auth_headers,
+    OAUTH_BASE, INBOX_MAX_LIMIT, get_authenticated_tab, get_token_v2, build_auth_headers,
 )
 from src.reddit.formatting import format_messages
-
-MAX_LIMIT = 100
 
 
 # ORCHESTRATOR
@@ -17,7 +15,7 @@ async def get_inbox_workflow(where: str = "inbox", limit: int = 25) -> list[Text
     tab = await get_authenticated_tab()
     token = await get_token_v2(tab)
     limit = max(limit, 10)
-    raw_data = fetch_messages(token, where, min(limit, MAX_LIMIT))
+    raw_data = fetch_messages(token, where, min(limit, INBOX_MAX_LIMIT))
     formatted = format_messages(raw_data)
     return [TextContent(type="text", text=formatted)]
 

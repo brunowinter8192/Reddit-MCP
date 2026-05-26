@@ -5,6 +5,8 @@ OAUTH_BASE = "https://oauth.reddit.com"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 API_BASE = "https://www.reddit.com"
 MAX_LIMIT = 100
+COMMENTS_MAX_LIMIT = 500
+INBOX_MAX_LIMIT = 100
 
 ALLOWED_SUBREDDITS = {
     "machinelearning",
