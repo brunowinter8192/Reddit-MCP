@@ -21,9 +21,8 @@ PICKS = [
     ("tshirts socks",    ["streetwear", "malefashionadvice", "femalefashionadvice", "fashion"]),
 ]
 
-REPORT_DIR   = Path(__file__).parent / "07_pool_dump_for_eyeball_reports"
-BODY_PREVIEW = 300
-TOTAL_CALLS  = sum(len(subs) for _, subs in PICKS)  # 25
+REPORT_DIR  = Path(__file__).parent / "07_pool_dump_for_eyeball_reports"
+TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)  # 25
 
 
 # ORCHESTRATOR
@@ -104,7 +103,7 @@ def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
         return [], -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into post dicts; compute age_days from created_utc
+# Parse data.children into post dicts; compute age_days from created_utc; full selftext
 def parse_posts(body: dict) -> list[dict]:
     now_ts = datetime.now().timestamp()
     posts = []
@@ -113,8 +112,6 @@ def parse_posts(body: dict) -> list[dict]:
         selftext = d.get("selftext", "") or ""
         if selftext in ("[removed]", "[deleted]"):
             selftext = ""
-        preview = selftext.replace("\n", " ").strip()
-        preview = (preview[:BODY_PREVIEW] + "…") if len(preview) > BODY_PREVIEW else preview
         created = d.get("created_utc") or 0
         age_days = round((now_ts - created) / 86400) if created else 0
         posts.append({
@@ -123,14 +120,15 @@ def parse_posts(body: dict) -> list[dict]:
             "subreddit":    d.get("subreddit", ""),
             "score":        d.get("score") or 0,
             "num_comments": d.get("num_comments") or 0,
+            "upvote_ratio": d.get("upvote_ratio"),
             "age_days":     age_days,
-            "body_preview": preview,
+            "selftext":     selftext,
             "permalink":    d.get("permalink", ""),
         })
     return posts
 
 
-# Write one MD report for a single query's full post pool
+# Write one MD report for a single query's full post pool (per-post block format)
 def write_query_report(qr: dict, run_ts: datetime) -> None:
     date_str = run_ts.strftime("%Y-%m-%d")
     path = REPORT_DIR / f"{qr['slug']}_{date_str}.md"
@@ -157,21 +155,26 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
         status_note = f" (HTTP {s['http_status']})" if s["http_status"] != 200 else ""
         L.append(f"| r/{s['sub']} | {s['raw']}{status_note} | {s['contribution']} |")
 
-    L += [
-        "",
-        "## Full Pool (sorted by score desc)",
-        "",
-        "| Rank | Score | Comments | Age (days) | Sub | Title | Body preview | Permalink |",
-        "|---|---|---|---|---|---|---|---|",
-    ]
+    L += ["", "## Full Pool (sorted by score desc)", ""]
+
     for i, post in enumerate(qr["pool"], 1):
-        title = post["title"].replace("|", "\\|")[:120]
-        body  = post["body_preview"].replace("|", "\\|")[:150] if post["body_preview"] else "—"
-        link  = f"https://reddit.com{post['permalink']}" if post["permalink"] else "—"
-        L.append(
-            f"| {i} | {post['score']} | {post['num_comments']} | {post['age_days']}"
-            f" | r/{post['subreddit']} | {title} | {body} | {link} |"
-        )
+        link  = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
+        ratio = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
+        meta  = (f"**r/{post['subreddit']}** · score={post['score']} · "
+                 f"comments={post['num_comments']} · upvote_ratio={ratio} · "
+                 f"age={post['age_days']}d" + (f" · [permalink]({link})" if link else ""))
+        body  = post["selftext"] if post["selftext"] else "(no body — link/image post)"
+        L += [
+            f"### Post {i}",
+            meta,
+            "",
+            f"**{post['title']}**",
+            "",
+            body,
+            "",
+            "---",
+            "",
+        ]
 
     path.write_text("\n".join(L))
 
