@@ -1,0 +1,40 @@
+# Discovery 01 — search_subreddits
+
+## Status Quo (IST)
+
+Currently no production implementation. The existing `src/reddit/search_subreddits.py` is broken (formatter crash on None subscribers, single endpoint only, no dedup) and will be replaced.
+
+Working architecture proof exists as dev-only: `dev/subreddit_discovery/04_final_two_endpoint_dedup.py`.
+
+Production migration deferred until full pipeline (Subreddit-Discovery + Sub-Scoped Content-Search) is end-to-end validated.
+
+## Evidenz
+
+Probes 1-3 in `dev/subreddit_discovery/`. Process documented in `decisions/OldThemes/subreddit_discovery_2026-05-27.md`.
+
+Key empirical findings:
+- `/subreddits/search` delivers highest volume (up to 100) and best native ordering for description-based topic discovery (probe 1: 48 calls, 48 × HTTP 200)
+- `/api/search_reddit_names` is functionally redundant — its results are subsets of `/subreddits/search` results (`claude`: 10/10 overlap; `machine learning`: 9/9 overlap) and lacks subscriber/description metadata (probe 1 observation)
+- `/api/subreddit_autocomplete_v2` complements `/subreddits/search` as a safety net: for queries where topic returns fewer than 100 results (e.g. `fastapi`: 36 topic results), autocomplete_v2 supplied 8 unique additions in probe 4
+- Subscriber re-sort destroys signal/noise ratio: `machine learning` query had r/MachineLearning at rank 15 behind r/Showerthoughts (34M) and r/nba (17M) — REJECTED (probe 2)
+- Reddit's native relevance order from `/subreddits/search` delivers clean top-10 for 5/7 queries (probe 3): high signal for `/btw`×claude (8/10), `context window`×LLM (8/10), `machine learning`×machine learning (9/10), `tshirts socks`×fashion (8/10); medium signal for `rust`×rust (homonym noise game vs language persists regardless of order)
+
+## Recommendation (SOLL)
+
+Two-endpoint architecture: parallel calls to `/subreddits/search` and `/api/subreddit_autocomplete_v2`, dedup by `display_name` (case-insensitive), output top-N with metadata (subscribers, NSFW, description preview, source-of-match). No subscriber re-sort.
+
+Caller picks Oberbegriff (umbrella term) — narrowest term with subreddit communities. Rule: use literal query when `r/<query>` exists; broaden only when no community matches the literal query. Tool does no Oberbegriff inference.
+
+Implementation: `dev/subreddit_discovery/04_final_two_endpoint_dedup.py` is the working reference. Production migration to `src/reddit/search_subreddits.py` after pipeline validation.
+
+## Offene Fragen
+
+- Output format for production (MD-Table vs JSON-structured) — decide at migration time
+- Whether to lower default top-N from 10 to 5 for narrow queries — observe usage patterns after pipeline validation
+- Homonym disambiguation for `rust` (game vs language) — may require Oberbegriff refinement in tool description ("rust programming" not "rust")
+
+## Quellen
+
+- `decisions/OldThemes/subreddit_discovery_2026-05-27.md` — process documentation
+- `Reddit_reference: Endpoints.md` — three discovery endpoints API spec
+- `dev/subreddit_discovery/` — all three probe scripts and reports
