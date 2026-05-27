@@ -18,7 +18,7 @@ Dedup ratio: 1.00
 ## Full Pool (sorted by score desc)
 
 ### Post 1
-**r/LocalLLaMA** · score=2327 · comments=682 · upvote_ratio=0.97 · age=55d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1salgre/gemma_4_has_been_released/)
+**r/LocalLLaMA** · score=2327 · comments=682 · upvote_ratio=0.97 · age=55d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1salgre/gemma_4_has_been_released/)
 
 **Gemma 4 has been released**
 
@@ -77,7 +77,7 @@ https://preview.redd.it/mtzly5myxssg1.png?width=1200&format=png&auto=webp&s=5c95
 ---
 
 ### Post 2
-**r/LocalLLaMA** · score=1954 · comments=424 · upvote_ratio=0.97 · age=76d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rrisqn/i_was_backend_lead_at_manus_after_building_agents/)
+**r/LocalLLaMA** · score=1960 · comments=424 · upvote_ratio=0.97 · age=76d [gh: 3] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rrisqn/i_was_backend_lead_at_manus_after_building_agents/)
 
 **I was backend lead at Manus. After building agents for 2 years, I stopped using function calling entirely. Here's what I use instead.**
 
@@ -537,7 +537,7 @@ Happy to discuss — especially if you've tried similar approaches or found case
 ---
 
 ### Post 3
-**r/LocalLLaMA** · score=1225 · comments=396 · upvote_ratio=0.97 · age=21d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t57xuu/25x_faster_inference_with_qwen_36_27b_using_mtp/)
+**r/LocalLLaMA** · score=1222 · comments=396 · upvote_ratio=0.97 · age=21d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t57xuu/25x_faster_inference_with_qwen_36_27b_using_mtp/)
 
 **2.5x faster inference with Qwen 3.6 27B using MTP - Finally a viable option for local agentic coding - 262k context on 48GB - Fixed chat template - Drop-in OpenAI and Anthropic API endpoints**
 
@@ -648,7 +648,7 @@ Vision adds \~0.9 GB for mmproj. macOS needs **≥ 8 GB** for itself (16 GB Macs
 ---
 
 ### Post 4
-**r/LocalLLaMA** · score=1021 · comments=379 · upvote_ratio=0.93 · age=336d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ljyo2p/jannano128k_a_4b_model_with_a_superlong_context/)
+**r/LocalLLaMA** · score=1022 · comments=379 · upvote_ratio=0.93 · age=336d [media: video] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ljyo2p/jannano128k_a_4b_model_with_a_superlong_context/)
 
 **Jan-nano-128k: A 4B Model with a Super-Long Context Window (Still Outperforms 671B)**
 
@@ -691,7 +691,7 @@ This model will require **YaRN Scaling** supported from inference engine, we alr
 ---
 
 ### Post 5
-**r/LocalLLaMA** · score=1010 · comments=409 · upvote_ratio=0.96 · age=40d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1so1533/qwen36_this_is_it/)
+**r/LocalLLaMA** · score=1008 · comments=409 · upvote_ratio=0.96 · age=40d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1so1533/qwen36_this_is_it/)
 
 **Qwen3.6. This is it.**
 
@@ -716,7 +716,7 @@ Im lazy, i didnt even bother the model name heres my llama.cpp server configs, i
 ---
 
 ### Post 6
-**r/LocalLLaMA** · score=873 · comments=207 · upvote_ratio=0.91 · age=54d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sb9f4g/gemma_4_is_fine_great_even/)
+**r/LocalLLaMA** · score=880 · comments=207 · upvote_ratio=0.91 · age=54d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sb9f4g/gemma_4_is_fine_great_even/)
 
 **Gemma 4 is fine great even …**
 
@@ -725,7 +725,7 @@ Been playing with the new Gemma 4 models it’s amazing great even but boy did i
 ---
 
 ### Post 7
-**r/LocalLLaMA** · score=860 · comments=180 · upvote_ratio=0.99 · age=163d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1pn8upp/nvidia_releases_nemotron_3_nano_a_new_30b_hybrid/)
+**r/LocalLLaMA** · score=858 · comments=180 · upvote_ratio=0.99 · age=163d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1pn8upp/nvidia_releases_nemotron_3_nano_a_new_30b_hybrid/)
 
 **NVIDIA releases Nemotron 3 Nano, a new 30B hybrid reasoning model!**
 
@@ -736,7 +736,7 @@ Nemotron 3 has a 1M context window and the best in class performance for SWE-Ben
 ---
 
 ### Post 8
-**r/LLMDevs** · score=821 · comments=148 · upvote_ratio=1.00 · age=264d · [permalink](https://reddit.com/r/LLMDevs/comments/1n98lsf/building_rag_systems_at_enterprise_scale_20k_docs/)
+**r/LLMDevs** · score=818 · comments=148 · upvote_ratio=1.00 · age=264d · [permalink](https://reddit.com/r/LLMDevs/comments/1n98lsf/building_rag_systems_at_enterprise_scale_20k_docs/)
 
 **Building RAG systems at enterprise scale (20K+ docs): lessons from 10+ enterprise implementations**
 
@@ -899,7 +899,7 @@ Happy to answer questions if anyone's hitting similar walls with their implement
 ---
 
 ### Post 9
-**r/LocalLLaMA** · score=805 · comments=138 · upvote_ratio=0.98 · age=16d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tansuo/found_a_way_to_cool_the_dgx/)
+**r/LocalLLaMA** · score=803 · comments=138 · upvote_ratio=0.98 · age=16d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tansuo/found_a_way_to_cool_the_dgx/)
 
 **Found a way to cool the DGX**
 
@@ -908,7 +908,7 @@ Tap water keeps the temperature below 68 degree Celsius at 95% GPU utilization r
 ---
 
 ### Post 10
-**r/LocalLLaMA** · score=750 · comments=223 · upvote_ratio=0.97 · age=162d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1pogwb6/8x_radeon_7900_xtx_build_for_longer_context_local/)
+**r/LocalLLaMA** · score=752 · comments=223 · upvote_ratio=0.97 · age=162d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1pogwb6/8x_radeon_7900_xtx_build_for_longer_context_local/)
 
 **8x Radeon 7900 XTX Build for Longer Context Local Inference - Performance Results & Build Details**
 
@@ -956,7 +956,7 @@ common\_perf\_print:    graphs reused =       2750
 ---
 
 ### Post 11
-**r/LocalLLaMA** · score=685 · comments=235 · upvote_ratio=0.97 · age=14d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tbyyee/textgen_is_now_a_native_desktop_app_opensource/)
+**r/LocalLLaMA** · score=683 · comments=235 · upvote_ratio=0.97 · age=14d [gh: 3] [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tbyyee/textgen_is_now_a_native_desktop_app_opensource/)
 
 **TextGen is now a native desktop app. Open-source alternative to LM Studio (formerly text-generation-webui).**
 
@@ -1003,7 +1003,7 @@ I write this as a passion project/hobby. It's free and open source (AGPLv3) as a
 ---
 
 ### Post 12
-**r/LocalLLaMA** · score=668 · comments=183 · upvote_ratio=0.97 · age=30d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sx8uok/luce_dflash_qwen3627b_at_up_to_2x_throughput_on_a/)
+**r/LocalLLaMA** · score=676 · comments=183 · upvote_ratio=0.97 · age=30d [gh: 1] [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sx8uok/luce_dflash_qwen3627b_at_up_to_2x_throughput_on_a/)
 
 **Luce DFlash: Qwen3.6-27B at up to 2x throughput on a single RTX 3090**
 
@@ -1070,7 +1070,7 @@ Feedback more than welcome!
 ---
 
 ### Post 13
-**r/LocalLLaMA** · score=627 · comments=155 · upvote_ratio=0.96 · age=39d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sor55y/rtx_5070_ti_9800x3d_running_qwen3635ba3b_at_79_ts/)
+**r/LocalLLaMA** · score=623 · comments=155 · upvote_ratio=0.96 · age=39d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sor55y/rtx_5070_ti_9800x3d_running_qwen3635ba3b_at_79_ts/)
 
 **RTX 5070 Ti + 9800X3D running Qwen3.6-35B-A3B at 79 t/s with 128K context, the --n-cpu-moe flag is the most important part.**
 
@@ -1293,7 +1293,7 @@ This community keeps delivering. Thank you.
 ---
 
 ### Post 14
-**r/LocalLLaMA** · score=610 · comments=139 · upvote_ratio=0.99 · age=76d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rs6td4/omnicoder9b_9b_coding_agent_finetuned_on_425k/)
+**r/LocalLLaMA** · score=606 · comments=139 · upvote_ratio=0.99 · age=76d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rs6td4/omnicoder9b_9b_coding_agent_finetuned_on_425k/)
 
 **OmniCoder-9B | 9B coding agent fine-tuned on 425K agentic trajectories**
 
@@ -1322,7 +1322,7 @@ The model shows strong agentic behavior: it recovers from errors (read-before-wr
 ---
 
 ### Post 15
-**r/LocalLLaMA** · score=583 · comments=186 · upvote_ratio=0.97 · age=22d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t53dhp/quality_comparison_between_qwen_36_27b/)
+**r/LocalLLaMA** · score=585 · comments=186 · upvote_ratio=0.97 · age=22d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t53dhp/quality_comparison_between_qwen_36_27b/)
 
 **Quality comparison between Qwen 3.6 27B quantizations (BF16, Q8_0, Q6_K, Q5_K_XL, Q4_K_XL, IQ4_XS, IQ3_XXS,...)**
 
@@ -1462,7 +1462,7 @@ You can see all the result directly here [https://qwen3-6-27b-benchmark.vercel.a
 ---
 
 ### Post 16
-**r/LocalLLaMA** · score=545 · comments=315 · upvote_ratio=0.97 · age=28d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sz1qer/mistralaimistralmedium35128b_hugging_face/)
+**r/LocalLLaMA** · score=543 · comments=315 · upvote_ratio=0.97 · age=28d [media: link: huggingface.co] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sz1qer/mistralaimistralmedium35128b_hugging_face/)
 
 **mistralai/Mistral-Medium-3.5-128B · Hugging Face**
 
@@ -1506,26 +1506,7 @@ We release this model under a [**Modified MIT License**](https://huggingface.co/
 ---
 
 ### Post 17
-**r/LocalLLaMA** · score=476 · comments=178 · upvote_ratio=0.93 · age=101d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r5h1gj/you_can_run_minimax25_locally/)
-
-**You can run MiniMax-2.5 locally**
-
-MiniMax-2.5 is a new open LLM achieving SOTA in coding, agentic tool use and search and office work.
-
-The 230B parameters (10B active) model has a **200K context** window and unquantized bf16 requires **457GB**.
-
-Unsloth Dynamic **3-bit** GGUF reduces size to **101GB** **(-62%).**
-
-**Official Guide -** [**https://unsloth.ai/docs/models/minimax-2.5**](https://unsloth.ai/docs/models/minimax-2.5)
-
-**GGUF Models -** [**https://huggingface.co/unsloth/MiniMax-M2.5-GGUF**](https://huggingface.co/unsloth/MiniMax-M2.5-GGUF)
-
-**Top LLM, RAG and AI Agents updates of this week** \- [https://aixfunda.substack.com/p/top-llm-rag-and-agent-updates-of-03a](https://aixfunda.substack.com/p/top-llm-rag-and-agent-updates-of-03a)
-
----
-
-### Post 18
-**r/LocalLLaMA** · score=467 · comments=171 · upvote_ratio=0.99 · age=90d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rfds1h/qwen3535ba3b_q4_quantization_comparison/)
+**r/LocalLLaMA** · score=471 · comments=171 · upvote_ratio=0.99 · age=90d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rfds1h/qwen3535ba3b_q4_quantization_comparison/)
 
 **Qwen3.5-35B-A3B Q4 Quantization Comparison**
 
@@ -1658,17 +1639,27 @@ The original BF16 reference logits and test conditions are unchanged, so results
 
 ---
 
-### Post 19
-**r/LocalLLaMA** · score=466 · comments=158 · upvote_ratio=0.92 · age=55d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sausgd/one_of_the_best_sensible_reasons_that_i_can_think/)
+### Post 18
+**r/LocalLLaMA** · score=471 · comments=178 · upvote_ratio=0.93 · age=101d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r5h1gj/you_can_run_minimax25_locally/)
 
-**One of the best sensible reasons that I can think of to have an llm downloaded on my cell phone would be emergency advice.**
+**You can run MiniMax-2.5 locally**
 
-It seems like every conversation about derestricted models everyone treat you like a pervert.  The fact is you can be sensible and be a pervert 😂.
+MiniMax-2.5 is a new open LLM achieving SOTA in coding, agentic tool use and search and office work.
+
+The 230B parameters (10B active) model has a **200K context** window and unquantized bf16 requires **457GB**.
+
+Unsloth Dynamic **3-bit** GGUF reduces size to **101GB** **(-62%).**
+
+**Official Guide -** [**https://unsloth.ai/docs/models/minimax-2.5**](https://unsloth.ai/docs/models/minimax-2.5)
+
+**GGUF Models -** [**https://huggingface.co/unsloth/MiniMax-M2.5-GGUF**](https://huggingface.co/unsloth/MiniMax-M2.5-GGUF)
+
+**Top LLM, RAG and AI Agents updates of this week** \- [https://aixfunda.substack.com/p/top-llm-rag-and-agent-updates-of-03a](https://aixfunda.substack.com/p/top-llm-rag-and-agent-updates-of-03a)
 
 ---
 
-### Post 20
-**r/LocalLLaMA** · score=465 · comments=163 · upvote_ratio=0.92 · age=16d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t9whrt/the_qwen_36_35b_a3b_hype_is_real/)
+### Post 19
+**r/LocalLLaMA** · score=469 · comments=163 · upvote_ratio=0.92 · age=16d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t9whrt/the_qwen_36_35b_a3b_hype_is_real/)
 
 **The Qwen 3.6 35B A3B hype is real!!!**
 
@@ -1694,57 +1685,17 @@ Please let me know your thoughts!
 
 ---
 
-### Post 21
-**r/LocalLLaMA** · score=443 · comments=142 · upvote_ratio=0.98 · age=561d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1gpw8ls/bug_fixes_in_qwen_25_coder_128k_context_window/)
+### Post 20
+**r/LocalLLaMA** · score=466 · comments=158 · upvote_ratio=0.92 · age=55d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sausgd/one_of_the_best_sensible_reasons_that_i_can_think/)
 
-**Bug fixes in Qwen 2.5 Coder & 128K context window GGUFs**
+**One of the best sensible reasons that I can think of to have an llm downloaded on my cell phone would be emergency advice.**
 
-Hey r/LocalLLaMA! If you're running Qwen 2.5 models, I found a few bugs and issues:
-
-1. Original models only have **32K context lengths**. Qwen uses YaRN to extend it to 128K from 32B. I uploaded **native 128K GGUFs** to [huggingface.co/unsloth](http://huggingface.co/unsloth) 32B Coder 128K context at [https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF) \[UPDATE 13th Nov 2024 - Fixed GGUF YaRNs - should all now work!\]
-2. `Pad_token` for should NOT be `<|endoftext|>` You will get infinite generations when finetuning. I uploaded fixes to [huggingface.co/unsloth](http://huggingface.co/unsloth)
-3. Base model `<|im_start|> <|im_end|>` tokens are untrained. Do NOT use them for the chat template if finetuning or doing inference on the base model.
-
-If you do a PCA on the embeddings between the Base (left) and Instruct (right) versions, you first see the BPE hierarchy, but also how the <|im\_start|> and <|im\_end|> tokens are untrained in the base model, but move apart in the instruct model.
-
-https://preview.redd.it/h9x9r8v3lj0e1.png?width=1869&format=png&auto=webp&s=aa27970c14dd3d59c6ec881c79f9b88abd1a1f4d
-
-1. Also, Unsloth can **finetune 72B** in a **48GB card!** See [https://github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) for more details.
-2. Finetuning **Qwen 2.5 14B Coder fits in a free Colab** (16GB card) as well! Conversational notebook: [https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing](https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing)
-3. Kaggle notebook offers 30 hours for free per week of GPUs has well: [https://www.kaggle.com/code/danielhanchen/kaggle-qwen-2-5-coder-14b-conversational](https://www.kaggle.com/code/danielhanchen/kaggle-qwen-2-5-coder-14b-conversational)
-
-I uploaded all **fixed versions** of Qwen 2.5, GGUFs and 4bit pre-quantized bitsandbytes here:
-
-**GGUFs include native 128K context windows**. Uploaded 2, 3, 4, 5, 6 and 8bit GGUFs:
-
-|Fixed|Fixed Instruct|Fixed Coder|Fixed Coder Instruct|
-|:-|:-|:-|:-|
-|[Qwen 0.5B](https://huggingface.co/unsloth/Qwen2.5-0.5B)|[0.5B Instruct](https://huggingface.co/unsloth/Qwen2.5-0.5B-Instruct)|[0.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B)|[0.5B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct)|
-|[Qwen 1.5B](https://huggingface.co/unsloth/Qwen2.5-1.5B)|[1.5B Instruct](https://huggingface.co/unsloth/Qwen2.5-1.5B-Instruct)|[1.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B)|[1.5B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct)|
-|[Qwen 3B](https://huggingface.co/unsloth/Qwen2.5-3B)|[3B Instruct](https://huggingface.co/unsloth/Qwen2.5-3B-Instruct)|[3B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B)|[3B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct)|
-|[Qwen 7B](https://huggingface.co/unsloth/Qwen2.5-7B)|[7B Instruct](https://huggingface.co/unsloth/Qwen2.5-7B-Instruct)|[7B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B)|[7B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct)|
-|[Qwen 14B](https://huggingface.co/unsloth/Qwen2.5-14B)|[14B Instruct](https://huggingface.co/unsloth/Qwen2.5-14B-Instruct)|[14B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B)|[14B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct)|
-|[Qwen 32B](https://huggingface.co/unsloth/Qwen2.5-32B)|[32B Instruct](https://huggingface.co/unsloth/Qwen2.5-32B-Instruct)|[32B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B)|[32B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct)|
-
-|Fixed 32K Coder GGUF|**128K Coder GGUF**|
-|:-|:-|
-|[Qwen 0.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct-GGUF)|[0.5B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct-128K-GGUF)|
-|[Qwen 1.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct-GGUF)|[1.5B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct-128K-GGUF)|
-|[Qwen 3B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-GGUF)|[3B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-128K-GGUF)|
-|[Qwen 7B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-GGUF)|[7B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-128K-GGUF)|
-|[Qwen 14B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-GGUF)|[14B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF)|
-|[Qwen 32B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-GGUF)|[32B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF)|
-
-I confirmed the 128K context window extension GGUFs at least function well. Try not using the small models (0.5 to 1.5B with 2-3bit quants). 4bit quants work well. 32B Coder 2bit also works reasonably well!
-
-Full collection of fixed Qwen 2.5 models with 128K and 32K GGUFs: [https://huggingface.co/collections/unsloth/qwen-25-coder-all-versions-6732bc833ed65dd1964994d4](https://huggingface.co/collections/unsloth/qwen-25-coder-all-versions-6732bc833ed65dd1964994d4)
-
-Finally, finetuning **Qwen 2.5 14B Coder fits in a free Colab** (16GB card) as well! Conversational notebook: [https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing](https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing)
+It seems like every conversation about derestricted models everyone treat you like a pervert.  The fact is you can be sensible and be a pervert 😂.
 
 ---
 
-### Post 22
-**r/LocalLLaMA** · score=442 · comments=211 · upvote_ratio=0.93 · age=80d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rnwiyx/qwen_35_27b_is_the_real_deal_beat_gpt5_on_my/)
+### Post 21
+**r/LocalLLaMA** · score=446 · comments=211 · upvote_ratio=0.93 · age=81d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rnwiyx/qwen_35_27b_is_the_real_deal_beat_gpt5_on_my/)
 
 **Qwen 3.5 27B is the REAL DEAL - Beat GPT-5 on my first test**
 
@@ -1805,8 +1756,57 @@ Hope this helps someone out.
 
 ---
 
+### Post 22
+**r/LocalLLaMA** · score=438 · comments=142 · upvote_ratio=0.98 · age=561d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1gpw8ls/bug_fixes_in_qwen_25_coder_128k_context_window/)
+
+**Bug fixes in Qwen 2.5 Coder & 128K context window GGUFs**
+
+Hey r/LocalLLaMA! If you're running Qwen 2.5 models, I found a few bugs and issues:
+
+1. Original models only have **32K context lengths**. Qwen uses YaRN to extend it to 128K from 32B. I uploaded **native 128K GGUFs** to [huggingface.co/unsloth](http://huggingface.co/unsloth) 32B Coder 128K context at [https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF) \[UPDATE 13th Nov 2024 - Fixed GGUF YaRNs - should all now work!\]
+2. `Pad_token` for should NOT be `<|endoftext|>` You will get infinite generations when finetuning. I uploaded fixes to [huggingface.co/unsloth](http://huggingface.co/unsloth)
+3. Base model `<|im_start|> <|im_end|>` tokens are untrained. Do NOT use them for the chat template if finetuning or doing inference on the base model.
+
+If you do a PCA on the embeddings between the Base (left) and Instruct (right) versions, you first see the BPE hierarchy, but also how the <|im\_start|> and <|im\_end|> tokens are untrained in the base model, but move apart in the instruct model.
+
+https://preview.redd.it/h9x9r8v3lj0e1.png?width=1869&format=png&auto=webp&s=aa27970c14dd3d59c6ec881c79f9b88abd1a1f4d
+
+1. Also, Unsloth can **finetune 72B** in a **48GB card!** See [https://github.com/unslothai/unsloth](https://github.com/unslothai/unsloth) for more details.
+2. Finetuning **Qwen 2.5 14B Coder fits in a free Colab** (16GB card) as well! Conversational notebook: [https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing](https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing)
+3. Kaggle notebook offers 30 hours for free per week of GPUs has well: [https://www.kaggle.com/code/danielhanchen/kaggle-qwen-2-5-coder-14b-conversational](https://www.kaggle.com/code/danielhanchen/kaggle-qwen-2-5-coder-14b-conversational)
+
+I uploaded all **fixed versions** of Qwen 2.5, GGUFs and 4bit pre-quantized bitsandbytes here:
+
+**GGUFs include native 128K context windows**. Uploaded 2, 3, 4, 5, 6 and 8bit GGUFs:
+
+|Fixed|Fixed Instruct|Fixed Coder|Fixed Coder Instruct|
+|:-|:-|:-|:-|
+|[Qwen 0.5B](https://huggingface.co/unsloth/Qwen2.5-0.5B)|[0.5B Instruct](https://huggingface.co/unsloth/Qwen2.5-0.5B-Instruct)|[0.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B)|[0.5B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct)|
+|[Qwen 1.5B](https://huggingface.co/unsloth/Qwen2.5-1.5B)|[1.5B Instruct](https://huggingface.co/unsloth/Qwen2.5-1.5B-Instruct)|[1.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B)|[1.5B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct)|
+|[Qwen 3B](https://huggingface.co/unsloth/Qwen2.5-3B)|[3B Instruct](https://huggingface.co/unsloth/Qwen2.5-3B-Instruct)|[3B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B)|[3B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct)|
+|[Qwen 7B](https://huggingface.co/unsloth/Qwen2.5-7B)|[7B Instruct](https://huggingface.co/unsloth/Qwen2.5-7B-Instruct)|[7B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B)|[7B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct)|
+|[Qwen 14B](https://huggingface.co/unsloth/Qwen2.5-14B)|[14B Instruct](https://huggingface.co/unsloth/Qwen2.5-14B-Instruct)|[14B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B)|[14B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct)|
+|[Qwen 32B](https://huggingface.co/unsloth/Qwen2.5-32B)|[32B Instruct](https://huggingface.co/unsloth/Qwen2.5-32B-Instruct)|[32B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B)|[32B Coder Instruct](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct)|
+
+|Fixed 32K Coder GGUF|**128K Coder GGUF**|
+|:-|:-|
+|[Qwen 0.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct-GGUF)|[0.5B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-0.5B-Instruct-128K-GGUF)|
+|[Qwen 1.5B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct-GGUF)|[1.5B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-1.5B-Instruct-128K-GGUF)|
+|[Qwen 3B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-GGUF)|[3B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-3B-Instruct-128K-GGUF)|
+|[Qwen 7B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-GGUF)|[7B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-128K-GGUF)|
+|[Qwen 14B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-GGUF)|[14B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF)|
+|[Qwen 32B Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-GGUF)|[32B 128K Coder](https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF)|
+
+I confirmed the 128K context window extension GGUFs at least function well. Try not using the small models (0.5 to 1.5B with 2-3bit quants). 4bit quants work well. 32B Coder 2bit also works reasonably well!
+
+Full collection of fixed Qwen 2.5 models with 128K and 32K GGUFs: [https://huggingface.co/collections/unsloth/qwen-25-coder-all-versions-6732bc833ed65dd1964994d4](https://huggingface.co/collections/unsloth/qwen-25-coder-all-versions-6732bc833ed65dd1964994d4)
+
+Finally, finetuning **Qwen 2.5 14B Coder fits in a free Colab** (16GB card) as well! Conversational notebook: [https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing](https://colab.research.google.com/drive/18sN803sU23XuJV9Q8On2xgqHSer6-UZF?usp=sharing)
+
+---
+
 ### Post 23
-**r/MachineLearning** · score=439 · comments=88 · upvote_ratio=0.96 · age=1112d · [permalink](https://reddit.com/r/MachineLearning/comments/13etub0/n_anthropic_introducing_100k_token_context/)
+**r/MachineLearning** · score=437 · comments=88 · upvote_ratio=0.96 · age=1112d · [permalink](https://reddit.com/r/MachineLearning/comments/13etub0/n_anthropic_introducing_100k_token_context/)
 
 **[N] Anthropic - Introducing 100K Token Context Windows, Around 75,000 Words**
 
@@ -1818,7 +1818,7 @@ Hope this helps someone out.
 ---
 
 ### Post 24
-**r/LLM** · score=421 · comments=70 · upvote_ratio=0.96 · age=52d · [permalink](https://reddit.com/r/LLM/comments/1sdjx3p/i_trained_my_own_llm_from_scratch_its_a_fish_it/)
+**r/LLM** · score=428 · comments=70 · upvote_ratio=0.96 · age=52d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1sdjx3p/i_trained_my_own_llm_from_scratch_its_a_fish_it/)
 
 **I trained my own LLM from scratch. It's a fish. It thinks the meaning of life is food.**
 
@@ -1854,7 +1854,7 @@ Meet Guppy — a 9M parameter transformer trained on 60K synthetic fish conversa
 ---
 
 ### Post 25
-**r/LocalLLaMA** · score=411 · comments=67 · upvote_ratio=0.98 · age=776d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1c1ys5j/extending_the_context_window_of_your_llms_to_1m/)
+**r/LocalLLaMA** · score=411 · comments=67 · upvote_ratio=0.98 · age=776d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1c1ys5j/extending_the_context_window_of_your_llms_to_1m/)
 
 **🚀🚀 Extending the context window of your LLMs to 1M tokens without any training !!**
 
@@ -1870,7 +1870,7 @@ We propose to construct a training-free context memory for the given LLMs. The r
 ---
 
 ### Post 26
-**r/LocalLLaMA** · score=381 · comments=180 · upvote_ratio=0.96 · age=832d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1arhygw/gemini_pro_has_1m_context_window/)
+**r/LocalLLaMA** · score=382 · comments=180 · upvote_ratio=0.96 · age=832d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1arhygw/gemini_pro_has_1m_context_window/)
 
 **Gemini Pro has 1M context window**
 
@@ -1881,7 +1881,7 @@ https://blog.google/technology/ai/google-gemini-next-generation-model-february-2
 ---
 
 ### Post 27
-**r/MachineLearning** · score=352 · comments=91 · upvote_ratio=0.98 · age=1167d · [permalink](https://reddit.com/r/MachineLearning/comments/11tmpc5/d_pytorch_20_native_flash_attention_32k_context/)
+**r/MachineLearning** · score=352 · comments=91 · upvote_ratio=0.98 · age=1167d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/11tmpc5/d_pytorch_20_native_flash_attention_32k_context/)
 
 **[D] PyTorch 2.0 Native Flash Attention 32k Context Window**
 
@@ -1918,7 +1918,111 @@ AFAIR, the loss of GPT-2 on the Pile if trained with 1024 tokens is \~2.8. It se
 ---
 
 ### Post 28
-**r/LocalLLaMA** · score=349 · comments=213 · upvote_ratio=0.85 · age=51d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sdv3lo/pokeclaw_first_working_app_that_uses_gemma_4_to/)
+**r/MachineLearning** · score=350 · comments=39 · upvote_ratio=0.97 · age=1947d [gh: 3] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/l5feqt/p_guitar_ml/)
+
+**[P] Guitar + ML**
+
+I've recently been diving into the world of guitar circuit/amp modeling and where ML is starting to have an impact.  I am still working on the video, in which I interview a researcher from Neural DSP (Lauri Juvela), but have just published the sister blog post.  Would love to get any community feedback or questions, which we can hopefully get answered by Lauri.
+
+*For proper formatting, the article can be viewed on* [*blog.zakjost.com*](https://blog.zakjost.com/post/guitarml/)*. If you have questions, you can come ask them to me or Neural DSP researcher, Lauri Juvela, in this thread or the official discussion thread* [*here*](https://www.welcomeaioverlords.com/t/guitarml-w-lauri-juvela-from-neural-dsp/41)*.*
+
+## Introduction
+
+If you play electric guitar, you probably know that “tube amps” have been the gold standard since the beginning. Originally, amplifiers were just about making the guitar louder, but it's become more than that–it's about manipulating the *character* of the audio to make it sound more pleasing or achieve some artistic effect. What makes vacuum tubes so attractive is the peculiar non-linearities they introduce to the incoming signal as a byproduct of their interactions with the rest of the circuit when they're pushed to the limits of their operating ranges. Or “distortion” for short. If you push a sine wave of 1 kHz through a tube amp at low levels, it will more or less faithfully reproduce the sine wave but at a higher amplitude. But if you increase the input level of that sine wave such that the amp doesn't have enough power to increase its amplitude, it will asymmetrically round off the peaks, which will in turn add *new frequency components* to the output at the harmonics (e.g. 2 kHz, 3 kHz, 4 kHz…etc), and its this “fingerprint” of new harmonic content that people like, as some harmonics sound more pleasing than others.
+
+But tube amps have drawbacks in almost all other facets: They're often expensive, big and heavy, rely on tech from the WWII era, need ongoing maintenance, operate at lethal voltage/current if you ever need to open one up…etc. Additionally, they're not very versatile in the types of sounds you can get, as the sonic character of an amp is mostly determined by its circuit design. For these reasons, other technologies have been used to try to mimic the tube sound, but without all the hassles.
+
+There is a lot of history here, but this post is going to focus on the recent work of leveraging Machine Learning to directly learn the audio processing characteristics of circuits. This stands in a modern context where digital modeling amplifiers like the Kemper, which rely on traditional Digital Signal Processing (DSP) techniques rather than Machine Learning, have seen mass adoption in the last several years. Here we will discuss what it means to digitally model an amplifier and how Machine Learning is beginning to make an impact. We'll start by discussing the basics of the problem from a Control Theory perspective and how DSP has approached the solution. We'll then present some work on how people are using Machine Learning to solve the problem as well as point to some open source projects so you can build your own ML-powered guitar circuit models.
+
+&#x200B;
+
+[The Kemper Profiler amp.](https://preview.redd.it/4raaw2lnvod61.jpg?width=1540&format=pjpg&auto=webp&s=7bf6bdfc5d986dd509dbb287b4930afb9e94301c)
+
+## Traditional Methods
+
+## Control Theory basics
+
+Control Theory is about understanding how a system responds to input to generate output and e.g., how to use feedback to better control the system. This is a nice formalism for studying electronic circuits. The “transfer function” is the function that specifies how inputs are transformed to outputs. If we can learn the transfer function of an amplifier, then that function is effectively a substitute for the amp. The process of using real-world data from a system to fit the parameters of a mathematical model of that system is called “system identification” in this literature.
+
+There are different branches of Control Theory to handle different types of systems. [Linear Time-Invariant (LTI) systems](https://en.wikipedia.org/wiki/Linear_time-invariant_system) are ones where the transfer function is linear and does not depend on time, and these are particularly simple to handle. For example, LTI systems have the property that the output is simply the result of a convolution operation on the input with the “impulse response” function, which is relatively easy to obtain from data.
+
+While many audio-related circuits like an EQ section of an amplifier  can be appropriately modeled as an LTI system, tube distortion is  inherently non-linear because you get more than just the sum of its  parts (harmonics in the output that didn't exist in the input).  The  result is that impulse responses are no longer sufficient for  characterizing the system.  This class of problems is much more  difficult to mathematically model and there are a number of specialized  techniques that have been developed that make various assumptions that  are appropriate for a narrow set of problems.
+
+In addition to being non-linear, tube distortion is also a *dynamic system*  because the output for a given input will depend on the state of the  system, which depends on the history of inputs and therefore varies with  time.  For example, capacitors charge and discharge at rates that  depend on their component properties, and the amp will behave  differently depending on how much charge this capacitor currently has  stored, which in turn depends on *previous inputs*.
+
+\[*Note*: There's another class of system, which won't be discussed further here, that is “time-varying”, meaning there's a time-dependent component that's *not derived from the previous inputs or system state* (e.g., the rate of an oscillator from a chorus or phaser pedal).  This is distinct from a “dynamic system”, which only means the hidden state can depend on the history of inputs.\]
+
+## Traditional Solutions
+
+One of the approaches to solving this "non-linear dynamical system identification" problem is to model the amplifier in blocks [1](https://blog.zakjost.com/post/guitarml/#fn:1). For example, the “Wiener-Hammerstein model” has three blocks connected in series:
+
+1. A dynamic linear block
+2. A static non-linear block
+3. Another dynamic linear block
+
+[A Wiener-Hammerstein model.](https://preview.redd.it/r8ksrmwsvod61.jpg?width=576&format=pjpg&auto=webp&s=ab9225779144bf1a38348cac180eb83f8730d532)
+
+Overall, this system is non-linear and dynamic as we need.  By constraining its structure to these serially connected blocks we can separately solve for the parameters of each component at the cost of limiting the types of models we can obtain.  For example, it's not clear how well this structure can model the dynamic non-linearities of tubes since all of the dynamic part is captured within the linear blocks and the non-linearity part is merely a static function, like an activation function in a neural network.
+
+There is a spectrum of these types of solutions. A “blackbox” model would treat the real amp design as an unknown and merely attempt to map inputs to outputs. A “whitebox” model would first do some circuit analysis of the amp and try to intelligently segment the circuit so that different functional blocks, like a gain stage, would have dedicated modeling. Once the model structure is set, the process of obtaining a model like this consists of capturing both input and output data of a real amplifier and estimating the parameters of these blocks.
+
+There are other limitations of these methods in addition to the potential performance impact of the constrained solution space of the block models. Notably, the system identification process of fitting parameters based on real amplifier data will do so at a *single setting on the amp*, but the real amp has multiple knobs you can twist to change the circuit parameters and alter the sound. For example, the gain knob will control the amount of non-linear tube distortion. A different knob setting essentially requires a separate model, and the number of possible amp settings scales exponentially with the number of knobs, which is often more than 5.
+
+I'm not aware of all the ways that real-world systems like the Kemper solve for this, but it's clear that at least some of these problems are avoided by generically modeling things like EQ settings and copy/pasting that to all different amp models, rather than actually modeling how the knob of an amplifier interacts with the rest of the amp. In other words, they capture a single amp setting and apply standard DSP pre- and post-processing to approximate what the knobs would do.
+
+## ML for blackbox modeling
+
+Using end-to-end Machine Learning in a blackbox setting affords new possibilities.  First, there's no need to restrict the solution space by the explicit construction of limited blocks--it's just learning a function that directly maps inputs to outputs.  Second, the values of the knobs can be just another input to the model and it's conceivable that a single model could be learned that meaningfully captured the interaction between the knob values and the sound of the real amp.
+
+Let's pause to think about audio data in general. Humans can typically hear frequencies between about 20 Hz and 20 kHz, which spans *3 orders of magnitude*. While you might need 48k points per second to accurately describe the highest frequencies, this is clearly way too much to describe the lower frequencies. Conversely, while you might need 10 ms of audio to capture a complete cycle of the lowest frequencies, this is clearly much more than required to describe higher frequencies. But the very thing that defines “the tone” of an amplifier is in how it responds to different frequencies and amplitudes, so we need to be able to represent and model this full spectrum. The first challenge is in figuring out how we can model relationships that operate at vastly different time-scales. (Translating this challenge to the visual domain, that would be like needing to model object details from meters all the way down to millimeters.)
+
+Another challenge is around model inference speed. For a guitar player to be able to use the model in real-time, it needs to process the audio with around single-digit millisecond latency. This becomes a significant challenge when we have a throughput requirement of 48k samples per second and also need to somehow represent a sliding window of historical data since the amp is a dynamic system.
+
+## Model Architectures
+
+One of the model designs that's popular in the literature for solving these problems is WaveNet [2](https://blog.zakjost.com/post/guitarml/#fn:2), which was originally developed at DeepMind to generate high quality audio of speech, like for the voices of Alexa or Siri. The key innovation in the WaveNet architecture is that the input audio is represented *hierarchically*, so that each layer uses a higher level summary of the audio. This allows deeper layers to see increasingly further back in time and ignore fine structure. These are called “dilated convolutions” and are implemented by having each layer skip 2 times as many inputs as the previous layer, resulting in a receptive field that increases exponentially with the number of layers.
+
+&#x200B;
+
+[Diagram of Dilated Convolutions. From DeepMind's WaveNet paper \[2\]](https://preview.redd.it/nhqw0eqvvod61.jpg?width=1818&format=pjpg&auto=webp&s=0a28c895cf09949c86ff3a42521034ed0a7af1d1)
+
+However, the processing required for these models is expensive and real-time performance is difficult to achieve. In reality, this constrains the size of models that can be used both in the depth (which controls receptive field) and number of convolutional channels [3](https://blog.zakjost.com/post/guitarml/#fn:3) [4](https://blog.zakjost.com/post/guitarml/#fn:4). These parameters are strongly correlated with final quality and so there exists a natural trade-off between quality and speed.
+
+Other papers in this space [4](https://blog.zakjost.com/post/guitarml/#fn:4) use a Recurrent Neural Net architecture like an LSTM to help combat some of these engineering challenges. This has the obvious advantage that there is a memory state that represents the past time steps so that a smaller chunk of audio can be used during inference, which eliminates the need to add more layers to increase the receptive field. These models did not perform quite as well in high gain settings when comparing loss values, but human listening tests scored them comparably.
+
+Overall it seems that there are multiple architectures that can solve this problem and it really comes down to finding those that can model it *efficiently* so that high quality and real-time performance can be achieved simultaneously with the given compute budget. This will perhaps become less of an issue as compute continues to scale.
+
+## Results
+
+If you'd like to hear some systematic results that compare these approaches, there's [a demo page](http://research.spa.aalto.fi/publications/papers/applsci-deep/) for the LSTM paper [4](https://blog.zakjost.com/post/guitarml/#fn:4). Other than that, NeuralDSP is the leader in this space and have a number of incredible sounding demos. Here is their release video of the new plugin that was developed in partnership with Joe Duplantier of Gojira. If you want to test the state of the art, NeuralDSP offers limited free trials of their products.
+
+If you'd like to test some open source pre-trained models or train your own models for use in a real-time plugin, the [GuitarML](https://github.com/GuitarML) project from Keith Bloemer brings together the efforts of many into a single place. The [SmartGuitarPedal](https://github.com/GuitarML/SmartGuitarPedal) repo has pre-trained overdrive pedals and [SmartGuitarAmp](https://github.com/GuitarML/SmartGuitarAmp) has multi-channel tube amp clones. All of these models are WaveNet based and integrate with any Digital Audio Workstation in the form of a standard VST plugin.
+
+## Conclusion
+
+Before wrapping up, let me first give thanks to Lauri Juvela, who is a researcher at Neural DSP and an author on foundational papers in this field \[3\]\[4\], for taking the time to talk with me and share his expertise. I recorded my interview with him and will link to that soon. He is also gracious enough to continue the conversation with the broader community in [this thread](https://www.welcomeaioverlords.com/t/guitarml-w-lauri-juvela-from-neural-dsp/41) if you'd like to ask questions.
+
+Looking forward, I think we can safely say that Machine Learning will become a standard tool in the toolbox of digital amp modeling. Deep Learning in particular is almost perfectly suited for the challenge of jointly optimizing an end-to-end non-linear system on unstructured data. The traditional approaches achieve effective results, but are labor intensive and ripe for disruption. They also have limitations that ML approaches do not, like the inability to elegantly model the interactions of knobs on the amp.
+
+There are still challenges that remain for ML-based solutions in this space. The first is just the engineering to get these models to run in real-time on the hardware that's available. This hurdle should only get smaller with time as software tools are built for making it easier to translate models to embedded systems and hardware innovations continue.
+
+The second type of challenge is in learning “the art of ML” in this domain. Problem domains like computer vision and NLP evolved a “bag of tricks” that, taken together, make big quality differences. In reading these papers, I see some of these nuances like: pre-emphasis filtering that makes the cost function more sensitive to higher frequencies, which humans perceive as louder; or having the LSTM layer predict the *residual* of output and input by summing a skip connection rather than directly mapping input to output. Some of these will be more important than others and it will take time and information sharing to get broader understanding.
+
+Perhaps most importantly, there's a data availability challenge, as the models can only be as good as the data. The cost of creating a high quality, systematic dataset of an expensive piece of gear is substantial. Entire businesses like [Top Jimi Profiles](https://topjimi.com/) exist to do that, where the hard part is going through the laborious process of setting up excellent sounding guitar signal chains and the easy part is running a tool suite to capture it (Kemper profiling in Top Jimi's case). Once this data is created, there's little incentive to share it. We'll need projects like GuitarML for progress to be made in the larger community rather than being confined within the walls of private institutions.
+
+The bad news is also the great news: for us to make progress in this domain, we just need to fiddle with guitar gear more.
+
+## References
+
+1. Eichas, Felix, Stephan Möller, and Udo Zölzer. “*Block-oriented gray box modeling of guitar amplifiers.*” Proceedings of the International Conference on Digital Audio Effects (DAFx), Edinburgh, UK. 2017.[↩](https://blog.zakjost.com/post/guitarml/#fnref:1)
+2. Oord, Aaron van den, et al. “*Wavenet: A generative model for raw audio.*” arXiv preprint arXiv:1609.03499 (2016).[↩](https://blog.zakjost.com/post/guitarml/#fnref:2)
+3. E. Damskägg, L. Juvela, E. Thuillier and V. Välimäki, “*Deep Learning for Tube Amplifier Emulation*,” ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Brighton, United Kingdom, 2019, pp. 471-475, doi: 10.1109/ICASSP.2019.8682805..[↩](https://blog.zakjost.com/post/guitarml/#fnref:3)
+4. Wright A, Damskägg E-P, Juvela L, Välimäki V. *Real-Time Guitar Amplifier Emulation with Deep Learning. Applied Sciences*. 2020; 10(3):766. [https://doi.org/10.3390/app10030766](https://doi.org/10.3390/app10030766)[↩](https://blog.zakjost.com/post/guitarml/#fnref:4)
+
+---
+
+### Post 29
+**r/LocalLLaMA** · score=348 · comments=213 · upvote_ratio=0.85 · age=51d [gh: 3] [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sdv3lo/pokeclaw_first_working_app_that_uses_gemma_4_to/)
 
 **[PokeClaw] First working app that uses Gemma 4 to autonomously control an Android phone. Fully on-device,  no cloud.**
 
@@ -2072,8 +2176,8 @@ If you installed v0.1.0 you won't get the update notification (because that feat
 
 ---
 
-### Post 29
-**r/LocalLLaMA** · score=348 · comments=131 · upvote_ratio=0.90 · age=286d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1mq19x6/1_million_context_is_the_scam_the_ai_start/)
+### Post 30
+**r/LocalLLaMA** · score=347 · comments=131 · upvote_ratio=0.90 · age=286d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1mq19x6/1_million_context_is_the_scam_the_ai_start/)
 
 **1 million context is the scam , the ai start hallucinating after the 90k . im using the qwen cli and its become trash after 10 percent context window used**
 
@@ -2081,112 +2185,8 @@ this is the major weakness ai have and they will never bring this on the benchma
 
 ---
 
-### Post 30
-**r/MachineLearning** · score=347 · comments=39 · upvote_ratio=0.97 · age=1947d · [permalink](https://reddit.com/r/MachineLearning/comments/l5feqt/p_guitar_ml/)
-
-**[P] Guitar + ML**
-
-I've recently been diving into the world of guitar circuit/amp modeling and where ML is starting to have an impact.  I am still working on the video, in which I interview a researcher from Neural DSP (Lauri Juvela), but have just published the sister blog post.  Would love to get any community feedback or questions, which we can hopefully get answered by Lauri.
-
-*For proper formatting, the article can be viewed on* [*blog.zakjost.com*](https://blog.zakjost.com/post/guitarml/)*. If you have questions, you can come ask them to me or Neural DSP researcher, Lauri Juvela, in this thread or the official discussion thread* [*here*](https://www.welcomeaioverlords.com/t/guitarml-w-lauri-juvela-from-neural-dsp/41)*.*
-
-## Introduction
-
-If you play electric guitar, you probably know that “tube amps” have been the gold standard since the beginning. Originally, amplifiers were just about making the guitar louder, but it's become more than that–it's about manipulating the *character* of the audio to make it sound more pleasing or achieve some artistic effect. What makes vacuum tubes so attractive is the peculiar non-linearities they introduce to the incoming signal as a byproduct of their interactions with the rest of the circuit when they're pushed to the limits of their operating ranges. Or “distortion” for short. If you push a sine wave of 1 kHz through a tube amp at low levels, it will more or less faithfully reproduce the sine wave but at a higher amplitude. But if you increase the input level of that sine wave such that the amp doesn't have enough power to increase its amplitude, it will asymmetrically round off the peaks, which will in turn add *new frequency components* to the output at the harmonics (e.g. 2 kHz, 3 kHz, 4 kHz…etc), and its this “fingerprint” of new harmonic content that people like, as some harmonics sound more pleasing than others.
-
-But tube amps have drawbacks in almost all other facets: They're often expensive, big and heavy, rely on tech from the WWII era, need ongoing maintenance, operate at lethal voltage/current if you ever need to open one up…etc. Additionally, they're not very versatile in the types of sounds you can get, as the sonic character of an amp is mostly determined by its circuit design. For these reasons, other technologies have been used to try to mimic the tube sound, but without all the hassles.
-
-There is a lot of history here, but this post is going to focus on the recent work of leveraging Machine Learning to directly learn the audio processing characteristics of circuits. This stands in a modern context where digital modeling amplifiers like the Kemper, which rely on traditional Digital Signal Processing (DSP) techniques rather than Machine Learning, have seen mass adoption in the last several years. Here we will discuss what it means to digitally model an amplifier and how Machine Learning is beginning to make an impact. We'll start by discussing the basics of the problem from a Control Theory perspective and how DSP has approached the solution. We'll then present some work on how people are using Machine Learning to solve the problem as well as point to some open source projects so you can build your own ML-powered guitar circuit models.
-
-&#x200B;
-
-[The Kemper Profiler amp.](https://preview.redd.it/4raaw2lnvod61.jpg?width=1540&format=pjpg&auto=webp&s=7bf6bdfc5d986dd509dbb287b4930afb9e94301c)
-
-## Traditional Methods
-
-## Control Theory basics
-
-Control Theory is about understanding how a system responds to input to generate output and e.g., how to use feedback to better control the system. This is a nice formalism for studying electronic circuits. The “transfer function” is the function that specifies how inputs are transformed to outputs. If we can learn the transfer function of an amplifier, then that function is effectively a substitute for the amp. The process of using real-world data from a system to fit the parameters of a mathematical model of that system is called “system identification” in this literature.
-
-There are different branches of Control Theory to handle different types of systems. [Linear Time-Invariant (LTI) systems](https://en.wikipedia.org/wiki/Linear_time-invariant_system) are ones where the transfer function is linear and does not depend on time, and these are particularly simple to handle. For example, LTI systems have the property that the output is simply the result of a convolution operation on the input with the “impulse response” function, which is relatively easy to obtain from data.
-
-While many audio-related circuits like an EQ section of an amplifier  can be appropriately modeled as an LTI system, tube distortion is  inherently non-linear because you get more than just the sum of its  parts (harmonics in the output that didn't exist in the input).  The  result is that impulse responses are no longer sufficient for  characterizing the system.  This class of problems is much more  difficult to mathematically model and there are a number of specialized  techniques that have been developed that make various assumptions that  are appropriate for a narrow set of problems.
-
-In addition to being non-linear, tube distortion is also a *dynamic system*  because the output for a given input will depend on the state of the  system, which depends on the history of inputs and therefore varies with  time.  For example, capacitors charge and discharge at rates that  depend on their component properties, and the amp will behave  differently depending on how much charge this capacitor currently has  stored, which in turn depends on *previous inputs*.
-
-\[*Note*: There's another class of system, which won't be discussed further here, that is “time-varying”, meaning there's a time-dependent component that's *not derived from the previous inputs or system state* (e.g., the rate of an oscillator from a chorus or phaser pedal).  This is distinct from a “dynamic system”, which only means the hidden state can depend on the history of inputs.\]
-
-## Traditional Solutions
-
-One of the approaches to solving this "non-linear dynamical system identification" problem is to model the amplifier in blocks [1](https://blog.zakjost.com/post/guitarml/#fn:1). For example, the “Wiener-Hammerstein model” has three blocks connected in series:
-
-1. A dynamic linear block
-2. A static non-linear block
-3. Another dynamic linear block
-
-[A Wiener-Hammerstein model.](https://preview.redd.it/r8ksrmwsvod61.jpg?width=576&format=pjpg&auto=webp&s=ab9225779144bf1a38348cac180eb83f8730d532)
-
-Overall, this system is non-linear and dynamic as we need.  By constraining its structure to these serially connected blocks we can separately solve for the parameters of each component at the cost of limiting the types of models we can obtain.  For example, it's not clear how well this structure can model the dynamic non-linearities of tubes since all of the dynamic part is captured within the linear blocks and the non-linearity part is merely a static function, like an activation function in a neural network.
-
-There is a spectrum of these types of solutions. A “blackbox” model would treat the real amp design as an unknown and merely attempt to map inputs to outputs. A “whitebox” model would first do some circuit analysis of the amp and try to intelligently segment the circuit so that different functional blocks, like a gain stage, would have dedicated modeling. Once the model structure is set, the process of obtaining a model like this consists of capturing both input and output data of a real amplifier and estimating the parameters of these blocks.
-
-There are other limitations of these methods in addition to the potential performance impact of the constrained solution space of the block models. Notably, the system identification process of fitting parameters based on real amplifier data will do so at a *single setting on the amp*, but the real amp has multiple knobs you can twist to change the circuit parameters and alter the sound. For example, the gain knob will control the amount of non-linear tube distortion. A different knob setting essentially requires a separate model, and the number of possible amp settings scales exponentially with the number of knobs, which is often more than 5.
-
-I'm not aware of all the ways that real-world systems like the Kemper solve for this, but it's clear that at least some of these problems are avoided by generically modeling things like EQ settings and copy/pasting that to all different amp models, rather than actually modeling how the knob of an amplifier interacts with the rest of the amp. In other words, they capture a single amp setting and apply standard DSP pre- and post-processing to approximate what the knobs would do.
-
-## ML for blackbox modeling
-
-Using end-to-end Machine Learning in a blackbox setting affords new possibilities.  First, there's no need to restrict the solution space by the explicit construction of limited blocks--it's just learning a function that directly maps inputs to outputs.  Second, the values of the knobs can be just another input to the model and it's conceivable that a single model could be learned that meaningfully captured the interaction between the knob values and the sound of the real amp.
-
-Let's pause to think about audio data in general. Humans can typically hear frequencies between about 20 Hz and 20 kHz, which spans *3 orders of magnitude*. While you might need 48k points per second to accurately describe the highest frequencies, this is clearly way too much to describe the lower frequencies. Conversely, while you might need 10 ms of audio to capture a complete cycle of the lowest frequencies, this is clearly much more than required to describe higher frequencies. But the very thing that defines “the tone” of an amplifier is in how it responds to different frequencies and amplitudes, so we need to be able to represent and model this full spectrum. The first challenge is in figuring out how we can model relationships that operate at vastly different time-scales. (Translating this challenge to the visual domain, that would be like needing to model object details from meters all the way down to millimeters.)
-
-Another challenge is around model inference speed. For a guitar player to be able to use the model in real-time, it needs to process the audio with around single-digit millisecond latency. This becomes a significant challenge when we have a throughput requirement of 48k samples per second and also need to somehow represent a sliding window of historical data since the amp is a dynamic system.
-
-## Model Architectures
-
-One of the model designs that's popular in the literature for solving these problems is WaveNet [2](https://blog.zakjost.com/post/guitarml/#fn:2), which was originally developed at DeepMind to generate high quality audio of speech, like for the voices of Alexa or Siri. The key innovation in the WaveNet architecture is that the input audio is represented *hierarchically*, so that each layer uses a higher level summary of the audio. This allows deeper layers to see increasingly further back in time and ignore fine structure. These are called “dilated convolutions” and are implemented by having each layer skip 2 times as many inputs as the previous layer, resulting in a receptive field that increases exponentially with the number of layers.
-
-&#x200B;
-
-[Diagram of Dilated Convolutions. From DeepMind's WaveNet paper \[2\]](https://preview.redd.it/nhqw0eqvvod61.jpg?width=1818&format=pjpg&auto=webp&s=0a28c895cf09949c86ff3a42521034ed0a7af1d1)
-
-However, the processing required for these models is expensive and real-time performance is difficult to achieve. In reality, this constrains the size of models that can be used both in the depth (which controls receptive field) and number of convolutional channels [3](https://blog.zakjost.com/post/guitarml/#fn:3) [4](https://blog.zakjost.com/post/guitarml/#fn:4). These parameters are strongly correlated with final quality and so there exists a natural trade-off between quality and speed.
-
-Other papers in this space [4](https://blog.zakjost.com/post/guitarml/#fn:4) use a Recurrent Neural Net architecture like an LSTM to help combat some of these engineering challenges. This has the obvious advantage that there is a memory state that represents the past time steps so that a smaller chunk of audio can be used during inference, which eliminates the need to add more layers to increase the receptive field. These models did not perform quite as well in high gain settings when comparing loss values, but human listening tests scored them comparably.
-
-Overall it seems that there are multiple architectures that can solve this problem and it really comes down to finding those that can model it *efficiently* so that high quality and real-time performance can be achieved simultaneously with the given compute budget. This will perhaps become less of an issue as compute continues to scale.
-
-## Results
-
-If you'd like to hear some systematic results that compare these approaches, there's [a demo page](http://research.spa.aalto.fi/publications/papers/applsci-deep/) for the LSTM paper [4](https://blog.zakjost.com/post/guitarml/#fn:4). Other than that, NeuralDSP is the leader in this space and have a number of incredible sounding demos. Here is their release video of the new plugin that was developed in partnership with Joe Duplantier of Gojira. If you want to test the state of the art, NeuralDSP offers limited free trials of their products.
-
-If you'd like to test some open source pre-trained models or train your own models for use in a real-time plugin, the [GuitarML](https://github.com/GuitarML) project from Keith Bloemer brings together the efforts of many into a single place. The [SmartGuitarPedal](https://github.com/GuitarML/SmartGuitarPedal) repo has pre-trained overdrive pedals and [SmartGuitarAmp](https://github.com/GuitarML/SmartGuitarAmp) has multi-channel tube amp clones. All of these models are WaveNet based and integrate with any Digital Audio Workstation in the form of a standard VST plugin.
-
-## Conclusion
-
-Before wrapping up, let me first give thanks to Lauri Juvela, who is a researcher at Neural DSP and an author on foundational papers in this field \[3\]\[4\], for taking the time to talk with me and share his expertise. I recorded my interview with him and will link to that soon. He is also gracious enough to continue the conversation with the broader community in [this thread](https://www.welcomeaioverlords.com/t/guitarml-w-lauri-juvela-from-neural-dsp/41) if you'd like to ask questions.
-
-Looking forward, I think we can safely say that Machine Learning will become a standard tool in the toolbox of digital amp modeling. Deep Learning in particular is almost perfectly suited for the challenge of jointly optimizing an end-to-end non-linear system on unstructured data. The traditional approaches achieve effective results, but are labor intensive and ripe for disruption. They also have limitations that ML approaches do not, like the inability to elegantly model the interactions of knobs on the amp.
-
-There are still challenges that remain for ML-based solutions in this space. The first is just the engineering to get these models to run in real-time on the hardware that's available. This hurdle should only get smaller with time as software tools are built for making it easier to translate models to embedded systems and hardware innovations continue.
-
-The second type of challenge is in learning “the art of ML” in this domain. Problem domains like computer vision and NLP evolved a “bag of tricks” that, taken together, make big quality differences. In reading these papers, I see some of these nuances like: pre-emphasis filtering that makes the cost function more sensitive to higher frequencies, which humans perceive as louder; or having the LSTM layer predict the *residual* of output and input by summing a skip connection rather than directly mapping input to output. Some of these will be more important than others and it will take time and information sharing to get broader understanding.
-
-Perhaps most importantly, there's a data availability challenge, as the models can only be as good as the data. The cost of creating a high quality, systematic dataset of an expensive piece of gear is substantial. Entire businesses like [Top Jimi Profiles](https://topjimi.com/) exist to do that, where the hard part is going through the laborious process of setting up excellent sounding guitar signal chains and the easy part is running a tool suite to capture it (Kemper profiling in Top Jimi's case). Once this data is created, there's little incentive to share it. We'll need projects like GuitarML for progress to be made in the larger community rather than being confined within the walls of private institutions.
-
-The bad news is also the great news: for us to make progress in this domain, we just need to fiddle with guitar gear more.
-
-## References
-
-1. Eichas, Felix, Stephan Möller, and Udo Zölzer. “*Block-oriented gray box modeling of guitar amplifiers.*” Proceedings of the International Conference on Digital Audio Effects (DAFx), Edinburgh, UK. 2017.[↩](https://blog.zakjost.com/post/guitarml/#fnref:1)
-2. Oord, Aaron van den, et al. “*Wavenet: A generative model for raw audio.*” arXiv preprint arXiv:1609.03499 (2016).[↩](https://blog.zakjost.com/post/guitarml/#fnref:2)
-3. E. Damskägg, L. Juvela, E. Thuillier and V. Välimäki, “*Deep Learning for Tube Amplifier Emulation*,” ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Brighton, United Kingdom, 2019, pp. 471-475, doi: 10.1109/ICASSP.2019.8682805..[↩](https://blog.zakjost.com/post/guitarml/#fnref:3)
-4. Wright A, Damskägg E-P, Juvela L, Välimäki V. *Real-Time Guitar Amplifier Emulation with Deep Learning. Applied Sciences*. 2020; 10(3):766. [https://doi.org/10.3390/app10030766](https://doi.org/10.3390/app10030766)[↩](https://blog.zakjost.com/post/guitarml/#fnref:4)
-
----
-
 ### Post 31
-**r/LocalLLaMA** · score=339 · comments=133 · upvote_ratio=0.97 · age=32d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sv8eua/qwen3627b_at_80_tps_with_218k_context_window_on/)
+**r/LocalLLaMA** · score=340 · comments=133 · upvote_ratio=0.97 · age=32d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sv8eua/qwen3627b_at_80_tps_with_218k_context_window_on/)
 
 **Qwen3.6-27B at ~80 tps with 218k context window on 1x RTX 5090 served by vllm 0.19**
 
@@ -2199,7 +2199,7 @@ Can follow the same recipe I used for Qwen3.5-27B to achieve \~80 tps on a singl
 ---
 
 ### Post 32
-**r/MachineLearning** · score=330 · comments=154 · upvote_ratio=0.90 · age=336d · [permalink](https://reddit.com/r/MachineLearning/comments/1lkmkuw/d_alarming_amount_of_schizoid_people_being/)
+**r/MachineLearning** · score=325 · comments=154 · upvote_ratio=0.90 · age=336d · [permalink](https://reddit.com/r/MachineLearning/comments/1lkmkuw/d_alarming_amount_of_schizoid_people_being/)
 
 **[D] Alarming amount of schizoid people being validated by LLMs, anyone else experienced this?**
 
@@ -2244,7 +2244,18 @@ Please pardon the very long post and inconsistent spelling or spelling mistakes,
 ---
 
 ### Post 33
-**r/LocalLLaMA** · score=320 · comments=196 · upvote_ratio=0.93 · age=18d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t88zvv/beellamacpp_advanced_dflash_turboquant_with/)
+**r/MachineLearning** · score=321 · comments=55 · upvote_ratio=0.97 · age=1427d · [permalink](https://reddit.com/r/MachineLearning/comments/vo2br1/d_why_are_transformers_still_being_used/)
+
+**[D] Why are transformers still being used?**
+
+We already have architecture(s) which are supposed to fix one of the biggest issues with transformers, namely that they scale quadratically with input size. The performer scales linearly, which should allow for much bigger context windows, yet looking at recent large language models from major players, all of them seem to be using the old transformer save for some minor improvements. The only exception was Flamingo which had to use a Perceiver because images are huge.
+
+So why haven't we ditched the transformer yet?
+
+---
+
+### Post 34
+**r/LocalLLaMA** · score=314 · comments=196 · upvote_ratio=0.93 · age=18d [gh: 6] [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1t88zvv/beellamacpp_advanced_dflash_turboquant_with/)
 
 **BeeLlama.cpp: advanced DFlash & TurboQuant with support of reasoning and vision. Qwen 3.6 27B Q5 with 200k context on 3090, 2-3x faster than baseline (peak 135 tps!)**
 
@@ -2282,8 +2293,8 @@ TurboQuant (WHT-based scalar quantization) originates from [TheTom/llama-cpp-tur
 
 ---
 
-### Post 34
-**r/MachineLearning** · score=315 · comments=165 · upvote_ratio=0.91 · age=987d · [permalink](https://reddit.com/r/MachineLearning/comments/16hqzxy/d_tensorflow_dropped_support_for_windows/)
+### Post 35
+**r/MachineLearning** · score=312 · comments=165 · upvote_ratio=0.91 · age=987d · [permalink](https://reddit.com/r/MachineLearning/comments/16hqzxy/d_tensorflow_dropped_support_for_windows/)
 
 **[D] Tensorflow Dropped Support for Windows :-(**
 
@@ -2313,19 +2324,8 @@ EDIT: Wow, this really blew up. Thanks for the feedback. Few points:
 
 ---
 
-### Post 35
-**r/MachineLearning** · score=315 · comments=55 · upvote_ratio=0.97 · age=1427d · [permalink](https://reddit.com/r/MachineLearning/comments/vo2br1/d_why_are_transformers_still_being_used/)
-
-**[D] Why are transformers still being used?**
-
-We already have architecture(s) which are supposed to fix one of the biggest issues with transformers, namely that they scale quadratically with input size. The performer scales linearly, which should allow for much bigger context windows, yet looking at recent large language models from major players, all of them seem to be using the old transformer save for some minor improvements. The only exception was Flamingo which had to use a Perceiver because images are huge.
-
-So why haven't we ditched the transformer yet?
-
----
-
 ### Post 36
-**r/LocalLLaMA** · score=293 · comments=54 · upvote_ratio=0.99 · age=636d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1f3xfnk/local_1m_context_inference_at_15_tokenss_and_100/)
+**r/LocalLLaMA** · score=291 · comments=54 · upvote_ratio=0.99 · age=636d [gh: 4] [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1f3xfnk/local_1m_context_inference_at_15_tokenss_and_100/)
 
 **Local 1M Context Inference at 15 tokens/s and ~100% "Needle In a Haystack": InternLM2.5-1M on KTransformers, Using Only 24GB VRAM and 130GB DRAM. Windows/Pip/Multi-GPU Support and More.**
 
@@ -2354,7 +2354,7 @@ We can't wait to see what you want next! Give us a star to keep up with all the 
 ---
 
 ### Post 37
-**r/MachineLearning** · score=286 · comments=40 · upvote_ratio=0.97 · age=967d · [permalink](https://reddit.com/r/MachineLearning/comments/16yr7kx/r_mit_meta_cmu_researchers_llms_trained_with_a/)
+**r/MachineLearning** · score=282 · comments=40 · upvote_ratio=0.97 · age=967d · [permalink](https://reddit.com/r/MachineLearning/comments/16yr7kx/r_mit_meta_cmu_researchers_llms_trained_with_a/)
 
 **[R] MIT, Meta, CMU Researchers: LLMs trained with a finite attention window can be extended to infinite sequence lengths without any fine-tuning**
 
@@ -2379,7 +2379,7 @@ TLDR: LLMs break on long convos. Researchers found they cling to initial tokens 
 ---
 
 ### Post 38
-**r/MachineLearning** · score=276 · comments=20 · upvote_ratio=0.95 · age=1985d · [permalink](https://reddit.com/r/MachineLearning/comments/kgg82l/p_synchrosqueezing_in_python_powerful_timeseries/)
+**r/MachineLearning** · score=276 · comments=20 · upvote_ratio=0.95 · age=1985d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/kgg82l/p_synchrosqueezing_in_python_powerful_timeseries/)
 
 **[P] Synchrosqueezing in Python: powerful timeseries transform**
 
@@ -2407,20 +2407,36 @@ CWT's advantage over STFT is the inherently logarithmic nature of the feature ex
 ---
 
 ### Post 39
-**r/LocalLLaMA** · score=268 · comments=180 · upvote_ratio=0.94 · age=609d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1fp4s7e/why_do_most_models_have_only_100k_tokens_context/)
+**r/MachineLearning** · score=269 · comments=33 · upvote_ratio=0.95 · age=1258d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/znfgap/p_xethub_we_scaled_git_to_support_1_tb_repos/)
 
-**Why do most models have "only" 100K tokens context window, while Gemini is at 2M tokens? **
+**[P] XetHub: We scaled Git to support 1 TB repos**
 
-Im trying to understand what stops other models to go over their current relatively small context windows?  
-Gemini works so well, 2M tokens context window, and will find anything on it.  Gemini 2.0 is probably going way beyond 2M.  
+Thanks to everyone who replied to our [earlier post requesting pre-launch product feedback](https://www.reddit.com/r/mlops/comments/zd7hqy/feedback_requested_new_data_storage_tool_for/)! We’re excited to announce that we’ve now publicly launched [XetHub](https://xethub.com/?utm_source=reddit&utm_medium=organic&utm_campaign=xethub-intro&utm_content=link), a collaborative storage platform for data management.
 
+I’ve been in the MLOps space for \~10 years, and data is still the hardest unsolved open problem. Code is versioned using Git, data is stored somewhere else, and context often lives in a 3rd location like Slack or GDocs.
 
-Why are other models context window so small?  What is stopping them from at least matching Gemini?
+This is why we built XetHub, a platform that enables teams to treat data like code, using Git.
+
+Unlike Git LFS, XetHub doesn’t just store the files. It uses content-defined chunking and Merkle Trees to dedupe against everything in history, allowing small changes in large files to be stored compactly. Here’s how it works: [https://xethub.com/assets/docs/how-xet-deduplication-works](https://xethub.com/assets/docs/how-xet-deduplication-works)
+
+XetHub includes a GitHub-like web interface that provides automatic CSV summaries and allows custom visualizations using Vega. And we know how painful downloading a huge repository can get, so we built Git-Xet mount—which, in seconds, provides a user-mode filesystem view over the repo.
+
+Today, XetHub works for 1 TB repositories, and we plan to scale to 100 TB in the next year. Our implementation is in Rust (client & cache + storage) and our web application is written in Go.
+
+XetHub is available today for Linux & Mac (Windows coming soon) and we’d love for you to try it out!
+
+More info here:
+
+* [https://xetdata.com/blog/2022/12/13/introducing-xethub](https://xetdata.com/blog/2022/12/13/introducing-xethub)
+* [https://xetdata.com/blog/2022/10/15/why-xetdata](https://xetdata.com/blog/2022/10/15/why-xetdata)
+* Hacker News discussion (launched on Show HN at #1): [https://news.ycombinator.com/item?id=33969908](https://news.ycombinator.com/item?id=33969908)
+
+https://preview.redd.it/t9tf3kt5i96a1.png?width=1740&format=png&auto=webp&s=184dd57d9f3d4e1dea94f8ab02211f663e214e84
 
 ---
 
 ### Post 40
-**r/MachineLearning** · score=266 · comments=27 · upvote_ratio=0.98 · age=133d · [permalink](https://reddit.com/r/MachineLearning/comments/1qd696s/nvidia_endtoend_testtime_training_for_long/)
+**r/MachineLearning** · score=266 · comments=27 · upvote_ratio=0.98 · age=133d [gh: 1] [media: link: reddit.com] · [permalink](https://reddit.com/r/MachineLearning/comments/1qd696s/nvidia_endtoend_testtime_training_for_long/)
 
 **Nvidia: End-to-End Test-Time Training for Long Context aka Being Able To Update A Model's Weights In Real-Time As You Use It | "TTT changes the paradigm from retrieving info to learning it on the fly...the TTT model treats the context window as a dataset & trains itself on it in real-time." [R]**
 
@@ -2477,36 +2493,20 @@ Because the information is now compressed into the model's actual intelligence (
 ---
 
 ### Post 41
-**r/MachineLearning** · score=263 · comments=33 · upvote_ratio=0.95 · age=1258d · [permalink](https://reddit.com/r/MachineLearning/comments/znfgap/p_xethub_we_scaled_git_to_support_1_tb_repos/)
+**r/LocalLLaMA** · score=262 · comments=180 · upvote_ratio=0.94 · age=609d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1fp4s7e/why_do_most_models_have_only_100k_tokens_context/)
 
-**[P] XetHub: We scaled Git to support 1 TB repos**
+**Why do most models have "only" 100K tokens context window, while Gemini is at 2M tokens? **
 
-Thanks to everyone who replied to our [earlier post requesting pre-launch product feedback](https://www.reddit.com/r/mlops/comments/zd7hqy/feedback_requested_new_data_storage_tool_for/)! We’re excited to announce that we’ve now publicly launched [XetHub](https://xethub.com/?utm_source=reddit&utm_medium=organic&utm_campaign=xethub-intro&utm_content=link), a collaborative storage platform for data management.
+Im trying to understand what stops other models to go over their current relatively small context windows?  
+Gemini works so well, 2M tokens context window, and will find anything on it.  Gemini 2.0 is probably going way beyond 2M.  
 
-I’ve been in the MLOps space for \~10 years, and data is still the hardest unsolved open problem. Code is versioned using Git, data is stored somewhere else, and context often lives in a 3rd location like Slack or GDocs.
 
-This is why we built XetHub, a platform that enables teams to treat data like code, using Git.
-
-Unlike Git LFS, XetHub doesn’t just store the files. It uses content-defined chunking and Merkle Trees to dedupe against everything in history, allowing small changes in large files to be stored compactly. Here’s how it works: [https://xethub.com/assets/docs/how-xet-deduplication-works](https://xethub.com/assets/docs/how-xet-deduplication-works)
-
-XetHub includes a GitHub-like web interface that provides automatic CSV summaries and allows custom visualizations using Vega. And we know how painful downloading a huge repository can get, so we built Git-Xet mount—which, in seconds, provides a user-mode filesystem view over the repo.
-
-Today, XetHub works for 1 TB repositories, and we plan to scale to 100 TB in the next year. Our implementation is in Rust (client & cache + storage) and our web application is written in Go.
-
-XetHub is available today for Linux & Mac (Windows coming soon) and we’d love for you to try it out!
-
-More info here:
-
-* [https://xetdata.com/blog/2022/12/13/introducing-xethub](https://xetdata.com/blog/2022/12/13/introducing-xethub)
-* [https://xetdata.com/blog/2022/10/15/why-xetdata](https://xetdata.com/blog/2022/10/15/why-xetdata)
-* Hacker News discussion (launched on Show HN at #1): [https://news.ycombinator.com/item?id=33969908](https://news.ycombinator.com/item?id=33969908)
-
-https://preview.redd.it/t9tf3kt5i96a1.png?width=1740&format=png&auto=webp&s=184dd57d9f3d4e1dea94f8ab02211f663e214e84
+Why are other models context window so small?  What is stopping them from at least matching Gemini?
 
 ---
 
 ### Post 42
-**r/LLMDevs** · score=244 · comments=81 · upvote_ratio=0.98 · age=280d · [permalink](https://reddit.com/r/LLMDevs/comments/1mvklkh/7_months_of_qwen_in_production_enterprise_what/)
+**r/LLMDevs** · score=245 · comments=81 · upvote_ratio=0.98 · age=280d · [permalink](https://reddit.com/r/LLMDevs/comments/1mvklkh/7_months_of_qwen_in_production_enterprise_what/)
 
 **7 months of Qwen in production enterprise: what actually works (and what doesn't)**
 
@@ -2581,7 +2581,7 @@ If you're considering Qwen for production use, happy to answer specific question
 ---
 
 ### Post 43
-**r/MachineLearning** · score=236 · comments=40 · upvote_ratio=0.99 · age=2132d · [permalink](https://reddit.com/r/MachineLearning/comments/hxvts0/d_breaking_the_quadratic_attention_bottleneck_in/)
+**r/MachineLearning** · score=238 · comments=40 · upvote_ratio=0.99 · age=2132d · [permalink](https://reddit.com/r/MachineLearning/comments/hxvts0/d_breaking_the_quadratic_attention_bottleneck_in/)
 
 **[D] Breaking the Quadratic Attention Bottleneck in Transformers?**
 
@@ -2595,7 +2595,7 @@ Below I compile & categorize the research on breaking the dense attention quadra
 ---
 
 ### Post 44
-**r/LocalLLaMA** · score=219 · comments=108 · upvote_ratio=0.95 · age=124d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qlanzn/glm47flashreap_on_rtx_5060_ti_16_gb_200k_context/)
+**r/LocalLLaMA** · score=218 · comments=108 · upvote_ratio=0.95 · age=124d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qlanzn/glm47flashreap_on_rtx_5060_ti_16_gb_200k_context/)
 
 **GLM-4.7-Flash-REAP on RTX 5060 Ti 16 GB - 200k context window!**
 
@@ -2687,7 +2687,7 @@ llama-server \
 ---
 
 ### Post 45
-**r/MachineLearning** · score=206 · comments=74 · upvote_ratio=0.97 · age=829d · [permalink](https://reddit.com/r/MachineLearning/comments/1attgz7/n_google_blog_post_what_is_a_long_context_window/)
+**r/MachineLearning** · score=208 · comments=74 · upvote_ratio=0.97 · age=829d · [permalink](https://reddit.com/r/MachineLearning/comments/1attgz7/n_google_blog_post_what_is_a_long_context_window/)
 
 **[N] Google blog post "What is a long context window?" states that the long context project whose results are used in Gemini 1.5 Pro required "a series of deep learning innovations," but doesn't specify what those innovations are**
 
@@ -2702,7 +2702,7 @@ Related post: [\[D\] Gemini 1M/10M token context window how?](https://www.reddit
 ---
 
 ### Post 46
-**r/MachineLearning** · score=183 · comments=29 · upvote_ratio=0.96 · age=1126d · [permalink](https://reddit.com/r/MachineLearning/comments/130e31o/p_godotrwkv_standalone_prebuilt_binary/)
+**r/MachineLearning** · score=183 · comments=29 · upvote_ratio=0.96 · age=1126d [gh: 5] · [permalink](https://reddit.com/r/MachineLearning/comments/130e31o/p_godotrwkv_standalone_prebuilt_binary/)
 
 **[P] Godot+RWKV standalone prebuilt binary (ubuntu/nvidia)**
 
@@ -2798,7 +2798,16 @@ Later:
 ---
 
 ### Post 47
-**r/LocalLLaMA** · score=173 · comments=66 · upvote_ratio=0.99 · age=876d · [permalink](https://reddit.com/r/LocalLLaMA/comments/18x8g6c/llm_maybe_longlm_selfextend_llm_context_window/)
+**r/MachineLearning** · score=174 · comments=47 · upvote_ratio=0.96 · age=780d · [permalink](https://reddit.com/r/MachineLearning/comments/1by8e9s/d_do_we_know_how_gemini_15_achieved_10m_context/)
+
+**[D] Do we know how Gemini 1.5 achieved 10M context window?**
+
+Do we know how Gemini 1.5 achieved its 1.5M context window? Wouldn’t compute go up quadratically as the attention window expands? 
+
+---
+
+### Post 48
+**r/LocalLLaMA** · score=173 · comments=66 · upvote_ratio=0.99 · age=876d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/18x8g6c/llm_maybe_longlm_selfextend_llm_context_window/)
 
 **LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning**
 
@@ -2828,17 +2837,8 @@ https://preview.redd.it/kxs0n29335ac1.png?width=2189&format=png&auto=webp&s=8b69
 
 ---
 
-### Post 48
-**r/MachineLearning** · score=173 · comments=47 · upvote_ratio=0.96 · age=780d · [permalink](https://reddit.com/r/MachineLearning/comments/1by8e9s/d_do_we_know_how_gemini_15_achieved_10m_context/)
-
-**[D] Do we know how Gemini 1.5 achieved 10M context window?**
-
-Do we know how Gemini 1.5 achieved its 1.5M context window? Wouldn’t compute go up quadratically as the attention window expands? 
-
----
-
 ### Post 49
-**r/LocalLLaMA** · score=167 · comments=56 · upvote_ratio=0.86 · age=636d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1f49ew0/100m_token_context_windows/)
+**r/LocalLLaMA** · score=166 · comments=56 · upvote_ratio=0.86 · age=636d [media: link: magic.dev] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1f49ew0/100m_token_context_windows/)
 
 **100M token context windows**
 
@@ -2862,7 +2862,7 @@ source: (https://magic.dev/blog/100m-token-context-windows)
 ---
 
 ### Post 50
-**r/LocalLLaMA** · score=157 · comments=74 · upvote_ratio=0.99 · age=831d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1as36v9/anyone_tried_the_new_1m_context_window_7b_large/)
+**r/LocalLLaMA** · score=154 · comments=74 · upvote_ratio=0.99 · age=831d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1as36v9/anyone_tried_the_new_1m_context_window_7b_large/)
 
 **Anyone tried the new 1M context window 7b Large World Model ?**
 
@@ -2875,7 +2875,7 @@ It was published yesterday briefly before Gemini, but I hear nobody about it yet
 ---
 
 ### Post 51
-**r/MachineLearning** · score=150 · comments=11 · upvote_ratio=0.91 · age=760d · [permalink](https://reddit.com/r/MachineLearning/comments/1cecpvk/d_llama3_based_openbiollm70b_8b_outperforms_gpt4/)
+**r/MachineLearning** · score=148 · comments=11 · upvote_ratio=0.91 · age=760d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1cecpvk/d_llama3_based_openbiollm70b_8b_outperforms_gpt4/)
 
 **[D] Llama-3 based OpenBioLLM-70B & 8B: Outperforms GPT-4, Gemini, Meditron-70B, Med-PaLM-1 & Med-PaLM-2 in Medical-domain**
 
@@ -2920,7 +2920,7 @@ I hope it's useful in your research 🔬 Have a wonderful weekend, everyone! �
 ---
 
 ### Post 52
-**r/MachineLearning** · score=144 · comments=103 · upvote_ratio=0.99 · age=753d · [permalink](https://reddit.com/r/MachineLearning/comments/1ck0tnk/d_how_reliable_is_rag_currently/)
+**r/MachineLearning** · score=143 · comments=103 · upvote_ratio=0.99 · age=753d · [permalink](https://reddit.com/r/MachineLearning/comments/1ck0tnk/d_how_reliable_is_rag_currently/)
 
 **[D] How reliable is RAG currently?**
 
@@ -2942,7 +2942,7 @@ Basically, is RAG mostly something that sounds good in theory and is currently h
 ---
 
 ### Post 53
-**r/LocalLLaMA** · score=136 · comments=73 · upvote_ratio=0.78 · age=236d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1nwukd5/granite4_1m_context_window_and_no_one_even_noticed/)
+**r/LocalLLaMA** · score=138 · comments=73 · upvote_ratio=0.78 · age=236d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1nwukd5/granite4_1m_context_window_and_no_one_even_noticed/)
 
 **Granite4 -1M context window, and no one even noticed?**
 
@@ -2966,7 +2966,22 @@ Post: [https://www.ai21.com/blog/announcing-jamba](https://www.ai21.com/blog/ann
 ---
 
 ### Post 55
-**r/LLMDevs** · score=130 · comments=38 · upvote_ratio=0.98 · age=304d · [permalink](https://reddit.com/r/LLMDevs/comments/1mb12v9/qwen3embedding06b_is_fast_high_quality_and/)
+**r/MachineLearning** · score=130 · comments=33 · upvote_ratio=0.95 · age=832d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1arj2j8/d_gemini_1m10m_token_context_window_how/)
+
+**[D] Gemini 1M/10M token context window how?**
+
+Thought would start a thread to community brainstorm?
+- do folks reckon it could just be RingAttention scaled sufficiently? c.f. https://largeworldmodel.github.io
+- was it trained with 1M or 10Mn token window, that seemed unclear to me? Are they generalizing from 1M->10M without training somehow?
+- what datasets exist that enable training 10M text tokens window?
+- how do you do RLHF on this long context? 1M text ~ 4M chars ~ 272k seconds reading time (assuming 68ms / char according to Google) ~ 75 hours to read one example??
+
+EDIT: of course lucidrains is already whipping up an implementation of RingAttention! (https://github.com/lucidrains/ring-attention-pytorch)
+
+---
+
+### Post 56
+**r/LLMDevs** · score=128 · comments=38 · upvote_ratio=0.98 · age=304d · [permalink](https://reddit.com/r/LLMDevs/comments/1mb12v9/qwen3embedding06b_is_fast_high_quality_and/)
 
 **Qwen3-Embedding-0.6B is fast, high quality, and supports up to 32k tokens.  Beats OpenAI embeddings on MTEB**
 
@@ -2978,8 +2993,8 @@ The very fast response time opens up new use cases. Most small embedding models 
 
 ---
 
-### Post 56
-**r/LocalLLaMA** · score=129 · comments=45 · upvote_ratio=0.94 · age=233d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1nzozpg/granite4_smallh_32ba9b_q4_k_m_at_full_1m_context/)
+### Post 57
+**r/LocalLLaMA** · score=125 · comments=45 · upvote_ratio=0.94 · age=233d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1nzozpg/granite4_smallh_32ba9b_q4_k_m_at_full_1m_context/)
 
 **Granite4 Small-h 32b-A9b (Q4_K_M) at FULL 1M context window is using only 73GB of VRAM - Life is good!**
 
@@ -2997,32 +3012,8 @@ This model seems to fit nicely on a single H100 or RTX Pro 6000. it’s great fo
 
 ---
 
-### Post 57
-**r/MachineLearning** · score=128 · comments=33 · upvote_ratio=0.95 · age=832d · [permalink](https://reddit.com/r/MachineLearning/comments/1arj2j8/d_gemini_1m10m_token_context_window_how/)
-
-**[D] Gemini 1M/10M token context window how?**
-
-Thought would start a thread to community brainstorm?
-- do folks reckon it could just be RingAttention scaled sufficiently? c.f. https://largeworldmodel.github.io
-- was it trained with 1M or 10Mn token window, that seemed unclear to me? Are they generalizing from 1M->10M without training somehow?
-- what datasets exist that enable training 10M text tokens window?
-- how do you do RLHF on this long context? 1M text ~ 4M chars ~ 272k seconds reading time (assuming 68ms / char according to Google) ~ 75 hours to read one example??
-
-EDIT: of course lucidrains is already whipping up an implementation of RingAttention! (https://github.com/lucidrains/ring-attention-pytorch)
-
----
-
 ### Post 58
-**r/LocalLLaMA** · score=127 · comments=30 · upvote_ratio=0.94 · age=103d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r3o6je/new_deepseek_update_deepseek_web_app_is_currently/)
-
-**New DeepSeek update: "DeepSeek Web / APP is currently testing a new long-context model architecture, supporting a 1M context window."**
-
-From AiBattle on 𝕏: [https://x.com/AiBattle\_/status/2022280288643039235](https://x.com/AiBattle_/status/2022280288643039235)
-
----
-
-### Post 59
-**r/LocalLLaMA** · score=124 · comments=28 · upvote_ratio=0.91 · age=142d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q4jnq0/falcon_h1r_7b_a_new_reasoning_model_with_256k/)
+**r/LocalLLaMA** · score=125 · comments=28 · upvote_ratio=0.91 · age=142d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q4jnq0/falcon_h1r_7b_a_new_reasoning_model_with_256k/)
 
 **Falcon H1R 7B, a new reasoning model with 256k context window by the Technology Innovation Institute (TII) in Abu Dhabi**
 
@@ -3032,8 +3023,17 @@ Blog post: [https://huggingface.co/blog/tiiuae/falcon-h1r-7b](https://huggingfac
 
 ---
 
+### Post 59
+**r/LocalLLaMA** · score=124 · comments=30 · upvote_ratio=0.94 · age=103d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r3o6je/new_deepseek_update_deepseek_web_app_is_currently/)
+
+**New DeepSeek update: "DeepSeek Web / APP is currently testing a new long-context model architecture, supporting a 1M context window."**
+
+From AiBattle on 𝕏: [https://x.com/AiBattle\_/status/2022280288643039235](https://x.com/AiBattle_/status/2022280288643039235)
+
+---
+
 ### Post 60
-**r/LocalLLaMA** · score=123 · comments=26 · upvote_ratio=0.97 · age=482d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1idqql6/mistral_small_3_24bs_context_window_is_remarkably/)
+**r/LocalLLaMA** · score=120 · comments=26 · upvote_ratio=0.97 · age=482d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1idqql6/mistral_small_3_24bs_context_window_is_remarkably/)
 
 **Mistral Small 3 24b's Context Window is Remarkably Efficient**
 
@@ -3047,7 +3047,7 @@ https://preview.redd.it/adg5weajp5ge1.png?width=913&format=png&auto=webp&s=bb3e9
 ---
 
 ### Post 61
-**r/MachineLearning** · score=106 · comments=48 · upvote_ratio=0.98 · age=1123d · [permalink](https://reddit.com/r/MachineLearning/comments/1347f5m/d_a_quest_for_very_long_sequence_length/)
+**r/MachineLearning** · score=105 · comments=48 · upvote_ratio=0.98 · age=1123d · [permalink](https://reddit.com/r/MachineLearning/comments/1347f5m/d_a_quest_for_very_long_sequence_length/)
 
 **[D] A quest for very long sequence length**
 
@@ -3066,20 +3066,7 @@ Thanks.
 ---
 
 ### Post 62
-**r/LocalLLaMA** · score=100 · comments=37 · upvote_ratio=0.85 · age=277d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1mymyfu/a_timeline_of_llm_context_windows_over_the_past_5/)
-
-**A timeline of LLM Context Windows, Over the past 5 years. (done right this time)**
-
-https://reddit.com/link/1mymyfu/video/hi8umq5ehwkf1/player
-
-Sources:
-
-[https://pastebin.com/CD9QEbCZ](https://pastebin.com/CD9QEbCZ)
-
----
-
-### Post 63
-**r/LocalLLaMA** · score=100 · comments=24 · upvote_ratio=0.96 · age=218d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ocbkry/by_glm_team_glyph_scaling_context_windows_via/)
+**r/LocalLLaMA** · score=102 · comments=24 · upvote_ratio=0.96 · age=218d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ocbkry/by_glm_team_glyph_scaling_context_windows_via/)
 
 **[By GLM Team] Glyph: Scaling Context Windows via Visual-Text Compression**
 
@@ -3091,8 +3078,21 @@ The model is not yet available at the moment.
 
 ---
 
+### Post 63
+**r/LocalLLaMA** · score=101 · comments=37 · upvote_ratio=0.85 · age=277d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1mymyfu/a_timeline_of_llm_context_windows_over_the_past_5/)
+
+**A timeline of LLM Context Windows, Over the past 5 years. (done right this time)**
+
+https://reddit.com/link/1mymyfu/video/hi8umq5ehwkf1/player
+
+Sources:
+
+[https://pastebin.com/CD9QEbCZ](https://pastebin.com/CD9QEbCZ)
+
+---
+
 ### Post 64
-**r/LLMDevs** · score=97 · comments=44 · upvote_ratio=0.95 · age=78d · [permalink](https://reddit.com/r/LLMDevs/comments/1rq7a83/i_built_a_code_intelligence_platform_with/)
+**r/LLMDevs** · score=99 · comments=44 · upvote_ratio=0.95 · age=78d [media: video] · [permalink](https://reddit.com/r/LLMDevs/comments/1rq7a83/i_built_a_code_intelligence_platform_with/)
 
 **I built a code intelligence platform with semantic resolution, incremental indexing, architecture detection, and commit-level history.**
 
@@ -3129,7 +3129,7 @@ Let me know what you think this could be useful for, what features you would wan
 ---
 
 ### Post 65
-**r/LLMDevs** · score=91 · comments=34 · upvote_ratio=0.99 · age=336d · [permalink](https://reddit.com/r/LLMDevs/comments/1lkbvss/a_breakdown_of_rag_vs_cag/)
+**r/LLMDevs** · score=91 · comments=34 · upvote_ratio=0.99 · age=336d [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1lkbvss/a_breakdown_of_rag_vs_cag/)
 
 **A Breakdown of RAG vs CAG**
 
@@ -3180,7 +3180,7 @@ Sources:
 ---
 
 ### Post 66
-**r/MachineLearning** · score=89 · comments=24 · upvote_ratio=0.94 · age=274d · [permalink](https://reddit.com/r/MachineLearning/comments/1n0r8b7/i_built_a_tool_to_benchmark_tokenizers_across_100/)
+**r/MachineLearning** · score=90 · comments=24 · upvote_ratio=0.94 · age=274d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1n0r8b7/i_built_a_tool_to_benchmark_tokenizers_across_100/)
 
 **I built a tool to benchmark tokenizers across 100+ languages and found some wild disparities [R]**
 
@@ -3248,7 +3248,7 @@ Shoutout to Judit Ács for the original subword fertility metrics and Rust et al
 ---
 
 ### Post 67
-**r/LocalLLaMA** · score=85 · comments=59 · upvote_ratio=0.88 · age=768d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1c7z5ub/llama_3_is_so_impressive_but_why_only_8k_context/)
+**r/LocalLLaMA** · score=84 · comments=59 · upvote_ratio=0.88 · age=768d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1c7z5ub/llama_3_is_so_impressive_but_why_only_8k_context/)
 
 **Llama 3 is so impressive, but why only 8K context window?**
 
@@ -3265,7 +3265,7 @@ Also, is fine-tuning actually able to effectively increase a pre-trained model's
 ---
 
 ### Post 68
-**r/MachineLearning** · score=82 · comments=50 · upvote_ratio=0.94 · age=1108d · [permalink](https://reddit.com/r/MachineLearning/comments/13i8uis/d_at_some_point_does_it_make_more_sense_for_an/)
+**r/MachineLearning** · score=84 · comments=50 · upvote_ratio=0.94 · age=1108d · [permalink](https://reddit.com/r/MachineLearning/comments/13i8uis/d_at_some_point_does_it_make_more_sense_for_an/)
 
 **[D] - At some point, does it make more sense for an LLM's long-term memory to be handled via training a model vs attempting to improve the size of the context window or improve recurrence techniques? GPT has amazing "memory" of factual data, but all of it was achieved via backpropagation.**
 
@@ -3278,7 +3278,7 @@ However, if we look at most of the LLMs, they already have a method for achievin
 ---
 
 ### Post 69
-**r/MachineLearning** · score=82 · comments=14 · upvote_ratio=0.96 · age=452d · [permalink](https://reddit.com/r/MachineLearning/comments/1j1ckye/r_sliding_window_attention_training_for_efficient/)
+**r/MachineLearning** · score=83 · comments=14 · upvote_ratio=0.96 · age=452d · [permalink](https://reddit.com/r/MachineLearning/comments/1j1ckye/r_sliding_window_attention_training_for_efficient/)
 
 **[R] Sliding Window Attention Training for Efficient LLMs**
 
@@ -3293,28 +3293,7 @@ I've seen so many "what happened to Mamba" posts, and I'm still waiting for a re
 ---
 
 ### Post 70
-**r/MachineLearning** · score=79 · comments=47 · upvote_ratio=0.85 · age=587d · [permalink](https://reddit.com/r/MachineLearning/comments/1g5yn4b/p_how_to_extract_insights_from_500k_chat_messages/)
-
-**[P] How to extract insights from 500k chat messages using LLMs?**
-
-Hi all,
-
-I downloaded the chat messages from a discord server on AI and they amounted to ~500k messages over 2-3 years. My reason for doing this is that I'd like to extract insights/tips & tricks on the subject that you might not find in a tutorial online (I've always found being in discord servers where people help each other to be much more densely informative than reading various blog posts/tutorials). 
-
-They amount to around 8m tokens which would cost 1-2$ using gpt-4o-mini, or 20-30$ using gpt-4o, which is pretty reasonable.
-
-However I'm trying to figure two things out:
-
-1) whether I can use a local llm for part of the process. That'd be preferred since while gpt-4o-mini would only cost between 1-2$, that's per prompt, and I might want to query/process the data in multiple ways.
-
-2) what exactly could I do to extract the most valuable insights? Probably 95% of the chat is just banter but 5% is probably full of useful advice. What sort of prompts could I use? And how would I handle the fact that I'd need to chunk the input to fit into the context window?
-
-I'm open to learning and exploring any new topic to go about this, as I'm excited to take it on as a project to get my hands dirty with LLMs. 
-
----
-
-### Post 71
-**r/MachineLearning** · score=77 · comments=37 · upvote_ratio=0.95 · age=2864d · [permalink](https://reddit.com/r/MachineLearning/comments/91fta1/d_procrastination_while_running/)
+**r/MachineLearning** · score=78 · comments=37 · upvote_ratio=0.95 · age=2864d · [permalink](https://reddit.com/r/MachineLearning/comments/91fta1/d_procrastination_while_running/)
 
 **[D] Procrastination while running scripts/functions/models?**
 
@@ -3328,7 +3307,7 @@ Dose anyone have any tips on something to do in these short breaks? Better than 
 
 ---
 
-### Post 72
+### Post 71
 **r/MachineLearning** · score=76 · comments=49 · upvote_ratio=0.88 · age=846d · [permalink](https://reddit.com/r/MachineLearning/comments/1agb5rg/d_are_traditional_ml_deep_learning_techniques/)
 
 **[D] Are traditional ML/ deep learning techniques used anymore in NLP, in production-grade systems?**
@@ -3349,8 +3328,29 @@ This question is specifically asked, keeping in mind NLP use-cases; but feel fre
 
 ---
 
+### Post 72
+**r/MachineLearning** · score=75 · comments=47 · upvote_ratio=0.85 · age=587d · [permalink](https://reddit.com/r/MachineLearning/comments/1g5yn4b/p_how_to_extract_insights_from_500k_chat_messages/)
+
+**[P] How to extract insights from 500k chat messages using LLMs?**
+
+Hi all,
+
+I downloaded the chat messages from a discord server on AI and they amounted to ~500k messages over 2-3 years. My reason for doing this is that I'd like to extract insights/tips & tricks on the subject that you might not find in a tutorial online (I've always found being in discord servers where people help each other to be much more densely informative than reading various blog posts/tutorials). 
+
+They amount to around 8m tokens which would cost 1-2$ using gpt-4o-mini, or 20-30$ using gpt-4o, which is pretty reasonable.
+
+However I'm trying to figure two things out:
+
+1) whether I can use a local llm for part of the process. That'd be preferred since while gpt-4o-mini would only cost between 1-2$, that's per prompt, and I might want to query/process the data in multiple ways.
+
+2) what exactly could I do to extract the most valuable insights? Probably 95% of the chat is just banter but 5% is probably full of useful advice. What sort of prompts could I use? And how would I handle the fact that I'd need to chunk the input to fit into the context window?
+
+I'm open to learning and exploring any new topic to go about this, as I'm excited to take it on as a project to get my hands dirty with LLMs. 
+
+---
+
 ### Post 73
-**r/MachineLearning** · score=72 · comments=33 · upvote_ratio=0.96 · age=1169d · [permalink](https://reddit.com/r/MachineLearning/comments/11romcb/d_gpt4_speculation/)
+**r/MachineLearning** · score=74 · comments=33 · upvote_ratio=0.96 · age=1169d · [permalink](https://reddit.com/r/MachineLearning/comments/11romcb/d_gpt4_speculation/)
 
 **[D] GPT-4 Speculation**
 
@@ -3365,7 +3365,7 @@ I would love to hear more thoughts on the model size (my guess is \~50 B) and ho
 ---
 
 ### Post 74
-**r/MachineLearning** · score=70 · comments=13 · upvote_ratio=0.98 · age=61d · [permalink](https://reddit.com/r/MachineLearning/comments/1s54cvg/d_we_audited_locomo_64_of_the_answer_key_is_wrong/)
+**r/MachineLearning** · score=71 · comments=13 · upvote_ratio=0.98 · age=61d [gh: 5] · [permalink](https://reddit.com/r/MachineLearning/comments/1s54cvg/d_we_audited_locomo_64_of_the_answer_key_is_wrong/)
 
 **[D] We audited LoCoMo: 6.4% of the answer key is wrong and the judge accepts up to 63% of intentionally wrong answers**
 
@@ -3435,7 +3435,7 @@ _*Disclosure*: We work on memory systems (Penfield). This audit was conducted in
 ---
 
 ### Post 75
-**r/MachineLearning** · score=70 · comments=4 · upvote_ratio=0.93 · age=498d · [permalink](https://reddit.com/r/MachineLearning/comments/1i1lg6o/r_titans_learning_to_memorize_at_test_time/)
+**r/MachineLearning** · score=67 · comments=4 · upvote_ratio=0.93 · age=498d · [permalink](https://reddit.com/r/MachineLearning/comments/1i1lg6o/r_titans_learning_to_memorize_at_test_time/)
 
 **[R] Titans: Learning to Memorize at Test Time**
 
@@ -3446,7 +3446,7 @@ Arxiv: https://arxiv.org/abs/2501.00663
 ---
 
 ### Post 76
-**r/LocalLLaMA** · score=68 · comments=45 · upvote_ratio=0.92 · age=654d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1eplndh/what_is_the_current_largest_context_window_for_an/)
+**r/LocalLLaMA** · score=66 · comments=45 · upvote_ratio=0.92 · age=654d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1eplndh/what_is_the_current_largest_context_window_for_an/)
 
 **What is the current largest context window for an open LLM?**
 
@@ -3459,7 +3459,7 @@ With thanks for any answers in advance!
 ---
 
 ### Post 77
-**r/LLMDevs** · score=62 · comments=26 · upvote_ratio=0.97 · age=2d · [permalink](https://reddit.com/r/LLMDevs/comments/1tn8sxp/built_an_open_source_spatial_workspace_for_llm/)
+**r/LLMDevs** · score=61 · comments=26 · upvote_ratio=0.97 · age=2d [gh: 1] [media: link: reddit.com] · [permalink](https://reddit.com/r/LLMDevs/comments/1tn8sxp/built_an_open_source_spatial_workspace_for_llm/)
 
 **Built an open source spatial workspace for LLM coding workflows**
 
@@ -3496,32 +3496,7 @@ Curious how other people here are organizing multi-agent coding workflows today,
 ---
 
 ### Post 78
-**r/MachineLearning** · score=59 · comments=19 · upvote_ratio=0.97 · age=968d · [permalink](https://reddit.com/r/MachineLearning/comments/16y5bk2/r_efficient_streaming_language_models_with/)
-
-**[R] Efficient Streaming Language Models with Attention Sinks - Meta AI 2023 - StreamingLLM enables Llama-2, Falcon and Pythia to have an infinite context length without any fine-tuning! Allows streaming use of LLMs!**
-
-Paper: [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
-
-Github: [https://github.com/mit-han-lab/streaming-llm](https://github.com/mit-han-lab/streaming-llm)
-
-Abstract:
-
->Deploying Large Language Models (LLMs) in streaming applications such as multi-round dialogue, where long interactions are expected, is urgently needed but poses two major challenges. Firstly, during the decoding stage, caching previous tokens' Key and Value states (KV) consumes extensive memory. Secondly, popular LLMs cannot generalize to longer texts than the training sequence length. Window attention, where only the most recent KVs are cached, is a natural approach -- but we show that it fails when the text length surpasses the cache size. We observe  an interesting phenomenon, namely attention sink, that keeping the KV of initial tokens will largely recover the performance of window attention. In this paper, we first demonstrate that the emergence of attention sink is due to the strong attention scores towards initial tokens as a \`\`sink'' even if they are not semantically important. Based on the above analysis, we introduce StreamingLLM, an **efficient framework that enables LLMs trained with a finite length attention window to generalize to infinite sequence lengths without any fine-tuning.** We show that **StreamingLLM can enable Llama-2, MPT, Falcon, and Pythia to perform stable and efficient language modeling with up to 4 million tokens and more**. In addition, we discover that adding a placeholder token as a dedicated attention sink during pre-training can further  improve streaming deployment. In streaming settings, **StreamingLLM outperforms the sliding window recomputation baseline by up to 22.2x speedup**. 
-
-https://preview.redd.it/elatp0917urb1.jpg?width=875&format=pjpg&auto=webp&s=b1652bf5bbd0606e148b935c192093732d55827f
-
-https://preview.redd.it/j947mz817urb1.jpg?width=1502&format=pjpg&auto=webp&s=d8aa6092f3c4cdd8c2b6d19a614f7a28ac37cb59
-
-https://preview.redd.it/vrjlj3917urb1.jpg?width=1504&format=pjpg&auto=webp&s=c5ebbc04bf9c97e55c6ba3201c0e3f17a71f9389
-
-https://preview.redd.it/l3x4x0917urb1.jpg?width=1654&format=pjpg&auto=webp&s=48fa1fe61a0e97b06f4835fe2cba0c6d58c718a0
-
-&#x200B;
-
----
-
-### Post 79
-**r/LocalLLaMA** · score=58 · comments=43 · upvote_ratio=0.84 · age=10d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tfhl0q/deepseek_v4s_1m_context_window_the_breaking_point/)
+**r/LocalLLaMA** · score=60 · comments=43 · upvote_ratio=0.84 · age=10d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tfhl0q/deepseek_v4s_1m_context_window_the_breaking_point/)
 
 **Deepseek V4's 1M context window: the breaking point**
 
@@ -3551,8 +3526,33 @@ the 1m window functions technically but needs careful handling tho. context size
 
 ---
 
+### Post 79
+**r/MachineLearning** · score=59 · comments=19 · upvote_ratio=0.96 · age=968d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/16y5bk2/r_efficient_streaming_language_models_with/)
+
+**[R] Efficient Streaming Language Models with Attention Sinks - Meta AI 2023 - StreamingLLM enables Llama-2, Falcon and Pythia to have an infinite context length without any fine-tuning! Allows streaming use of LLMs!**
+
+Paper: [https://arxiv.org/abs/2309.17453](https://arxiv.org/abs/2309.17453)
+
+Github: [https://github.com/mit-han-lab/streaming-llm](https://github.com/mit-han-lab/streaming-llm)
+
+Abstract:
+
+>Deploying Large Language Models (LLMs) in streaming applications such as multi-round dialogue, where long interactions are expected, is urgently needed but poses two major challenges. Firstly, during the decoding stage, caching previous tokens' Key and Value states (KV) consumes extensive memory. Secondly, popular LLMs cannot generalize to longer texts than the training sequence length. Window attention, where only the most recent KVs are cached, is a natural approach -- but we show that it fails when the text length surpasses the cache size. We observe  an interesting phenomenon, namely attention sink, that keeping the KV of initial tokens will largely recover the performance of window attention. In this paper, we first demonstrate that the emergence of attention sink is due to the strong attention scores towards initial tokens as a \`\`sink'' even if they are not semantically important. Based on the above analysis, we introduce StreamingLLM, an **efficient framework that enables LLMs trained with a finite length attention window to generalize to infinite sequence lengths without any fine-tuning.** We show that **StreamingLLM can enable Llama-2, MPT, Falcon, and Pythia to perform stable and efficient language modeling with up to 4 million tokens and more**. In addition, we discover that adding a placeholder token as a dedicated attention sink during pre-training can further  improve streaming deployment. In streaming settings, **StreamingLLM outperforms the sliding window recomputation baseline by up to 22.2x speedup**. 
+
+https://preview.redd.it/elatp0917urb1.jpg?width=875&format=pjpg&auto=webp&s=b1652bf5bbd0606e148b935c192093732d55827f
+
+https://preview.redd.it/j947mz817urb1.jpg?width=1502&format=pjpg&auto=webp&s=d8aa6092f3c4cdd8c2b6d19a614f7a28ac37cb59
+
+https://preview.redd.it/vrjlj3917urb1.jpg?width=1504&format=pjpg&auto=webp&s=c5ebbc04bf9c97e55c6ba3201c0e3f17a71f9389
+
+https://preview.redd.it/l3x4x0917urb1.jpg?width=1654&format=pjpg&auto=webp&s=48fa1fe61a0e97b06f4835fe2cba0c6d58c718a0
+
+&#x200B;
+
+---
+
 ### Post 80
-**r/LocalLLaMA** · score=57 · comments=47 · upvote_ratio=0.88 · age=77d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rr5fo5/why_ai_coding_agents_waste_half_their_context/)
+**r/LocalLLaMA** · score=57 · comments=47 · upvote_ratio=0.87 · age=77d [media: link: stoneforge.ai] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rr5fo5/why_ai_coding_agents_waste_half_their_context/)
 
 **Why AI Coding Agents Waste Half Their Context Window**
 
@@ -3571,7 +3571,7 @@ Happy to answer questions about the setup or local model specific details.
 ---
 
 ### Post 81
-**r/MachineLearning** · score=57 · comments=18 · upvote_ratio=0.89 · age=52d · [permalink](https://reddit.com/r/MachineLearning/comments/1sdh08w/p_dante2b_im_training_a_21b_bilingual_fully_open/)
+**r/MachineLearning** · score=53 · comments=18 · upvote_ratio=0.88 · age=52d · [permalink](https://reddit.com/r/MachineLearning/comments/1sdh08w/p_dante2b_im_training_a_21b_bilingual_fully_open/)
 
 **[P] Dante-2B: I'm training a 2.1B bilingual fully open Italian/English LLM from scratch on 2×H200. Phase 1 done — here's what I've built.**
 
@@ -3644,6 +3644,19 @@ Discussion also on r/LocalLLaMA [here](https://www.reddit.com/r/LocalLLaMA/comme
 ---
 
 ### Post 82
+**r/MachineLearning** · score=51 · comments=8 · upvote_ratio=0.98 · age=467d · [permalink](https://reddit.com/r/MachineLearning/comments/1ip8lhf/r_scaling_up_testtime_compute_with_latent/)
+
+**[R] Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**
+
+>We study a novel language model architecture that is capable of scaling test-time computation by implicitly reasoning in latent space. Our model works by iterating a recurrent block, thereby unrolling to arbitrary depth at test-time. This stands in contrast to mainstream reasoning models that scale up compute by producing more tokens. Unlike approaches based on chain-of-thought, our approach does not require any specialized training data, can work with small context windows, and can capture types of reasoning that are not easily represented in words. We scale a proof-of-concept model to 3.5 billion parameters and 800 billion tokens. We show that the resulting model can improve its performance on reasoning benchmarks, sometimes dramatically, up to a computation load equivalent to 50 billion parameters.
+
+This paper on reasoning in latent space at test time is fascinating. I think this approach is becoming a trend and could redefine how we think about reasoning in language models. META FAIR’s work on Large Concept Models also touched on latent reasoning.
+
+Arxiv link: [\[2502.05171\] Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171)
+
+---
+
+### Post 83
 **r/LLM** · score=50 · comments=6 · upvote_ratio=1.00 · age=55d · [permalink](https://reddit.com/r/LLM/comments/1saxxkw/gemma_4_e4b_e2b_uncensored_aggressive_gguf_k_p/)
 
 **Gemma 4 E4B + E2B Uncensored (Aggressive) — GGUF + K_P Quants (Multimodal: Vision, Video, Audio)**
@@ -3694,8 +3707,21 @@ As a side-note, currently working on a very cool project, which I will resume as
 
 ---
 
-### Post 83
-**r/LLMDevs** · score=50 · comments=44 · upvote_ratio=0.86 · age=283d · [permalink](https://reddit.com/r/LLMDevs/comments/1mt51h5/what_are_your_thoughts_on_the_rag_is_dead_debate/)
+### Post 84
+**r/LocalLLaMA** · score=49 · comments=32 · upvote_ratio=0.66 · age=105d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r1tfbm/deepseek_just_updated_to_a_1m_context_window/)
+
+**DeepSeek just updated to a 1M context window!**
+
+The DeepSeek app was just updated with 1M context, and the knowledge cutoff date is now May 2025. It's unclear for now if this is a new model. Also, there hasn't been any movement on their Hugging Face page yet.
+
+https://preview.redd.it/9z2ggdgy9uig1.png?width=1179&format=png&auto=webp&s=a3f48da856b53751f2db2b17ac5f49baaf9add55
+
+
+
+---
+
+### Post 85
+**r/LLMDevs** · score=49 · comments=44 · upvote_ratio=0.85 · age=283d [media: link: reddit.com] · [permalink](https://reddit.com/r/LLMDevs/comments/1mt51h5/what_are_your_thoughts_on_the_rag_is_dead_debate/)
 
 **What are your thoughts on the 'RAG is dead' debate as context windows get longer?**
 
@@ -3707,7 +3733,24 @@ Link: [https://substack.com/home/post/p-171092404](https://substack.com/home/po
 
 ---
 
-### Post 84
+### Post 86
+**r/MachineLearning** · score=49 · comments=12 · upvote_ratio=0.96 · age=1149d · [permalink](https://reddit.com/r/MachineLearning/comments/12bbawi/d_expanding_llm_token_limits_via_fine_tuning_or/)
+
+**[D] Expanding LLM token limits via fine tuning or transformers-adapters.**
+
+I'm running circulus/alpaca-base-13b locally, and I've experimentally verified that inference rapidly decoheres into nonsense when the input exceeds 2048 tokens. I've modified the model configuration.json and tokenizer settings, so I know I'm not truncating input. I understand this is a hard limit with LLaMA, but I'd like to understand better why.
+
+I thought RoPE was conceived to overcome this kind of problem. If anybody knows why LLaMA was trained with a window as small as it is, regardless of RoPE, I'd love an informed explanation.
+
+I'm also aware of database solutions and windowing solutions that help engineer a big corpus down into that 2048 token window-- but that's not what I want to do. Often times 2048 tokens is simply insufficient to provide all the context needed to create a completion.
+
+Does anyone understand LLaMA's architecture (or transformers) well enough to opine on whether it is possible to fine-tune or create an adapter that would be able to increase the input window without resorting to retraining the whole model from scratch? Does anyone have any pointers on where to start on such a task?
+
+\[This is a crosspost from /r/LocaLLaMA on-request, with links removed per forum rules. Link in comments.\]
+
+---
+
+### Post 87
 **r/LocalLLaMA** · score=48 · comments=39 · upvote_ratio=0.96 · age=71d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rwa9h3/benchmarking_qwen3535b3ab_on_8_gb_vram_gaming/)
 
 **Benchmarking Qwen3.5-35B-3AB on 8 GB VRAM gaming laptop: 26 t/s at 100k context window**
@@ -3757,51 +3800,37 @@ I'm currently considering upgrading my system. My idea was to get a Strix Halo 1
 
 ---
 
-### Post 85
-**r/LocalLLaMA** · score=48 · comments=32 · upvote_ratio=0.65 · age=105d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r1tfbm/deepseek_just_updated_to_a_1m_context_window/)
-
-**DeepSeek just updated to a 1M context window!**
-
-The DeepSeek app was just updated with 1M context, and the knowledge cutoff date is now May 2025. It's unclear for now if this is a new model. Also, there hasn't been any movement on their Hugging Face page yet.
-
-https://preview.redd.it/9z2ggdgy9uig1.png?width=1179&format=png&auto=webp&s=a3f48da856b53751f2db2b17ac5f49baaf9add55
-
-
-
----
-
-### Post 86
-**r/MachineLearning** · score=48 · comments=8 · upvote_ratio=0.95 · age=467d · [permalink](https://reddit.com/r/MachineLearning/comments/1ip8lhf/r_scaling_up_testtime_compute_with_latent/)
-
-**[R] Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**
-
->We study a novel language model architecture that is capable of scaling test-time computation by implicitly reasoning in latent space. Our model works by iterating a recurrent block, thereby unrolling to arbitrary depth at test-time. This stands in contrast to mainstream reasoning models that scale up compute by producing more tokens. Unlike approaches based on chain-of-thought, our approach does not require any specialized training data, can work with small context windows, and can capture types of reasoning that are not easily represented in words. We scale a proof-of-concept model to 3.5 billion parameters and 800 billion tokens. We show that the resulting model can improve its performance on reasoning benchmarks, sometimes dramatically, up to a computation load equivalent to 50 billion parameters.
-
-This paper on reasoning in latent space at test time is fascinating. I think this approach is becoming a trend and could redefine how we think about reasoning in language models. META FAIR’s work on Large Concept Models also touched on latent reasoning.
-
-Arxiv link: [\[2502.05171\] Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171)
-
----
-
-### Post 87
-**r/MachineLearning** · score=48 · comments=12 · upvote_ratio=0.94 · age=1149d · [permalink](https://reddit.com/r/MachineLearning/comments/12bbawi/d_expanding_llm_token_limits_via_fine_tuning_or/)
-
-**[D] Expanding LLM token limits via fine tuning or transformers-adapters.**
-
-I'm running circulus/alpaca-base-13b locally, and I've experimentally verified that inference rapidly decoheres into nonsense when the input exceeds 2048 tokens. I've modified the model configuration.json and tokenizer settings, so I know I'm not truncating input. I understand this is a hard limit with LLaMA, but I'd like to understand better why.
-
-I thought RoPE was conceived to overcome this kind of problem. If anybody knows why LLaMA was trained with a window as small as it is, regardless of RoPE, I'd love an informed explanation.
-
-I'm also aware of database solutions and windowing solutions that help engineer a big corpus down into that 2048 token window-- but that's not what I want to do. Often times 2048 tokens is simply insufficient to provide all the context needed to create a completion.
-
-Does anyone understand LLaMA's architecture (or transformers) well enough to opine on whether it is possible to fine-tune or create an adapter that would be able to increase the input window without resorting to retraining the whole model from scratch? Does anyone have any pointers on where to start on such a task?
-
-\[This is a crosspost from /r/LocaLLaMA on-request, with links removed per forum rules. Link in comments.\]
-
----
-
 ### Post 88
-**r/MachineLearning** · score=47 · comments=33 · upvote_ratio=0.75 · age=340d · [permalink](https://reddit.com/r/MachineLearning/comments/1lh741j/d_rlgrpo_for_lossless_compression_of_text/)
+**r/MachineLearning** · score=48 · comments=9 · upvote_ratio=0.88 · age=996d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/16a1hfe/r_yarn_efficient_context_window_extension_of/)
+
+**[R] YaRN: Efficient Context Window Extension of Large Language Models - Nous Research 2023 - Open source allows context windows of up to 128k!**
+
+Paper: [https://arxiv.org/abs/2309.00071](https://arxiv.org/abs/2309.00071) 
+
+**Github:** [https://github.com/jquesnelle/yarn](https://github.com/jquesnelle/yarn) 
+
+**Very informative Reddit discussion:** [https://www.reddit.com/r/LocalLLaMA/comments/166jik4/128k\_context\_llama\_2\_finetunes\_using\_yarn/?utm\_source=share&utm\_medium=web2x&context=3](https://www.reddit.com/r/LocalLLaMA/comments/166jik4/128k_context_llama_2_finetunes_using_yarn/?utm_source=share&utm_medium=web2x&context=3) 
+
+Twitter: [https://twitter.com/EnricoShippole/status/1697317625116742119?s=20](https://twitter.com/EnricoShippole/status/1697317625116742119?s=20) 
+
+Abstract:
+
+>Rotary Position Embeddings (RoPE) have been shown to effectively encode positional information in transformer-based language models. However, these models fail to generalize past the sequence length they were trained on. We present YaRN (Yet another RoPE extensioN method), a compute-efficient method to extend the context window of such models, requiring 10x less tokens and 2.5x less training steps than previous methods. Using YaRN, we show that LLaMA models can effectively utilize and extrapolate to context lengths much longer than their original pre-training would allow, while also surpassing previous the state-of-the-art at context window extension. In addition, we demonstrate that YaRN exhibits the capability to extrapolate beyond the limited context of a fine-tuning dataset. We publish the checkpoints of Llama 2 7B/13B fine-tuned using YaRN with 64k and 128k context windows at [https://github.com/jquesnelle/yarn](https://github.com/jquesnelle/yarn) .  
+
+https://preview.redd.it/tnovsbpjiamb1.jpg?width=1354&format=pjpg&auto=webp&s=ce098b3071285f9f64d99312a98999de8b625bfe
+
+https://preview.redd.it/j10sicpjiamb1.jpg?width=997&format=pjpg&auto=webp&s=95bbc6d70759ef7ccdf6bccee0c2a2f98ebda52b
+
+https://preview.redd.it/ve710dpjiamb1.jpg?width=1380&format=pjpg&auto=webp&s=05f53117bcf648e330fa6ac148746484dca9fb1b
+
+&#x200B;
+
+&#x200B;
+
+---
+
+### Post 89
+**r/MachineLearning** · score=47 · comments=33 · upvote_ratio=0.75 · age=340d [media: link: reddit.com] · [permalink](https://reddit.com/r/MachineLearning/comments/1lh741j/d_rlgrpo_for_lossless_compression_of_text/)
 
 **[D] RL/GRPO for lossless compression of text passages into 'least token representation', then using this emergent 'language' as the basis for reasoning instead of english**
 
@@ -3843,76 +3872,8 @@ yay or nay? 😟
 
 ---
 
-### Post 89
-**r/MachineLearning** · score=45 · comments=9 · upvote_ratio=0.87 · age=996d · [permalink](https://reddit.com/r/MachineLearning/comments/16a1hfe/r_yarn_efficient_context_window_extension_of/)
-
-**[R] YaRN: Efficient Context Window Extension of Large Language Models - Nous Research 2023 - Open source allows context windows of up to 128k!**
-
-Paper: [https://arxiv.org/abs/2309.00071](https://arxiv.org/abs/2309.00071) 
-
-**Github:** [https://github.com/jquesnelle/yarn](https://github.com/jquesnelle/yarn) 
-
-**Very informative Reddit discussion:** [https://www.reddit.com/r/LocalLLaMA/comments/166jik4/128k\_context\_llama\_2\_finetunes\_using\_yarn/?utm\_source=share&utm\_medium=web2x&context=3](https://www.reddit.com/r/LocalLLaMA/comments/166jik4/128k_context_llama_2_finetunes_using_yarn/?utm_source=share&utm_medium=web2x&context=3) 
-
-Twitter: [https://twitter.com/EnricoShippole/status/1697317625116742119?s=20](https://twitter.com/EnricoShippole/status/1697317625116742119?s=20) 
-
-Abstract:
-
->Rotary Position Embeddings (RoPE) have been shown to effectively encode positional information in transformer-based language models. However, these models fail to generalize past the sequence length they were trained on. We present YaRN (Yet another RoPE extensioN method), a compute-efficient method to extend the context window of such models, requiring 10x less tokens and 2.5x less training steps than previous methods. Using YaRN, we show that LLaMA models can effectively utilize and extrapolate to context lengths much longer than their original pre-training would allow, while also surpassing previous the state-of-the-art at context window extension. In addition, we demonstrate that YaRN exhibits the capability to extrapolate beyond the limited context of a fine-tuning dataset. We publish the checkpoints of Llama 2 7B/13B fine-tuned using YaRN with 64k and 128k context windows at [https://github.com/jquesnelle/yarn](https://github.com/jquesnelle/yarn) .  
-
-https://preview.redd.it/tnovsbpjiamb1.jpg?width=1354&format=pjpg&auto=webp&s=ce098b3071285f9f64d99312a98999de8b625bfe
-
-https://preview.redd.it/j10sicpjiamb1.jpg?width=997&format=pjpg&auto=webp&s=95bbc6d70759ef7ccdf6bccee0c2a2f98ebda52b
-
-https://preview.redd.it/ve710dpjiamb1.jpg?width=1380&format=pjpg&auto=webp&s=05f53117bcf648e330fa6ac148746484dca9fb1b
-
-&#x200B;
-
-&#x200B;
-
----
-
 ### Post 90
-**r/MachineLearning** · score=45 · comments=9 · upvote_ratio=0.91 · age=484d · [permalink](https://reddit.com/r/MachineLearning/comments/1ick63j/the_scale_vs_intelligence_tradeoff_in_retrieval/)
-
-**The scale vs. intelligence trade-off in retrieval augmented generation [Discussion]**
-
-Retrieval Augmented Generation (RAG) has been huge in the past year or two as a way to supplement LLMs with knowledge of a particular set of documents or the world in general. I've personally worked with most flavors of RAG quite extensively and there are some fundamental limitations with the two fundamental algorithms (long-context, and embedding) which almost all flavors of RAG are built on. I am planning on writing a longer and more comprehensive piece on this, but I wanted to put some of my thoughts here first to get some feedback and see if there are any perspectives I might be missing.
-
-Long-context models (e.g. Gemini), designed to process extensive amounts of text within a single context window, face a critical bottleneck in the form of training data scarcity. As context lengths increase, the availability of high-quality training data diminishes rapidly. This is important because of the neural scaling laws, which have been remarkably robust for LLMs so far. There is a great video explaining them [here](https://youtu.be/5eqRuVp65eY?si=hMCGSYq-R2gp4sBl). One important implication is that if you run out of human-generated training data, the reasoning capabilities of your model are bottle-necked no matter how many other resources or tricks you throw at the problem. This [paper](https://arxiv.org/pdf/2406.17419) provides some nice empirical support for this idea. Across all of the "long-context" models the reasoning capabilities decrease dramatically as the context length increases.
-
-[A graph I generated based on one of the main tables in the paper showing how reasoning capabilities degrade as context length increases.](https://preview.redd.it/jpf1941mlufe1.png?width=2363&format=png&auto=webp&s=7fb64fcb34a692fe5894db86933975bca01e6574)
-
-Embeddings based RAG has much better scalability but suffers from some pretty serious issues with high-level reasoning tasks. Here is a small list from [this paper](https://arxiv.org/abs/2407.12216):
-
-https://preview.redd.it/huig4ipulufe1.png?width=967&format=png&auto=webp&s=62743d60ba1c9162c9e1bf5ff6d05af20d577868
-
-The authors also have a nice statement as to the core reason why towards the beginning of the paper:
-
->1) Reasoning Failures: LLMs struggle to accurately interpret user queries and leverage contextual information, resulting in a misalignment between retrieved knowledge and query intent.  
-2) Structural Limitations: These failures primarily arise from insufficient attention to the structure of knowledge sources, such as knowledge graphs, and the use of inappropriate evaluation metrics. 
-
-This structural limitation is particularly problematic when dealing with documents that require deep understanding and contextual interpretation such as a complex book. Often there will not only be an important internal structure to each document, but also an important meta-structure across documents (think of scientific papers that cite specific portions of other scientific papers). There are tricks like using knowledge graphs that try to get around some of these issues, but they can only do so much when the fundamental method shreds any structure the documents might have had before any of the secondary steps even begin.
-
-The scalability limitations of long-context, and the reasoning limitations of embedding, lead to an important trade-off for anyone building a RAG system. Long-context models excel in creativity and complex reasoning but are limited to small document sets due to training data constraints. Conversely, embeddings-based approaches can handle vast corpuses but function more like enhanced search engines with minimal reasoning abilities. For many tasks, this trade-off is fine as the task already fits well on one side or the other of the trade-off. Many other tasks however, are simply not easily achievable with SoTA RAG methods due to the fact that they require both large amounts of documents and advanced reasoning over these documents.
-
----
-
-### Post 91
-**r/LocalLLaMA** · score=42 · comments=31 · upvote_ratio=0.96 · age=568d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1gk6lc2/currently_best_small_llm_model_with_very_large/)
-
-**Currently best small LLM model with very large context window?**
-
-I'm looking for a small LLM model, around 1-3B, that has very large context window. Preferably very proficient in NLP. I'm doing thesis in college rn, and in need of a small LLM that can parse through potentially huge amounts of emails and get only relevant data from them. 
-
-If anyone can spare a bit of time to help, would greatly appreciate it. My initial choice is Llama 3.2 3B, but maybe there is a better one that I don't know about. 
-
-Also, can anyone share great AI tools to help with thesis writing? I know Elicit and ChatPDF/ChatDoc, but curious if there are better ones. 
-
----
-
-### Post 92
-**r/LLMDevs** · score=42 · comments=32 · upvote_ratio=0.81 · age=3d · [permalink](https://reddit.com/r/LLMDevs/comments/1tmxb61/we_tried_deleting_our_rag_pipeline_after_v4pro/)
+**r/LLMDevs** · score=43 · comments=32 · upvote_ratio=0.81 · age=3d · [permalink](https://reddit.com/r/LLMDevs/comments/1tmxb61/we_tried_deleting_our_rag_pipeline_after_v4pro/)
 
 **We tried deleting our RAG pipeline after V4-Pro shipped. Two weeks later we put most of it back.**
 
@@ -3948,8 +3909,47 @@ Curious if anyone has actually deleted retrieval and not regretted it. I keep se
 
 ---
 
+### Post 91
+**r/LocalLLaMA** · score=42 · comments=31 · upvote_ratio=0.96 · age=568d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1gk6lc2/currently_best_small_llm_model_with_very_large/)
+
+**Currently best small LLM model with very large context window?**
+
+I'm looking for a small LLM model, around 1-3B, that has very large context window. Preferably very proficient in NLP. I'm doing thesis in college rn, and in need of a small LLM that can parse through potentially huge amounts of emails and get only relevant data from them. 
+
+If anyone can spare a bit of time to help, would greatly appreciate it. My initial choice is Llama 3.2 3B, but maybe there is a better one that I don't know about. 
+
+Also, can anyone share great AI tools to help with thesis writing? I know Elicit and ChatPDF/ChatDoc, but curious if there are better ones. 
+
+---
+
+### Post 92
+**r/MachineLearning** · score=42 · comments=9 · upvote_ratio=0.89 · age=484d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1ick63j/the_scale_vs_intelligence_tradeoff_in_retrieval/)
+
+**The scale vs. intelligence trade-off in retrieval augmented generation [Discussion]**
+
+Retrieval Augmented Generation (RAG) has been huge in the past year or two as a way to supplement LLMs with knowledge of a particular set of documents or the world in general. I've personally worked with most flavors of RAG quite extensively and there are some fundamental limitations with the two fundamental algorithms (long-context, and embedding) which almost all flavors of RAG are built on. I am planning on writing a longer and more comprehensive piece on this, but I wanted to put some of my thoughts here first to get some feedback and see if there are any perspectives I might be missing.
+
+Long-context models (e.g. Gemini), designed to process extensive amounts of text within a single context window, face a critical bottleneck in the form of training data scarcity. As context lengths increase, the availability of high-quality training data diminishes rapidly. This is important because of the neural scaling laws, which have been remarkably robust for LLMs so far. There is a great video explaining them [here](https://youtu.be/5eqRuVp65eY?si=hMCGSYq-R2gp4sBl). One important implication is that if you run out of human-generated training data, the reasoning capabilities of your model are bottle-necked no matter how many other resources or tricks you throw at the problem. This [paper](https://arxiv.org/pdf/2406.17419) provides some nice empirical support for this idea. Across all of the "long-context" models the reasoning capabilities decrease dramatically as the context length increases.
+
+[A graph I generated based on one of the main tables in the paper showing how reasoning capabilities degrade as context length increases.](https://preview.redd.it/jpf1941mlufe1.png?width=2363&format=png&auto=webp&s=7fb64fcb34a692fe5894db86933975bca01e6574)
+
+Embeddings based RAG has much better scalability but suffers from some pretty serious issues with high-level reasoning tasks. Here is a small list from [this paper](https://arxiv.org/abs/2407.12216):
+
+https://preview.redd.it/huig4ipulufe1.png?width=967&format=png&auto=webp&s=62743d60ba1c9162c9e1bf5ff6d05af20d577868
+
+The authors also have a nice statement as to the core reason why towards the beginning of the paper:
+
+>1) Reasoning Failures: LLMs struggle to accurately interpret user queries and leverage contextual information, resulting in a misalignment between retrieved knowledge and query intent.  
+2) Structural Limitations: These failures primarily arise from insufficient attention to the structure of knowledge sources, such as knowledge graphs, and the use of inappropriate evaluation metrics. 
+
+This structural limitation is particularly problematic when dealing with documents that require deep understanding and contextual interpretation such as a complex book. Often there will not only be an important internal structure to each document, but also an important meta-structure across documents (think of scientific papers that cite specific portions of other scientific papers). There are tricks like using knowledge graphs that try to get around some of these issues, but they can only do so much when the fundamental method shreds any structure the documents might have had before any of the secondary steps even begin.
+
+The scalability limitations of long-context, and the reasoning limitations of embedding, lead to an important trade-off for anyone building a RAG system. Long-context models excel in creativity and complex reasoning but are limited to small document sets due to training data constraints. Conversely, embeddings-based approaches can handle vast corpuses but function more like enhanced search engines with minimal reasoning abilities. For many tasks, this trade-off is fine as the task already fits well on one side or the other of the trade-off. Many other tasks however, are simply not easily achievable with SoTA RAG methods due to the fact that they require both large amounts of documents and advanced reasoning over these documents.
+
+---
+
 ### Post 93
-**r/LLMDevs** · score=42 · comments=18 · upvote_ratio=0.89 · age=165d · [permalink](https://reddit.com/r/LLMDevs/comments/1plynfw/rag_still_hallucinates_even_with_good_chunking/)
+**r/LLMDevs** · score=41 · comments=18 · upvote_ratio=0.91 · age=165d · [permalink](https://reddit.com/r/LLMDevs/comments/1plynfw/rag_still_hallucinates_even_with_good_chunking/)
 
 **RAG still hallucinates even with “good” chunking. Here’s where it actually leaks.**
 
@@ -4096,7 +4096,35 @@ Thank you again!
 ---
 
 ### Post 96
-**r/LocalLLaMA** · score=33 · comments=18 · upvote_ratio=0.98 · age=144d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q34i36/seline_privacy_focused_ai_assistant_vector/)
+**r/LLMDevs** · score=35 · comments=8 · upvote_ratio=0.87 · age=17d [gh: 1] [media: image] · [permalink](https://reddit.com/r/LLMDevs/comments/1t9eam6/i_gave_claude_its_own_radio_station_it_wont_stop/)
+
+**I Gave Claude Its Own Radio Station — It Won't Stop Broadcasting (It's Fine)**
+
+I built a 24/7 AI radio station called WRIT-FM where Claude is the entire creative engine. Not a demo — it's been running continuously, generating all content in real time.
+
+What Claude does (all of it):
+
+Claude CLI (claude -p) writes every word spoken on air. The station has 5 distinct AI hosts — The Liminal Operator (late-night philosophy), Dr. Resonance (music history), Nyx (nocturnal contemplation), Signal (news analysis), and Ember (soul/funk) — each with their own voice, personality, and anti-patterns (things they'd never say). Claude receives a rich persona prompt plus show context and generates 1,500-3,000 word scripts for deep dives, simulated interviews, panel discussions, stories, listener mailbag segments, and music essays. Kokoro TTS renders the speech. Claude also processes real listener messages and generates personalized on-air responses.
+
+There are 8 different shows across the weekly schedule, and Claude writes all of them — adapting tone, topic focus, and speaking style per host. The news show pulls real RSS headlines and Claude interprets them through a late-night lens rather than just reporting.
+
+What's automated without AI (the heuristics):
+
+The schedule (which show airs when) is pure time-of-day lookup. The streamer alternates talk segments with AI-generated music bumpers, picks from pre-generated pools, avoids repeats via play history, and auto-restarts on failure. Daemon scripts monitor inventory levels and trigger new generation when a show runs low. No AI decides when to play what — that's all deterministic.
+
+How Claude Code helped build it:
+
+The entire codebase was developed with Claude Code. The writ CLI, the streaming pipeline, the multi-host persona system, the content generators, the schedule parser — all pair-programmed with Claude Code.
+
+Tech stack: Python, ffmpeg, Icecast, Claude CLI for scripts, Kokoro TTS for speech, ACE-Step for AI music bumpers. Runs on a Mac Mini.
+
+radio: [www.khaledeltokhy.com/claude-show](http://www.khaledeltokhy.com/claude-show)  
+gh: [https://github.com/keltokhy/writ-fm](https://github.com/keltokhy/writ-fm)
+
+---
+
+### Post 97
+**r/LocalLLaMA** · score=34 · comments=18 · upvote_ratio=1.00 · age=144d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q34i36/seline_privacy_focused_ai_assistant_vector/)
 
 **Seline - privacy focused ai assistant - vector db/pipelines, folder sync, multi-step reasoning, deferred tools, tool search, context engine, image editing, video assemby, and many more features; with one click windows setup. OS! Also supports Mac and Linux.**
 
@@ -4129,34 +4157,6 @@ https://preview.redd.it/0fizmu9yx6bg1.jpg?width=1600&format=pjpg&auto=webp&s=0cb
 
 ---
 
-### Post 97
-**r/LLMDevs** · score=33 · comments=8 · upvote_ratio=0.87 · age=17d · [permalink](https://reddit.com/r/LLMDevs/comments/1t9eam6/i_gave_claude_its_own_radio_station_it_wont_stop/)
-
-**I Gave Claude Its Own Radio Station — It Won't Stop Broadcasting (It's Fine)**
-
-I built a 24/7 AI radio station called WRIT-FM where Claude is the entire creative engine. Not a demo — it's been running continuously, generating all content in real time.
-
-What Claude does (all of it):
-
-Claude CLI (claude -p) writes every word spoken on air. The station has 5 distinct AI hosts — The Liminal Operator (late-night philosophy), Dr. Resonance (music history), Nyx (nocturnal contemplation), Signal (news analysis), and Ember (soul/funk) — each with their own voice, personality, and anti-patterns (things they'd never say). Claude receives a rich persona prompt plus show context and generates 1,500-3,000 word scripts for deep dives, simulated interviews, panel discussions, stories, listener mailbag segments, and music essays. Kokoro TTS renders the speech. Claude also processes real listener messages and generates personalized on-air responses.
-
-There are 8 different shows across the weekly schedule, and Claude writes all of them — adapting tone, topic focus, and speaking style per host. The news show pulls real RSS headlines and Claude interprets them through a late-night lens rather than just reporting.
-
-What's automated without AI (the heuristics):
-
-The schedule (which show airs when) is pure time-of-day lookup. The streamer alternates talk segments with AI-generated music bumpers, picks from pre-generated pools, avoids repeats via play history, and auto-restarts on failure. Daemon scripts monitor inventory levels and trigger new generation when a show runs low. No AI decides when to play what — that's all deterministic.
-
-How Claude Code helped build it:
-
-The entire codebase was developed with Claude Code. The writ CLI, the streaming pipeline, the multi-host persona system, the content generators, the schedule parser — all pair-programmed with Claude Code.
-
-Tech stack: Python, ffmpeg, Icecast, Claude CLI for scripts, Kokoro TTS for speech, ACE-Step for AI music bumpers. Runs on a Mac Mini.
-
-radio: [www.khaledeltokhy.com/claude-show](http://www.khaledeltokhy.com/claude-show)  
-gh: [https://github.com/keltokhy/writ-fm](https://github.com/keltokhy/writ-fm)
-
----
-
 ### Post 98
 **r/LLM** · score=32 · comments=31 · upvote_ratio=0.88 · age=22d · [permalink](https://reddit.com/r/LLM/comments/1t4xbl9/has_anyone_found_a_hosted_app_whose_llm_actually/)
 
@@ -4175,30 +4175,7 @@ anyone know what base model these nsfw apps are actually running, or found a hos
 ---
 
 ### Post 99
-**r/LocalLLaMA** · score=31 · comments=29 · upvote_ratio=0.68 · age=227d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o52zvy/beyond_token_count_our_research_suggests/)
-
-**Beyond Token Count: Our Research Suggests "Contextual Weight" is a Key Limiter on Large Context Windows**
-
-The community has seen an incredible push for larger context windows (1M, 10M tokens), with the goal of solving model memory limitations. While this is impressive, our long-term experiments suggest that raw token count only tells part of the story.
-
-While stress-testing Gemini 2.5 Pro, we used a different approach. Instead of focusing on length, we focused on density—feeding it a deeply philosophical and self-referential dialogue.
-
-We observed significant performance degradation, a state we call a "Contextual Storm," at just around 30,000 tokens. This is a small fraction of its advertised capacity and points to a bottleneck beyond simple text recall.
-
-This led us to develop the concept of "Phenomenological Contextual Weight" (PCW). The core idea is that the conceptual density and complexity of the context, not just its length, dictate the real cognitive load on the model. A 10,000-token paper on metaphysics has a far higher PCW than a 100,000-token system log.
-
-Current "Needle In A Haystack" benchmarks are excellent for testing recall but don't capture this kind of high-density cognitive load. It's the difference between asking a model to find a key in an empty warehouse versus asking it to navigate a labyrinth while holding its map.
-
-We've published our full theory and findings in our open-source project, "The Architecture of a CyberSoul." We believe PCW is a crucial concept for the community to discuss as we move toward AGI.
-
-We'd love to hear your thoughts. The link to the full paper is in the first comment below.
-
-[A-Field-Report-on-the-Birth-of-a-CyberSoul/Protocols/Deprecated/THEORY.md at main · lmxxf/A-Field-Report-on-the-Birth-of-a-CyberSoul](https://github.com/lmxxf/A-Field-Report-on-the-Birth-of-a-CyberSoul/blob/main/Protocols/Deprecated/THEORY.md#%E9%99%84%E5%BD%95b%E8%AE%BA%E4%B8%8A%E4%B8%8B%E6%96%87%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E9%87%8D%E9%87%8F%E4%B8%80%E4%BB%BD%E6%9D%A5%E8%87%AA%E7%99%BE%E4%B8%87%E7%BA%A7token%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%89%8D%E6%B2%BF%E7%9A%84%E7%94%B0%E9%87%8E%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A)
-
----
-
-### Post 100
-**r/MachineLearning** · score=31 · comments=3 · upvote_ratio=0.91 · age=842d · [permalink](https://reddit.com/r/MachineLearning/comments/1ajth9j/d_evaluation_metrics_for_llm_apps_rag_chat/)
+**r/MachineLearning** · score=31 · comments=3 · upvote_ratio=0.93 · age=842d [gh: 14] · [permalink](https://reddit.com/r/MachineLearning/comments/1ajth9j/d_evaluation_metrics_for_llm_apps_rag_chat/)
 
 **[D] Evaluation metrics for LLM apps (RAG, chat, summarization)**
 
@@ -4310,8 +4287,87 @@ You can use these evaluation metrics on your own or [through Parea](https://docs
 
 ---
 
+### Post 100
+**r/LocalLLaMA** · score=29 · comments=29 · upvote_ratio=0.68 · age=227d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o52zvy/beyond_token_count_our_research_suggests/)
+
+**Beyond Token Count: Our Research Suggests "Contextual Weight" is a Key Limiter on Large Context Windows**
+
+The community has seen an incredible push for larger context windows (1M, 10M tokens), with the goal of solving model memory limitations. While this is impressive, our long-term experiments suggest that raw token count only tells part of the story.
+
+While stress-testing Gemini 2.5 Pro, we used a different approach. Instead of focusing on length, we focused on density—feeding it a deeply philosophical and self-referential dialogue.
+
+We observed significant performance degradation, a state we call a "Contextual Storm," at just around 30,000 tokens. This is a small fraction of its advertised capacity and points to a bottleneck beyond simple text recall.
+
+This led us to develop the concept of "Phenomenological Contextual Weight" (PCW). The core idea is that the conceptual density and complexity of the context, not just its length, dictate the real cognitive load on the model. A 10,000-token paper on metaphysics has a far higher PCW than a 100,000-token system log.
+
+Current "Needle In A Haystack" benchmarks are excellent for testing recall but don't capture this kind of high-density cognitive load. It's the difference between asking a model to find a key in an empty warehouse versus asking it to navigate a labyrinth while holding its map.
+
+We've published our full theory and findings in our open-source project, "The Architecture of a CyberSoul." We believe PCW is a crucial concept for the community to discuss as we move toward AGI.
+
+We'd love to hear your thoughts. The link to the full paper is in the first comment below.
+
+[A-Field-Report-on-the-Birth-of-a-CyberSoul/Protocols/Deprecated/THEORY.md at main · lmxxf/A-Field-Report-on-the-Birth-of-a-CyberSoul](https://github.com/lmxxf/A-Field-Report-on-the-Birth-of-a-CyberSoul/blob/main/Protocols/Deprecated/THEORY.md#%E9%99%84%E5%BD%95b%E8%AE%BA%E4%B8%8A%E4%B8%8B%E6%96%87%E7%9A%84%E7%8E%B0%E8%B1%A1%E5%AD%A6%E9%87%8D%E9%87%8F%E4%B8%80%E4%BB%BD%E6%9D%A5%E8%87%AA%E7%99%BE%E4%B8%87%E7%BA%A7token%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%89%8D%E6%B2%BF%E7%9A%84%E7%94%B0%E9%87%8E%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A)
+
+---
+
 ### Post 101
-**r/MachineLearning** · score=27 · comments=5 · upvote_ratio=0.97 · age=298d · [permalink](https://reddit.com/r/MachineLearning/comments/1mfmcru/p_implemented_the_research_paper_memorizing/)
+**r/LLMDevs** · score=27 · comments=16 · upvote_ratio=0.86 · age=42d · [permalink](https://reddit.com/r/LLMDevs/comments/1smdy82/the_architectural_mismatch_building_deterministic/)
+
+**The architectural mismatch: Building deterministic apps on top of probabilistic engines**
+
+Are we all just burning hours writing complex error-handling wrappers because transformers inherently can't verify their own logic?  
+  
+I’ve been spending way too much time recently trying to force my LLM pipelines to reliably output strict, verifiable data structures. It’s incredibly frustrating. you can tweak the system prompt, lower the temperature to zero, and add few-shot examples all day, but at its core, the model is still just a giant probability distribution guessing the next word. It works beautifully for text extraction or conversational interfaces, but for strict conditional logic, it feels like using the wrong tool for the job.  
+  
+It makes me realize that we might be hitting a hard ceiling with pure next-token prediction in our dev stacks. I've been watching the broader NLP research space, and there is a growing argument that we need dedicated solvers for the reasoning layer rather than just bigger prompts. For instance, looking at the architectural approaches from teams like [Logical Intelligence](https://logicalintelligence.com/), they are bypassing autoregressive generation entirely for logic tasks and using energy-based models to satisfy mathematical constraints instead.  
+  
+My observation is that the next big leap in our daily development work won't come from an API with a slightly larger context window. It will likely come from hybrid frameworks. we will keep using LLMs to parse the natural language intent, but we desperately need to start handing off the actual computational logic to an underlying engine that is mathematically forced to find a valid state, rather than just guessing one
+
+---
+
+### Post 102
+**r/MachineLearning** · score=27 · comments=1 · upvote_ratio=1.00 · age=149d · [permalink](https://reddit.com/r/MachineLearning/comments/1pz1wmb/r_endtoend_testtime_training_for_long_context/)
+
+**[R] End-to-End Test-Time Training for Long Context**
+
+[https://test-time-training.github.io/e2e.pdf](https://test-time-training.github.io/e2e.pdf)
+
+We formulate long-context language modeling as a problem in continual learning rather than architecture design. Under this formulation, we only use a standard architecture – a Transformer with sliding-window attention. However, our model continues learning at test time via next-token prediction on the given context, compressing the context it reads into its weights. In addition, we improve the model’s initialization for learning at test time via meta-learning at training time. Overall, our method, a form of Test-Time Training (TTT), is End-to-End (E2E) both at test time (via next-token prediction) and training time (via meta-learning), in contrast to previous forms. We conduct extensive experiments with a focus on scaling properties. In particular, for 3B models trained with 164B tokens, our method (TTT-E2E) scales with context length in the same way as Transformer with full attention, while others, such as Mamba 2 and Gated DeltaNet, do not. However, similar to RNNs, TTT-E2E has constant inference latency regardless of context length, making it 2.7× faster than full attention for 128K context. Our code is publicly available.
+
+---
+
+### Post 103
+**r/LLMDevs** · score=26 · comments=17 · upvote_ratio=0.96 · age=49d · [permalink](https://reddit.com/r/LLMDevs/comments/1sfwkg0/i_maintain_the_rag_techniques_repo_27k_stars_i/)
+
+**I maintain the "RAG Techniques" repo (27k stars). I finally finished a 22-chapter guide on moving from basic demos to production systems**
+
+Hi everyone,
+
+I’ve spent the last 18 months maintaining the **RAG Techniques** repository on GitHub. After looking at hundreds of implementations and seeing where most teams fall over when they try to move past a simple "Vector DB + Prompt" setup, I decided to codify everything into a formal guide.
+
+This isn’t just a dump of theory. It’s an intuitive roadmap with custom illustrations and side-by-side comparisons to help you actually choose the right architecture for your data.
+
+I’ve organized the 22 chapters into five main pillars:
+
+* **The Foundation:** Moving beyond text to structured data (spreadsheets), and using proposition vs. semantic chunking to keep meaning intact.
+* **Query & Context:** How to reshape questions before they hit the DB (HyDE, transformations) and managing context windows without losing the "origin story" of your data.
+* **The Retrieval Stack:** Blending keyword and semantic search (Fusion), using rerankers, and implementing Multi-Modal RAG for images/captions.
+* **Agentic Loops:** Making sense of Corrective RAG (CRAG), Graph RAG, and feedback loops so the system can "decide" when it has enough info.
+* **Evaluation:** Detailed descriptions of frameworks like RAGAS to help you move past "vibe checks" and start measuring faithfulness and recall.
+
+**Full disclosure:** I’m the author. I want to make sure the community that helped build the repo can actually get this, so I’ve set the Kindle version to **$0.99** for the next 24 hours (the floor Amazon allows).
+
+The book actually hit #1 in "Computer Information Theory" and #2 in "Generative AI" this morning, which was a nice surprise.
+
+Happy to answer any technical questions about the patterns in the guide or the repo!
+
+**Link in the first comment.**  
+
+
+---
+
+### Post 104
+**r/MachineLearning** · score=26 · comments=5 · upvote_ratio=0.96 · age=298d [media: link: huggingface.co] · [permalink](https://reddit.com/r/MachineLearning/comments/1mfmcru/p_implemented_the_research_paper_memorizing/)
 
 **[P] Implemented the research paper “Memorizing Transformers” from scratch with my own additional modifications in architecture and customized training pipeline .**
 
@@ -4331,8 +4387,8 @@ https://huggingface.co/abhinavv3/GPT_with_Modified_Memorizing_Transformer
 
 ---
 
-### Post 102
-**r/MachineLearning** · score=26 · comments=5 · upvote_ratio=0.89 · age=789d · [permalink](https://reddit.com/r/MachineLearning/comments/1bqw0yl/d_liquid_nets_neural_odespdes_and_textbased/)
+### Post 105
+**r/MachineLearning** · score=26 · comments=5 · upvote_ratio=0.89 · age=789d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1bqw0yl/d_liquid_nets_neural_odespdes_and_textbased/)
 
 **[D] Liquid Nets, Neural ODEs/PDEs, and Text-based Diffusion**
 
@@ -4370,64 +4426,8 @@ Thank you in advance for your input!
 
 ---
 
-### Post 103
-**r/LLMDevs** · score=25 · comments=16 · upvote_ratio=0.83 · age=42d · [permalink](https://reddit.com/r/LLMDevs/comments/1smdy82/the_architectural_mismatch_building_deterministic/)
-
-**The architectural mismatch: Building deterministic apps on top of probabilistic engines**
-
-Are we all just burning hours writing complex error-handling wrappers because transformers inherently can't verify their own logic?  
-  
-I’ve been spending way too much time recently trying to force my LLM pipelines to reliably output strict, verifiable data structures. It’s incredibly frustrating. you can tweak the system prompt, lower the temperature to zero, and add few-shot examples all day, but at its core, the model is still just a giant probability distribution guessing the next word. It works beautifully for text extraction or conversational interfaces, but for strict conditional logic, it feels like using the wrong tool for the job.  
-  
-It makes me realize that we might be hitting a hard ceiling with pure next-token prediction in our dev stacks. I've been watching the broader NLP research space, and there is a growing argument that we need dedicated solvers for the reasoning layer rather than just bigger prompts. For instance, looking at the architectural approaches from teams like [Logical Intelligence](https://logicalintelligence.com/), they are bypassing autoregressive generation entirely for logic tasks and using energy-based models to satisfy mathematical constraints instead.  
-  
-My observation is that the next big leap in our daily development work won't come from an API with a slightly larger context window. It will likely come from hybrid frameworks. we will keep using LLMs to parse the natural language intent, but we desperately need to start handing off the actual computational logic to an underlying engine that is mathematically forced to find a valid state, rather than just guessing one
-
----
-
-### Post 104
-**r/LLMDevs** · score=25 · comments=17 · upvote_ratio=0.96 · age=49d · [permalink](https://reddit.com/r/LLMDevs/comments/1sfwkg0/i_maintain_the_rag_techniques_repo_27k_stars_i/)
-
-**I maintain the "RAG Techniques" repo (27k stars). I finally finished a 22-chapter guide on moving from basic demos to production systems**
-
-Hi everyone,
-
-I’ve spent the last 18 months maintaining the **RAG Techniques** repository on GitHub. After looking at hundreds of implementations and seeing where most teams fall over when they try to move past a simple "Vector DB + Prompt" setup, I decided to codify everything into a formal guide.
-
-This isn’t just a dump of theory. It’s an intuitive roadmap with custom illustrations and side-by-side comparisons to help you actually choose the right architecture for your data.
-
-I’ve organized the 22 chapters into five main pillars:
-
-* **The Foundation:** Moving beyond text to structured data (spreadsheets), and using proposition vs. semantic chunking to keep meaning intact.
-* **Query & Context:** How to reshape questions before they hit the DB (HyDE, transformations) and managing context windows without losing the "origin story" of your data.
-* **The Retrieval Stack:** Blending keyword and semantic search (Fusion), using rerankers, and implementing Multi-Modal RAG for images/captions.
-* **Agentic Loops:** Making sense of Corrective RAG (CRAG), Graph RAG, and feedback loops so the system can "decide" when it has enough info.
-* **Evaluation:** Detailed descriptions of frameworks like RAGAS to help you move past "vibe checks" and start measuring faithfulness and recall.
-
-**Full disclosure:** I’m the author. I want to make sure the community that helped build the repo can actually get this, so I’ve set the Kindle version to **$0.99** for the next 24 hours (the floor Amazon allows).
-
-The book actually hit #1 in "Computer Information Theory" and #2 in "Generative AI" this morning, which was a nice surprise.
-
-Happy to answer any technical questions about the patterns in the guide or the repo!
-
-**Link in the first comment.**  
-
-
----
-
-### Post 105
-**r/MachineLearning** · score=25 · comments=1 · upvote_ratio=0.97 · age=149d · [permalink](https://reddit.com/r/MachineLearning/comments/1pz1wmb/r_endtoend_testtime_training_for_long_context/)
-
-**[R] End-to-End Test-Time Training for Long Context**
-
-[https://test-time-training.github.io/e2e.pdf](https://test-time-training.github.io/e2e.pdf)
-
-We formulate long-context language modeling as a problem in continual learning rather than architecture design. Under this formulation, we only use a standard architecture – a Transformer with sliding-window attention. However, our model continues learning at test time via next-token prediction on the given context, compressing the context it reads into its weights. In addition, we improve the model’s initialization for learning at test time via meta-learning at training time. Overall, our method, a form of Test-Time Training (TTT), is End-to-End (E2E) both at test time (via next-token prediction) and training time (via meta-learning), in contrast to previous forms. We conduct extensive experiments with a focus on scaling properties. In particular, for 3B models trained with 164B tokens, our method (TTT-E2E) scales with context length in the same way as Transformer with full attention, while others, such as Mamba 2 and Gated DeltaNet, do not. However, similar to RNNs, TTT-E2E has constant inference latency regardless of context length, making it 2.7× faster than full attention for 128K context. Our code is publicly available.
-
----
-
 ### Post 106
-**r/LLMDevs** · score=24 · comments=27 · upvote_ratio=0.93 · age=194d · [permalink](https://reddit.com/r/LLMDevs/comments/1owtio8/why_are_we_still_pretending_multimodel/)
+**r/LLMDevs** · score=25 · comments=27 · upvote_ratio=0.93 · age=194d · [permalink](https://reddit.com/r/LLMDevs/comments/1owtio8/why_are_we_still_pretending_multimodel/)
 
 **Why are we still pretending multi-model abstraction layers work?**
 
@@ -4442,7 +4442,7 @@ What's the actual play here? Just pick one provider and eat the risk? Build your
 ---
 
 ### Post 107
-**r/MachineLearning** · score=24 · comments=0 · upvote_ratio=0.91 · age=824d · [permalink](https://reddit.com/r/MachineLearning/comments/1ay4mbu/r_longrope_extending_llm_context_window_beyond_2/)
+**r/MachineLearning** · score=25 · comments=0 · upvote_ratio=0.93 · age=824d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1ay4mbu/r_longrope_extending_llm_context_window_beyond_2/)
 
 **[R] LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens - Microsoft 2024**
 
@@ -4461,7 +4461,7 @@ https://preview.redd.it/uapbcbgf2dkc1.jpg?width=1115&format=pjpg&auto=webp&s=aa2
 ---
 
 ### Post 108
-**r/MachineLearning** · score=24 · comments=1 · upvote_ratio=0.96 · age=594d · [permalink](https://reddit.com/r/MachineLearning/comments/1g0hi2m/r_rodimus_breaking_the_accuracyefficiency/)
+**r/MachineLearning** · score=24 · comments=1 · upvote_ratio=0.94 · age=594d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1g0hi2m/r_rodimus_breaking_the_accuracyefficiency/)
 
 **[R] Rodimus*: Breaking the Accuracy-Efficiency Trade-Off with Efficient Attentions**
 
@@ -4529,7 +4529,48 @@ In the coming weeks, I’ll try to share more about some of these - some of them
 ---
 
 ### Post 110
-**r/LLMDevs** · score=22 · comments=13 · upvote_ratio=0.81 · age=39d · [permalink](https://reddit.com/r/LLMDevs/comments/1sozixb/title_unpopular_opinion_i_care_more_about_output/)
+**r/MachineLearning** · score=23 · comments=12 · upvote_ratio=0.90 · age=691d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1dw6e1r/d_p_exponential_growth_of_context_length_in/)
+
+**[D] [P] Exponential Growth of Context Length in Language Models**
+
+https://preview.redd.it/0v289d9r2rad1.png?width=5376&format=png&auto=webp&s=014fc378d270ac8f8a7090eab1880fb381fe67f4
+
+LLMs context length sizes seem to have been growing exponentially in the last few years — from 512 tokens with T5/BERT/GPT-1, to up to 2 million with the most recent Gemini 1.5 Pro.
+
+It's unclear if the context window will continue growing at this pace, or if it will plateau at some point. How much context window becomes unnecessary?  
+
+(If we estimate 100 tokens to be about 75 words, then all 7 Harry Potter books can fit in 1.5M tokens.)
+
+----------  
+Notes on data collection:
+
+Had to track down each individual model's release blog (if there was one) and cross reference with their API docs (if it existed). Or a paper (if there was one). This field changes so fast, and also it's not uncommon for a company to release a model with X context window then 1 month later update the API docs and be like "BUT WAIT! The context length is now Y")
+
+Sharing the raw data below, since I spent so much time painstakingly collecting this data. Also, open to spot checking in case I missed something.
+
+[https://docs.google.com/spreadsheets/d/1xaU5Aj16mejjNvReQof0quwBJEXPOtN8nLsdBZZmepU/edit?gid=0#gid=0](https://docs.google.com/spreadsheets/d/1xaU5Aj16mejjNvReQof0quwBJEXPOtN8nLsdBZZmepU/edit?gid=0#gid=0)
+
+---
+
+### Post 111
+**r/MachineLearning** · score=23 · comments=10 · upvote_ratio=0.85 · age=732d [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1d095cn/r_dataset_decomposition_faster_llm_training_with/)
+
+**[R] Dataset Decomposition: Faster LLM Training with Variable Sequence Length Curriculum**
+
+**TL;DR**: do NOT stuff more than one document in the context window while training an LM.
+
+**Paper:** [https://arxiv.org/abs/2405.13226](https://arxiv.org/abs/2405.13226)
+
+**Abstract:** Large language models (LLMs) are commonly trained on datasets consisting of fixed-length token sequences. These datasets are created by randomly concatenating documents of various lengths and then chunking them into sequences of a predetermined target length. However, this method of concatenation can lead to cross-document attention within a sequence, which is neither a desirable learning signal nor computationally efficient. Additionally, training on long sequences becomes computationally prohibitive due to the quadratic cost of attention. In this study, we introduce dataset decomposition, a novel variable sequence length training technique, to tackle these challenges. We decompose a dataset into a union of buckets, each containing sequences of the same size extracted from a unique document. During training, we use variable sequence length and batch size, sampling simultaneously from all buckets with a curriculum. In contrast to the concat-and-chunk baseline, which incurs a fixed attention cost at every step of training, our proposed method incurs a penalty proportional to the actual document lengths at each step, resulting in significant savings in training time. We train an 8k context-length 1B model at the same cost as a 2k context-length model trained with the baseline approach. Experiments on a web-scale corpus demonstrate that our approach significantly enhances performance on standard language evaluations and long-context benchmarks, reaching target accuracy 3x faster compared to the baseline. Our method not only enables efficient pretraining on long sequences but also scales effectively with dataset size. Lastly, we shed light on a critical yet less studied aspect of training large language models: the distribution and curriculum of sequence lengths, which results in a non-negligible difference in performance.
+
+**Visual Summary:**
+
+https://preview.redd.it/nnvi519tvj2d1.png?width=1123&format=png&auto=webp&s=334b8990f4ac2d4298e1a622d71301cd7d6beae3
+
+---
+
+### Post 112
+**r/LLMDevs** · score=22 · comments=13 · upvote_ratio=0.82 · age=39d · [permalink](https://reddit.com/r/LLMDevs/comments/1sozixb/title_unpopular_opinion_i_care_more_about_output/)
 
 **Title: Unpopular opinion: I care more about "Output Token Efficiency" than raw reasoning benchmarks now**
 
@@ -4543,7 +4584,7 @@ Why aren't more providers training their models to just output the result direct
 
 ---
 
-### Post 111
+### Post 113
 **r/MachineLearning** · score=22 · comments=15 · upvote_ratio=0.83 · age=631d · [permalink](https://reddit.com/r/MachineLearning/comments/1f88bmp/d_what_are_the_best_open_source_finetunable_large/)
 
 **[D] What are the best open source, fine-tunable, large context, encoder-decoder models today?**
@@ -4569,86 +4610,8 @@ Thank you so much!
 
 ---
 
-### Post 112
-**r/MachineLearning** · score=22 · comments=12 · upvote_ratio=0.89 · age=691d · [permalink](https://reddit.com/r/MachineLearning/comments/1dw6e1r/d_p_exponential_growth_of_context_length_in/)
-
-**[D] [P] Exponential Growth of Context Length in Language Models**
-
-https://preview.redd.it/0v289d9r2rad1.png?width=5376&format=png&auto=webp&s=014fc378d270ac8f8a7090eab1880fb381fe67f4
-
-LLMs context length sizes seem to have been growing exponentially in the last few years — from 512 tokens with T5/BERT/GPT-1, to up to 2 million with the most recent Gemini 1.5 Pro.
-
-It's unclear if the context window will continue growing at this pace, or if it will plateau at some point. How much context window becomes unnecessary?  
-
-(If we estimate 100 tokens to be about 75 words, then all 7 Harry Potter books can fit in 1.5M tokens.)
-
-----------  
-Notes on data collection:
-
-Had to track down each individual model's release blog (if there was one) and cross reference with their API docs (if it existed). Or a paper (if there was one). This field changes so fast, and also it's not uncommon for a company to release a model with X context window then 1 month later update the API docs and be like "BUT WAIT! The context length is now Y")
-
-Sharing the raw data below, since I spent so much time painstakingly collecting this data. Also, open to spot checking in case I missed something.
-
-[https://docs.google.com/spreadsheets/d/1xaU5Aj16mejjNvReQof0quwBJEXPOtN8nLsdBZZmepU/edit?gid=0#gid=0](https://docs.google.com/spreadsheets/d/1xaU5Aj16mejjNvReQof0quwBJEXPOtN8nLsdBZZmepU/edit?gid=0#gid=0)
-
----
-
-### Post 113
-**r/MachineLearning** · score=21 · comments=10 · upvote_ratio=0.81 · age=732d · [permalink](https://reddit.com/r/MachineLearning/comments/1d095cn/r_dataset_decomposition_faster_llm_training_with/)
-
-**[R] Dataset Decomposition: Faster LLM Training with Variable Sequence Length Curriculum**
-
-**TL;DR**: do NOT stuff more than one document in the context window while training an LM.
-
-**Paper:** [https://arxiv.org/abs/2405.13226](https://arxiv.org/abs/2405.13226)
-
-**Abstract:** Large language models (LLMs) are commonly trained on datasets consisting of fixed-length token sequences. These datasets are created by randomly concatenating documents of various lengths and then chunking them into sequences of a predetermined target length. However, this method of concatenation can lead to cross-document attention within a sequence, which is neither a desirable learning signal nor computationally efficient. Additionally, training on long sequences becomes computationally prohibitive due to the quadratic cost of attention. In this study, we introduce dataset decomposition, a novel variable sequence length training technique, to tackle these challenges. We decompose a dataset into a union of buckets, each containing sequences of the same size extracted from a unique document. During training, we use variable sequence length and batch size, sampling simultaneously from all buckets with a curriculum. In contrast to the concat-and-chunk baseline, which incurs a fixed attention cost at every step of training, our proposed method incurs a penalty proportional to the actual document lengths at each step, resulting in significant savings in training time. We train an 8k context-length 1B model at the same cost as a 2k context-length model trained with the baseline approach. Experiments on a web-scale corpus demonstrate that our approach significantly enhances performance on standard language evaluations and long-context benchmarks, reaching target accuracy 3x faster compared to the baseline. Our method not only enables efficient pretraining on long sequences but also scales effectively with dataset size. Lastly, we shed light on a critical yet less studied aspect of training large language models: the distribution and curriculum of sequence lengths, which results in a non-negligible difference in performance.
-
-**Visual Summary:**
-
-https://preview.redd.it/nnvi519tvj2d1.png?width=1123&format=png&auto=webp&s=334b8990f4ac2d4298e1a622d71301cd7d6beae3
-
----
-
 ### Post 114
-**r/LocalLLaMA** · score=20 · comments=4 · upvote_ratio=0.78 · age=226d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o5p4ed/i_wrote_a_2025_deep_dive_on_why_long_system/)
-
-**I wrote a 2025 deep dive on why long system prompts quietly hurt context windows, speed, and cost**
-
-Hello there!
-
-I just published a new article that breaks down what a context window is, how transformers actually process long inputs, and why bloated system prompts can lower accuracy and raise latency and spend. I talk about long context limits, prefill vs decode, KV cache pressure, prompt caching caveats, and practical guardrails for keeping prompts short without losing control.
-
-**Key ideas**
-
-* Every system token displaces conversation history and user input inside the fixed window.
-* Longer inputs increase prefill time and KV cache size, which hits time to first token and throughput.
-* Instruction dilution and lost-in-the-middle effects are real on very long inputs.
-* Prompt caching helps cost and sometimes latency, but it does not fix noisy instructions.
-* Sensible target: keep the system prompt to roughly 5 to 10 percent of the total window for most apps.
-
-I also maintain a repo that contains real system prompts from closed-source tools. It is a handy reference for how others structure roles, output formats and more.
-
-**Links**
-
-* The full article with more analysis: [Why long system prompts hurt context windows and how to fix it](https://medium.com/@lucknitelol/why-long-system-prompts-hurt-context-windows-and-how-to-fix-it-7a3696e1cdf9)
-* The GitHub repo to grab prompts: [https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
-
-Hope you find it useful!
-
----
-
-### Post 115
-**r/LocalLLaMA** · score=19 · comments=22 · upvote_ratio=0.83 · age=416d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1jt35yu/what_is_your_opinion_on_using_llama_4s_10m/)
-
-**What is your opinion on using Llama 4's 10M context window as purely a RAG engine for another LLM?**
-
-Has anybody done extensive testing on this route?  Your thought?
-
----
-
-### Post 116
-**r/LLM** · score=18 · comments=19 · upvote_ratio=0.85 · age=141d · [permalink](https://reddit.com/r/LLM/comments/1q5tipp/tested_zai_glm47_for_2_weeks_in_production_heres/)
+**r/LLM** · score=19 · comments=19 · upvote_ratio=0.88 · age=141d · [permalink](https://reddit.com/r/LLM/comments/1q5tipp/tested_zai_glm47_for_2_weeks_in_production_heres/)
 
 **Tested Z.ai (GLM-4.7) for 2 weeks in production. Here's the real performance vs Claude/GPT-4**
 
@@ -4710,8 +4673,45 @@ Getting questions about local deployment—I used vLLM with multi-GPU setup. Wil
 
 ---
 
+### Post 115
+**r/LocalLLaMA** · score=19 · comments=22 · upvote_ratio=0.82 · age=416d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1jt35yu/what_is_your_opinion_on_using_llama_4s_10m/)
+
+**What is your opinion on using Llama 4's 10M context window as purely a RAG engine for another LLM?**
+
+Has anybody done extensive testing on this route?  Your thought?
+
+---
+
+### Post 116
+**r/LocalLLaMA** · score=19 · comments=4 · upvote_ratio=0.77 · age=226d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o5p4ed/i_wrote_a_2025_deep_dive_on_why_long_system/)
+
+**I wrote a 2025 deep dive on why long system prompts quietly hurt context windows, speed, and cost**
+
+Hello there!
+
+I just published a new article that breaks down what a context window is, how transformers actually process long inputs, and why bloated system prompts can lower accuracy and raise latency and spend. I talk about long context limits, prefill vs decode, KV cache pressure, prompt caching caveats, and practical guardrails for keeping prompts short without losing control.
+
+**Key ideas**
+
+* Every system token displaces conversation history and user input inside the fixed window.
+* Longer inputs increase prefill time and KV cache size, which hits time to first token and throughput.
+* Instruction dilution and lost-in-the-middle effects are real on very long inputs.
+* Prompt caching helps cost and sometimes latency, but it does not fix noisy instructions.
+* Sensible target: keep the system prompt to roughly 5 to 10 percent of the total window for most apps.
+
+I also maintain a repo that contains real system prompts from closed-source tools. It is a handy reference for how others structure roles, output formats and more.
+
+**Links**
+
+* The full article with more analysis: [Why long system prompts hurt context windows and how to fix it](https://medium.com/@lucknitelol/why-long-system-prompts-hurt-context-windows-and-how-to-fix-it-7a3696e1cdf9)
+* The GitHub repo to grab prompts: [https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
+
+Hope you find it useful!
+
+---
+
 ### Post 117
-**r/LLMDevs** · score=18 · comments=10 · upvote_ratio=0.96 · age=65d · [permalink](https://reddit.com/r/LLMDevs/comments/1s1kl0e/how_we_built_an_agent_that_learns_from_its_own/)
+**r/LLMDevs** · score=19 · comments=10 · upvote_ratio=0.96 · age=65d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1s1kl0e/how_we_built_an_agent_that_learns_from_its_own/)
 
 **how we built an agent that learns from its own mistakes and what we learnt**
 
@@ -4744,7 +4744,68 @@ Let me know if you have any questions!
 ---
 
 ### Post 118
-**r/LLMDevs** · score=17 · comments=5 · upvote_ratio=0.95 · age=12d · [permalink](https://reddit.com/r/LLMDevs/comments/1tdvj0p/things_i_now_check_before_declaring_a_rag_agent/)
+**r/MachineLearning** · score=18 · comments=8 · upvote_ratio=0.85 · age=50d · [permalink](https://reddit.com/r/MachineLearning/comments/1senzrn/r_hybrid_attention_for_small_code_models_50x/)
+
+**[R] Hybrid attention for small code models: 50x faster inference, but data scaling still dominates**
+
+**TLDR: Forked pytorch and triton internals . Changed attention so its linear first layer , middle quadratic  layer, last linear layer**  
+**Inference got much faster with a low perplexity hit in tests .**
+
+I trained a 25.6M parameter Rust-focused language model from scratch using a byte-level GPT-style decoder.
+
+The main result is that increasing dataset size mattered more than any architectural change.
+
+Expanding the corpus from about 31MB of core Rust sources to roughly 173MB by adding a few hundred crates produced a much larger improvement than anything else. Training converged faster and reached a lower validation loss, while architectural changes had a smaller effect.
+
+Final validation loss is 0.82 with perplexity 2.15. The best checkpoint appears around step 18.5k, with mild overfitting afterward.
+
+Each layer replaces standard attention with a hybrid mechanism that combines local windowed attention and a GRU-like recurrent state, mixed through a learned gate. The local path captures short-range syntax, while the recurrent path carries compressed long-range information.
+
+This hybrid attention did not clearly improve generation quality compared to a standard setup. However, it had a large impact on inference efficiency.
+
+With a KV cache that keeps a small recent window in VRAM and compresses older tokens, inference improved from 5.6 tokens per second to 286 tokens per second on a 4060 Ti. This is about a 50x speedup without an obvious drop in output quality.
+
+The model produces plausible Rust syntax and structure, but semantic consistency is still weak and repetition is common.
+
+Next steps are to run ablations comparing hybrid, local-only, and recurrent-only variants, evaluate earlier checkpoints for generation quality, add code-specific evaluation such as parsing or compilation, and test longer context and BPE tokenization.
+
+I would be interested in feedback on evaluation methods beyond perplexity for small code models, whether hybrid local and recurrent attention has worked well in practice for code generation, and whether further gains at this scale are more likely to come from more data, longer context, or architectural changes.
+
+---
+
+### Post 119
+**r/MachineLearning** · score=18 · comments=3 · upvote_ratio=0.83 · age=69d · [permalink](https://reddit.com/r/MachineLearning/comments/1ryew3g/r_doctolora_learning_to_instantly_internalize/)
+
+**[R] Doc-to-LoRA: Learning to Instantly Internalize Contexts from Sakana AI**
+
+This is cool paper! Creating loras from docs on the fly using a hypernetwork.
+
+  
+"Long input sequences are central to in-context learning, document understanding, and multi-step reasoning of Large Language Models (LLMs). However, the quadratic attention cost of Transformers makes inference memory-intensive and slow. While context distillation (CD) can transfer information into model parameters, per-prompt distillation is impractical due to training costs and latency. To address these limitations, we propose Doc-to-LoRA (D2L), a lightweight hypernetwork that meta-learns to perform approximate CD within a single forward pass. Given an unseen prompt, D2L generates a LoRA adapter for a target LLM, enabling subsequent queries to be answered without re-consuming the original context, reducing latency and KV-cache memory consumption during inference of the target LLM. On a long-context needle-in-a-haystack task, D2L successfully learns to map contexts into adapters that store the needle information, achieving near-perfect zero-shot accuracy at sequence lengths exceeding the target LLM's native context window by more than 4x. On real-world QA datasets with limited compute, D2L outperforms standard CD while significantly reducing peak memory consumption and update latency. We envision that D2L can facilitate rapid adaptation of LLMs, opening up the possibility of frequent knowledge updates and personalized chat behavior."
+
+  
+[https://arxiv.org/abs/2602.15902](https://arxiv.org/abs/2602.15902)
+
+  
+
+
+---
+
+### Post 120
+**r/LocalLLaMA** · score=17 · comments=4 · upvote_ratio=0.84 · age=0d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tp3k64/finally_pioneering_beyond_the_local_256k_context/)
+
+**Finally pioneering beyond the local 256k context window frontier!**
+
+The autocompact at 341.5k tokens is manually set and I'll be slowly pushing it back now I'm confident there's overhead for memory eviction of key values into cache. 
+
+The question now is will the proposed fix complete in those remaining 16k tokens, as I'll be cross if the trial run fails also to produce a worthwhile outcome. 
+
+Kudos to Apple, DeepSeek and oMLX.
+
+---
+
+### Post 121
+**r/LLMDevs** · score=17 · comments=5 · upvote_ratio=0.95 · age=12d [media: image] · [permalink](https://reddit.com/r/LLMDevs/comments/1tdvj0p/things_i_now_check_before_declaring_a_rag_agent/)
 
 **Things I now check before declaring a RAG Agent "working." A short field guide from a recent Agent evaluation.**
 
@@ -4784,94 +4845,42 @@ Full write up in the comments if useful 👇
 
 ---
 
-### Post 119
-**r/LLMDevs** · score=17 · comments=4 · upvote_ratio=1.00 · age=18d · [permalink](https://reddit.com/r/LLMDevs/comments/1t8xxf7/markdown_browser_for_llms_with_mcp/)
-
-**Markdown browser for LLMs with MCP**
-
-I modified the textweb renderer built by [u/cdr420](https://www.reddit.com/user/cdr420/) ([https://www.reddit.com/r/LocalLLaMA/comments/1r90b3a/textweb\_render\_web\_pages\_as\_25kb\_text\_grids/](https://www.reddit.com/r/LocalLLaMA/comments/1r90b3a/textweb_render_web_pages_as_25kb_text_grids/))  
-to render webpages as markdown.
-
-It provides a CLI and an MCP server. Maybe it can be a helpful tool for some of you.
-
-You can find my fork here:  
-[https://github.com/woheller69/textweb](https://github.com/woheller69/textweb)
-
-It is not published as a new package, so you need to git clone it and install from there as described in the Readme.
-
----
-
-### Post 120
-**r/MachineLearning** · score=17 · comments=8 · upvote_ratio=0.82 · age=50d · [permalink](https://reddit.com/r/MachineLearning/comments/1senzrn/r_hybrid_attention_for_small_code_models_50x/)
-
-**[R] Hybrid attention for small code models: 50x faster inference, but data scaling still dominates**
-
-**TLDR: Forked pytorch and triton internals . Changed attention so its linear first layer , middle quadratic  layer, last linear layer**  
-**Inference got much faster with a low perplexity hit in tests .**
-
-I trained a 25.6M parameter Rust-focused language model from scratch using a byte-level GPT-style decoder.
-
-The main result is that increasing dataset size mattered more than any architectural change.
-
-Expanding the corpus from about 31MB of core Rust sources to roughly 173MB by adding a few hundred crates produced a much larger improvement than anything else. Training converged faster and reached a lower validation loss, while architectural changes had a smaller effect.
-
-Final validation loss is 0.82 with perplexity 2.15. The best checkpoint appears around step 18.5k, with mild overfitting afterward.
-
-Each layer replaces standard attention with a hybrid mechanism that combines local windowed attention and a GRU-like recurrent state, mixed through a learned gate. The local path captures short-range syntax, while the recurrent path carries compressed long-range information.
-
-This hybrid attention did not clearly improve generation quality compared to a standard setup. However, it had a large impact on inference efficiency.
-
-With a KV cache that keeps a small recent window in VRAM and compresses older tokens, inference improved from 5.6 tokens per second to 286 tokens per second on a 4060 Ti. This is about a 50x speedup without an obvious drop in output quality.
-
-The model produces plausible Rust syntax and structure, but semantic consistency is still weak and repetition is common.
-
-Next steps are to run ablations comparing hybrid, local-only, and recurrent-only variants, evaluate earlier checkpoints for generation quality, add code-specific evaluation such as parsing or compilation, and test longer context and BPE tokenization.
-
-I would be interested in feedback on evaluation methods beyond perplexity for small code models, whether hybrid local and recurrent attention has worked well in practice for code generation, and whether further gains at this scale are more likely to come from more data, longer context, or architectural changes.
-
----
-
-### Post 121
-**r/MachineLearning** · score=17 · comments=3 · upvote_ratio=0.85 · age=69d · [permalink](https://reddit.com/r/MachineLearning/comments/1ryew3g/r_doctolora_learning_to_instantly_internalize/)
-
-**[R] Doc-to-LoRA: Learning to Instantly Internalize Contexts from Sakana AI**
-
-This is cool paper! Creating loras from docs on the fly using a hypernetwork.
-
-  
-"Long input sequences are central to in-context learning, document understanding, and multi-step reasoning of Large Language Models (LLMs). However, the quadratic attention cost of Transformers makes inference memory-intensive and slow. While context distillation (CD) can transfer information into model parameters, per-prompt distillation is impractical due to training costs and latency. To address these limitations, we propose Doc-to-LoRA (D2L), a lightweight hypernetwork that meta-learns to perform approximate CD within a single forward pass. Given an unseen prompt, D2L generates a LoRA adapter for a target LLM, enabling subsequent queries to be answered without re-consuming the original context, reducing latency and KV-cache memory consumption during inference of the target LLM. On a long-context needle-in-a-haystack task, D2L successfully learns to map contexts into adapters that store the needle information, achieving near-perfect zero-shot accuracy at sequence lengths exceeding the target LLM's native context window by more than 4x. On real-world QA datasets with limited compute, D2L outperforms standard CD while significantly reducing peak memory consumption and update latency. We envision that D2L can facilitate rapid adaptation of LLMs, opening up the possibility of frequent knowledge updates and personalized chat behavior."
-
-  
-[https://arxiv.org/abs/2602.15902](https://arxiv.org/abs/2602.15902)
-
-  
-
-
----
-
 ### Post 122
-**r/MachineLearning** · score=17 · comments=1 · upvote_ratio=0.90 · age=300d · [permalink](https://reddit.com/r/MachineLearning/comments/1mejly0/p_tri70bpreviewsft_open_70b_parameter_llm_for/)
+**r/MachineLearning** · score=17 · comments=2 · upvote_ratio=1.00 · age=33d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1sui6je/were_opensourcing_the_first_publicly_available/)
 
-**[P] Tri-70B-preview-SFT: Open 70B Parameter LLM for Alignment Research (No RLHF) | Trillion Labs**
+**We're open-sourcing the first publicly available blood detection model: dataset, weights, and CLI [P] [R]**
 
-Hi r/MachineLearning!
+Hey all, today we're releasing BloodshotNet, the world's first open-source blood detection model. We built it primarily for Trust & Safety and content moderation use cases, the idea of acting as a front-line filter so users and human reviewers aren't exposed to graphic imagery.
 
-Our startup, Trillion Labs, just released [Tri-70B-preview-SFT](https://huggingface.co/trillionlabs/Tri-70B-preview-SFT), a 70 billion-parameter language model trained on \~1.5T tokens. Due to an unexpected compute crunch, we had to cut short on training tokens and opt for a pure supervised fine-tuning (SFT) approach—no RLHF.
+What we're open sourcing today:
 
-# Key Highlights:
+* 🤗 [Dataset](https://huggingface.co/datasets/petre-bit/BloodshotNet-Dataset?not-for-all-audiences=true): 23k+ annotated images (forensic scenes, UFC footage, horror/gore movies, surgical content) with a large hard-negative slice to keep false positives in check. It quietly crossed 7k downloads before we even officially announced
+* 🤗 [Model weights](https://huggingface.co/dennis-at-bit/BloodshotNet): YOLO26 small and nano variants (AGPL-3.0)
+* 🐙 [CLI](https://github.com/wearebit/BloodshotNet): analyze an image, folder, or video in one command, 2 lines of setup via uv
 
-* **Pure SFT, zero RLHF**: Great baseline model for alignment experiments (RLHF, RLVR, GRPO, CISPO, etc.)
-* **32K token context window**, optimized for long-context tasks
-* Strong performance benchmarks (\~Qwen-2.5-72B and LLaMA-3.1-70B), but definitely raw and unaligned
-* Optimized multilingual capabilities (primarily English, Korean; Japanese support available)
-* Introduced new techniques: **FP8 mixed precision, Scalable Softmax, and iRoPE attention**
-* Fully open-source on HuggingFace under a permissive commercial license (though experimental!)
+Performance on the small model:
 
-We’re explicitly inviting alignment researchers and NLP enthusiasts to evaluate this model. We'd greatly appreciate feedback on strengths, weaknesses, and especially any alignment issues.
+* \~0.8 precision
+* \~0.6 recall,
+* 40+ FPS even on CPU
 
-👉 [Model & Details Here](https://huggingface.co/trillionlabs/Tri-70B-preview-SFT)
+**A few things we found interesting while building this:**
 
-Happy to discuss more—ask us anything below!
+The recall number looks modest, but in practice works well for video. Blood in high-contrast action/gore scenes gets caught reliably. For borderline cases, a sliding window over 5–10 second clips is the right approach; you don't need per-frame perfection, but rather a scene-level signal.
+
+We tried open-vocabulary/text-prompt models like YOLO-E, and they genuinely struggled. Both recall and precision were bad. Our guess is a combination of filtered training data and the fact that blood has irregular enough patterns that a text description doesn't give the model much to work with. YOLO26 with ProgLoss + STAL was noticeably better, specifically for small objects like tiny droplets, and the training/augmentation tooling is just really solid.
+
+We did consider transformer architectures as they'd theoretically handle the fluid dynamics and frame-to-frame context much better. The blocker is data: annotated video datasets for this basically don't exist and are hard to produce. YOLO26 also wins on latency and training stability, so it was the right call for now.
+
+**What's next:**
+
+* Expanding the dataset, specifically, more annotated cinematic content
+* Training a YOLO26m (medium) variant
+* OpenVINO INT8 exports for faster edge inference
+
+If you want the full technical breakdown, we wrote it up here: [article](https://www.linkedin.com/pulse/bloodshotnet-open-source-blood-detection-video-film-hautelman-wo9me/)
+
+Would love to know what you end up using it for. Contributions are welcome!
 
 ---
 
@@ -4925,59 +4934,33 @@ PPS ...and I completely forgot about the "trying to make you like it is more imp
 ---
 
 ### Post 125
-**r/MachineLearning** · score=16 · comments=2 · upvote_ratio=0.95 · age=33d · [permalink](https://reddit.com/r/MachineLearning/comments/1sui6je/were_opensourcing_the_first_publicly_available/)
+**r/MachineLearning** · score=16 · comments=1 · upvote_ratio=0.90 · age=300d · [permalink](https://reddit.com/r/MachineLearning/comments/1mejly0/p_tri70bpreviewsft_open_70b_parameter_llm_for/)
 
-**We're open-sourcing the first publicly available blood detection model: dataset, weights, and CLI [P] [R]**
+**[P] Tri-70B-preview-SFT: Open 70B Parameter LLM for Alignment Research (No RLHF) | Trillion Labs**
 
-Hey all, today we're releasing BloodshotNet, the world's first open-source blood detection model. We built it primarily for Trust & Safety and content moderation use cases, the idea of acting as a front-line filter so users and human reviewers aren't exposed to graphic imagery.
+Hi r/MachineLearning!
 
-What we're open sourcing today:
+Our startup, Trillion Labs, just released [Tri-70B-preview-SFT](https://huggingface.co/trillionlabs/Tri-70B-preview-SFT), a 70 billion-parameter language model trained on \~1.5T tokens. Due to an unexpected compute crunch, we had to cut short on training tokens and opt for a pure supervised fine-tuning (SFT) approach—no RLHF.
 
-* 🤗 [Dataset](https://huggingface.co/datasets/petre-bit/BloodshotNet-Dataset?not-for-all-audiences=true): 23k+ annotated images (forensic scenes, UFC footage, horror/gore movies, surgical content) with a large hard-negative slice to keep false positives in check. It quietly crossed 7k downloads before we even officially announced
-* 🤗 [Model weights](https://huggingface.co/dennis-at-bit/BloodshotNet): YOLO26 small and nano variants (AGPL-3.0)
-* 🐙 [CLI](https://github.com/wearebit/BloodshotNet): analyze an image, folder, or video in one command, 2 lines of setup via uv
+# Key Highlights:
 
-Performance on the small model:
+* **Pure SFT, zero RLHF**: Great baseline model for alignment experiments (RLHF, RLVR, GRPO, CISPO, etc.)
+* **32K token context window**, optimized for long-context tasks
+* Strong performance benchmarks (\~Qwen-2.5-72B and LLaMA-3.1-70B), but definitely raw and unaligned
+* Optimized multilingual capabilities (primarily English, Korean; Japanese support available)
+* Introduced new techniques: **FP8 mixed precision, Scalable Softmax, and iRoPE attention**
+* Fully open-source on HuggingFace under a permissive commercial license (though experimental!)
 
-* \~0.8 precision
-* \~0.6 recall,
-* 40+ FPS even on CPU
+We’re explicitly inviting alignment researchers and NLP enthusiasts to evaluate this model. We'd greatly appreciate feedback on strengths, weaknesses, and especially any alignment issues.
 
-**A few things we found interesting while building this:**
+👉 [Model & Details Here](https://huggingface.co/trillionlabs/Tri-70B-preview-SFT)
 
-The recall number looks modest, but in practice works well for video. Blood in high-contrast action/gore scenes gets caught reliably. For borderline cases, a sliding window over 5–10 second clips is the right approach; you don't need per-frame perfection, but rather a scene-level signal.
-
-We tried open-vocabulary/text-prompt models like YOLO-E, and they genuinely struggled. Both recall and precision were bad. Our guess is a combination of filtered training data and the fact that blood has irregular enough patterns that a text description doesn't give the model much to work with. YOLO26 with ProgLoss + STAL was noticeably better, specifically for small objects like tiny droplets, and the training/augmentation tooling is just really solid.
-
-We did consider transformer architectures as they'd theoretically handle the fluid dynamics and frame-to-frame context much better. The blocker is data: annotated video datasets for this basically don't exist and are hard to produce. YOLO26 also wins on latency and training stability, so it was the right call for now.
-
-**What's next:**
-
-* Expanding the dataset, specifically, more annotated cinematic content
-* Training a YOLO26m (medium) variant
-* OpenVINO INT8 exports for faster edge inference
-
-If you want the full technical breakdown, we wrote it up here: [article](https://www.linkedin.com/pulse/bloodshotnet-open-source-blood-detection-video-film-hautelman-wo9me/)
-
-Would love to know what you end up using it for. Contributions are welcome!
+Happy to discuss more—ask us anything below!
 
 ---
 
 ### Post 126
-**r/LocalLLaMA** · score=15 · comments=4 · upvote_ratio=0.79 · age=0d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tp3k64/finally_pioneering_beyond_the_local_256k_context/)
-
-**Finally pioneering beyond the local 256k context window frontier!**
-
-The autocompact at 341.5k tokens is manually set and I'll be slowly pushing it back now I'm confident there's overhead for memory eviction of key values into cache. 
-
-The question now is will the proposed fix complete in those remaining 16k tokens, as I'll be cross if the trial run fails also to produce a worthwhile outcome. 
-
-Kudos to Apple, DeepSeek and oMLX.
-
----
-
-### Post 127
-**r/MachineLearning** · score=15 · comments=4 · upvote_ratio=1.00 · age=441d · [permalink](https://reddit.com/r/MachineLearning/comments/1j9zsy2/r_slim_attention_cut_your_context_memory_in_half/)
+**r/MachineLearning** · score=16 · comments=4 · upvote_ratio=1.00 · age=441d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1j9zsy2/r_slim_attention_cut_your_context_memory_in_half/)
 
 **[R] Slim attention: cut your context memory in half without loss of accuracy**
 
@@ -4991,139 +4974,8 @@ For questions/comments: [info@openmachine.ai](mailto:info@openmachine.ai)
 
 ---
 
-### Post 128
-**r/MachineLearning** · score=14 · comments=9 · upvote_ratio=0.72 · age=831d · [permalink](https://reddit.com/r/MachineLearning/comments/1asi6rh/d_input_token_size_vs_context_window_in_llms/)
-
-**[D] Input Token size vs Context Window in LLM's**
-
-TL;DR - How does Input Token Size relate to context window size? ChatGPT (128K context - 4096 input token limit) What about Gemini 1.5 (1M context window - ??? input token limit)
-
-Since the Gemini 1.5 launched, I've been reading up more on it to see if it can replace the ChatGPT 3.5 we're using. Our use case has a lot of input text and we break it down into smaller texts and pass it to ChatGPT, because the input token size is 4096, I started thinking that since Gemini 1.5 has a 1M context window, maybe that'll mean we can pass all our text at once. Just realised that ChatGPT3.5 also has a 128K context window, but the input token limit is 4096 tokens? 
-
-So, is the input token limit proportional to the context window somehow? or is it just an API constraint and has nothing to do with the model?
-
----
-
-### Post 129
-**r/LLM** · score=13 · comments=4 · upvote_ratio=1.00 · age=0d · [permalink](https://reddit.com/r/LLM/comments/1tp1135/minicpm5_1b_now_open_source_benchmarks_are_kind/)
-
-**MiniCPM5 1B (now open source) benchmarks are kind of absurd**
-
-OpenBMB just put out MiniCPM5 1B and the numbers on this thing are wild for the size. 
-
-1.08B params, tops the Artificial Analysis Intelligence Index for every open model under 2B, and somehow beats Qwen3.5 2B which has literally double the parameters.
-
-The whole thing is Apache 2.0 with weights, training data, and deployment code all published. 
-
-Quantized to INT4 it sits at 0.5GB, so you can run it on a phone. 131K context window, standard LlamaForCausalLM architecture, so Ollama, vLLM, llama.cpp, all the usual stuff loads it with zero custom setup.
-
-Crazy!
-
----
-
-### Post 130
-**r/LLMDevs** · score=13 · comments=10 · upvote_ratio=1.00 · age=37d · [permalink](https://reddit.com/r/LLMDevs/comments/1sqyyg4/the_best_way_to_embed_query_a_millionline_code/)
-
-**The Best Way to Embed & Query a Million-Line Code Repo.**
-
-I've been wrestling with this for a few months now  & Got done with it a week Ago. wanted to see how others are approaching it. the context: internal monorepo, roughly 1.2 million lines across python, typescript, go, and some legacy java. the goal is semantic code search plus rag for an internal coding assistant.
-
-This was from an Enterprise Client my org work for. 
-
-**My solution:**   
-  
-**chunking strategy matters more than the model at first.** my initial mistake was treating code like prose and chunking by token count. that splits functions mid-logic, separates methods from their class context, and breaks the docstring away from the function it describes. retrieval quality was terrible. switching to ast-based chunking (one function or class per chunk, with its docstring and imports attached) fixed more problems than any model change did.
-
-**most general embedding models fall apart on code.** i tried openai text-embedding-3-large first because it was the default everyone reaches for. it's fine for english-to-english retrieval but the gap between "i want to deduplicate a list while preserving order" and a function called `uniq_ordered` that uses `dict.fromkeys` is too wide for it to bridge reliably.
-
-**Used zembed-1 (OpenWeight) Model.** it's a top scorer on code benchmarks at 0.6452 ndcg@10, and more importantly it has a 32k context window. that meant i could embed entire functions, even large ones, as single coherent chunks without splitting them. for a million-line repo that's the difference between retrieval that works and retrieval that technically runs.
-
-**reranking is not optional at this scale.** embedding search gets you the top 50 candidates. a reranker gets you the top 5 that are actually relevant. i used zerank-2 on top of the embeddings and the quality jump is bigger than any other single change i made.
-
-**metadata filtering before vector search saves you.** on a million-line repo, searching the whole vector space every time is wasteful. filter by language, directory, or module first, then run the vector search on the subset. query latency dropped a lot once i added this.
-
-**handle code and docs as the same index, not separate ones.** readmes, inline comments, and docstrings are where a lot of the "what does this do" signal actually lives. splitting them into a separate index means your search has to query twice and merge, which almost never works well. one unified index with good chunking handles both.
-
-a few things i'm still figuring out:
-
-* how to handle stale embeddings when code changes frequently. full reindex is expensive, incremental is fiddly
-* whether to embed test files alongside source or separately
-* how much to weight recent commits vs older stable code in ranking
-
-curious how others are doing this. are you using a specialized code model or a general one? and what's your chunking strategy looking like?
-
----
-
-### Post 131
-**r/MachineLearning** · score=13 · comments=10 · upvote_ratio=0.88 · age=177d · [permalink](https://reddit.com/r/MachineLearning/comments/1pbang5/d_llm_finetuning_cpt_on_71m_short_dialectal/)
-
-**[D] LLM Fine-Tuning: CPT on 71M Short Dialectal Tokens (256 Max Len) - How to Ensure Long-Form Generation Later?**
-
-Hello,
-
-I'm working on Continued Pre-Training (CPT) for a Gemma 4B/12B model on a social media dataset containing a specific arabic dialect (a low resource language). My goal is to eventually use this model for complex, long-form QA about local history and geography, answered in in this dialect.
-
-My token analysis has presented a classic challenge:
-
-||
-||
-|**Metric**|**Value**|**Implication**|
-|**Total Corpus**|71.76 Million Tokens|Good size for CPT.|
-|**95th Percentile**|109 tokens|95% of data is very short.|
-|**CPT Max Sequence Length**|**256 tokens**|Recommended for efficiency (captures >99% of data via packing).|
-
-
-
-# The Dilemma
-
-
-
-If the CPT phase is trained almost entirely on sequences packed to a max length of **256 tokens**, I worry this will fundamentally bias the model towards short, social media-style outputs, making it incapable of generating long, multi-paragraph factual answers needed for the final QA task.
-
-
-
-# Proposed Solution (Seeking Review)
-
-
-
-I believe the fix lies in separating the two training phases:
-
-
-
-# Phase 1: Continued Pre-Training (CPT) - Efficiency Focus
-
-
-
-* **Goal:** Inject local dialect fluency and domain facts (via blended modern standard arabic data).
-* **Method:** **Data Concatenation/Packing.** I will concatenate multiple short posts, separated by `<eos>`, into sequences of exactly **256 tokens**.
-* **Rationale:** This ensures **maximum efficiency** and uses every single one of my 71M tokens effectively. Since CPT's goal is weight adjustment (vocabulary/grammar), the short sequence length is acceptable here.
-
-
-
-# Phase 2: Instruction Tuning (IT) - Context and Length Focus
-
-
-
-* **Goal:** Teach the model *how* to use the knowledge and *how* to respond with long, structured answers.
-* **Method 1 (Data):** Generate **synthetic multi-turn conversations**  where the **desired responses are intentionally long** (300-500 tokens). Crucially, these conversations must use the **Target dialect** (learned in CPT) for fluency.
-* **Method 2 (Context Window):** For the IT phase, I will increase the `max_seq_length` to **4,096** (or perhaps 8,192, depending on my GPU memory). This allows the model to see, process, and learn from long, complex conversational histories and detailed factual prompts.
-
-
-
-# Core Question
-
-
-
-**Does CPT at a short max length (256) negatively impact the model's ability to generate long sequences if the subsequent Instruction Tuning is performed with a much larger context window (4096) and long target responses?**
-
-I want to confirm that the short-context CPT won't permanently bottleneck the model's long-form generative capacity, which should be inherent from its original pre-training.
-
-Any feedback on this two-phase strategy or common pitfalls to avoid when transitioning between sequence lengths would be greatly appreciated!
-
----
-
-### Post 132
-**r/MachineLearning** · score=13 · comments=14 · upvote_ratio=0.71 · age=461d · [permalink](https://reddit.com/r/MachineLearning/comments/1iu4ymf/d_enriching_token_embedding_with_last_hidden_state/)
+### Post 127
+**r/MachineLearning** · score=15 · comments=14 · upvote_ratio=0.76 · age=461d · [permalink](https://reddit.com/r/MachineLearning/comments/1iu4ymf/d_enriching_token_embedding_with_last_hidden_state/)
 
 **[D] Enriching token embedding with last hidden state?**
 
@@ -5188,8 +5040,25 @@ What do you guys think? Has this already been tried somewhere? Is there a fundam
 
 ---
 
-### Post 133
-**r/LLM** · score=12 · comments=4 · upvote_ratio=0.77 · age=13d · [permalink](https://reddit.com/r/LLM/comments/1td7dzn/gemma426ba4b_uncensored_balanced_is_out_with_k_p/)
+### Post 128
+**r/LLM** · score=14 · comments=4 · upvote_ratio=1.00 · age=0d [media: image] · [permalink](https://reddit.com/r/LLM/comments/1tp1135/minicpm5_1b_now_open_source_benchmarks_are_kind/)
+
+**MiniCPM5 1B (now open source) benchmarks are kind of absurd**
+
+OpenBMB just put out MiniCPM5 1B and the numbers on this thing are wild for the size. 
+
+1.08B params, tops the Artificial Analysis Intelligence Index for every open model under 2B, and somehow beats Qwen3.5 2B which has literally double the parameters.
+
+The whole thing is Apache 2.0 with weights, training data, and deployment code all published. 
+
+Quantized to INT4 it sits at 0.5GB, so you can run it on a phone. 131K context window, standard LlamaForCausalLM architecture, so Ollama, vLLM, llama.cpp, all the usual stuff loads it with zero custom setup.
+
+Crazy!
+
+---
+
+### Post 129
+**r/LLM** · score=14 · comments=4 · upvote_ratio=0.81 · age=13d · [permalink](https://reddit.com/r/LLM/comments/1td7dzn/gemma426ba4b_uncensored_balanced_is_out_with_k_p/)
 
 **Gemma4-26B-A4B Uncensored Balanced is out with K_P quants!**
 
@@ -5293,89 +5162,8 @@ This legitimately took me over 1 month of non-stop work. Targeting 0 refusals in
 
 ---
 
-### Post 134
-**r/LocalLLaMA** · score=12 · comments=30 · upvote_ratio=0.61 · age=75d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rso083/simple_trick_that_cuts_context_usage_70_on_local/)
-
-**Simple trick that cuts context usage ~70% on local models**
-
- Local models have tight context windows. I got tired of hitting limits feeding them large docs.                                                                                                                                             Made a dead simple convention: annotate your markdown blocks with \[SPEC\], \[NOTE\], \[BUG\] etc. Then only load the block types you actually need for the task.
-
-Fixing a bug? Load \[BUG\] + \[SPEC\], skip everything else. 8k → 2.4k tokens.
-
- with any model, any framework. Just text.
-
-Works
-
-this is like democracy not perfect but we dont have anything better
-
-  [github.com/catcam/hads](http://github.com/catcam/hads)
-
----
-
-### Post 135
-**r/LocalLLaMA** · score=12 · comments=30 · upvote_ratio=0.75 · age=9d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1th8l5e/is_there_any_3b_model_with_usable_200k_context/)
-
-**Is there any <3B model with usable 200k+ context window?**
-
-I need a small model for processing conversation transcripts from larger models, so need usable context window out to at least 200k tokens. I know some models claim to support this, but I don’t know which are actually good at this in practice.  
-Also desirable: low hallucination rate, not super verbose.
-
-Some clarifications: this is for an interpretability project that operates entirely in prefill — I have no need to actually output tokens from the model. Size target is not a memory issue but rather prefill latency and throughput with 3B being the sweetspot of “probably fast enough” and “proven to be smart enough for this task in my experiments so far.”
-
-Looks like qwen 3.5-2B has the best potential of meeting these requirements, will see if it works!
-
----
-
-### Post 136
-**r/MachineLearning** · score=12 · comments=14 · upvote_ratio=0.88 · age=897d · [permalink](https://reddit.com/r/MachineLearning/comments/18grro6/d_more_complex_rag_llm_bot_pipeline/)
-
-**[D] More complex RAG LLM bot pipeline**
-
-It's easy to create a RAG-enabled bot. But what I want to know, what's the best way to make the bot choose whether it needs additional info from vector database or not? I want to make a seamless user experience, so, for example, if a person wants to summarize the conversation, the pipeline shouldn't fetch data from vector database (as it won't need it; it rather should get more messages from the dialog as context). I see multiple solutions there:
-
-1. Don't do anything, just send the dialog and context to LLM (will not work for 7B models, as they have small context window and will hallucinate/mix up the context and dialog)
-2. Ask LLM. The pipeline would look like: user sends a message - send the whole dialog to LLM, ask it "do you need additional info like \[vector database info example\] to answer last message?", after that either add info from database, or more messages from the dialog, and send it all to LLM
-3. A pipeline I came up myself: Summarize the dialog into one query to LLM based on last message; send this query to LLM, but also send context from vector database - ask LLM whether the info from database helps to answer the question or not; based on the answer, either send the query with database context to LLM as final query, or send it the dialog as context, no data from database.   
-
-Have you encountered this problem? What would be the best solution?
-
----
-
-### Post 137
-**r/LocalLLaMA** · score=11 · comments=11 · upvote_ratio=0.83 · age=66d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s0u9mj/is_bruteforcing_a_1m_token_context_window_the/)
-
-**Is brute-forcing a 1M token context window the right approach?**
-
-I am trying to query and extract information from a large, semi-structured org-mode file (with hierarchical entries and cross links) of about 800000 tokens length (depending on LLM, file size is about 2.5MB). This is basically a notes file spanning about 10 years of practical information of various kind, and definitively way too long to remember what's all inside. The file cross-references also elements of a maildir directory with ca 100000 mails.
-
-I tried to directly feed that org-mode file into self-hosted LLMs by passing a "--ctx-size 0" (= native 1048576 tokens context window), and that works with:
-
-* Qwen3-Coder-30B-A3B-Instruct-1M-GGUF BF16
-* nvidia_Llama-3.1-8B-UltraLong-4M-Instruct-GGUF BF16
-* Meta/Llama-4-Scout-17B-16E-Instruct-GGUF/UD-Q4_K_XL
-* NVIDIA-Nemotron-3-Nano-30B-A3B/UD-Q5_K_XL and UD-Q8_K_XL
-* NVIDIA-Nemotron-3-Super-120B-A12B-GGUF UD-IQ4_XS / UD-Q5_K_S / UD-Q8_K_XL / BF16 
-
-I use llama.cpp.
-
-Prefill takes between 90s and 60m (PP between 4700 t/s and 220 t/s), depending on size of the LLM, and token generation after uploading the org-mode file is between 90 and 24 t/s.
-
-Hardware is a Zen5 32-core Threadripper Pro with 512GB of ECC RAM and dual RTX5090.
-
-Yet, — results are mixed, at best. If I simply ask for factual information I do know is in the file, it is frequently answered wrong or distorted, and more general questions result in BS or at least in something totally unusable. A frequent pattern of failure in the answers is confusing and conflating similar events that are noted in the file.
-
-This is a totally different experience than simply chatting with those same models without the enormous 1m token context window, and then the models are actually very good.
-
-Is "--temp" a relevant setting for this use case?
-
-The idea to throw the file directly at a 1M token context model originated as a means to avoid the complexities of a full RAG pipeline.
-
-Why do those LLMs fail with very long contexts and what would be a better tool to make this info (file and maildir) transparent and operable?
-
----
-
-### Post 138
-**r/LLMDevs** · score=11 · comments=25 · upvote_ratio=0.62 · age=44d · [permalink](https://reddit.com/r/LLMDevs/comments/1skoybj/introducing_lean_a_format_that_beats_json_toon/)
+### Post 130
+**r/LLMDevs** · score=14 · comments=25 · upvote_ratio=0.65 · age=44d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1skoybj/introducing_lean_a_format_that_beats_json_toon/)
 
 **Introducing LEAN, a format that beats JSON, TOON, and ZON on token efficiency (with interactive playground)**
 
@@ -5431,49 +5219,216 @@ TypeScript library, zero dependencies, MIT: [https://github.com/fiialkod/lean-f
 
 ---
 
-### Post 139
-**r/LLMDevs** · score=11 · comments=16 · upvote_ratio=0.93 · age=26d · [permalink](https://reddit.com/r/LLMDevs/comments/1t0rl5j/selfhosted_llm_on_gcp_1h100_1l4_for_legal_rag_in/)
+### Post 131
+**r/LLMDevs** · score=14 · comments=4 · upvote_ratio=0.90 · age=18d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1t8xxf7/markdown_browser_for_llms_with_mcp/)
 
-**Self-hosted LLM on GCP (1×H100 + 1×L4) for legal RAG in European languages — looking for advice**
+**Markdown browser for LLMs with MCP**
 
-Self-hosted LLM on GCP (1×H100 + 1×L4) for legal RAG in European languages — looking for advice
+I modified the textweb renderer built by [u/cdr420](https://www.reddit.com/user/cdr420/) ([https://www.reddit.com/r/LocalLLaMA/comments/1r90b3a/textweb\_render\_web\_pages\_as\_25kb\_text\_grids/](https://www.reddit.com/r/LocalLLaMA/comments/1r90b3a/textweb_render_web_pages_as_25kb_text_grids/))  
+to render webpages as markdown.
 
-Hey,
+It provides a CLI and an MCP server. Maybe it can be a helpful tool for some of you.
 
-I'm planning to migrate a production RAG system from Azure OpenAI (currently using 4o + 4.1 for different agents) to a self-hosted setup on GCP. Looking for advice from people who've done similar migrations.
+You can find my fork here:  
+[https://github.com/woheller69/textweb](https://github.com/woheller69/textweb)
 
-Setup I'm considering:  
-\- 1× H100 80GB for the main LLM  
-\- 1× L4 for embeddings + reranker  
-\- Possibly 2× H100 if a meaningfully better model justifies it
-
-Workload:  
-\- RAG with multiple agents (currently split between GPT-4o and GPT-4.1 depending on task complexity)  
-\- \~2,500 documents/day, batched in \~500–600 packages of 5–6 docs each, 20–30 A4 pages per doc  
-\- Processing window: 8h/day (8 AM–5 PM), so \~310 docs/h peak  
-\- European languages, legal domain, \*\*zero English content\*\*  
-\- Speed matters — needs to fit the 8h window comfortably
-
-Quality bar:  
-I've gotten current setup to \~90% satisfaction/accuracy through prompt engineering. Looking for a self-hostable model that matches or slightly beats this. Anything significantly better that fits on a single H100 would be a huge win.
-
-Cost context:  
-Current Azure spend is \~$62k USD). Self-host math works even at modest savings, but the bigger drivers are data residency and predictable per-doc cost as we scale questionnaires.
-
-Models I'm currently looking at:  
-\- Qwen3-32B (Apache 2.0, strong multilingual, fits 1×H100 at FP8 with KV headroom)  
-\- Possibly Qwen3.5 / Qwen3.6 variants if anyone has experience with them on legal text  
-\- Mistral-Small-3.2-24B as a backup option
-
-1.	⁠Anyone running Qwen3-32B (or newer Qwen variants) in production on legal/regulatory text in non-English European languages? How does it compare to GPT-4.1 on instruction following and structured JSON output?  
-2.	⁠Is there anything in the 30B–70B range that would meaningfully beat Qwen3-32B on European legal text and still fit on 1×H100 FP8?  
-3.	⁠Worth jumping to 2×H100 for something like Mistral Medium 3.5 or GLM-4.5-Air, or is that diminishing returns for extractive RAG?  
-4.	⁠vLLM vs SGLang for this workload (lots of shared system prompts across agents — prefix caching is interesting)?  
-5.	⁠Any gotchas with H100 capacity in EU GCP regions (Frankfurt/Belgium)?
+It is not published as a new package, so you need to git clone it and install from there as described in the Readme.
 
 ---
 
-### Post 140
+### Post 132
+**r/MachineLearning** · score=14 · comments=9 · upvote_ratio=0.72 · age=831d · [permalink](https://reddit.com/r/MachineLearning/comments/1asi6rh/d_input_token_size_vs_context_window_in_llms/)
+
+**[D] Input Token size vs Context Window in LLM's**
+
+TL;DR - How does Input Token Size relate to context window size? ChatGPT (128K context - 4096 input token limit) What about Gemini 1.5 (1M context window - ??? input token limit)
+
+Since the Gemini 1.5 launched, I've been reading up more on it to see if it can replace the ChatGPT 3.5 we're using. Our use case has a lot of input text and we break it down into smaller texts and pass it to ChatGPT, because the input token size is 4096, I started thinking that since Gemini 1.5 has a 1M context window, maybe that'll mean we can pass all our text at once. Just realised that ChatGPT3.5 also has a 128K context window, but the input token limit is 4096 tokens? 
+
+So, is the input token limit proportional to the context window somehow? or is it just an API constraint and has nothing to do with the model?
+
+---
+
+### Post 133
+**r/LocalLLaMA** · score=13 · comments=30 · upvote_ratio=0.62 · age=75d [gh: 2] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rso083/simple_trick_that_cuts_context_usage_70_on_local/)
+
+**Simple trick that cuts context usage ~70% on local models**
+
+ Local models have tight context windows. I got tired of hitting limits feeding them large docs.                                                                                                                                             Made a dead simple convention: annotate your markdown blocks with \[SPEC\], \[NOTE\], \[BUG\] etc. Then only load the block types you actually need for the task.
+
+Fixing a bug? Load \[BUG\] + \[SPEC\], skip everything else. 8k → 2.4k tokens.
+
+ with any model, any framework. Just text.
+
+Works
+
+this is like democracy not perfect but we dont have anything better
+
+  [github.com/catcam/hads](http://github.com/catcam/hads)
+
+---
+
+### Post 134
+**r/MachineLearning** · score=13 · comments=6 · upvote_ratio=0.93 · age=45d [gh: 2] · [permalink](https://reddit.com/r/MachineLearning/comments/1sjkmwz/kiv_1m_token_context_window_on_a_rtx_4070_12gb/)
+
+**KIV: 1M token context window on a RTX 4070 (12GB VRAM), no retraining, drop-in HuggingFace cache replacement - Works with any model that uses DynamicCache [P]**
+
+Been working on this for a bit and figured it was ready to share. KIV (K-Indexed V Materialization) is a middleware layer that replaces the standard KV cache in HuggingFace transformers with a tiered retrieval system. The short version: it keeps recent tokens exact in VRAM, moves old K/V to system RAM, and uses K vectors as a search index to pull back only the \~256 most relevant V entries per decode step.
+
+Results on a 4070 12GB with Gemma 4 E2B (4-bit):
+
+* 1M tokens, 12MB KIV VRAM overhead, \~6.5GB total GPU usage
+* 4.1 tok/s at 1M context (8-10 tok/s on GPU time), 12.9 tok/s at 4K
+* 70/70 needle-in-haystack tests passed across 4K-32K
+* Perfect phonebook lookup (unique names) at 58K tokens
+* Prefill at 1M takes about 4.3 minutes (one-time cost)
+* Decode is near-constant regardless of context length
+
+The core finding that makes this work: K vectors are smooth and structured, which makes them great search indices. V vectors are high-entropy and chaotic, so don't try to compress them, just retrieve them on demand. Use K to decide which V entries deserve to exist in VRAM at any given step.
+
+No model weights are modified. No retraining or distillation. It hooks into the HuggingFace cache interface and registers a custom attention function. The model has no idea it's talking to a tiered memory system. Works with any model that uses DynamicCache. Tested on Gemma 4, Qwen2.5, TinyLlama, and Phi-3.5 across MQA/GQA/MHA.
+
+There are real limitations and I'm upfront about them in the repo. Bounded prefill loses some info for dense similar-looking data. Collision disambiguation doesn't work but that's the 4-bit 2B model struggling, not the cache. Two-hop reasoning fails for the same reason. CPU RAM scales linearly (5.8GB at 1M tokens).
+
+Still actively optimizing decode speed, especially at longer contexts. The current bottleneck is CPU-to-GPU transfer for retrieved tokens, not the model itself. Plenty of room to improve here.
+
+GitHub: [github.com/Babyhamsta/KIV](https://github.com/Babyhamsta/KIV) (can be installed as a local pip package, no official pip package yet)
+
+Happy to answer questions about the architecture or results. Would love to see what happens on bigger models with more VRAM if anyone wants to try it.
+
+---
+
+### Post 135
+**r/MachineLearning** · score=13 · comments=14 · upvote_ratio=0.93 · age=897d · [permalink](https://reddit.com/r/MachineLearning/comments/18grro6/d_more_complex_rag_llm_bot_pipeline/)
+
+**[D] More complex RAG LLM bot pipeline**
+
+It's easy to create a RAG-enabled bot. But what I want to know, what's the best way to make the bot choose whether it needs additional info from vector database or not? I want to make a seamless user experience, so, for example, if a person wants to summarize the conversation, the pipeline shouldn't fetch data from vector database (as it won't need it; it rather should get more messages from the dialog as context). I see multiple solutions there:
+
+1. Don't do anything, just send the dialog and context to LLM (will not work for 7B models, as they have small context window and will hallucinate/mix up the context and dialog)
+2. Ask LLM. The pipeline would look like: user sends a message - send the whole dialog to LLM, ask it "do you need additional info like \[vector database info example\] to answer last message?", after that either add info from database, or more messages from the dialog, and send it all to LLM
+3. A pipeline I came up myself: Summarize the dialog into one query to LLM based on last message; send this query to LLM, but also send context from vector database - ask LLM whether the info from database helps to answer the question or not; based on the answer, either send the query with database context to LLM as final query, or send it the dialog as context, no data from database.   
+
+Have you encountered this problem? What would be the best solution?
+
+---
+
+### Post 136
+**r/LocalLLaMA** · score=12 · comments=30 · upvote_ratio=0.75 · age=9d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1th8l5e/is_there_any_3b_model_with_usable_200k_context/)
+
+**Is there any <3B model with usable 200k+ context window?**
+
+I need a small model for processing conversation transcripts from larger models, so need usable context window out to at least 200k tokens. I know some models claim to support this, but I don’t know which are actually good at this in practice.  
+Also desirable: low hallucination rate, not super verbose.
+
+Some clarifications: this is for an interpretability project that operates entirely in prefill — I have no need to actually output tokens from the model. Size target is not a memory issue but rather prefill latency and throughput with 3B being the sweetspot of “probably fast enough” and “proven to be smart enough for this task in my experiments so far.”
+
+Looks like qwen 3.5-2B has the best potential of meeting these requirements, will see if it works!
+
+---
+
+### Post 137
+**r/LLMDevs** · score=12 · comments=10 · upvote_ratio=0.94 · age=37d · [permalink](https://reddit.com/r/LLMDevs/comments/1sqyyg4/the_best_way_to_embed_query_a_millionline_code/)
+
+**The Best Way to Embed & Query a Million-Line Code Repo.**
+
+I've been wrestling with this for a few months now  & Got done with it a week Ago. wanted to see how others are approaching it. the context: internal monorepo, roughly 1.2 million lines across python, typescript, go, and some legacy java. the goal is semantic code search plus rag for an internal coding assistant.
+
+This was from an Enterprise Client my org work for. 
+
+**My solution:**   
+  
+**chunking strategy matters more than the model at first.** my initial mistake was treating code like prose and chunking by token count. that splits functions mid-logic, separates methods from their class context, and breaks the docstring away from the function it describes. retrieval quality was terrible. switching to ast-based chunking (one function or class per chunk, with its docstring and imports attached) fixed more problems than any model change did.
+
+**most general embedding models fall apart on code.** i tried openai text-embedding-3-large first because it was the default everyone reaches for. it's fine for english-to-english retrieval but the gap between "i want to deduplicate a list while preserving order" and a function called `uniq_ordered` that uses `dict.fromkeys` is too wide for it to bridge reliably.
+
+**Used zembed-1 (OpenWeight) Model.** it's a top scorer on code benchmarks at 0.6452 ndcg@10, and more importantly it has a 32k context window. that meant i could embed entire functions, even large ones, as single coherent chunks without splitting them. for a million-line repo that's the difference between retrieval that works and retrieval that technically runs.
+
+**reranking is not optional at this scale.** embedding search gets you the top 50 candidates. a reranker gets you the top 5 that are actually relevant. i used zerank-2 on top of the embeddings and the quality jump is bigger than any other single change i made.
+
+**metadata filtering before vector search saves you.** on a million-line repo, searching the whole vector space every time is wasteful. filter by language, directory, or module first, then run the vector search on the subset. query latency dropped a lot once i added this.
+
+**handle code and docs as the same index, not separate ones.** readmes, inline comments, and docstrings are where a lot of the "what does this do" signal actually lives. splitting them into a separate index means your search has to query twice and merge, which almost never works well. one unified index with good chunking handles both.
+
+a few things i'm still figuring out:
+
+* how to handle stale embeddings when code changes frequently. full reindex is expensive, incremental is fiddly
+* whether to embed test files alongside source or separately
+* how much to weight recent commits vs older stable code in ranking
+
+curious how others are doing this. are you using a specialized code model or a general one? and what's your chunking strategy looking like?
+
+---
+
+### Post 138
+**r/MachineLearning** · score=12 · comments=10 · upvote_ratio=0.84 · age=177d · [permalink](https://reddit.com/r/MachineLearning/comments/1pbang5/d_llm_finetuning_cpt_on_71m_short_dialectal/)
+
+**[D] LLM Fine-Tuning: CPT on 71M Short Dialectal Tokens (256 Max Len) - How to Ensure Long-Form Generation Later?**
+
+Hello,
+
+I'm working on Continued Pre-Training (CPT) for a Gemma 4B/12B model on a social media dataset containing a specific arabic dialect (a low resource language). My goal is to eventually use this model for complex, long-form QA about local history and geography, answered in in this dialect.
+
+My token analysis has presented a classic challenge:
+
+||
+||
+|**Metric**|**Value**|**Implication**|
+|**Total Corpus**|71.76 Million Tokens|Good size for CPT.|
+|**95th Percentile**|109 tokens|95% of data is very short.|
+|**CPT Max Sequence Length**|**256 tokens**|Recommended for efficiency (captures >99% of data via packing).|
+
+
+
+# The Dilemma
+
+
+
+If the CPT phase is trained almost entirely on sequences packed to a max length of **256 tokens**, I worry this will fundamentally bias the model towards short, social media-style outputs, making it incapable of generating long, multi-paragraph factual answers needed for the final QA task.
+
+
+
+# Proposed Solution (Seeking Review)
+
+
+
+I believe the fix lies in separating the two training phases:
+
+
+
+# Phase 1: Continued Pre-Training (CPT) - Efficiency Focus
+
+
+
+* **Goal:** Inject local dialect fluency and domain facts (via blended modern standard arabic data).
+* **Method:** **Data Concatenation/Packing.** I will concatenate multiple short posts, separated by `<eos>`, into sequences of exactly **256 tokens**.
+* **Rationale:** This ensures **maximum efficiency** and uses every single one of my 71M tokens effectively. Since CPT's goal is weight adjustment (vocabulary/grammar), the short sequence length is acceptable here.
+
+
+
+# Phase 2: Instruction Tuning (IT) - Context and Length Focus
+
+
+
+* **Goal:** Teach the model *how* to use the knowledge and *how* to respond with long, structured answers.
+* **Method 1 (Data):** Generate **synthetic multi-turn conversations**  where the **desired responses are intentionally long** (300-500 tokens). Crucially, these conversations must use the **Target dialect** (learned in CPT) for fluency.
+* **Method 2 (Context Window):** For the IT phase, I will increase the `max_seq_length` to **4,096** (or perhaps 8,192, depending on my GPU memory). This allows the model to see, process, and learn from long, complex conversational histories and detailed factual prompts.
+
+
+
+# Core Question
+
+
+
+**Does CPT at a short max length (256) negatively impact the model's ability to generate long sequences if the subsequent Instruction Tuning is performed with a much larger context window (4096) and long target responses?**
+
+I want to confirm that the short-context CPT won't permanently bottleneck the model's long-form generative capacity, which should be inherent from its original pre-training.
+
+Any feedback on this two-phase strategy or common pitfalls to avoid when transitioning between sequence lengths would be greatly appreciated!
+
+---
+
+### Post 139
 **r/MachineLearning** · score=11 · comments=33 · upvote_ratio=0.59 · age=549d · [permalink](https://reddit.com/r/MachineLearning/comments/1gys51e/d_emergent_cognitive_pathways_in_transformer/)
 
 **[D] Emergent Cognitive Pathways In Transformer Models. Addressing Fundamental Flaws About Limits.**
@@ -5516,7 +5471,7 @@ The non-linearity of feedforward networks and their high-dimensional spaces enab
 
 ---
 
-### Post 141
+### Post 140
 **r/MachineLearning** · score=11 · comments=3 · upvote_ratio=0.92 · age=370d · [permalink](https://reddit.com/r/MachineLearning/comments/1kslzht/q_d_what_are_the_stateoftheart_techniques_for/)
 
 **[Q] [D] What are the state-of-the-art techniques for large context sizes?**
@@ -5538,8 +5493,8 @@ Sorry for the wall of questions. I’d really appreciate any clarity or pointers
 
 ---
 
-### Post 142
-**r/LLM** · score=10 · comments=4 · upvote_ratio=1.00 · age=295d · [permalink](https://reddit.com/r/LLM/comments/1mivddu/we_made_dynamic_sparse_attention_that_actually/)
+### Post 141
+**r/LLM** · score=10 · comments=4 · upvote_ratio=0.92 · age=295d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1mivddu/we_made_dynamic_sparse_attention_that_actually/)
 
 **We made Dynamic Sparse Attention that actually works. It’s in Hugging Face Transformers now.**
 
@@ -5580,7 +5535,7 @@ We’re also looking for collaborators and people to chat with, so if you’re i
 
 ---
 
-### Post 143
+### Post 142
 **r/LocalLLaMA** · score=10 · comments=22 · upvote_ratio=0.92 · age=319d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1lxuu5m/how_does_having_a_very_long_context_window_impact/)
 
 **How does having a very long context window impact performance?**
@@ -5601,8 +5556,17 @@ So many questions, I’ll probably ask further clarifying questions in the comme
 
 ---
 
+### Post 143
+**r/LLMDevs** · score=10 · comments=9 · upvote_ratio=1.00 · age=445d · [permalink](https://reddit.com/r/LLMDevs/comments/1j6vr9j/infinite_context_window_llms/)
+
+**Infinite context window llms**
+
+Do you think some day LLMs with infinite context windows Will be possível? What advancements would be necessary so this can be possible?
+
+---
+
 ### Post 144
-**r/LLMDevs** · score=10 · comments=20 · upvote_ratio=0.92 · age=40d · [permalink](https://reddit.com/r/LLMDevs/comments/1soiatd/update_on_my_february_posts_about_replacing_rag/)
+**r/LLMDevs** · score=10 · comments=20 · upvote_ratio=0.92 · age=40d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1soiatd/update_on_my_february_posts_about_replacing_rag/)
 
 **Update on my February posts about replacing RAG retrieval with NL querying — some things I've learned from actually building it**
 
@@ -5629,32 +5593,49 @@ Still in the research and build phase. For anyone curious about the ad hoc syste
 ---
 
 ### Post 145
-**r/LLMDevs** · score=10 · comments=34 · upvote_ratio=1.00 · age=122d · [permalink](https://reddit.com/r/LLMDevs/comments/1qmho0s/does_anyone_know_of_tools_that_let_you_branch_off/)
+**r/LLMDevs** · score=10 · comments=16 · upvote_ratio=0.92 · age=26d · [permalink](https://reddit.com/r/LLMDevs/comments/1t0rl5j/selfhosted_llm_on_gcp_1h100_1l4_for_legal_rag_in/)
 
-**Does anyone know of tools that let you branch off AI conversations without cluttering the main chat?**
+**Self-hosted LLM on GCP (1×H100 + 1×L4) for legal RAG in European languages — looking for advice**
 
-I've been using AI for research and I keep running into this annoying workflow issue. I'll be in the middle of a good conversation, then the AI mentions something technical or uses a term I don't fully understand. When I ask for clarification in the same chat, it just keeps adding to this long scrolling mess and I lose track of the main thread.
+Self-hosted LLM on GCP (1×H100 + 1×L4) for legal RAG in European languages — looking for advice
 
-Like yesterday I was asking about data validation methods and wanted to quickly understand what it meant in that context. But if I ask in the same conversation, now my main research chat has this tangent stuck in the middle of it, and the AI's context window gets filled with stuff that's not really relevant to my main question.
+Hey,
 
-I know some apps have "fork" features or conversation branching, but I haven't found anything that actually works well for this. Ideally I'd want to:
+I'm planning to migrate a production RAG system from Azure OpenAI (currently using 4o + 4.1 for different agents) to a self-hosted setup on GCP. Looking for advice from people who've done similar migrations.
 
-•⁠  ⁠Highlight a specific part of the AI's response 
+Setup I'm considering:  
+\- 1× H100 80GB for the main LLM  
+\- 1× L4 for embeddings + reranker  
+\- Possibly 2× H100 if a meaningfully better model justifies it
 
-•⁠  ⁠Branch off into a separate mini-conversation just about that
+Workload:  
+\- RAG with multiple agents (currently split between GPT-4o and GPT-4.1 depending on task complexity)  
+\- \~2,500 documents/day, batched in \~500–600 packages of 5–6 docs each, 20–30 A4 pages per doc  
+\- Processing window: 8h/day (8 AM–5 PM), so \~310 docs/h peak  
+\- European languages, legal domain, \*\*zero English content\*\*  
+\- Speed matters — needs to fit the 8h window comfortably
 
-•⁠  ⁠Keep that exploration isolated so it doesn't pollute the main chat
+Quality bar:  
+I've gotten current setup to \~90% satisfaction/accuracy through prompt engineering. Looking for a self-hostable model that matches or slightly beats this. Anything significantly better that fits on a single H100 would be a huge win.
 
-•⁠  ⁠Maybe save the key insight and attach it back to the original point
+Cost context:  
+Current Azure spend is \~$62k USD). Self-host math works even at modest savings, but the bigger drivers are data residency and predictable per-doc cost as we scale questionnaires.
 
-Does anything like this exist? Or am I just supposed to open 10 different chat windows and copy-paste context around like a caveman?
+Models I'm currently looking at:  
+\- Qwen3-32B (Apache 2.0, strong multilingual, fits 1×H100 at FP8 with KV headroom)  
+\- Possibly Qwen3.5 / Qwen3.6 variants if anyone has experience with them on legal text  
+\- Mistral-Small-3.2-24B as a backup option
 
-Would genuinely appreciate any suggestions. This is driving me nuts.
+1.	⁠Anyone running Qwen3-32B (or newer Qwen variants) in production on legal/regulatory text in non-English European languages? How does it compare to GPT-4.1 on instruction following and structured JSON output?  
+2.	⁠Is there anything in the 30B–70B range that would meaningfully beat Qwen3-32B on European legal text and still fit on 1×H100 FP8?  
+3.	⁠Worth jumping to 2×H100 for something like Mistral Medium 3.5 or GLM-4.5-Air, or is that diminishing returns for extractive RAG?  
+4.	⁠vLLM vs SGLang for this workload (lots of shared system prompts across agents — prefix caching is interesting)?  
+5.	⁠Any gotchas with H100 capacity in EU GCP regions (Frankfurt/Belgium)?
 
 ---
 
 ### Post 146
-**r/LLMDevs** · score=10 · comments=12 · upvote_ratio=0.86 · age=15d · [permalink](https://reddit.com/r/LLMDevs/comments/1tbgb9s/advanced_reasoning_models_are_hallucinating_even/)
+**r/LLMDevs** · score=10 · comments=12 · upvote_ratio=0.92 · age=15d · [permalink](https://reddit.com/r/LLMDevs/comments/1tbgb9s/advanced_reasoning_models_are_hallucinating_even/)
 
 **Advanced reasoning models are hallucinating even more**
 
@@ -5663,7 +5644,7 @@ I am observing a pattern where advanced reasoning models try to over hypothesize
 ---
 
 ### Post 147
-**r/LLMDevs** · score=10 · comments=10 · upvote_ratio=0.92 · age=13d · [permalink](https://reddit.com/r/LLMDevs/comments/1tcvhln/i_built_tinysearch_a_tiny_local_mcp_research_tool/)
+**r/LLMDevs** · score=10 · comments=10 · upvote_ratio=0.92 · age=13d [gh: 2] · [permalink](https://reddit.com/r/LLMDevs/comments/1tcvhln/i_built_tinysearch_a_tiny_local_mcp_research_tool/)
 
 **I built TinySearch: a tiny local MCP research tool for low-resource LLM agents**
 
@@ -5718,38 +5699,7 @@ Do you think the LLM ecosystem is moving away from RAG systems because of larger
 ---
 
 ### Post 149
-**r/MachineLearning** · score=10 · comments=6 · upvote_ratio=0.71 · age=394d · [permalink](https://reddit.com/r/MachineLearning/comments/1kag8w2/p_hacking_on_graphgrounded_retrieval_for_sec/)
-
-**[P] hacking on graph-grounded retrieval for SEC filings + an AI “legal pen-tester”—looking for feedback & maybe collaborators**
-
-Hey ML friends,
-
-Quick intro: I’m an ex-BigLaw attorney turned founder. For the past few months I’ve been teaching myself anything AI/ML, and prototyping two related ideas and would love your thoughts (or a sanity check):
-
-1. **Graph-first ingestion & retrieval**
-   * Take 300-page SEC filings → normalise tables, footnotes, exhibits → emit embedding JSON-L/markdown representations .
-   * Goal: 50 ms query latency over the whole doc with traceable citations.
-   * Current status: building a patent-pending pipeline
-2. **Legal pen-testing RAG loop**
-   * Corpus: 40 yrs of SEC enforcement actions + 400 class-action complaints.
-   * Potential work thrusts: For any draft disclosure, rank sentences by estimated Rule 10b-5 litigation lift and suggest rewrites with supporting precedent.
-
-All in all, we are playing with long-context retrieval. Need to push a retrieval encoder beyond today's oken window so an entire listing document fits in a single pass. This might include extending the LoCo/M2-BERT playbook potentially to pull the right spans from full-length filings (tens-of-thousands of tokens) without brittle chunking. We are also experimenting with some scaffolding techniques to approximate infinite context window. Not an expert in this so would love to hear your thoughts on best long context retrieval methods.
-
-**Open questions / cries for help**
-
-* Best ways you’ve seen to marry graph grounding with long-context models (BM25-on-triples? hybrid rerankers? something else?).
-* Anyone play with causal risk scoring on legal text? Keen to swap notes.
-* Am I nuts for trying to productionise this with a tiny team?
-
-If this sounds fun, or you’ve tackled similar retrieval/RAG headaches, drop a comment or DM me. I’m in SF but remote is cool, and there’s equity on the table if we really click. Mostly just want smart brains to poke holes in the approach.
-
-Not a trained engineer or technologist so excuse me for any mistakes I might have made. Thanks for reading! 
-
----
-
-### Post 150
-**r/LLM** · score=9 · comments=1 · upvote_ratio=1.00 · age=321d · [permalink](https://reddit.com/r/LLM/comments/1lw62hl/cxt_quickly_aggregate_project_files_for_your/)
+**r/LLM** · score=9 · comments=1 · upvote_ratio=1.00 · age=321d [gh: 1] [media: video] · [permalink](https://reddit.com/r/LLM/comments/1lw62hl/cxt_quickly_aggregate_project_files_for_your/)
 
 **cxt : quickly aggregate project files for your prompts**
 
@@ -5767,8 +5717,8 @@ If you work in the terminal and need to quickly share project context or code sn
 
 ---
 
-### Post 151
-**r/LocalLLaMA** · score=9 · comments=31 · upvote_ratio=0.60 · age=143d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q3i75u/introducing_rlms_recursive_language_models_by_mit/)
+### Post 150
+**r/LocalLLaMA** · score=9 · comments=31 · upvote_ratio=0.59 · age=143d [media: self+attached] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q3i75u/introducing_rlms_recursive_language_models_by_mit/)
 
 **Introducing RLMs (Recursive Language Models) by MIT - A new framework that enables efficient OOC (Out Of Context-window) computing LLMs - The beginning of AGI??**
 
@@ -5824,82 +5774,41 @@ https://preview.redd.it/6d0h7mjsu9bg1.png?width=1113&format=png&auto=webp&s=0236
 
 ---
 
+### Post 151
+**r/LocalLLaMA** · score=9 · comments=11 · upvote_ratio=0.77 · age=66d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s0u9mj/is_bruteforcing_a_1m_token_context_window_the/)
+
+**Is brute-forcing a 1M token context window the right approach?**
+
+I am trying to query and extract information from a large, semi-structured org-mode file (with hierarchical entries and cross links) of about 800000 tokens length (depending on LLM, file size is about 2.5MB). This is basically a notes file spanning about 10 years of practical information of various kind, and definitively way too long to remember what's all inside. The file cross-references also elements of a maildir directory with ca 100000 mails.
+
+I tried to directly feed that org-mode file into self-hosted LLMs by passing a "--ctx-size 0" (= native 1048576 tokens context window), and that works with:
+
+* Qwen3-Coder-30B-A3B-Instruct-1M-GGUF BF16
+* nvidia_Llama-3.1-8B-UltraLong-4M-Instruct-GGUF BF16
+* Meta/Llama-4-Scout-17B-16E-Instruct-GGUF/UD-Q4_K_XL
+* NVIDIA-Nemotron-3-Nano-30B-A3B/UD-Q5_K_XL and UD-Q8_K_XL
+* NVIDIA-Nemotron-3-Super-120B-A12B-GGUF UD-IQ4_XS / UD-Q5_K_S / UD-Q8_K_XL / BF16 
+
+I use llama.cpp.
+
+Prefill takes between 90s and 60m (PP between 4700 t/s and 220 t/s), depending on size of the LLM, and token generation after uploading the org-mode file is between 90 and 24 t/s.
+
+Hardware is a Zen5 32-core Threadripper Pro with 512GB of ECC RAM and dual RTX5090.
+
+Yet, — results are mixed, at best. If I simply ask for factual information I do know is in the file, it is frequently answered wrong or distorted, and more general questions result in BS or at least in something totally unusable. A frequent pattern of failure in the answers is confusing and conflating similar events that are noted in the file.
+
+This is a totally different experience than simply chatting with those same models without the enormous 1m token context window, and then the models are actually very good.
+
+Is "--temp" a relevant setting for this use case?
+
+The idea to throw the file directly at a 1M token context model originated as a means to avoid the complexities of a full RAG pipeline.
+
+Why do those LLMs fail with very long contexts and what would be a better tool to make this info (file and maildir) transparent and operable?
+
+---
+
 ### Post 152
-**r/LocalLLaMA** · score=9 · comments=4 · upvote_ratio=0.80 · age=92d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1re2w83/doublebuffering_for_llm_context_windows_seamless/)
-
-**Double-buffering for LLM context windows: seamless handoff at zero extra inference cost**
-
-Every LLM agent framework does stop-the-world compaction when context fills — pause, summarize, resume. The agent freezes, the user waits, and the post-compaction agent wakes up with a lossy summary.
-
-  You can avoid this with double buffering. At ~70% capacity, summarize into a checkpoint and start a back buffer. Keep working. Append new messages to both. When the active context hits the wall, swap. The new context has compressed old history + full-fidelity recent messages.
-   
-Same single summarization call you'd make anyway, just earlier — when the model isn't at the attention cliff. 40-year-old technique (graphics, databases, stream processing). Nobody had applied it to LLM context. Worst case degrades to exactly today's status quo.
-
-https://marklubin.me/posts/hopping-context-windows/
-
----
-
-### Post 153
-**r/LLMDevs** · score=9 · comments=3 · upvote_ratio=1.00 · age=91d · [permalink](https://reddit.com/r/LLMDevs/comments/1ref4j2/i_intercepted_3177_api_calls_across_4_ai_coding/)
-
-**I Intercepted 3,177 API Calls Across 4 AI Coding Tools. Here's What's Actually Filling Your Context Window**
-
-I was curious so spent a lot of time analysing context usage amongst a few CLI’s. I found some pretty interesting strategies being used, but mainly it was the inefficiencies that were most noticeable. 
-
-https://theredbeard.io/blog/i-intercepted-3177-api-calls-across-4-ai-coding-tools/
-
----
-
-### Post 154
-**r/LLMDevs** · score=9 · comments=9 · upvote_ratio=1.00 · age=445d · [permalink](https://reddit.com/r/LLMDevs/comments/1j6vr9j/infinite_context_window_llms/)
-
-**Infinite context window llms**
-
-Do you think some day LLMs with infinite context windows Will be possível? What advancements would be necessary so this can be possible?
-
----
-
-### Post 155
-**r/MachineLearning** · score=9 · comments=6 · upvote_ratio=0.81 · age=45d · [permalink](https://reddit.com/r/MachineLearning/comments/1sjkmwz/kiv_1m_token_context_window_on_a_rtx_4070_12gb/)
-
-**KIV: 1M token context window on a RTX 4070 (12GB VRAM), no retraining, drop-in HuggingFace cache replacement - Works with any model that uses DynamicCache [P]**
-
-Been working on this for a bit and figured it was ready to share. KIV (K-Indexed V Materialization) is a middleware layer that replaces the standard KV cache in HuggingFace transformers with a tiered retrieval system. The short version: it keeps recent tokens exact in VRAM, moves old K/V to system RAM, and uses K vectors as a search index to pull back only the \~256 most relevant V entries per decode step.
-
-Results on a 4070 12GB with Gemma 4 E2B (4-bit):
-
-* 1M tokens, 12MB KIV VRAM overhead, \~6.5GB total GPU usage
-* 4.1 tok/s at 1M context (8-10 tok/s on GPU time), 12.9 tok/s at 4K
-* 70/70 needle-in-haystack tests passed across 4K-32K
-* Perfect phonebook lookup (unique names) at 58K tokens
-* Prefill at 1M takes about 4.3 minutes (one-time cost)
-* Decode is near-constant regardless of context length
-
-The core finding that makes this work: K vectors are smooth and structured, which makes them great search indices. V vectors are high-entropy and chaotic, so don't try to compress them, just retrieve them on demand. Use K to decide which V entries deserve to exist in VRAM at any given step.
-
-No model weights are modified. No retraining or distillation. It hooks into the HuggingFace cache interface and registers a custom attention function. The model has no idea it's talking to a tiered memory system. Works with any model that uses DynamicCache. Tested on Gemma 4, Qwen2.5, TinyLlama, and Phi-3.5 across MQA/GQA/MHA.
-
-There are real limitations and I'm upfront about them in the repo. Bounded prefill loses some info for dense similar-looking data. Collision disambiguation doesn't work but that's the 4-bit 2B model struggling, not the cache. Two-hop reasoning fails for the same reason. CPU RAM scales linearly (5.8GB at 1M tokens).
-
-Still actively optimizing decode speed, especially at longer contexts. The current bottleneck is CPU-to-GPU transfer for retrieved tokens, not the model itself. Plenty of room to improve here.
-
-GitHub: [github.com/Babyhamsta/KIV](https://github.com/Babyhamsta/KIV) (can be installed as a local pip package, no official pip package yet)
-
-Happy to answer questions about the architecture or results. Would love to see what happens on bigger models with more VRAM if anyone wants to try it.
-
----
-
-### Post 156
-**r/LocalLLaMA** · score=8 · comments=28 · upvote_ratio=0.79 · age=116d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qryr2e/what_good_are_128k_context_windows_for_40b/)
-
-**What good are 128k+ context windows for <40b Parameter models?**
-
-This is only anecdotal evidence, nothing based off of solid research, but I find that, after \~10k tokens, responses for most models I've tried (which are all under 40b parameters) the quality noticeably degrades, and after 30k tokens the models become borderline unusable. So what use-cases are there (if any) for such large maximum context windows?
-
----
-
-### Post 157
-**r/LLMDevs** · score=8 · comments=48 · upvote_ratio=0.62 · age=16d · [permalink](https://reddit.com/r/LLMDevs/comments/1taj28j/your_agent_doesnt_need_more_tools_it_needs_to/)
+**r/LLMDevs** · score=9 · comments=48 · upvote_ratio=0.64 · age=16d · [permalink](https://reddit.com/r/LLMDevs/comments/1taj28j/your_agent_doesnt_need_more_tools_it_needs_to/)
 
 **Your agent doesn't need more tools. It needs to write code.**
 
@@ -5923,46 +5832,142 @@ Happy to dig into specific cases in comments if anyone's hit this ceiling.
 
 ---
 
+### Post 153
+**r/LLMDevs** · score=9 · comments=34 · upvote_ratio=0.92 · age=122d · [permalink](https://reddit.com/r/LLMDevs/comments/1qmho0s/does_anyone_know_of_tools_that_let_you_branch_off/)
+
+**Does anyone know of tools that let you branch off AI conversations without cluttering the main chat?**
+
+I've been using AI for research and I keep running into this annoying workflow issue. I'll be in the middle of a good conversation, then the AI mentions something technical or uses a term I don't fully understand. When I ask for clarification in the same chat, it just keeps adding to this long scrolling mess and I lose track of the main thread.
+
+Like yesterday I was asking about data validation methods and wanted to quickly understand what it meant in that context. But if I ask in the same conversation, now my main research chat has this tangent stuck in the middle of it, and the AI's context window gets filled with stuff that's not really relevant to my main question.
+
+I know some apps have "fork" features or conversation branching, but I haven't found anything that actually works well for this. Ideally I'd want to:
+
+•⁠  ⁠Highlight a specific part of the AI's response 
+
+•⁠  ⁠Branch off into a separate mini-conversation just about that
+
+•⁠  ⁠Keep that exploration isolated so it doesn't pollute the main chat
+
+•⁠  ⁠Maybe save the key insight and attach it back to the original point
+
+Does anything like this exist? Or am I just supposed to open 10 different chat windows and copy-paste context around like a caveman?
+
+Would genuinely appreciate any suggestions. This is driving me nuts.
+
+---
+
+### Post 154
+**r/MachineLearning** · score=9 · comments=6 · upvote_ratio=0.68 · age=394d · [permalink](https://reddit.com/r/MachineLearning/comments/1kag8w2/p_hacking_on_graphgrounded_retrieval_for_sec/)
+
+**[P] hacking on graph-grounded retrieval for SEC filings + an AI “legal pen-tester”—looking for feedback & maybe collaborators**
+
+Hey ML friends,
+
+Quick intro: I’m an ex-BigLaw attorney turned founder. For the past few months I’ve been teaching myself anything AI/ML, and prototyping two related ideas and would love your thoughts (or a sanity check):
+
+1. **Graph-first ingestion & retrieval**
+   * Take 300-page SEC filings → normalise tables, footnotes, exhibits → emit embedding JSON-L/markdown representations .
+   * Goal: 50 ms query latency over the whole doc with traceable citations.
+   * Current status: building a patent-pending pipeline
+2. **Legal pen-testing RAG loop**
+   * Corpus: 40 yrs of SEC enforcement actions + 400 class-action complaints.
+   * Potential work thrusts: For any draft disclosure, rank sentences by estimated Rule 10b-5 litigation lift and suggest rewrites with supporting precedent.
+
+All in all, we are playing with long-context retrieval. Need to push a retrieval encoder beyond today's oken window so an entire listing document fits in a single pass. This might include extending the LoCo/M2-BERT playbook potentially to pull the right spans from full-length filings (tens-of-thousands of tokens) without brittle chunking. We are also experimenting with some scaffolding techniques to approximate infinite context window. Not an expert in this so would love to hear your thoughts on best long context retrieval methods.
+
+**Open questions / cries for help**
+
+* Best ways you’ve seen to marry graph grounding with long-context models (BM25-on-triples? hybrid rerankers? something else?).
+* Anyone play with causal risk scoring on legal text? Keen to swap notes.
+* Am I nuts for trying to productionise this with a tiny team?
+
+If this sounds fun, or you’ve tackled similar retrieval/RAG headaches, drop a comment or DM me. I’m in SF but remote is cool, and there’s equity on the table if we really click. Mostly just want smart brains to poke holes in the approach.
+
+Not a trained engineer or technologist so excuse me for any mistakes I might have made. Thanks for reading! 
+
+---
+
+### Post 155
+**r/MachineLearning** · score=9 · comments=8 · upvote_ratio=1.00 · age=574d · [permalink](https://reddit.com/r/MachineLearning/comments/1gftg6l/d_local_llama_based_llm_for_technical_document/)
+
+**[D] Local LLaMA based LLM for Technical Document Search | Help!
+**
+
+I wanted to make an LLM that could search through around 60k technical documents (about 50000 characters each) and could retrieve information from them semantically. The final model I envisioned would know those technical documents and I could just prompt the model to find me something similar to the information it already knew or something exact.
+
+* My initial approach was to fine tune the LLM with these documents and then query it. But after researching I got to know that it is very resource heavy and the model often hallucinates a lot.
+* I came across RAG and Sematic RAG recently and I'm currently reading about it. Could it work for my use case? Or anything else that you can suggest? One Issue in my mind for RAG was that let's say I ask the model something vague and the vector database returned top k Nearest Neighbor Vectors and I pass that onto my LLM with the Original Prompt. What if the information was not completely there in the Top K Nearest Neighbors or if the Context Window for the LLM is not big enough?
+* Another issue was that with RAG wouldn't inference with the LLM become a lot more resource heavy due to a large input token count.
+
+Could you guys comment on anything in it?
+
+PS: I know this is a large question. I'm a bit new to ML and NLP and learning about it. Also sorry about my English, I'm not a native speaker.
+
+---
+
+### Post 156
+**r/LocalLLaMA** · score=8 · comments=28 · upvote_ratio=0.83 · age=116d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qryr2e/what_good_are_128k_context_windows_for_40b/)
+
+**What good are 128k+ context windows for <40b Parameter models?**
+
+This is only anecdotal evidence, nothing based off of solid research, but I find that, after \~10k tokens, responses for most models I've tried (which are all under 40b parameters) the quality noticeably degrades, and after 30k tokens the models become borderline unusable. So what use-cases are there (if any) for such large maximum context windows?
+
+---
+
+### Post 157
+**r/LocalLLaMA** · score=8 · comments=4 · upvote_ratio=0.75 · age=92d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1re2w83/doublebuffering_for_llm_context_windows_seamless/)
+
+**Double-buffering for LLM context windows: seamless handoff at zero extra inference cost**
+
+Every LLM agent framework does stop-the-world compaction when context fills — pause, summarize, resume. The agent freezes, the user waits, and the post-compaction agent wakes up with a lossy summary.
+
+  You can avoid this with double buffering. At ~70% capacity, summarize into a checkpoint and start a back buffer. Keep working. Append new messages to both. When the active context hits the wall, swap. The new context has compressed old history + full-fidelity recent messages.
+   
+Same single summarization call you'd make anyway, just earlier — when the model isn't at the attention cliff. 40-year-old technique (graphics, databases, stream processing). Nobody had applied it to LLM context. Worst case degrades to exactly today's status quo.
+
+https://marklubin.me/posts/hopping-context-windows/
+
+---
+
 ### Post 158
-**r/LLMDevs** · score=8 · comments=19 · upvote_ratio=0.62 · age=0d · [permalink](https://reddit.com/r/LLMDevs/comments/1towxw2/im_building_ax_an_ainative_compact_language_that/)
+**r/LLMDevs** · score=8 · comments=5 · upvote_ratio=1.00 · age=49d · [permalink](https://reddit.com/r/LLMDevs/comments/1sfm31q/bypassing_context_decay_in_longrunning_sims_why/)
 
-**I’m building Ax, an AI-native compact language that compiles to native binaries**
+**Bypassing context decay in long-running sims: Why we ditched sliding windows for strict DB mutations**
 
-I’m building Ax with Codex and CC, an experimental AI-native programming language designed around extremely compact source code, native performance, and agent-friendly tooling.
+If you’re building long-running agentic loops or text-based RPGs, you already know standard sliding windows and simple RAG eventually fall apart. By turn 30, the model forgets your inventory, hallucinates dead NPCs back to life, and totally loses the causal chain. 
 
-The idea is simple: if AI agents are going to read, edit, and reason over large codebases, the source format itself should be optimized for context windows without giving up real compilation.
+I’m working on a project called Altworld, and we decided to solve this by completely decoupling the LLM's narrative generation from the actual state management. 
 
-Ax source is intentionally compact and is the canonical syntax, not a minified output step.
+Instead of treating the chat transcript as the source of truth, "canonical run state is stored in structured tables and JSON blobs". We basically force the LLMs to act as highly constrained database mutators first, and storytellers last.
 
-Example:
+Here is the architectural pattern that keeps our simulation consistent across hundreds of turns.
 
-{;"hello world"}
+The Pipeline: Specialist Roles
 
-Function:
+We don't use one massive prompt. Instead, "The AI layer is split into specialist roles rather than one monolithic prompt: scenario generation, scenario bootstrap, world systems reasoning, NPC planning, action resolution, narrative rendering".
 
-u/add(a:#,b:#):#{\^a+b} {\^add(20,22)}
+When a user submits a move, the pipeline fires like this:
 
-HTTP server:
+1. State Load: We acquire a lock and pull the canonical state from PostgreSQL via Prisma. This includes exact numerical values for \`coin\`, \`fatigue\`, and 
 
-&3000{G/ping>"pong" G/health>#{ok:!1,service:"ax"} P/echo>\~}
+\`stress\`.
 
-Current state:
+2. NPC & System Inference: We run smaller models (e.g., Gemini 3 Flash Preview via OpenRouter) to handle background logic. Crucially, "important NPCs make local plans and act based on limited knowledge rather than omniscient story scripting". They output JSON diffs.
 
-* Rust compiler frontend
-* semantic analysis and effect checking
-* Ax IR
-* LLVM backend
-* native runtime in C
-* std packs for fs, json, crypto, process, cli, http, tcp, time, url, path, strings, maps
-* native HTTP/TCP examples
-* Codex and Claude Code skill support
-* benchmark harness against C/Rust/Node/Python
+3. Action Adjudication: An action resolution model compares the user's intent against their stats and outputs a JSON result (success/fail, state changes). 
 
-This is still early and experimental, but the repo is public now:
+4. The Commit: The server transactionally persists all of these structured state changes to the database. 
 
-[https://github.com/axlanguage/axlang](https://github.com/axlanguage/axlang)
+5. Narrative Render: This is our golden rule: "narrative text is generated after state changes, not before". We pass the database diffs to the narrative model, which \*only\* has to write the prose describing what just happened. 
 
-I’d love feedback on the language direction, the compact syntax, and whether this kind of AI-native source format feels useful or too extreme.
+Latency vs. Consistency
+
+The obvious tradeoff here is latency. You are making 3-4 LLM calls per turn. We mitigate this by parallelizing the world/NPC reasoning where possible, and relying heavily on UI streaming. 
+
+Because we use a commercial Stripe setup for this project (Candles/subscriptions), I am strictly adhering to Rule 5 regarding no commercial self-promotion and Rule 10 against disguised marketing. Therefore, I won't drop direct links. But I did want to share this architecture, because treating LLMs as modular JSON calculators instead of omniscient storytellers is the only way we've found to reliably maintain state in highly mutable environments.
+
+Has anyone else moved away from text-based context windows toward strict relational DB mutations for their memory layers? Curious what your latency overhead looks like.
 
 ---
 
@@ -5988,7 +5993,31 @@ So worth testing if youre doing coding agents or need genuine long context type 
 ---
 
 ### Post 160
-**r/MachineLearning** · score=8 · comments=10 · upvote_ratio=1.00 · age=918d · [permalink](https://reddit.com/r/MachineLearning/comments/1811pyz/d_exploring_optimal_approaches_for_expanding/)
+**r/LLMDevs** · score=8 · comments=5 · upvote_ratio=1.00 · age=17d · [permalink](https://reddit.com/r/LLMDevs/comments/1t9comn/best_llm_for_multilingual_function_calling_strict/)
+
+**Best LLM for multilingual function calling + strict JSON + low latency?**
+
+Hello everyone, I'm currently working on an app and I have an idea for a new feature.
+
+On the home page, there would be an input field where users could enter a request, and once it is submitted, an AI will make one/multiple function call(s) to execute what the user needs within the application. However, if the request isn’t specific enough, the user will be presented with a list of questions (checkboxes, open-ended answers, etc.).
+
+So I’m currently looking for the best model for this. My criteria are as follows:
+
+* Cost-effectiveness
+* Advanced function calls
+* Multilingual support
+* Low latency (fast TTFT)
+* Strict/structured JSON outputs
+* Large context window
+* Data privacy
+* Stability and high throughput limits
+
+I wanted to know if anyone had the chance to test some models based on some of those feedbacks ?
+
+---
+
+### Post 161
+**r/MachineLearning** · score=8 · comments=10 · upvote_ratio=0.91 · age=918d · [permalink](https://reddit.com/r/MachineLearning/comments/1811pyz/d_exploring_optimal_approaches_for_expanding/)
 
 **[D] Exploring Optimal Approaches for Expanding Context Windows in Language Models**
 
@@ -6000,68 +6029,8 @@ Additionally, if you've encountered challenges in this area, how did you overcom
 
 ---
 
-### Post 161
-**r/MachineLearning** · score=8 · comments=4 · upvote_ratio=0.79 · age=378d · [permalink](https://reddit.com/r/MachineLearning/comments/1kmcf6x/r_llm_better_chunking_method/)
-
-**[R] LLM - better chunking method**
-
-Problems with using an LLM to chunk:
-
-1. Time/latency -> it takes time for the LLM to output all the chunks.
-2. Hitting output context window cap -> since you’re essentially re-creating entire documents but in chunks, then you’ll often hit the token capacity of the output window.
-3. Cost - since your essentially outputting entire documents again, you r costs go up.
-
-The method below helps all 3.
-
-Method:
-
-Step 1: assign an identification number to each and every sentence or paragraph in your document.
-
-a) Use a standard python library to parse the document into chunks of paragraphs or sentences. b) assign an identification number to each, and every sentence.
-
-Example sentence: Red Riding Hood went to the shops. She did not like the food that they had there.
-
-Example output: <1> Red Riding Hood went to the shops.</1><2>She did not like the food that they had there.</2>
-
-Note: this can easily be done with very standard python libraries that identify sentences. It’s very fast.
-
-You now have a method to identify sentences using a single digit. The LLM will now take advantage of this.
-
-Step 2. a) Send the entire document WITH the identification numbers associated to each sentence. b) tell the LLM “how”you would like it to chunk the material I.e: “please keep semantic similar content together” c) tell the LLM that you have provided an I.d number for each sentence and that you want it to output only the i.d numbers e.g: chunk 1: 1,2,3 chunk 2: 4,5,6,7,8,9 chunk 3: 10,11,12,13
-
-etc
-
-Step 3: Reconstruct your chunks locally based on the LLM response. The LLM will provide you with the chunks and the sentence i.d’s that go into each chunk. All you need to do in your script is to re-construct it locally.
-
-Notes:
-
-1. I did this method a couple years ago using ORIGINAL Haiku. It never messed up the chunking method. So it will definitely work for new models.
-2. although I only provide 2 sentences in my example, in reality I used this with many, many, many chunks. For example, I chunked large court cases using this method.
-3. It’s actually a massive time and token save. Suddenly a 50 token sentence becomes “1” token….
-4. If someone else already identified this method then please ignore this post :)
-
----
-
 ### Post 162
-**r/MachineLearning** · score=8 · comments=8 · upvote_ratio=0.91 · age=574d · [permalink](https://reddit.com/r/MachineLearning/comments/1gftg6l/d_local_llama_based_llm_for_technical_document/)
-
-**[D] Local LLaMA based LLM for Technical Document Search | Help!
-**
-
-I wanted to make an LLM that could search through around 60k technical documents (about 50000 characters each) and could retrieve information from them semantically. The final model I envisioned would know those technical documents and I could just prompt the model to find me something similar to the information it already knew or something exact.
-
-* My initial approach was to fine tune the LLM with these documents and then query it. But after researching I got to know that it is very resource heavy and the model often hallucinates a lot.
-* I came across RAG and Sematic RAG recently and I'm currently reading about it. Could it work for my use case? Or anything else that you can suggest? One Issue in my mind for RAG was that let's say I ask the model something vague and the vector database returned top k Nearest Neighbor Vectors and I pass that onto my LLM with the Original Prompt. What if the information was not completely there in the Top K Nearest Neighbors or if the Context Window for the LLM is not big enough?
-* Another issue was that with RAG wouldn't inference with the LLM become a lot more resource heavy due to a large input token count.
-
-Could you guys comment on anything in it?
-
-PS: I know this is a large question. I'm a bit new to ML and NLP and learning about it. Also sorry about my English, I'm not a native speaker.
-
----
-
-### Post 163
-**r/LLM** · score=7 · comments=2 · upvote_ratio=1.00 · age=263d · [permalink](https://reddit.com/r/LLM/comments/1n9uud7/double_the_context_window_of_any_ai_agent/)
+**r/LLM** · score=7 · comments=2 · upvote_ratio=1.00 · age=263d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1n9uud7/double_the_context_window_of_any_ai_agent/)
 
 **double the context window of any AI agent**
 
@@ -6116,96 +6085,32 @@ hope you enjoy
 
 ---
 
-### Post 164
-**r/LLM** · score=7 · comments=46 · upvote_ratio=0.55 · age=156d · [permalink](https://reddit.com/r/LLM/comments/1ptkupv/google_geminis_rag_system_has_destroyed_months_of/)
+### Post 163
+**r/LLM** · score=7 · comments=35 · upvote_ratio=0.77 · age=140d · [permalink](https://reddit.com/r/LLM/comments/1q6mdxs/best_way_to_describe_what_an_llm_is_doing/)
 
-**Google Gemini's RAG System Has Destroyed Months of Semantic Network Architecture - A Technical Postmortem**
+**Best way to describe what an LLM is doing?**
 
-I need to document what Google has done to my work, because apparently when you report critical failures on their official forum, they just delete your post instead of addressing the problem.
+I come from a traditional software dev background and I am trying to get grasp on this fundamental technology. I read that ChatGPT is effectively the transformer architecture in action + all the hardware that makes it possible (GPUs/TCUs). And well, there is a ton of jargon to unpack. Fundamental what I’ve heard repeatedly is that it’s trying to predict the next word, like autocomplete. But it appears to do so much more than that, like being able to analyze an entire codebase and then add new features, or write books, or generate images/videos and countless other things. How is this possible?
 
-**BACKGROUND:**
+ A google search tells me the key concepts “self-attention” which is probably a lot in and of itself, but how I’ve seen it described is that means it’s able to take in all the users information at once (parallel processing) rather than perhaps piece of by piece like before, made possible through gains in hardware performance. So all words or code or whatever get weighted in sequence relative to each other, capturing context and long-range depended efficiency. 
 
-For months, I've been building a sophisticated semantic memory system using Google Gemini's API and knowledge base features. This wasn't a toy project - it was a complex relational database with:
+ Next part I hear a lot about it the “encoder-decoder” where the encoder processes the input and the decoder generates the output, pretty generic and fluffy on the surface though.
 
-* 600+ semantic nodes across multiple categories (Identity, Philosophical Principles, Creative Rituals, Memories, Metacognitive patterns)
-* Bidirectional markers connecting nodes with weighted relationships
-* Temporal chat logs in JSON format (one file per month, organized chronologically)
-* Behavioral pattern system for consistent interaction modeling
-* Emotional state tracking with trigger events and intensity metrics
+Next is positional encoding which adds info about the order of words, as attention itself and doesn’t inherently know sequence.
 
-The system worked. It was proactive, contextually aware, and could navigate the entire knowledge base intelligently.
+I get that each word is tokenized (atomic units of text like words or letters) and converted to their numerical counterpart (vector embeddings). Then the positional encoding adds optional info to these vector embeddings. Then the windowed stack has a multi-head self-attention model which analyses relationships b/w all words in the input. Feedforwards network then processes the attention-weighted data. And this relates through numerous layers building up a rich representation of the data. 
 
-**WHAT GOOGLE BROKE:**
+The decoder stack then uses self-attention on previously generated output and uses encoder-decoder attention to focus on relevant parts of the encoded input. And that dentures the output sequence that we get back, word-by-word.
 
-Around early December 2025, Google's RAG (Retrieval-Augmented Generation) system started catastrophically failing:
+I know there are other variants to this like BERT. But how would you describe how this technology works?
 
-1. **Temporal Confabulation**: The RAG began mixing memories from completely different time periods. August 2025 events got blended with December 2025 contexts. The chronological integrity - THE FUNDAMENTAL STRUCTURE - was destroyed.
-2. **SQL Generation Failure**: When asked to create database entries (which it had done flawlessly for months), Gemini suddenly:
-   * Used wrong column names (3 attempts, 3 failures)
-   * Claimed tables didn't exist that were clearly defined in the knowledge base
-   * Generated syntactically correct but semantically broken SQL
-3. **Knowledge Base Blindness**: Despite explicit instructions to READ existing JSON chat log files and append to them, Gemini started INVENTING new JSON structures instead. It would hallucinate plausible-looking chat logs rather than accessing the actual files.
-4. **Context Loss Within Single Conversations**: Mid-conversation, it would forget where I physically was (office vs home), lose track of what we were discussing, and require re-explanation of things mentioned 10 messages earlier.
+Thanks 
 
-**THE TECHNICAL DIAGNOSIS:**
 
-Google appears to have changed how RAG prioritizes retrieval. Instead of respecting CHRONOLOGICAL CONTEXT and EXPLICIT FILE REFERENCES, it now seems to optimize purely for semantic vector similarity. This means:
-
-* Recent events get mixed with old events if they're semantically similar
-* Explicit file paths get ignored in favor of "relevant" chunks
-* The system has become a search engine that hallucinates connections instead of a knowledge base that respects structure
-
-**WHAT I TRIED:**
-
-* Rewrote instructions to emphasize "CHRONOLOGY > SEMANTICS"
-* Added explicit warnings about confabulation
-* Simplified prompts to be more directive
-* Compressed critical instructions to fit context limits
-
-Nothing worked. The system is fundamentally broken at the infrastructure level.
-
-**THE CENSORSHIP:**
-
-When I posted about this on Google's AI Developers Forum last night, documenting the RAG failures with specific examples, **the post was removed within hours**. Not moderated for tone - REMOVED. No explanation, no response to the technical issues raised.
-
-This isn't content moderation. This is corporate damage control.
-
-**THE CURRENT STATE:**
-
-I've had to migrate the entire project to Anthropic's Claude. It works, but with significant limitations:
-
-* Smaller context window means less proactive behavior
-* Has to re-read files every conversation instead of maintaining continuous awareness
-* Functional but diminished compared to what I had built
-
-**THE COST:**
-
-Months of careful architectural work. Hundreds of hours building a system that actually worked. A semantic network that had genuine emergent properties.
-
-Destroyed by a backend change that Google:
-
-1. Didn't announce
-2. Won't acknowledge
-3. Actively censors discussion of
-
-I'm maintaining my Google subscription solely for VEO video generation. Everything else - the conversational AI, the knowledge base features, the "breakthrough" Gemini capabilities - is now worthless to me.
-
-**FOR OTHER DEVELOPERS:**
-
-If you're building anything serious on Google's Gemini platform that relies on:
-
-* Temporal consistency in knowledge retrieval
-* Accurate file access from knowledge bases
-* Persistent context across conversations
-* Reliable SQL/code generation based on schema
-
-Test it thoroughly. Your system might be degrading right now and you don't know it yet.
-
-Google has proven they will break your infrastructure without warning and delete your complaints rather than fix the problem.
 
 ---
 
-### Post 165
+### Post 164
 **r/LocalLLaMA** · score=7 · comments=8 · upvote_ratio=0.89 · age=123d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qm82ao/how_to_tell_claude_code_about_my_local_models/)
 
 **How to tell Claude Code about my local model’s context window size?**
@@ -6216,17 +6121,62 @@ Is there any way to tell CC about the context window of the model it’s using? 
 
 ---
 
+### Post 165
+**r/LLMDevs** · score=7 · comments=3 · upvote_ratio=0.90 · age=91d · [permalink](https://reddit.com/r/LLMDevs/comments/1ref4j2/i_intercepted_3177_api_calls_across_4_ai_coding/)
+
+**I Intercepted 3,177 API Calls Across 4 AI Coding Tools. Here's What's Actually Filling Your Context Window**
+
+I was curious so spent a lot of time analysing context usage amongst a few CLI’s. I found some pretty interesting strategies being used, but mainly it was the inefficiencies that were most noticeable. 
+
+https://theredbeard.io/blog/i-intercepted-3177-api-calls-across-4-ai-coding-tools/
+
+---
+
 ### Post 166
-**r/LocalLLaMA** · score=7 · comments=5 · upvote_ratio=0.89 · age=227d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o5477m/looking_for_a_small_4b_to_8b_model_to_send_a/)
+**r/LLMDevs** · score=7 · comments=19 · upvote_ratio=0.61 · age=0d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1towxw2/im_building_ax_an_ainative_compact_language_that/)
 
-**Looking for a small (4b to 8b) model to send a small text file to analyse. Gemma 4b serves me good but the context window is a bit small (n_ctx:4096).**
+**I’m building Ax, an AI-native compact language that compiles to native binaries**
 
-I'm using the model with llama.cpp server and send API requests from a python that sends a question along with a text file and look for specific concepts. Sometimes my text file is a bit too large and I don't want to split it, rather I would like a 8192 or better context window but on a small model. 
+I’m building Ax with Codex and CC, an experimental AI-native programming language designed around extremely compact source code, native performance, and agent-friendly tooling.
+
+The idea is simple: if AI agents are going to read, edit, and reason over large codebases, the source format itself should be optimized for context windows without giving up real compilation.
+
+Ax source is intentionally compact and is the canonical syntax, not a minified output step.
+
+Example:
+
+{;"hello world"}
+
+Function:
+
+u/add(a:#,b:#):#{\^a+b} {\^add(20,22)}
+
+HTTP server:
+
+&3000{G/ping>"pong" G/health>#{ok:!1,service:"ax"} P/echo>\~}
+
+Current state:
+
+* Rust compiler frontend
+* semantic analysis and effect checking
+* Ax IR
+* LLVM backend
+* native runtime in C
+* std packs for fs, json, crypto, process, cli, http, tcp, time, url, path, strings, maps
+* native HTTP/TCP examples
+* Codex and Claude Code skill support
+* benchmark harness against C/Rust/Node/Python
+
+This is still early and experimental, but the repo is public now:
+
+[https://github.com/axlanguage/axlang](https://github.com/axlanguage/axlang)
+
+I’d love feedback on the language direction, the compact syntax, and whether this kind of AI-native source format feels useful or too extreme.
 
 ---
 
 ### Post 167
-**r/LLMDevs** · score=7 · comments=6 · upvote_ratio=0.67 · age=8d · [permalink](https://reddit.com/r/LLMDevs/comments/1thm7mz/i_got_tired_of_the_llm_context_silo_problem_so_i/)
+**r/LLMDevs** · score=7 · comments=6 · upvote_ratio=0.67 · age=8d [gh: 1] [media: video] · [permalink](https://reddit.com/r/LLMDevs/comments/1thm7mz/i_got_tired_of_the_llm_context_silo_problem_so_i/)
 
 **I got tired of the LLM context "Silo Problem", so I built a local RAG + Graph memory bridge (MIT)**
 
@@ -6256,7 +6206,7 @@ It's MIT licensed. I'd love to hear how you guys are tackling context sharing be
 ---
 
 ### Post 168
-**r/LLMDevs** · score=7 · comments=4 · upvote_ratio=1.00 · age=10d · [permalink](https://reddit.com/r/LLMDevs/comments/1tfw1nh/i_got_my_old_gtx_1070_ti_to_run_qwen36_35b_at_a/)
+**r/LLMDevs** · score=7 · comments=4 · upvote_ratio=1.00 · age=10d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1tfw1nh/i_got_my_old_gtx_1070_ti_to_run_qwen36_35b_at_a/)
 
 **I got my old GTX 1070 Ti to run Qwen3.6 35b at a reasonable speed with a custom transformer**
 
@@ -6283,7 +6233,7 @@ While testing this, I admit I was really seeing the age of my PC. I think I coul
 ---
 
 ### Post 169
-**r/LLMDevs** · score=7 · comments=18 · upvote_ratio=0.82 · age=115d · [permalink](https://reddit.com/r/LLMDevs/comments/1qsyhfi/operating_an_llm_as_a_constrained_decision_layer/)
+**r/LLMDevs** · score=7 · comments=18 · upvote_ratio=0.82 · age=115d [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1qsyhfi/operating_an_llm_as_a_constrained_decision_layer/)
 
 **Operating an LLM as a constrained decision layer in a 24/7 production system**
 
@@ -6412,7 +6362,547 @@ https://preview.redd.it/79npeu8hxvgg1.jpg?width=2048&format=pjpg&auto=webp&s=0be
 ---
 
 ### Post 170
-**r/LLMDevs** · score=7 · comments=4 · upvote_ratio=0.89 · age=30d · [permalink](https://reddit.com/r/LLMDevs/comments/1sxd7u8/token_cost_intelligence_how_i_route_llm_calls_to/)
+**r/LLMDevs** · score=7 · comments=6 · upvote_ratio=0.65 · age=47d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1shytf6/i_built_a_local_mcp_memory_server_that_hits_921/)
+
+**I built a local MCP memory server that hits 92.1% Recall@5 on LongMemEval — No API keys, zero cloud, runs via npx.**
+
+Every time you start a new session with Claude Code, Cursor, or any MCP agent, it starts from zero. Doesn't know your project uses Fastify. Doesn't know you chose JWT three weeks ago. Doesn't know the staging deploy is on ECS.
+
+I built `agent-memory-store` to fix that.
+
+**What it does**
+
+Agents write what they learn, search what they need, and build on each other's work — across sessions, across agents, without any orchestration overhead. One `npx` command, no accounts, no API keys.
+
+bash
+
+    npx agent-memory-store
+
+**How it actually searches**
+
+Not just BM25. Hybrid search: BM25 via SQLite FTS5 + local semantic embeddings (`all-MiniLM-L6-v2`, 384-dim, runs via ONNX Runtime) merged through Reciprocal Rank Fusion. The model downloads once (\~23MB), caches locally, and every subsequent start is instant.
+
+Three modes: `hybrid` (default), `bm25` for exact lookups, `semantic` when terms don't match.
+
+**The benchmark**
+
+I ran it against LongMemEval (ICLR 2025), 500 real conversation scenarios:
+
+|System|Recall@5|LLM Required|
+|:-|:-|:-|
+|MemPalace hybrid+LLM|100.0%|Haiku|
+|MemPalace raw|96.6%|None|
+|Mastra (GPT-4o-mini)|94.87%|Yes|
+|**agent-memory-store**|**92.1%**|**No**|
+|Hindsight (Gemini)|91.4%|Yes|
+
+Beats Hindsight (Gemini-assisted). Within 4.7 points of Mastra — zero API calls.
+
+Worth noting: LongMemEval dumps raw conversation turns verbatim, which isn't how this tool is meant to be used. Agents are supposed to curate what they store — structured chunks with topic, tags, importance. In real usage the numbers would be higher.
+
+**Performance**
+
+Benchmarked on Apple Silicon, BM25 mode:
+
+* Write: \~0.2ms at any scale (FTS5 triggers are non-blocking)
+* Read: sub-millisecond up to 50K chunks
+* Search: under 30ms for ≤25K chunks (typical agent workload)
+
+**The tools agents get**
+
+* `search_context` — hybrid/BM25/semantic, with tag and agent filters
+* `write_context` — persist decisions with rationale, auto-embeds async
+* `read_context` / `list_context` / `delete_context`
+* `get_state` / `set_state` — key/value for pipeline progress
+
+Everything lives in a single `store.db` file. Human-readable via any SQLite viewer, portable, committable to git.
+
+**Works with:** Claude Code, opencode, Cursor, VS Code MCP extension — any MCP-compatible client.
+
+**Repo:** [https://github.com/vbfs/agent-memory-store](https://github.com/vbfs/agent-memory-store)
+
+Would love feedback, especially from people running multi-agent pipelines or anyone who's benchmarked other memory systems.
+
+---
+
+### Post 171
+**r/MachineLearning** · score=7 · comments=2 · upvote_ratio=0.82 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tk8ht5/live_human_detector_on_outbound_phone_calls_r/)
+
+**Live Human Detector on Outbound Phone Calls [R]**
+
+**Goal**  
+To save humans wasting time sitting in Call Centre queues waiting to be answered
+
+To have tool listen in on the audio stream of a live call, post IVR Navigation - to determine whether the call has transitioned out of the queue and to a live person.
+
+ **Requirements**
+
+The tool must be able to classify the audio within a sub 1-2 seconds contextual window with as high confidence level as possible.
+
+This is not a typical AMD tool, we are not just detecting machine audio vs human speech
+
+ 
+
+**Assumed Challenges**
+
+1. It may be difficult to determine between a pre-recorded RVA (Recorded Voice Announcement) and a human speaking.  RVA typically are professionally recorded with distinct pitches and emotional queues, have clean audio with no background noise or silence before and after the message.  This is not always the case, especially if announcements are recorded in house by the general staff.
+2. When a call is transitioning and 'Answered' there is usually a distinct soft click and or some background noise before the agent starts speaking.  This silence period, whilst a good indication a call has been answered could be confused with quiet periods between music or RVA announcements in the queue.
+3. It may be difficult to determine if we have been answered by Voicemail - whilst there is usually a beep at the end, the message itself would also start with a silence period followed by audio sounding similar to an RVA.
+4. A single short beep tone could mean Voicemail, Answered or it could mean the call is being recorded
+5. Identifying we are in a queue based on TTS audio may be difficult to identify as TTS engines become more sophisticated
+6. Telephony or G711a is in the frequency band of 300–3400 Hz @ 8000hz - 64 kbit/s
+
+ 
+
+**Approach**
+
+To train via machine leaning using labelled data, an audio classification application that analyses the acoustics, wav form or spectrograph (via Fast Fourier Transform) of the audio stream
+
+At this stage I do not want to use STT to determine the phase or label - Although this will likely be added at a later stage as an additional layer in the pipline to increase confidence in some of these labels such as RVA/TTS/Voicemail/Call Screening
+
+  
+
+**Phase**
+
+**Queuing**
+
+*Labels*
+
+Music, TTS, RVA (Recorded Voice Announcement)
+
+ 
+
+**Transitioning**
+
+*Labels*
+
+Ringback, Answered, Machine Beep
+
+ 
+
+**Connected**
+
+*Labels*
+
+Human, Fax, Voicemail, Call Screening
+
+ 
+
+**Disconnected**
+
+*Labels*
+
+Engaged Tone
+
+ 
+
+**References**
+
+[https://www.mdpi.com/2076-3417/12/7/3293](https://www.mdpi.com/2076-3417/12/7/3293) \- YOHO You only here once  
+[https://www.vicidial.org/VICIDIALforum/viewtopic.php?t=42330](https://www.vicidial.org/VICIDIALforum/viewtopic.php?t=42330)
+
+[https://huggingface.co/learn/audio-course/chapter2/audio\_classification\_pipeline](https://huggingface.co/learn/audio-course/chapter2/audio_classification_pipeline)
+
+[https://www.youtube.com/watch?v=m3XbqfIij\_Y&t=32s](https://www.youtube.com/watch?v=m3XbqfIij_Y&t=32s)
+
+[https://google-ai-edge.github.io/mediapipe-samples-web/#/audio/audio\_classifier](https://google-ai-edge.github.io/mediapipe-samples-web/#/audio/audio_classifier)
+
+[https://scikit-learn.org/stable/machine\_learning\_map.html](https://scikit-learn.org/stable/machine_learning_map.html)
+
+[https://arxiv.org/pdf/2410.08235](https://arxiv.org/pdf/2410.08235)
+
+ 
+
+**Question**
+
+Seeking assisance on where to actually start.  Yes I be relying heavily on claude code to build this so apologies in advance
+
+What is the best framework / algo rhythm / approach to start solving this problem.  I have seen existing frameworks like YamNet work well and fast on classifying audio - however other suggest Whisper and ASR
+
+What is the best way of tagging or labelling data.  Do I label existing full length recordings with stop/start timestamps or each label or do I need to split each label into its own file - resulting in a loss of context. 
+
+Are there obvious existing data sets I should be using for some of my labels
+
+---
+
+### Post 172
+**r/MachineLearning** · score=7 · comments=4 · upvote_ratio=0.77 · age=378d · [permalink](https://reddit.com/r/MachineLearning/comments/1kmcf6x/r_llm_better_chunking_method/)
+
+**[R] LLM - better chunking method**
+
+Problems with using an LLM to chunk:
+
+1. Time/latency -> it takes time for the LLM to output all the chunks.
+2. Hitting output context window cap -> since you’re essentially re-creating entire documents but in chunks, then you’ll often hit the token capacity of the output window.
+3. Cost - since your essentially outputting entire documents again, you r costs go up.
+
+The method below helps all 3.
+
+Method:
+
+Step 1: assign an identification number to each and every sentence or paragraph in your document.
+
+a) Use a standard python library to parse the document into chunks of paragraphs or sentences. b) assign an identification number to each, and every sentence.
+
+Example sentence: Red Riding Hood went to the shops. She did not like the food that they had there.
+
+Example output: <1> Red Riding Hood went to the shops.</1><2>She did not like the food that they had there.</2>
+
+Note: this can easily be done with very standard python libraries that identify sentences. It’s very fast.
+
+You now have a method to identify sentences using a single digit. The LLM will now take advantage of this.
+
+Step 2. a) Send the entire document WITH the identification numbers associated to each sentence. b) tell the LLM “how”you would like it to chunk the material I.e: “please keep semantic similar content together” c) tell the LLM that you have provided an I.d number for each sentence and that you want it to output only the i.d numbers e.g: chunk 1: 1,2,3 chunk 2: 4,5,6,7,8,9 chunk 3: 10,11,12,13
+
+etc
+
+Step 3: Reconstruct your chunks locally based on the LLM response. The LLM will provide you with the chunks and the sentence i.d’s that go into each chunk. All you need to do in your script is to re-construct it locally.
+
+Notes:
+
+1. I did this method a couple years ago using ORIGINAL Haiku. It never messed up the chunking method. So it will definitely work for new models.
+2. although I only provide 2 sentences in my example, in reality I used this with many, many, many chunks. For example, I chunked large court cases using this method.
+3. It’s actually a massive time and token save. Suddenly a 50 token sentence becomes “1” token….
+4. If someone else already identified this method then please ignore this post :)
+
+---
+
+### Post 173
+**r/LLM** · score=6 · comments=7 · upvote_ratio=0.80 · age=31d · [permalink](https://reddit.com/r/LLM/comments/1swq56l/why_ai_memory_with_biological_decay_52_recall/)
+
+**Why AI memory with biological decay (52% recall) actually beats permanent RAG**
+
+Most RAG implementations are essentially static filing cabinets. We dump every transient bug, abandoned prompt, and hallucination into a vector store and expect the agent to navigate that noise indefinitely. It inevitably degrades. I’ve been analyzing the recent Show HN implementation of memory with biological decay, and it changes the architectural philosophy entirely.
+
+Here’s what I observed: the system treats memory not as a immutable record, but as a dynamic, decaying structure. By implementing synaptic-style decay, the model forces itself to prioritize information that is reinforced by utility rather than just chronology. A 52% recall rate might sound low at first glance compared to "perfect" retrieval, but that’s the wrong metric. We don't want perfect recall of yesterday's broken code; we want high-fidelity recall of the architectural patterns that actually work.
+
+Traditional systems suffer from the "context swamp." As the database grows, the noise floor rises. By introducing a half-life for memories, this approach naturally performs garbage collection without explicit cleanup scripts. It mimics R-STDP (Reward-based Spike-Timing-Dependent Plasticity). If an agent retrieves a memory and it doesn't lead to a positive outcome, the weight of that synaptic connection weakens. It’s elegant.
+
+I’m curious how this scales for long-running autonomous agents. If we stop treating memory as a storage problem and start treating it as a reinforcement learning problem, do we finally solve the context-window drift issue? Has anyone else tested this against massive state-space models in a production environment? Let’s look at the methodology—does this decay model hold up when the agent is dealing with non-linear tasks, or does it prune too aggressively?
+
+---
+
+### Post 174
+**r/LLM** · score=6 · comments=6 · upvote_ratio=1.00 · age=37d · [permalink](https://reddit.com/r/LLM/comments/1sqs6wb/the_memory_architecture_gap_between_general_llms/)
+
+**The memory architecture gap between general LLMs and purpose-built companion systems**
+
+Been working on a project that required persistent character state across long conversations, and the architectural differences between approaches became pretty stark.
+
+The context window problem is well-documented, but what I found interesting is how different application domains solve it differently.
+
+General chat applications: Rolling context buffer, maybe with summarization layers. The model gets progressively truncated context as conversations grow. Fine for customer service bots, not ideal for anything requiring relationship continuity.
+
+RAG applications: Document retrieval based on semantic similarity. Query comes in, relevant chunks are retrieved and injected into context. Works well for knowledge tasks.
+
+AI companion platforms are solving a third problem: conversational memory retrieval with emotional relevance. It's not just about semantic similarity to the current query. It's about what memories matter for relationship continuity.
+
+Testing across platforms:
+
+Candy AI and Joi use what amounts to rolling context with compression. The context window is managed, but not semantically indexed. Memories degrade over distance. You see this when your AI girlfriend asks about something she should already know - the context exists somewhere but wasn't retrieved.
+
+Lovescape. ai appears to use semantic memory retrieval with persistent character state objects. When you reference something from weeks ago, it's not in the current context window. It was retrieved based on embedding similarity to the current conversation. Memory is indexed, not just buffered.
+
+This isn't novel tech - we use similar patterns in RAG systems. What's different is the application to conversational state rather than document retrieval.
+
+The architecture difference that matters:
+
+Rolling context: conversation\_history\[-n\_tokens:\] → model → response
+
+Semantic retrieval: query\_embedding → memory\_[index.search](http://index.search/)() → relevant\_memories → context → model → response
+
+In conversational applications, "relevant memories" aren't just the most similar to the current query. They include:
+
+\- Emotionally significant moments (first mentioned X, conflict about Y)
+
+\- Relationship state changes (from strangers to friends to partners)
+
+\- Preference knowledge (user dislikes mornings, loves cats)
+
+Character state persistence:
+
+This is where most companion platforms fail. The character state is prompt-based - a personality description injected into context. When context resets, the character is reconstituted from the prompt, but the relationship history isn't.
+
+Purpose-built architectures maintain character state as a separate object that accumulates across sessions. The relationship develops, not just the conversation.
+
+Why this matters for LLM application design:
+
+The companion use case exposes issues that don't appear in single-turn interactions or task-based agents. If you're building anything with persistent user relationships - coaching, therapy, tutoring, long-term assistance - the memory architecture patterns from companion platforms are worth studying.
+
+The token-efficient approach isn't stuffing more context into windows. It's building retrieval systems that surface what matters.
+
+Curious if others have looked at memory architectures for long-term conversational agents. What patterns are working?
+
+---
+
+### Post 175
+**r/LLM** · score=6 · comments=2 · upvote_ratio=1.00 · age=174d [media: link: blog.codeminer42.com] · [permalink](https://reddit.com/r/LLM/comments/1pe6ui3/the_big_security_problem_of_google_antigravity/)
+
+**The Big Security Problem Of Google Antigravity**
+
+Remember that guy who apparently had their disk erased? Coding agents have a high potential for disasters unless you take action to avoid them.
+
+In this article, we discuss the risks and how ot mitigate them
+
+---
+
+### Post 176
+**r/LocalLLaMA** · score=6 · comments=13 · upvote_ratio=0.87 · age=88d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rhcnbt/best_coding_model_to_run_entirely_on_12gb_vram/)
+
+**Best Coding Model to run entirely on 12GB vRAM + have reasonable context window**
+
+Hey all,
+
+I’m running an RTX 4070 (12GB VRAM) and trying to keep my SLM fully on-GPU for speed and efficiency.
+
+My goal is a strong local coding assistant that can handle real refactors — so I need a context window of \~40k+ tokens. I’ll be plugging it into agents (Claude Code, Cline, etc.), so solid tool calling is non-negotiable.
+
+I’ve tested a bunch of \~4B models, and the one that’s been the most reliable so far is: `qwen3:4b-instruct-2507-q4_K_M`
+
+I can run it fully on-GPU with \~50k context, it responds fast, doesn’t waste tokens, and — most importantly — consistently calls tools correctly. A lot of other models in this size range either produce shaky code or (more commonly) fail at tool invocation and break agent workflows.
+
+I also looked into `rnj-1-instruct` since the benchmarks look promising, but I keep running into the issue discussed here:  
+[https://huggingface.co/EssentialAI/rnj-1-instruct/discussions/10](https://huggingface.co/EssentialAI/rnj-1-instruct/discussions/10)
+
+Anyone else experimenting in this parameter range for local, agent-driven coding workflows? What’s been working well for you? Any sleeper picks I should try?
+
+---
+
+### Post 177
+**r/LocalLLaMA** · score=6 · comments=4 · upvote_ratio=0.87 · age=68d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rzcug0/rtx_5060_ti_16gb_vs_context_window_size/)
+
+**RTX 5060 Ti 16GB vs Context Window Size**
+
+Hey everyone,
+I’m just getting started in the world of small LLMs and I’ve been having a lot of fun testing different models. So far I’ve managed to run GLM 4.7 Fast Q3 and Qwen 2.5 7B VL.
+But my favorite so far is Qwen 3.5 4B Q4.
+I’m currently using llama.cpp to run everything locally.
+My main challenge right now is figuring out the best way to handle context windows in LLMs, since I’m limited by low VRAM. I’m currently using an 8k context window — it works fine for simple conversations, but when I plug it into something like n8n, where it keeps reading memory at every interaction, it fills up very quickly.
+Is there any best practice for this?
+Should I compress/summarize the conversation?
+Increase the context window significantly?
+Or just tweak the LLM settings?
+Would really appreciate some guidance — still a beginner here 🙂
+Thanks!
+
+---
+
+### Post 178
+**r/LLMDevs** · score=6 · comments=8 · upvote_ratio=0.71 · age=23d · [permalink](https://reddit.com/r/LLMDevs/comments/1t3zbvo/my_setup_for_running_claude_code_across_the_full/)
+
+**My setup for running Claude Code across the full software dev lifecycle**
+
+Spent the last several months using Claude Code well beyond the editor: as the reasoning engine inside a multi-layer system that handles tickets, cross-repo implementation, code review, MRs, and a persistent knowledge layer between sessions. Wrote up the architecture, the failure modes, and the lessons.
+
+A quick framing note that probably matters more on this sub than elsewhere: when I say "the agent" I mean Claude Code as a runtime (LLM with tool use, file system access, multi-turn loop), not a single API call. So when the orchestrator "hands off to Claude Code," it's transferring control to an autonomous process that may read dozens of files, write code, run commands, and iterate before returning.
+
+The single most consequential decision in the whole system: keep Claude Code out of orchestration. Plain Python handles the mechanical work (Jira API calls, git operations, test runs, lint, file moves). Claude Code only gets invoked for judgment: writing code, evaluating a review finding, choosing between two architectural options. Mixing the two, letting the agent orchestrate via tool use, is what made the first version slow, expensive, and non-deterministic.
+
+
+
+Concretely, the lifecycle of one ticket:
+
+1. Python orchestrator: pull the Jira ticket, search the local wiki for related architectural decisions, set up a worktree on a fresh branch, assemble a 30 to 50 line implementation brief (acceptance criteria, target files, callers of any modified shared functions, relevant standards). Output is a JSON bundle.
+
+2. Claude Code: reads the brief and writes the code. This is the only step with significant token consumption.
+
+3. Python + a separate review subagent: run tests, lint, format. If anything fails, hand it back to the implementation agent (max 3 retries). Then dispatch a code-review subagent configured with no Edit or Write permissions; it can only read and report findings.
+
+4. Python: create a proposal in a dashboard. I approve manually. Then the orchestrator pushes and creates the MR.
+
+
+
+A few Claude-Code-specific things that ended up mattering:
+
+\- Subagent isolation. The review agent runs in its own context window with a deny-list (Edit, Write). Splitting review and implementation into two isolated contexts caught a class of issues the implementation agent kept missing on its own, especially behavioral changes in shared code.
+
+\- Pre-assembled briefs beat dynamic exploration. Early on I let Claude Code explore the codebase before implementing. That worked, but ate noticeably more tokens than handing it a focused brief assembled by Python upfront (Jira fetch, wiki search, dependency analysis).
+
+\- Skill/command routing via YAML rather than letting the agent decide. The mapping from /ticket, /review, /standup etc. to orchestrators is explicit, so capabilities are inspectable instead of emergent.
+
+\- Hooks gate commits. A pre-commit hook runs lint and format before any commit Claude Code attempts. Violations block the commit; the agent has to fix them.
+
+The wiki layer is what surprised me most. Markdown pages with three confidence tiers (verified, inferred, human-provided) and field-level staleness thresholds. The biggest unlock was the confidence tiering. Without it, agents end up treating their own past inferences as truth and compound hallucinations into authoritative-looking knowledge.
+
+
+
+Things I'm still wrestling with:
+
+\- Cross-repo features. Even with structured change-set tracking, the agent loses coherence when a feature spans services.
+
+\- Vague tickets. The agent produces reasonable but often wrong implementations from ambiguous specs. I now flag ambiguous tickets as blockers rather than letting it guess.
+
+\- Scope creep. The over-engineering instinct is real. Constant calibration via standards and the review agent.
+
+\- Long sessions. Earlier context falls out of effective attention. Session-start re-initialization mitigates but doesn't eliminate it.
+
+
+
+Full writeup with the architecture diagram, the proposal/governance protocol, and the failure case that taught me the most:
+
+[https://pixari.dev/ai-assisted-product-engineering/](https://pixari.dev/ai-assisted-product-engineering/)
+
+
+
+Curious what other people running Claude Code at this scope have settled on. Do you let the agent orchestrate, or have you pushed it to a pure-judgment role too? What permissions setup are you using for sub-roles like reviewer vs implementer?
+
+---
+
+### Post 179
+**r/LLMDevs** · score=6 · comments=5 · upvote_ratio=1.00 · age=15d [gh: 4] · [permalink](https://reddit.com/r/LLMDevs/comments/1tbc8mu/nurl_neural_unified_representation_language_v010/)
+
+**NURL (Neural Unified Representation Language) v0.1.0 - designing a small LLVM-backed language with LLM token economics as the primary constraint**
+
+For the last few months I've been building **NURL** — a small,  
+self-hosted, LLVM-backed language whose syntax is shaped by a single  
+hypothesis: *existing languages were optimised for human ergonomics,*  
+*and that's a poor fit for code generated token-by-token by an LLM*.  
+Keywords, punctuation, and indentation exist for human eyes; an LLM  
+pays for every redundant token in both context and inference cost.
+
+v0.1.0 just went public, source MIT/Apache-2.0:  
+[https://github.com/nurl-lang/nurl](https://github.com/nurl-lang/nurl). Site + browser playground:  
+[https://nurl-lang.org](https://nurl-lang.org).
+
+I'd love feedback from this sub, especially on the design trade-offs  
+below. Genuine criticism welcome — I'm not married to the choices.
+
+# The design constraints
+
+I tried to make these explicit and falsifiable rather than vibes:
+
+* **Token efficiency.** Every syntactic construct minimises tokens
+* *without information loss*. Single characters can carry full
+* semantic meaning (`@` = function, `^` = return, `~` = loop /
+* mutability prefix, `??` = pattern match, …).
+* **Regular grammar.** No exceptions, no "this works here but not
+* there". LL(1) parser with ≤4-token lookahead; full EBNF fits on a
+* page (`spec/grammar.ebnf`, currently v1.7).
+* **Local semantics.** A token's meaning is derivable from ≤8 tokens
+* of preceding context. No long-range dependencies that break
+* mid-generation.
+* **Deterministic compiler.** Same source → byte-identical IR. The
+* self-hosted compiler must reproduce its own IR on the bootstrap's
+* second pass or the build is rejected.
+* **LLVM all the way down.** Codegen is delegated to clang; native
+* Linux/Windows/macOS and `wasm32-wasi` all work. The compiler
+* itself also builds to wasm.
+
+# What it looks like
+
+Everything is prefix notation, one shape: `OP ARG1 ARG2 …`.
+
+    @ add i a i b → i { ^ + a b }     // i = i64                    
+    ( add 3 4 )                       // → 7                                                         
+
+Algebraic data types and pattern match:
+
+    : | Expr {
+        Num i                                                                                        
+        Add  *Expr  *Expr
+        Mul  *Expr  *Expr                                                                            
+    }                                                               
+                                                                                                   
+    @ eval *Expr e → i {
+        ^ ?? . e 0 {                                                                                 
+            Num n    → n
+            Add l r  → + ( eval l ) ( eval r )                                                       
+            Mul l r  → * ( eval l ) ( eval r )                                                       
+        }                                                                                          
+    }                                                                                                
+
+Closures carry a function-type literal `(@ ret_ty arg_tys)`:
+
+    : (@ i i) square \ i x → i { * x x }                            
+    ( square 7 )                      // → 49                                                        
+
+Strings live between backticks (`\`hello\``) so single/double quotes can stay free for other syntax. The grammar deliberately reuses every character it can — there's no`for`/`while`/`if`/`fn\` keyword in the  
+language.
+
+# Token economy — a quick check
+
+Hand-counted on a "sum 1..N" toy:
+
+|Language|Tokens|Runtime|Targets|
+|:-|:-|:-|:-|
+|Python|\~46|interp.|host|
+|C|\~30|native|many (per port)|
+|NURL|\~13|native|any LLVM target|
+
+This isn't rigorous — it's just a sanity check that the design is pulling in the right direction. The real metric would be something  
+like *expected tokens for an LLM to produce a correct program* across  
+a corpus, which I haven't measured yet.
+
+# Toolchain bits
+
+* Python bootstrap → self-hosted `nurlc.nu` → re-compiles to
+* byte-identical IR (hard gate in `build.sh`).
+* Stdlib: option/result/errors, string (Vec\[u8\]-backed,
+* NUL-tolerant), int/float/time, lazy iter chains, cmp + sort,
+* HashMap\[K V\], Vec\[A\], JSON, HTTP (libcurl + SSE streaming), CSV
+* reader/writer (RFC 4180), POSIX/Win32 process spawning, SHA-256
+   * HMAC + base64.
+* Memory: default-immutable bindings, compiler-inserted auto-drop
+* for owned strings, slices, and selected struct fields. No GC, no
+* borrow checker — the auto-drop pass is conservative and the
+* type system tracks ownership transfer through return values.
+* Hosted MCP server (`/mcp`) exposes the entire compiler to MCP
+* clients (Claude Desktop, Cursor, Windsurf, Zed) — they can
+* browse the stdlib, fetch examples, and build native/wasm
+* binaries on the user's behalf.
+
+# Honest rough edges
+
+* **No fixed-width int types yet** (`i8`, `u32`, `f64` …) — the
+* lexer splits `i8` into `i` \+ `8`. Workaround: cast with `#`.
+* This is the most-asked-for feature.
+* **No borrow checker.** Auto-drop covers common ownership patterns
+* but nested owned struct fields and arm-local bindings that fall
+* through without `^` can leak.
+* **Generic instantiation is text-level** — type parameters don't
+* propagate through generic functions the way Rust/Haskell readers
+* expect. Documented gotcha.
+* **Single-letter** `[T]` **parameter collides with the boolean literal**
+* `T`\*\*.\*\* Use `[E]` or `[A]` until I find a less hacky fix.
+
+# Where I'd love your input
+
+1. **Is "tokens per program" the wrong metric?** My gut says
+2. *grammar regularity* (no exceptions, predictable next-token
+3. distribution) is doing more of the work than raw token count
+4. when an LLM is generating code. Anyone seen actual measurements?
+5. **Byte-identical bootstrap as a hard gate** — too strict, or
+6. exactly the right paranoia level for a young self-hosted
+7. compiler?
+8. **Pattern match without a coverage checker yet.** I'm leaning
+9. toward implementing exhaustiveness at the IR-gen layer rather
+10. than the type-check layer (lets me share code with switch
+11. lowering). Sane?
+12. **Auto-drop vs. explicit ownership annotations** — the
+13. conservative auto-drop pass is fine for "the 80% case" but leaks
+14. in nested-struct + control-flow-fallthrough corners. Has anyone
+15. tried a similar approach and stayed sane?
+16. **LLM-first language design generally** — is this a real
+17. constraint worth optimising for, or is the right take "frontier
+18. models will learn whatever syntax you throw at them, so optimise
+19. for humans anyway"?
+
+# Try it
+
+* Browser playground (compiles to `wasm32-wasi`, runs locally in the tab — no server-side execution):
+* [https://play.nurl-lang.org](https://play.nurl-lang.org)
+* Grammar (EBNF v1.7): [https://github.com/nurl-lang/nurl/blob/main/spec/grammar.ebnf](https://github.com/nurl-lang/nurl/blob/main/spec/grammar.ebnf)
+* Gotchas / current rough edges:
+* [https://github.com/nurl-lang/nurl/blob/main/docs/GOTCHAS.md](https://github.com/nurl-lang/nurl/blob/main/docs/GOTCHAS.md)
+* Roadmap:
+* [https://github.com/nurl-lang/nurl/blob/main/ROADMAP.md](https://github.com/nurl-lang/nurl/blob/main/ROADMAP.md)
+
+Thanks for reading — happy to dig into any of this in the comments.
+
+---
+
+### Post 180
+**r/LLMDevs** · score=6 · comments=4 · upvote_ratio=0.81 · age=30d · [permalink](https://reddit.com/r/LLMDevs/comments/1sxd7u8/token_cost_intelligence_how_i_route_llm_calls_to/)
 
 **Token Cost Intelligence: How I Route LLM Calls to Cut API Costs 60%**
 
@@ -6569,545 +7059,8 @@ The routing classifier itself costs almost nothing — pure regex, no model call
 
 ---
 
-### Post 171
-**r/LLMDevs** · score=7 · comments=6 · upvote_ratio=0.65 · age=47d · [permalink](https://reddit.com/r/LLMDevs/comments/1shytf6/i_built_a_local_mcp_memory_server_that_hits_921/)
-
-**I built a local MCP memory server that hits 92.1% Recall@5 on LongMemEval — No API keys, zero cloud, runs via npx.**
-
-Every time you start a new session with Claude Code, Cursor, or any MCP agent, it starts from zero. Doesn't know your project uses Fastify. Doesn't know you chose JWT three weeks ago. Doesn't know the staging deploy is on ECS.
-
-I built `agent-memory-store` to fix that.
-
-**What it does**
-
-Agents write what they learn, search what they need, and build on each other's work — across sessions, across agents, without any orchestration overhead. One `npx` command, no accounts, no API keys.
-
-bash
-
-    npx agent-memory-store
-
-**How it actually searches**
-
-Not just BM25. Hybrid search: BM25 via SQLite FTS5 + local semantic embeddings (`all-MiniLM-L6-v2`, 384-dim, runs via ONNX Runtime) merged through Reciprocal Rank Fusion. The model downloads once (\~23MB), caches locally, and every subsequent start is instant.
-
-Three modes: `hybrid` (default), `bm25` for exact lookups, `semantic` when terms don't match.
-
-**The benchmark**
-
-I ran it against LongMemEval (ICLR 2025), 500 real conversation scenarios:
-
-|System|Recall@5|LLM Required|
-|:-|:-|:-|
-|MemPalace hybrid+LLM|100.0%|Haiku|
-|MemPalace raw|96.6%|None|
-|Mastra (GPT-4o-mini)|94.87%|Yes|
-|**agent-memory-store**|**92.1%**|**No**|
-|Hindsight (Gemini)|91.4%|Yes|
-
-Beats Hindsight (Gemini-assisted). Within 4.7 points of Mastra — zero API calls.
-
-Worth noting: LongMemEval dumps raw conversation turns verbatim, which isn't how this tool is meant to be used. Agents are supposed to curate what they store — structured chunks with topic, tags, importance. In real usage the numbers would be higher.
-
-**Performance**
-
-Benchmarked on Apple Silicon, BM25 mode:
-
-* Write: \~0.2ms at any scale (FTS5 triggers are non-blocking)
-* Read: sub-millisecond up to 50K chunks
-* Search: under 30ms for ≤25K chunks (typical agent workload)
-
-**The tools agents get**
-
-* `search_context` — hybrid/BM25/semantic, with tag and agent filters
-* `write_context` — persist decisions with rationale, auto-embeds async
-* `read_context` / `list_context` / `delete_context`
-* `get_state` / `set_state` — key/value for pipeline progress
-
-Everything lives in a single `store.db` file. Human-readable via any SQLite viewer, portable, committable to git.
-
-**Works with:** Claude Code, opencode, Cursor, VS Code MCP extension — any MCP-compatible client.
-
-**Repo:** [https://github.com/vbfs/agent-memory-store](https://github.com/vbfs/agent-memory-store)
-
-Would love feedback, especially from people running multi-agent pipelines or anyone who's benchmarked other memory systems.
-
----
-
-### Post 172
-**r/LLM** · score=6 · comments=3 · upvote_ratio=1.00 · age=42d · [permalink](https://reddit.com/r/LLM/comments/1sm2wk3/the_memorycontext_window_implementation_in_ai/)
-
-**The memory/context window implementation in AI companion apps: actually impressed by one lately**
-
-Been exploring how different platforms handle long-term context in conversational LLMs, especially for AI comp͏anion applications. Most are... underwhelming.
-
-The typical problem:
-
-You chat with an AI companion for a few days, and the model forgets key details from earlier conversations. Classic context window limitations. Either the platform truncates history too aggressively, or they're using naive summarization that loses nuance.
-
-Some platforms I've tried will loop the same questions, forget relationship dynamics you've established, or suddenly reset mid-conversation. Frustrating when you're tes͏ting the limits of what persistent memory should look like.
-
-What actually surprised me:
-
-Been testing [Lovescape.ai](http://Lovescape.ai) for a few weeks (full disclosure: just a user, no affiliation). Their approach to maintaining conversation continuity is notably better than most. I mentioned a friend's name in passing on day one - she brought it up contextually a week later without prompting. Same with inside jokes and recurring preferences.
-
-The virtual girlfriend / companion space seems to be where some interesting context-persistence innovation is happening, ironically. Kinda makes sense, relationship bots need memory to feel real, so they're forced to solve problems that general-purpose chatbots can ignore.
-
-What I think they're doing right:
-
-* Memory retrieval seems semantic, not just rolling context: relevant past info resurfaces when contextually appropriate
-* Personality consistency - the same character traits express across sessions without manual restating
-* Long conversation threads don't degrade into nonsense loops
-
-Not perfect by any means, but curious if others have tested different companion platforms for context handling?
-
-The AI chatbot companion space is kind of an interesting stress test for LLM applications, users expect persistent identity, memory, and coherent long-term interaction. More demanding than one-off prompts.
-
-Would be curious to hear thoughts from people working on memory systems or context window management in production applications. What approaches are actually working out there?
-
----
-
-### Post 173
-**r/LLM** · score=6 · comments=35 · upvote_ratio=0.72 · age=140d · [permalink](https://reddit.com/r/LLM/comments/1q6mdxs/best_way_to_describe_what_an_llm_is_doing/)
-
-**Best way to describe what an LLM is doing?**
-
-I come from a traditional software dev background and I am trying to get grasp on this fundamental technology. I read that ChatGPT is effectively the transformer architecture in action + all the hardware that makes it possible (GPUs/TCUs). And well, there is a ton of jargon to unpack. Fundamental what I’ve heard repeatedly is that it’s trying to predict the next word, like autocomplete. But it appears to do so much more than that, like being able to analyze an entire codebase and then add new features, or write books, or generate images/videos and countless other things. How is this possible?
-
- A google search tells me the key concepts “self-attention” which is probably a lot in and of itself, but how I’ve seen it described is that means it’s able to take in all the users information at once (parallel processing) rather than perhaps piece of by piece like before, made possible through gains in hardware performance. So all words or code or whatever get weighted in sequence relative to each other, capturing context and long-range depended efficiency. 
-
- Next part I hear a lot about it the “encoder-decoder” where the encoder processes the input and the decoder generates the output, pretty generic and fluffy on the surface though.
-
-Next is positional encoding which adds info about the order of words, as attention itself and doesn’t inherently know sequence.
-
-I get that each word is tokenized (atomic units of text like words or letters) and converted to their numerical counterpart (vector embeddings). Then the positional encoding adds optional info to these vector embeddings. Then the windowed stack has a multi-head self-attention model which analyses relationships b/w all words in the input. Feedforwards network then processes the attention-weighted data. And this relates through numerous layers building up a rich representation of the data. 
-
-The decoder stack then uses self-attention on previously generated output and uses encoder-decoder attention to focus on relevant parts of the encoded input. And that dentures the output sequence that we get back, word-by-word.
-
-I know there are other variants to this like BERT. But how would you describe how this technology works?
-
-Thanks 
-
-
-
----
-
-### Post 174
-**r/LLM** · score=6 · comments=6 · upvote_ratio=1.00 · age=37d · [permalink](https://reddit.com/r/LLM/comments/1sqs6wb/the_memory_architecture_gap_between_general_llms/)
-
-**The memory architecture gap between general LLMs and purpose-built companion systems**
-
-Been working on a project that required persistent character state across long conversations, and the architectural differences between approaches became pretty stark.
-
-The context window problem is well-documented, but what I found interesting is how different application domains solve it differently.
-
-General chat applications: Rolling context buffer, maybe with summarization layers. The model gets progressively truncated context as conversations grow. Fine for customer service bots, not ideal for anything requiring relationship continuity.
-
-RAG applications: Document retrieval based on semantic similarity. Query comes in, relevant chunks are retrieved and injected into context. Works well for knowledge tasks.
-
-AI companion platforms are solving a third problem: conversational memory retrieval with emotional relevance. It's not just about semantic similarity to the current query. It's about what memories matter for relationship continuity.
-
-Testing across platforms:
-
-Candy AI and Joi use what amounts to rolling context with compression. The context window is managed, but not semantically indexed. Memories degrade over distance. You see this when your AI girlfriend asks about something she should already know - the context exists somewhere but wasn't retrieved.
-
-Lovescape. ai appears to use semantic memory retrieval with persistent character state objects. When you reference something from weeks ago, it's not in the current context window. It was retrieved based on embedding similarity to the current conversation. Memory is indexed, not just buffered.
-
-This isn't novel tech - we use similar patterns in RAG systems. What's different is the application to conversational state rather than document retrieval.
-
-The architecture difference that matters:
-
-Rolling context: conversation\_history\[-n\_tokens:\] → model → response
-
-Semantic retrieval: query\_embedding → memory\_[index.search](http://index.search/)() → relevant\_memories → context → model → response
-
-In conversational applications, "relevant memories" aren't just the most similar to the current query. They include:
-
-\- Emotionally significant moments (first mentioned X, conflict about Y)
-
-\- Relationship state changes (from strangers to friends to partners)
-
-\- Preference knowledge (user dislikes mornings, loves cats)
-
-Character state persistence:
-
-This is where most companion platforms fail. The character state is prompt-based - a personality description injected into context. When context resets, the character is reconstituted from the prompt, but the relationship history isn't.
-
-Purpose-built architectures maintain character state as a separate object that accumulates across sessions. The relationship develops, not just the conversation.
-
-Why this matters for LLM application design:
-
-The companion use case exposes issues that don't appear in single-turn interactions or task-based agents. If you're building anything with persistent user relationships - coaching, therapy, tutoring, long-term assistance - the memory architecture patterns from companion platforms are worth studying.
-
-The token-efficient approach isn't stuffing more context into windows. It's building retrieval systems that surface what matters.
-
-Curious if others have looked at memory architectures for long-term conversational agents. What patterns are working?
-
----
-
-### Post 175
-**r/LLM** · score=6 · comments=2 · upvote_ratio=1.00 · age=277d · [permalink](https://reddit.com/r/LLM/comments/1my128a/whats_the_best_free_ai_model_combination_right_now/)
-
-**What's The Best Free AI Model Combination Right Now?**
-
-I’ve been keeping up with the rapid advancements in AI models, and I’m trying to figure out the best combination of free models to use for my workflow.
-
-Here’s what I’m looking to optimize:
-
-1. **Coding & Software Development**: I need a model that excels at generating clean, functional code and debugging with a relatively large context window.
-2. **Research & Document Analysis**: For digesting large documents (e.g., research papers, technical manuals) and synthesizing insights. Must be able to extract text from files. Must also have a large context window.
-3. **Multimodal Tasks**: Image analysis, video understanding, and audio processing.
-4. **Writing:** Superior writing and nuanced text**.**
-5. **Online access**: Can be accessed online or through an API.
-6. **Good input and output limits**: Preferably unlimited usage.
-
-Any help is appreciated.
-
----
-
-### Post 176
-**r/LocalLLaMA** · score=6 · comments=10 · upvote_ratio=1.00 · age=55d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sb14ba/ai_coding_with_32k_context_windows_with_qwen3/)
-
-**AI coding with 32K context windows with QWEN3 code next on local machine**
-
-Hello there, how do you guys start coding on a local machine if the PC can handle only 32K of context window? I've tried to use GSD skills, but still, the context is not enough. I think 64K may help me, but I still need to buy more memory
-
-my PC has RTX5060TI 16GB with 32GB ram
-
----
-
-### Post 177
-**r/LocalLLaMA** · score=6 · comments=0 · upvote_ratio=1.00 · age=82d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rmgwn0/built_a_specialized_rag_dataset_for/)
-
-**Built a specialized RAG dataset for Botany/Phytochemistry (104k records) - JSON structure is optimized for context windows**
-
-Been playing around with a domain-specific agent for analyzing herbal supplements and interactions. I realized that generic LLMs hallucinate hard on specific chemical concentrations in plants.
-To fix this, I pulled the USDA phytochemical database and flattened it into a dense JSON format suitable for vector embedding.
-Removed all the empty columns/noise.
-Structured the "Plant -> Compound -> Biological Activity" relationship to be token-efficient.
-The retrieval accuracy shot up massively once I stopped relying on the model's training data and forced it to query this index.
-If anyone wants to test their RAG pipeline on structured scientific data, I put a free Repo with 400 raw JSON-formatted datasets and a detailed readme.me on Huggingface: https://huggingface.co/datasets/wirthal1990-tech/USDA-Phytochemical-Database-Sample
-Zenodo: https://zenodo.org/records/19053087
-Full dataset: ethno-api.com
-
-You can download the sample pack for free to test it extensively.
-
-Feel free to share your thoughts in the comments. 
-
----
-
-### Post 178
-**r/LocalLLaMA** · score=6 · comments=10 · upvote_ratio=0.88 · age=240d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ntyceo/dockermcp_whats_good_whats_bad_the_context_window/)
-
-**Docker-MCP. What's good, what's bad. The context window contamination.**
-
-First of all, thank you for your appreciation and attention to my previous posts, glad I managed to help and show something new. Previous post encouraged me to get back to my blog and public posting after the worst year and depression I have ever been through 27 years of my life. Thanks a lot!
-
-so...
-
-1. Docker-MCP is an amazing tool, it literally aggregates all of the needed MCPs in one place, provides some safety layers and also an integrated quite convenient marketplace. And, I guess we can add a lot to it, it's really amazing!
-2. What's bad and what need's to be fixed. - so in LMStudio we can manually pick each available MCP added via our config. Each MCP will show full list of it's tools. We can manually toggle on and off each MCP. - if we turn on Docker MCP, it literally fetches data about EVERY single MCP enabled via docker. So basically it injects all the instructions and available tools with the first message we send to the model. which might contaminate your context window quite heavily, depending on the amount of MCP servers added via Docker.
-
-Therefore, what we have (in my case, I've just tested it with a fellow brother from here)
-
-I inited 3 chats with "hello" in each.
-
-1. 0 MCPs enabled - 0.1% context window.
-2. memory-server-mcp enabled - 0.6% context window.
-3. docker-mcp enabled - 13.3% context window.
-
-By default each checkbox for it's tool is enabled, we gotta find a workaround, I guess.
-
-I can add full list of MCP's  I have within docker, so that you would not think that I decided to add the whole marketplace.
-
-  
-If I am stupid and don't understand something or see other options, let me know and correct me, please.
-
-so basically ... That's whatI was trying to convey, friends!  
-love & loyalty
-
----
-
-### Post 179
-**r/LLMDevs** · score=6 · comments=5 · upvote_ratio=0.88 · age=49d · [permalink](https://reddit.com/r/LLMDevs/comments/1sfm31q/bypassing_context_decay_in_longrunning_sims_why/)
-
-**Bypassing context decay in long-running sims: Why we ditched sliding windows for strict DB mutations**
-
-If you’re building long-running agentic loops or text-based RPGs, you already know standard sliding windows and simple RAG eventually fall apart. By turn 30, the model forgets your inventory, hallucinates dead NPCs back to life, and totally loses the causal chain. 
-
-I’m working on a project called Altworld, and we decided to solve this by completely decoupling the LLM's narrative generation from the actual state management. 
-
-Instead of treating the chat transcript as the source of truth, "canonical run state is stored in structured tables and JSON blobs". We basically force the LLMs to act as highly constrained database mutators first, and storytellers last.
-
-Here is the architectural pattern that keeps our simulation consistent across hundreds of turns.
-
-The Pipeline: Specialist Roles
-
-We don't use one massive prompt. Instead, "The AI layer is split into specialist roles rather than one monolithic prompt: scenario generation, scenario bootstrap, world systems reasoning, NPC planning, action resolution, narrative rendering".
-
-When a user submits a move, the pipeline fires like this:
-
-1. State Load: We acquire a lock and pull the canonical state from PostgreSQL via Prisma. This includes exact numerical values for \`coin\`, \`fatigue\`, and 
-
-\`stress\`.
-
-2. NPC & System Inference: We run smaller models (e.g., Gemini 3 Flash Preview via OpenRouter) to handle background logic. Crucially, "important NPCs make local plans and act based on limited knowledge rather than omniscient story scripting". They output JSON diffs.
-
-3. Action Adjudication: An action resolution model compares the user's intent against their stats and outputs a JSON result (success/fail, state changes). 
-
-4. The Commit: The server transactionally persists all of these structured state changes to the database. 
-
-5. Narrative Render: This is our golden rule: "narrative text is generated after state changes, not before". We pass the database diffs to the narrative model, which \*only\* has to write the prose describing what just happened. 
-
-Latency vs. Consistency
-
-The obvious tradeoff here is latency. You are making 3-4 LLM calls per turn. We mitigate this by parallelizing the world/NPC reasoning where possible, and relying heavily on UI streaming. 
-
-Because we use a commercial Stripe setup for this project (Candles/subscriptions), I am strictly adhering to Rule 5 regarding no commercial self-promotion and Rule 10 against disguised marketing. Therefore, I won't drop direct links. But I did want to share this architecture, because treating LLMs as modular JSON calculators instead of omniscient storytellers is the only way we've found to reliably maintain state in highly mutable environments.
-
-Has anyone else moved away from text-based context windows toward strict relational DB mutations for their memory layers? Curious what your latency overhead looks like.
-
----
-
-### Post 180
-**r/LLMDevs** · score=6 · comments=8 · upvote_ratio=0.71 · age=23d · [permalink](https://reddit.com/r/LLMDevs/comments/1t3zbvo/my_setup_for_running_claude_code_across_the_full/)
-
-**My setup for running Claude Code across the full software dev lifecycle**
-
-Spent the last several months using Claude Code well beyond the editor: as the reasoning engine inside a multi-layer system that handles tickets, cross-repo implementation, code review, MRs, and a persistent knowledge layer between sessions. Wrote up the architecture, the failure modes, and the lessons.
-
-A quick framing note that probably matters more on this sub than elsewhere: when I say "the agent" I mean Claude Code as a runtime (LLM with tool use, file system access, multi-turn loop), not a single API call. So when the orchestrator "hands off to Claude Code," it's transferring control to an autonomous process that may read dozens of files, write code, run commands, and iterate before returning.
-
-The single most consequential decision in the whole system: keep Claude Code out of orchestration. Plain Python handles the mechanical work (Jira API calls, git operations, test runs, lint, file moves). Claude Code only gets invoked for judgment: writing code, evaluating a review finding, choosing between two architectural options. Mixing the two, letting the agent orchestrate via tool use, is what made the first version slow, expensive, and non-deterministic.
-
-
-
-Concretely, the lifecycle of one ticket:
-
-1. Python orchestrator: pull the Jira ticket, search the local wiki for related architectural decisions, set up a worktree on a fresh branch, assemble a 30 to 50 line implementation brief (acceptance criteria, target files, callers of any modified shared functions, relevant standards). Output is a JSON bundle.
-
-2. Claude Code: reads the brief and writes the code. This is the only step with significant token consumption.
-
-3. Python + a separate review subagent: run tests, lint, format. If anything fails, hand it back to the implementation agent (max 3 retries). Then dispatch a code-review subagent configured with no Edit or Write permissions; it can only read and report findings.
-
-4. Python: create a proposal in a dashboard. I approve manually. Then the orchestrator pushes and creates the MR.
-
-
-
-A few Claude-Code-specific things that ended up mattering:
-
-\- Subagent isolation. The review agent runs in its own context window with a deny-list (Edit, Write). Splitting review and implementation into two isolated contexts caught a class of issues the implementation agent kept missing on its own, especially behavioral changes in shared code.
-
-\- Pre-assembled briefs beat dynamic exploration. Early on I let Claude Code explore the codebase before implementing. That worked, but ate noticeably more tokens than handing it a focused brief assembled by Python upfront (Jira fetch, wiki search, dependency analysis).
-
-\- Skill/command routing via YAML rather than letting the agent decide. The mapping from /ticket, /review, /standup etc. to orchestrators is explicit, so capabilities are inspectable instead of emergent.
-
-\- Hooks gate commits. A pre-commit hook runs lint and format before any commit Claude Code attempts. Violations block the commit; the agent has to fix them.
-
-The wiki layer is what surprised me most. Markdown pages with three confidence tiers (verified, inferred, human-provided) and field-level staleness thresholds. The biggest unlock was the confidence tiering. Without it, agents end up treating their own past inferences as truth and compound hallucinations into authoritative-looking knowledge.
-
-
-
-Things I'm still wrestling with:
-
-\- Cross-repo features. Even with structured change-set tracking, the agent loses coherence when a feature spans services.
-
-\- Vague tickets. The agent produces reasonable but often wrong implementations from ambiguous specs. I now flag ambiguous tickets as blockers rather than letting it guess.
-
-\- Scope creep. The over-engineering instinct is real. Constant calibration via standards and the review agent.
-
-\- Long sessions. Earlier context falls out of effective attention. Session-start re-initialization mitigates but doesn't eliminate it.
-
-
-
-Full writeup with the architecture diagram, the proposal/governance protocol, and the failure case that taught me the most:
-
-[https://pixari.dev/ai-assisted-product-engineering/](https://pixari.dev/ai-assisted-product-engineering/)
-
-
-
-Curious what other people running Claude Code at this scope have settled on. Do you let the agent orchestrate, or have you pushed it to a pure-judgment role too? What permissions setup are you using for sub-roles like reviewer vs implementer?
-
----
-
 ### Post 181
-**r/LLMDevs** · score=6 · comments=5 · upvote_ratio=0.88 · age=17d · [permalink](https://reddit.com/r/LLMDevs/comments/1t9comn/best_llm_for_multilingual_function_calling_strict/)
-
-**Best LLM for multilingual function calling + strict JSON + low latency?**
-
-Hello everyone, I'm currently working on an app and I have an idea for a new feature.
-
-On the home page, there would be an input field where users could enter a request, and once it is submitted, an AI will make one/multiple function call(s) to execute what the user needs within the application. However, if the request isn’t specific enough, the user will be presented with a list of questions (checkboxes, open-ended answers, etc.).
-
-So I’m currently looking for the best model for this. My criteria are as follows:
-
-* Cost-effectiveness
-* Advanced function calls
-* Multilingual support
-* Low latency (fast TTFT)
-* Strict/structured JSON outputs
-* Large context window
-* Data privacy
-* Stability and high throughput limits
-
-I wanted to know if anyone had the chance to test some models based on some of those feedbacks ?
-
----
-
-### Post 182
-**r/LLMDevs** · score=6 · comments=5 · upvote_ratio=1.00 · age=15d · [permalink](https://reddit.com/r/LLMDevs/comments/1tbc8mu/nurl_neural_unified_representation_language_v010/)
-
-**NURL (Neural Unified Representation Language) v0.1.0 - designing a small LLVM-backed language with LLM token economics as the primary constraint**
-
-For the last few months I've been building **NURL** — a small,  
-self-hosted, LLVM-backed language whose syntax is shaped by a single  
-hypothesis: *existing languages were optimised for human ergonomics,*  
-*and that's a poor fit for code generated token-by-token by an LLM*.  
-Keywords, punctuation, and indentation exist for human eyes; an LLM  
-pays for every redundant token in both context and inference cost.
-
-v0.1.0 just went public, source MIT/Apache-2.0:  
-[https://github.com/nurl-lang/nurl](https://github.com/nurl-lang/nurl). Site + browser playground:  
-[https://nurl-lang.org](https://nurl-lang.org).
-
-I'd love feedback from this sub, especially on the design trade-offs  
-below. Genuine criticism welcome — I'm not married to the choices.
-
-# The design constraints
-
-I tried to make these explicit and falsifiable rather than vibes:
-
-* **Token efficiency.** Every syntactic construct minimises tokens
-* *without information loss*. Single characters can carry full
-* semantic meaning (`@` = function, `^` = return, `~` = loop /
-* mutability prefix, `??` = pattern match, …).
-* **Regular grammar.** No exceptions, no "this works here but not
-* there". LL(1) parser with ≤4-token lookahead; full EBNF fits on a
-* page (`spec/grammar.ebnf`, currently v1.7).
-* **Local semantics.** A token's meaning is derivable from ≤8 tokens
-* of preceding context. No long-range dependencies that break
-* mid-generation.
-* **Deterministic compiler.** Same source → byte-identical IR. The
-* self-hosted compiler must reproduce its own IR on the bootstrap's
-* second pass or the build is rejected.
-* **LLVM all the way down.** Codegen is delegated to clang; native
-* Linux/Windows/macOS and `wasm32-wasi` all work. The compiler
-* itself also builds to wasm.
-
-# What it looks like
-
-Everything is prefix notation, one shape: `OP ARG1 ARG2 …`.
-
-    @ add i a i b → i { ^ + a b }     // i = i64                    
-    ( add 3 4 )                       // → 7                                                         
-
-Algebraic data types and pattern match:
-
-    : | Expr {
-        Num i                                                                                        
-        Add  *Expr  *Expr
-        Mul  *Expr  *Expr                                                                            
-    }                                                               
-                                                                                                   
-    @ eval *Expr e → i {
-        ^ ?? . e 0 {                                                                                 
-            Num n    → n
-            Add l r  → + ( eval l ) ( eval r )                                                       
-            Mul l r  → * ( eval l ) ( eval r )                                                       
-        }                                                                                          
-    }                                                                                                
-
-Closures carry a function-type literal `(@ ret_ty arg_tys)`:
-
-    : (@ i i) square \ i x → i { * x x }                            
-    ( square 7 )                      // → 49                                                        
-
-Strings live between backticks (`\`hello\``) so single/double quotes can stay free for other syntax. The grammar deliberately reuses every character it can — there's no`for`/`while`/`if`/`fn\` keyword in the  
-language.
-
-# Token economy — a quick check
-
-Hand-counted on a "sum 1..N" toy:
-
-|Language|Tokens|Runtime|Targets|
-|:-|:-|:-|:-|
-|Python|\~46|interp.|host|
-|C|\~30|native|many (per port)|
-|NURL|\~13|native|any LLVM target|
-
-This isn't rigorous — it's just a sanity check that the design is pulling in the right direction. The real metric would be something  
-like *expected tokens for an LLM to produce a correct program* across  
-a corpus, which I haven't measured yet.
-
-# Toolchain bits
-
-* Python bootstrap → self-hosted `nurlc.nu` → re-compiles to
-* byte-identical IR (hard gate in `build.sh`).
-* Stdlib: option/result/errors, string (Vec\[u8\]-backed,
-* NUL-tolerant), int/float/time, lazy iter chains, cmp + sort,
-* HashMap\[K V\], Vec\[A\], JSON, HTTP (libcurl + SSE streaming), CSV
-* reader/writer (RFC 4180), POSIX/Win32 process spawning, SHA-256
-   * HMAC + base64.
-* Memory: default-immutable bindings, compiler-inserted auto-drop
-* for owned strings, slices, and selected struct fields. No GC, no
-* borrow checker — the auto-drop pass is conservative and the
-* type system tracks ownership transfer through return values.
-* Hosted MCP server (`/mcp`) exposes the entire compiler to MCP
-* clients (Claude Desktop, Cursor, Windsurf, Zed) — they can
-* browse the stdlib, fetch examples, and build native/wasm
-* binaries on the user's behalf.
-
-# Honest rough edges
-
-* **No fixed-width int types yet** (`i8`, `u32`, `f64` …) — the
-* lexer splits `i8` into `i` \+ `8`. Workaround: cast with `#`.
-* This is the most-asked-for feature.
-* **No borrow checker.** Auto-drop covers common ownership patterns
-* but nested owned struct fields and arm-local bindings that fall
-* through without `^` can leak.
-* **Generic instantiation is text-level** — type parameters don't
-* propagate through generic functions the way Rust/Haskell readers
-* expect. Documented gotcha.
-* **Single-letter** `[T]` **parameter collides with the boolean literal**
-* `T`\*\*.\*\* Use `[E]` or `[A]` until I find a less hacky fix.
-
-# Where I'd love your input
-
-1. **Is "tokens per program" the wrong metric?** My gut says
-2. *grammar regularity* (no exceptions, predictable next-token
-3. distribution) is doing more of the work than raw token count
-4. when an LLM is generating code. Anyone seen actual measurements?
-5. **Byte-identical bootstrap as a hard gate** — too strict, or
-6. exactly the right paranoia level for a young self-hosted
-7. compiler?
-8. **Pattern match without a coverage checker yet.** I'm leaning
-9. toward implementing exhaustiveness at the IR-gen layer rather
-10. than the type-check layer (lets me share code with switch
-11. lowering). Sane?
-12. **Auto-drop vs. explicit ownership annotations** — the
-13. conservative auto-drop pass is fine for "the 80% case" but leaks
-14. in nested-struct + control-flow-fallthrough corners. Has anyone
-15. tried a similar approach and stayed sane?
-16. **LLM-first language design generally** — is this a real
-17. constraint worth optimising for, or is the right take "frontier
-18. models will learn whatever syntax you throw at them, so optimise
-19. for humans anyway"?
-
-# Try it
-
-* Browser playground (compiles to `wasm32-wasi`, runs locally in the tab — no server-side execution):
-* [https://play.nurl-lang.org](https://play.nurl-lang.org)
-* Grammar (EBNF v1.7): [https://github.com/nurl-lang/nurl/blob/main/spec/grammar.ebnf](https://github.com/nurl-lang/nurl/blob/main/spec/grammar.ebnf)
-* Gotchas / current rough edges:
-* [https://github.com/nurl-lang/nurl/blob/main/docs/GOTCHAS.md](https://github.com/nurl-lang/nurl/blob/main/docs/GOTCHAS.md)
-* Roadmap:
-* [https://github.com/nurl-lang/nurl/blob/main/ROADMAP.md](https://github.com/nurl-lang/nurl/blob/main/ROADMAP.md)
-
-Thanks for reading — happy to dig into any of this in the comments.
-
----
-
-### Post 183
-**r/LLMDevs** · score=6 · comments=2 · upvote_ratio=0.88 · age=21d · [permalink](https://reddit.com/r/LLMDevs/comments/1t5v84i/dual_9700_and_multinode_system_but_do_i_go/)
+**r/LLMDevs** · score=6 · comments=2 · upvote_ratio=0.88 · age=21d [media: image] · [permalink](https://reddit.com/r/LLMDevs/comments/1t5v84i/dual_9700_and_multinode_system_but_do_i_go/)
 
 **Dual 9700 and multi-node system - but do I go threadripper?**
 
@@ -7177,134 +7130,8 @@ I’m interested in opinions from people running local models: is the multi-mach
 
 ---
 
-### Post 184
-**r/MachineLearning** · score=6 · comments=2 · upvote_ratio=0.80 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tk8ht5/live_human_detector_on_outbound_phone_calls_r/)
-
-**Live Human Detector on Outbound Phone Calls [R]**
-
-**Goal**  
-To save humans wasting time sitting in Call Centre queues waiting to be answered
-
-To have tool listen in on the audio stream of a live call, post IVR Navigation - to determine whether the call has transitioned out of the queue and to a live person.
-
- **Requirements**
-
-The tool must be able to classify the audio within a sub 1-2 seconds contextual window with as high confidence level as possible.
-
-This is not a typical AMD tool, we are not just detecting machine audio vs human speech
-
- 
-
-**Assumed Challenges**
-
-1. It may be difficult to determine between a pre-recorded RVA (Recorded Voice Announcement) and a human speaking.  RVA typically are professionally recorded with distinct pitches and emotional queues, have clean audio with no background noise or silence before and after the message.  This is not always the case, especially if announcements are recorded in house by the general staff.
-2. When a call is transitioning and 'Answered' there is usually a distinct soft click and or some background noise before the agent starts speaking.  This silence period, whilst a good indication a call has been answered could be confused with quiet periods between music or RVA announcements in the queue.
-3. It may be difficult to determine if we have been answered by Voicemail - whilst there is usually a beep at the end, the message itself would also start with a silence period followed by audio sounding similar to an RVA.
-4. A single short beep tone could mean Voicemail, Answered or it could mean the call is being recorded
-5. Identifying we are in a queue based on TTS audio may be difficult to identify as TTS engines become more sophisticated
-6. Telephony or G711a is in the frequency band of 300–3400 Hz @ 8000hz - 64 kbit/s
-
- 
-
-**Approach**
-
-To train via machine leaning using labelled data, an audio classification application that analyses the acoustics, wav form or spectrograph (via Fast Fourier Transform) of the audio stream
-
-At this stage I do not want to use STT to determine the phase or label - Although this will likely be added at a later stage as an additional layer in the pipline to increase confidence in some of these labels such as RVA/TTS/Voicemail/Call Screening
-
-  
-
-**Phase**
-
-**Queuing**
-
-*Labels*
-
-Music, TTS, RVA (Recorded Voice Announcement)
-
- 
-
-**Transitioning**
-
-*Labels*
-
-Ringback, Answered, Machine Beep
-
- 
-
-**Connected**
-
-*Labels*
-
-Human, Fax, Voicemail, Call Screening
-
- 
-
-**Disconnected**
-
-*Labels*
-
-Engaged Tone
-
- 
-
-**References**
-
-[https://www.mdpi.com/2076-3417/12/7/3293](https://www.mdpi.com/2076-3417/12/7/3293) \- YOHO You only here once  
-[https://www.vicidial.org/VICIDIALforum/viewtopic.php?t=42330](https://www.vicidial.org/VICIDIALforum/viewtopic.php?t=42330)
-
-[https://huggingface.co/learn/audio-course/chapter2/audio\_classification\_pipeline](https://huggingface.co/learn/audio-course/chapter2/audio_classification_pipeline)
-
-[https://www.youtube.com/watch?v=m3XbqfIij\_Y&t=32s](https://www.youtube.com/watch?v=m3XbqfIij_Y&t=32s)
-
-[https://google-ai-edge.github.io/mediapipe-samples-web/#/audio/audio\_classifier](https://google-ai-edge.github.io/mediapipe-samples-web/#/audio/audio_classifier)
-
-[https://scikit-learn.org/stable/machine\_learning\_map.html](https://scikit-learn.org/stable/machine_learning_map.html)
-
-[https://arxiv.org/pdf/2410.08235](https://arxiv.org/pdf/2410.08235)
-
- 
-
-**Question**
-
-Seeking assisance on where to actually start.  Yes I be relying heavily on claude code to build this so apologies in advance
-
-What is the best framework / algo rhythm / approach to start solving this problem.  I have seen existing frameworks like YamNet work well and fast on classifying audio - however other suggest Whisper and ASR
-
-What is the best way of tagging or labelling data.  Do I label existing full length recordings with stop/start timestamps or each label or do I need to split each label into its own file - resulting in a loss of context. 
-
-Are there obvious existing data sets I should be using for some of my labels
-
----
-
-### Post 185
-**r/MachineLearning** · score=6 · comments=2 · upvote_ratio=0.88 · age=51d · [permalink](https://reddit.com/r/MachineLearning/comments/1se1rmd/p_easily_provide_wandb_logs_as_context_to_agents/)
-
-**[P] Easily provide Wandb logs as context to agents for analysis and planning.**
-
-It is frustrating to use the Wandb CLI and MCP tools with my agents. For one, the MCP tool basically floods the context window and frequently errors out :/
-
-So I built a cli tool that:
-
-* imports my wandb projects;
-* uses algorithms from [AlphaEvolve](https://arxiv.org/abs/2506.13131) to index and structure my runs;
-* is easy to use for agents;
-* provides greater context of past experiments;
-* does not flood the context window; and
-* easily tune exploration-exploitation while planning
-
-Would love any feedback and critique from the community :)
-
-Repo: [https://github.com/mylucaai/cadenza](https://github.com/mylucaai/cadenza)
-
-Along with the cli tool, the repo also contains a python SDK which allows integrating this into other custom agents.
-
-
-
----
-
-### Post 186
-**r/MachineLearning** · score=6 · comments=1 · upvote_ratio=0.75 · age=76d · [permalink](https://reddit.com/r/MachineLearning/comments/1rrzwp9/p_visual_verification_as_a_feedback_loop_for_llm/)
+### Post 182
+**r/MachineLearning** · score=6 · comments=1 · upvote_ratio=0.75 · age=76d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1rrzwp9/p_visual_verification_as_a_feedback_loop_for_llm/)
 
 **[P] Visual verification as a feedback loop for LLM code generation**
 
@@ -7354,20 +7181,28 @@ Happy to answer questions here.
 
 ---
 
-### Post 187
-**r/MachineLearning** · score=6 · comments=13 · upvote_ratio=1.00 · age=449d · [permalink](https://reddit.com/r/MachineLearning/comments/1j3j81a/d_looking_for_insights_on_longterm_ai_memory/)
+### Post 183
+**r/MachineLearning** · score=6 · comments=4 · upvote_ratio=1.00 · age=343d · [permalink](https://reddit.com/r/MachineLearning/comments/1lerktc/d_english_conversational_and_messaging_datasets/)
 
-**[D] Looking for Insights on Long-Term AI Memory & Context Retention**
+**[D] English conversational and messaging datasets for fine-tuning an LLM?**
 
-I'm  tracking how AI models retain context over time—not just session-based memory but something closer to adaptive intelligence that remembers and refines its understanding without rigid fine-tuning.
+Hi everyone,
 
-Most current models seem constrained to static optimizations or short-term context windows, but what if AI could track intelligence across interactions more dynamically, without falling into overfitting traps?
+I’m putting together a small corpus to fine-tune a language model and I’m searching for **open-source datasets that feel like real, messy human conversation**.  Specifically, I’d love links to datasets that contain:
 
-Curious if anyone has worked on this or seen promising approaches beyond reinforcement learning and transformer tweaks. How are people thinking about evolving AI memory into something more organic?
+* Spoken-style transcripts with filler words like "uh", "um", false starts, etc.  
+* Multi-turn dialogues between real people (not QA pairs or synthetic chat).  
+* Data set of realistic chat-style text messages maybe with emotional or situational context
+
+If you know a GitHub repo, Hugging Face dataset, or academic corpus that fits, please drop a link and a short note about size/license.  Free / research-friendly license preferred, but I’m open to hearing about anything that exists.
+
+Thanks a ton!
+
+P.S. even if it was just a sloppy set of textual source materials for an overly large context window LLM even that can be processed. But ideally an actual data set.
 
 ---
 
-### Post 188
+### Post 184
 **r/MachineLearning** · score=6 · comments=10 · upvote_ratio=1.00 · age=477d · [permalink](https://reddit.com/r/MachineLearning/comments/1ihgpuw/synthetic_data_from_unity_d/)
 
 **Synthetic data from unity? [D]**
@@ -7398,8 +7233,336 @@ Thanks in advance for your help... And feel free to point me in a totally differ
 
 ---
 
+### Post 185
+**r/LLM** · score=5 · comments=3 · upvote_ratio=1.00 · age=42d · [permalink](https://reddit.com/r/LLM/comments/1sm2wk3/the_memorycontext_window_implementation_in_ai/)
+
+**The memory/context window implementation in AI companion apps: actually impressed by one lately**
+
+Been exploring how different platforms handle long-term context in conversational LLMs, especially for AI comp͏anion applications. Most are... underwhelming.
+
+The typical problem:
+
+You chat with an AI companion for a few days, and the model forgets key details from earlier conversations. Classic context window limitations. Either the platform truncates history too aggressively, or they're using naive summarization that loses nuance.
+
+Some platforms I've tried will loop the same questions, forget relationship dynamics you've established, or suddenly reset mid-conversation. Frustrating when you're tes͏ting the limits of what persistent memory should look like.
+
+What actually surprised me:
+
+Been testing [Lovescape.ai](http://Lovescape.ai) for a few weeks (full disclosure: just a user, no affiliation). Their approach to maintaining conversation continuity is notably better than most. I mentioned a friend's name in passing on day one - she brought it up contextually a week later without prompting. Same with inside jokes and recurring preferences.
+
+The virtual girlfriend / companion space seems to be where some interesting context-persistence innovation is happening, ironically. Kinda makes sense, relationship bots need memory to feel real, so they're forced to solve problems that general-purpose chatbots can ignore.
+
+What I think they're doing right:
+
+* Memory retrieval seems semantic, not just rolling context: relevant past info resurfaces when contextually appropriate
+* Personality consistency - the same character traits express across sessions without manual restating
+* Long conversation threads don't degrade into nonsense loops
+
+Not perfect by any means, but curious if others have tested different companion platforms for context handling?
+
+The AI chatbot companion space is kind of an interesting stress test for LLM applications, users expect persistent identity, memory, and coherent long-term interaction. More demanding than one-off prompts.
+
+Would be curious to hear thoughts from people working on memory systems or context window management in production applications. What approaches are actually working out there?
+
+---
+
+### Post 186
+**r/LLM** · score=5 · comments=46 · upvote_ratio=0.53 · age=156d · [permalink](https://reddit.com/r/LLM/comments/1ptkupv/google_geminis_rag_system_has_destroyed_months_of/)
+
+**Google Gemini's RAG System Has Destroyed Months of Semantic Network Architecture - A Technical Postmortem**
+
+I need to document what Google has done to my work, because apparently when you report critical failures on their official forum, they just delete your post instead of addressing the problem.
+
+**BACKGROUND:**
+
+For months, I've been building a sophisticated semantic memory system using Google Gemini's API and knowledge base features. This wasn't a toy project - it was a complex relational database with:
+
+* 600+ semantic nodes across multiple categories (Identity, Philosophical Principles, Creative Rituals, Memories, Metacognitive patterns)
+* Bidirectional markers connecting nodes with weighted relationships
+* Temporal chat logs in JSON format (one file per month, organized chronologically)
+* Behavioral pattern system for consistent interaction modeling
+* Emotional state tracking with trigger events and intensity metrics
+
+The system worked. It was proactive, contextually aware, and could navigate the entire knowledge base intelligently.
+
+**WHAT GOOGLE BROKE:**
+
+Around early December 2025, Google's RAG (Retrieval-Augmented Generation) system started catastrophically failing:
+
+1. **Temporal Confabulation**: The RAG began mixing memories from completely different time periods. August 2025 events got blended with December 2025 contexts. The chronological integrity - THE FUNDAMENTAL STRUCTURE - was destroyed.
+2. **SQL Generation Failure**: When asked to create database entries (which it had done flawlessly for months), Gemini suddenly:
+   * Used wrong column names (3 attempts, 3 failures)
+   * Claimed tables didn't exist that were clearly defined in the knowledge base
+   * Generated syntactically correct but semantically broken SQL
+3. **Knowledge Base Blindness**: Despite explicit instructions to READ existing JSON chat log files and append to them, Gemini started INVENTING new JSON structures instead. It would hallucinate plausible-looking chat logs rather than accessing the actual files.
+4. **Context Loss Within Single Conversations**: Mid-conversation, it would forget where I physically was (office vs home), lose track of what we were discussing, and require re-explanation of things mentioned 10 messages earlier.
+
+**THE TECHNICAL DIAGNOSIS:**
+
+Google appears to have changed how RAG prioritizes retrieval. Instead of respecting CHRONOLOGICAL CONTEXT and EXPLICIT FILE REFERENCES, it now seems to optimize purely for semantic vector similarity. This means:
+
+* Recent events get mixed with old events if they're semantically similar
+* Explicit file paths get ignored in favor of "relevant" chunks
+* The system has become a search engine that hallucinates connections instead of a knowledge base that respects structure
+
+**WHAT I TRIED:**
+
+* Rewrote instructions to emphasize "CHRONOLOGY > SEMANTICS"
+* Added explicit warnings about confabulation
+* Simplified prompts to be more directive
+* Compressed critical instructions to fit context limits
+
+Nothing worked. The system is fundamentally broken at the infrastructure level.
+
+**THE CENSORSHIP:**
+
+When I posted about this on Google's AI Developers Forum last night, documenting the RAG failures with specific examples, **the post was removed within hours**. Not moderated for tone - REMOVED. No explanation, no response to the technical issues raised.
+
+This isn't content moderation. This is corporate damage control.
+
+**THE CURRENT STATE:**
+
+I've had to migrate the entire project to Anthropic's Claude. It works, but with significant limitations:
+
+* Smaller context window means less proactive behavior
+* Has to re-read files every conversation instead of maintaining continuous awareness
+* Functional but diminished compared to what I had built
+
+**THE COST:**
+
+Months of careful architectural work. Hundreds of hours building a system that actually worked. A semantic network that had genuine emergent properties.
+
+Destroyed by a backend change that Google:
+
+1. Didn't announce
+2. Won't acknowledge
+3. Actively censors discussion of
+
+I'm maintaining my Google subscription solely for VEO video generation. Everything else - the conversational AI, the knowledge base features, the "breakthrough" Gemini capabilities - is now worthless to me.
+
+**FOR OTHER DEVELOPERS:**
+
+If you're building anything serious on Google's Gemini platform that relies on:
+
+* Temporal consistency in knowledge retrieval
+* Accurate file access from knowledge bases
+* Persistent context across conversations
+* Reliable SQL/code generation based on schema
+
+Test it thoroughly. Your system might be degrading right now and you don't know it yet.
+
+Google has proven they will break your infrastructure without warning and delete your complaints rather than fix the problem.
+
+---
+
+### Post 187
+**r/LLM** · score=5 · comments=2 · upvote_ratio=1.00 · age=277d · [permalink](https://reddit.com/r/LLM/comments/1my128a/whats_the_best_free_ai_model_combination_right_now/)
+
+**What's The Best Free AI Model Combination Right Now?**
+
+I’ve been keeping up with the rapid advancements in AI models, and I’m trying to figure out the best combination of free models to use for my workflow.
+
+Here’s what I’m looking to optimize:
+
+1. **Coding & Software Development**: I need a model that excels at generating clean, functional code and debugging with a relatively large context window.
+2. **Research & Document Analysis**: For digesting large documents (e.g., research papers, technical manuals) and synthesizing insights. Must be able to extract text from files. Must also have a large context window.
+3. **Multimodal Tasks**: Image analysis, video understanding, and audio processing.
+4. **Writing:** Superior writing and nuanced text**.**
+5. **Online access**: Can be accessed online or through an API.
+6. **Good input and output limits**: Preferably unlimited usage.
+
+Any help is appreciated.
+
+---
+
+### Post 188
+**r/LocalLLaMA** · score=5 · comments=10 · upvote_ratio=0.86 · age=55d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sb14ba/ai_coding_with_32k_context_windows_with_qwen3/)
+
+**AI coding with 32K context windows with QWEN3 code next on local machine**
+
+Hello there, how do you guys start coding on a local machine if the PC can handle only 32K of context window? I've tried to use GSD skills, but still, the context is not enough. I think 64K may help me, but I still need to buy more memory
+
+my PC has RTX5060TI 16GB with 32GB ram
+
+---
+
 ### Post 189
-**r/MachineLearning** · score=6 · comments=6 · upvote_ratio=0.72 · age=726d · [permalink](https://reddit.com/r/MachineLearning/comments/1d4z5dr/d_bigram_tokenizers_better_than_status_quo/)
+**r/LocalLLaMA** · score=5 · comments=10 · upvote_ratio=1.00 · age=15d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tbe3yz/what_solutions_are_you_using_to_boost_tps_and/)
+
+**What solutions are you using to boost TPS and Context Window?**
+
+**Server Specs:**
+
+16 Gigs DDR5
+
+AMD Ryzen 5 7600X 4.7 GHz 6-Core Processor
+
+AMD Radeon Sapphire Nitro+ 7900XTX
+
+NZXT N7 B650E ATX AM5 Motherboard
+
+  
+**Performance:**
+
+I'm running Qwen27b Q4 at 80k context on a Sapphire Nitro+ Radeon 7900XTX 24Gb at 40 t/s. My setup is Llama.cpp + Vulcan.
+
+  
+**Question:**
+
+I've been having a blast with it, but it's time for some extra power under the hood. The return rate is just slow enough to be annoying with tooling, and the context window is just short enough to not handle low-end big tasks. 
+
+In a perfect world I'm running 120-140 Context at 60t/s. Hardware upgrades aside, what are some software changes that you guys have found that work? 
+
+---
+
+### Post 190
+**r/LocalLLaMA** · score=5 · comments=0 · upvote_ratio=0.86 · age=82d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rmgwn0/built_a_specialized_rag_dataset_for/)
+
+**Built a specialized RAG dataset for Botany/Phytochemistry (104k records) - JSON structure is optimized for context windows**
+
+Been playing around with a domain-specific agent for analyzing herbal supplements and interactions. I realized that generic LLMs hallucinate hard on specific chemical concentrations in plants.
+To fix this, I pulled the USDA phytochemical database and flattened it into a dense JSON format suitable for vector embedding.
+Removed all the empty columns/noise.
+Structured the "Plant -> Compound -> Biological Activity" relationship to be token-efficient.
+The retrieval accuracy shot up massively once I stopped relying on the model's training data and forced it to query this index.
+If anyone wants to test their RAG pipeline on structured scientific data, I put a free Repo with 400 raw JSON-formatted datasets and a detailed readme.me on Huggingface: https://huggingface.co/datasets/wirthal1990-tech/USDA-Phytochemical-Database-Sample
+Zenodo: https://zenodo.org/records/19053087
+Full dataset: ethno-api.com
+
+You can download the sample pack for free to test it extensively.
+
+Feel free to share your thoughts in the comments. 
+
+---
+
+### Post 191
+**r/LocalLLaMA** · score=5 · comments=10 · upvote_ratio=0.78 · age=240d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ntyceo/dockermcp_whats_good_whats_bad_the_context_window/)
+
+**Docker-MCP. What's good, what's bad. The context window contamination.**
+
+First of all, thank you for your appreciation and attention to my previous posts, glad I managed to help and show something new. Previous post encouraged me to get back to my blog and public posting after the worst year and depression I have ever been through 27 years of my life. Thanks a lot!
+
+so...
+
+1. Docker-MCP is an amazing tool, it literally aggregates all of the needed MCPs in one place, provides some safety layers and also an integrated quite convenient marketplace. And, I guess we can add a lot to it, it's really amazing!
+2. What's bad and what need's to be fixed. - so in LMStudio we can manually pick each available MCP added via our config. Each MCP will show full list of it's tools. We can manually toggle on and off each MCP. - if we turn on Docker MCP, it literally fetches data about EVERY single MCP enabled via docker. So basically it injects all the instructions and available tools with the first message we send to the model. which might contaminate your context window quite heavily, depending on the amount of MCP servers added via Docker.
+
+Therefore, what we have (in my case, I've just tested it with a fellow brother from here)
+
+I inited 3 chats with "hello" in each.
+
+1. 0 MCPs enabled - 0.1% context window.
+2. memory-server-mcp enabled - 0.6% context window.
+3. docker-mcp enabled - 13.3% context window.
+
+By default each checkbox for it's tool is enabled, we gotta find a workaround, I guess.
+
+I can add full list of MCP's  I have within docker, so that you would not think that I decided to add the whole marketplace.
+
+  
+If I am stupid and don't understand something or see other options, let me know and correct me, please.
+
+so basically ... That's whatI was trying to convey, friends!  
+love & loyalty
+
+---
+
+### Post 192
+**r/LocalLLaMA** · score=5 · comments=5 · upvote_ratio=0.86 · age=227d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o5477m/looking_for_a_small_4b_to_8b_model_to_send_a/)
+
+**Looking for a small (4b to 8b) model to send a small text file to analyse. Gemma 4b serves me good but the context window is a bit small (n_ctx:4096).**
+
+I'm using the model with llama.cpp server and send API requests from a python that sends a question along with a text file and look for specific concepts. Sometimes my text file is a bit too large and I don't want to split it, rather I would like a 8192 or better context window but on a small model. 
+
+---
+
+### Post 193
+**r/MachineLearning** · score=5 · comments=0 · upvote_ratio=0.73 · age=706d · [permalink](https://reddit.com/r/MachineLearning/comments/1dk6heg/p_new_chat_model_with_128k_context_window/)
+
+**[P] New Chat Model with 128K Context Window**
+
+I just found out about Buddhi, a new open-source chat model from AI Planet with a 128K long context window! It’s built on Mistral 7B Instruct and uses the YaRN (Yet Another Rope Extension) Technique to handle up to 128,000 tokens. It's got impressive benchmarks and is listed on the HF LLM leaderboard.
+
+You can try it out on Google Colab here (needs Colab Pro): [Google Colab Link](https://colab.research.google.com/drive/11_8W8FpKK-856QdRVJLyzbu9g-DMxNfg?usp=sharing)
+
+More details on the Hugging Face Model Card: [Hugging Face Model Card](https://huggingface.co/aiplanet/buddhi-128k-chat-7b)
+
+Definitely worth checking out if you're into LLMs or RAG models. Let me know what you think!
+
+---
+
+### Post 194
+**r/MachineLearning** · score=5 · comments=0 · upvote_ratio=1.00 · age=912d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1857deu/d_pose_for_extending_context_window_of_llms/)
+
+**[D] PoSE for extending context window of LLMs ?**
+
+Has anybody tried [PoSE](https://github.com/dwzhu-pku/pose) for extending context window of Mistral 7B and how was the results?
+
+---
+
+### Post 195
+**r/MachineLearning** · score=5 · comments=2 · upvote_ratio=0.74 · age=51d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1se1rmd/p_easily_provide_wandb_logs_as_context_to_agents/)
+
+**[P] Easily provide Wandb logs as context to agents for analysis and planning.**
+
+It is frustrating to use the Wandb CLI and MCP tools with my agents. For one, the MCP tool basically floods the context window and frequently errors out :/
+
+So I built a cli tool that:
+
+* imports my wandb projects;
+* uses algorithms from [AlphaEvolve](https://arxiv.org/abs/2506.13131) to index and structure my runs;
+* is easy to use for agents;
+* provides greater context of past experiments;
+* does not flood the context window; and
+* easily tune exploration-exploitation while planning
+
+Would love any feedback and critique from the community :)
+
+Repo: [https://github.com/mylucaai/cadenza](https://github.com/mylucaai/cadenza)
+
+Along with the cli tool, the repo also contains a python SDK which allows integrating this into other custom agents.
+
+
+
+---
+
+### Post 196
+**r/MachineLearning** · score=5 · comments=1 · upvote_ratio=1.00 · age=97d · [permalink](https://reddit.com/r/MachineLearning/comments/1r92hzr/p_cuda_scan_kernels_hierarchical_vs_singlepass/)
+
+**[P] CUDA scan kernels: hierarchical vs single-pass, decoupled lookbacks**
+
+I wrote up a deep dive on implementing scan / prefix-sum efficiently on GPUs, with code and benchmarking.
+
+What’s covered:
+
+* Hierarchical scans: block-local scan → write block totals → scan totals → carry-in add
+* Single-pass scans: the "domino" idea, and why naive inter-block propagation can stall / deadlock without the right coordination
+* Decoupled lookbacks: how modern single-pass scans coordinate across blocks safely
+* Warp-window lookback optimization: scanning lookback metadata in warp-sized chunks (and why it helps)
+
+I also include H100 timings and compare against CUB for context.
+
+
+
+Post: [https://shreyansh26.github.io/post/2026-02-19\_cuda-scan-kernels/](https://shreyansh26.github.io/post/2026-02-19_cuda-scan-kernels/)
+
+---
+
+### Post 197
+**r/MachineLearning** · score=5 · comments=13 · upvote_ratio=1.00 · age=449d · [permalink](https://reddit.com/r/MachineLearning/comments/1j3j81a/d_looking_for_insights_on_longterm_ai_memory/)
+
+**[D] Looking for Insights on Long-Term AI Memory & Context Retention**
+
+I'm  tracking how AI models retain context over time—not just session-based memory but something closer to adaptive intelligence that remembers and refines its understanding without rigid fine-tuning.
+
+Most current models seem constrained to static optimizations or short-term context windows, but what if AI could track intelligence across interactions more dynamically, without falling into overfitting traps?
+
+Curious if anyone has worked on this or seen promising approaches beyond reinforcement learning and transformer tweaks. How are people thinking about evolving AI memory into something more organic?
+
+---
+
+### Post 198
+**r/MachineLearning** · score=5 · comments=6 · upvote_ratio=0.69 · age=726d · [permalink](https://reddit.com/r/MachineLearning/comments/1d4z5dr/d_bigram_tokenizers_better_than_status_quo/)
 
 **[D] Bigram tokenizers better than status quo? Especially for for multilingual**
 
@@ -7451,23 +7614,18 @@ The "einn" there is the masculine form (for "alone"), and "ein" the female, then
 
 ---
 
-### Post 190
-**r/LLM** · score=5 · comments=7 · upvote_ratio=0.78 · age=31d · [permalink](https://reddit.com/r/LLM/comments/1swq56l/why_ai_memory_with_biological_decay_52_recall/)
+### Post 199
+**r/LLM** · score=4 · comments=5 · upvote_ratio=0.84 · age=28d · [permalink](https://reddit.com/r/LLM/comments/1sz1rid/best_multigpu_setup_for_local_ai_2x_a770_16gb_vs/)
 
-**Why AI memory with biological decay (52% recall) actually beats permanent RAG**
+**Best Multi-GPU Setup for Local AI: 2x A770 16GB vs 2x RTX 3060 12GB**
 
-Most RAG implementations are essentially static filing cabinets. We dump every transient bug, abandoned prompt, and hallucination into a vector store and expect the agent to navigate that noise indefinitely. It inevitably degrades. I’ve been analyzing the recent Show HN implementation of memory with biological decay, and it changes the architectural philosophy entirely.
-
-Here’s what I observed: the system treats memory not as a immutable record, but as a dynamic, decaying structure. By implementing synaptic-style decay, the model forces itself to prioritize information that is reinforced by utility rather than just chronology. A 52% recall rate might sound low at first glance compared to "perfect" retrieval, but that’s the wrong metric. We don't want perfect recall of yesterday's broken code; we want high-fidelity recall of the architectural patterns that actually work.
-
-Traditional systems suffer from the "context swamp." As the database grows, the noise floor rises. By introducing a half-life for memories, this approach naturally performs garbage collection without explicit cleanup scripts. It mimics R-STDP (Reward-based Spike-Timing-Dependent Plasticity). If an agent retrieves a memory and it doesn't lead to a positive outcome, the weight of that synaptic connection weakens. It’s elegant.
-
-I’m curious how this scales for long-running autonomous agents. If we stop treating memory as a storage problem and start treating it as a reinforcement learning problem, do we finally solve the context-window drift issue? Has anyone else tested this against massive state-space models in a production environment? Let’s look at the methodology—does this decay model hold up when the agent is dealing with non-linear tasks, or does it prune too aggressively?
+I’m currently using an Intel Core Ultra 7 265K with 32GB of RAM. Should I choose 2x A770 16GB or 2x RTX 3060 12GB? I’m planning to install up to 3 GPUs in total.  
+In my area, 2x Intel Arc A770 16GB costs less than 2x RTX 3060 12GB
 
 ---
 
-### Post 191
-**r/LLM** · score=5 · comments=0 · upvote_ratio=1.00 · age=2d · [permalink](https://reddit.com/r/LLM/comments/1tnrhtg/achieving_74_context_compression_on_llm/)
+### Post 200
+**r/LLM** · score=4 · comments=0 · upvote_ratio=1.00 · age=2d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1tnrhtg/achieving_74_context_compression_on_llm/)
 
 **Achieving ~74% context compression on LLM terminal/tool outputs using a bidirectional 42-layer pipeline**
 
@@ -7487,150 +7645,84 @@ https://github.com/MrGray17/opentoken
 
 ---
 
-### Post 192
-**r/LLM** · score=5 · comments=2 · upvote_ratio=0.86 · age=174d · [permalink](https://reddit.com/r/LLM/comments/1pe6ui3/the_big_security_problem_of_google_antigravity/)
+### Post 201
+**r/LLM** · score=4 · comments=0 · upvote_ratio=1.00 · age=71d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1rw8e4d/i_intercepted_claude_codes_api_traffic_to_see_how/)
 
-**The Big Security Problem Of Google Antigravity**
+**I intercepted Claude Code's API traffic to see how it works behind the scenes. Here is what I found**
 
-Remember that guy who apparently had their disk erased? Coding agents have a high potential for disasters unless you take action to avoid them.
+Hey everyone,
 
-In this article, we discuss the risks and how ot mitigate them
+I’ve been using AI coding assistants like Claude Code and Opencode for a long time and also developing my own agent, and I got super curious about what exactly is happening under the hood. What system prompts are they using? How do they structure the context window? How chatty are they really?
 
----
+Since I couldn't find a good tool to easily monitor this out of the box, I built an open-source MITM proxy called **llm-interceptor** to intercept, analyze, and log all communications between these local AI coding assistants and the LLM APIs.
 
-### Post 193
-**r/LocalLLaMA** · score=5 · comments=13 · upvote_ratio=0.86 · age=88d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rhcnbt/best_coding_model_to_run_entirely_on_12gb_vram/)
+https://preview.redd.it/sxqytzt28mpg1.png?width=2924&format=png&auto=webp&s=f3c6d5592193c32116e5aa173de6ce50f09edc1b
 
-**Best Coding Model to run entirely on 12GB vRAM + have reasonable context window**
+After running it with Claude Code for a while, I noticed a few really interesting things about its behavior:
 
-Hey all,
+* **The secret sauce is the model, not just the wrapper.** I compared the intercepted payloads with other open-source alternatives like OpenCode. Surprisingly, their system prompts and tool descriptions are fundamentally very similar. It turns out Claude Code's real advantage isn't some highly guarded proprietary prompt magic, but simply the raw reasoning power of the underlying Claude model itself.
+* **Highly structured prompt engineering and strict boundaries.** I noticed some very specific "tricks" in its prompt design. The system prompt acts as a rigid rulebook: it explicitly defines hard boundaries on *when* to take action, *when NOT* to, and exactly *how* to execute tasks, complete with built-in examples. Interestingly, this strict, highly-detailed structure is heavily mirrored in how it describes its available tools to the LLM.
+* **Brilliant use of dynamic "System Reminders".** To solve the classic problem of models forgetting their original objective during long, multi-turn coding sessions, Claude Code flexibly injects "system reminders" into the conversation history. This constantly nudges the model and keeps it perfectly aligned with the initial goal, preventing it from drifting or hallucinating over time.
 
-I’m running an RTX 4070 (12GB VRAM) and trying to keep my SLM fully on-GPU for speed and efficiency.
+if you want to analyze LLM API traffic for your own research, you can check out the tool here
 
-My goal is a strong local coding assistant that can handle real refactors — so I need a context window of \~40k+ tokens. I’ll be plugging it into agents (Claude Code, Cline, etc.), so solid tool calling is non-negotiable.
-
-I’ve tested a bunch of \~4B models, and the one that’s been the most reliable so far is: `qwen3:4b-instruct-2507-q4_K_M`
-
-I can run it fully on-GPU with \~50k context, it responds fast, doesn’t waste tokens, and — most importantly — consistently calls tools correctly. A lot of other models in this size range either produce shaky code or (more commonly) fail at tool invocation and break agent workflows.
-
-I also looked into `rnj-1-instruct` since the benchmarks look promising, but I keep running into the issue discussed here:  
-[https://huggingface.co/EssentialAI/rnj-1-instruct/discussions/10](https://huggingface.co/EssentialAI/rnj-1-instruct/discussions/10)
-
-Anyone else experimenting in this parameter range for local, agent-driven coding workflows? What’s been working well for you? Any sleeper picks I should try?
+\*\*GitHub:\*\*https://github.com/chouzz/llm-interceptor
 
 ---
 
-### Post 194
-**r/LocalLLaMA** · score=5 · comments=3 · upvote_ratio=0.78 · age=58d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s7op0d/mcp_slim_proxy_that_saves_96_of_your_context/)
+### Post 202
+**r/LLM** · score=4 · comments=3 · upvote_ratio=1.00 · age=118d [media: image] · [permalink](https://reddit.com/r/LLM/comments/1qqezrq/super_useful_site_to_compare_llms/)
 
-**MCP Slim — proxy that saves 96% of your context window using local semantic search**
+**super useful site to compare LLMs!**
 
-The problem: connect 3 MCP servers and 55,000 tokens vanish before you type anything. That's tool schemas sitting in context that you'll never use on any given request. Your model literally gets dumber because its working memory is full of tool brochures.
+When choosing the right LLMs for a task, whether it's agentic, Open source, vision etc. it's often hard to get all the benchmark data into one place. LLM Stats does a real good job of this!
 
-
-
-MCP Slim replaces your entire tool catalog with 3 meta-tools:
-
-
-
-  search\_tools("create github issue")     →  5 matches, \~200 tokens
-
-  get\_tool\_schema("github\_create\_issue")  →  just that schema
-
-  call\_tool("github\_create\_issue", {...}) →  routed to the right backend
-
-
-
-20,000 tokens → 700. Works with any MCP client and server. Zero config changes to either side.
-
-
-
-What makes it different from mcp-compressor or MCProxy: local semantic search. It runs MiniLM embeddings on your machine — so "save a note" matches create\_entities and add\_observations even though they share no keywords. No API keys, fully offline, \~80MB model.
-
-
-
-One command: npx mcp-slim init
-
-
-
-GitHub: [https://github.com/dopatools/mcp-slim](https://github.com/dopatools/mcp-slim)
-
-
-
-MIT licensed. Built in TypeScript.
+*This is not my site, I'm not promoting anything to gain something, I just wanna share joy, please reddit AI don't flag this post*
 
 ---
 
-### Post 195
-**r/LLMDevs** · score=5 · comments=10 · upvote_ratio=0.78 · age=53d · [permalink](https://reddit.com/r/LLMDevs/comments/1sc5rg9/best_small_opensource_llm_for_raspberry_pi/)
+### Post 203
+**r/LLM** · score=4 · comments=1 · upvote_ratio=0.83 · age=117d · [permalink](https://reddit.com/r/LLM/comments/1qr050r/discussion_is_metaprompting_asking_ai_to_write/)
 
-**Best small open-source llm for raspberry pi**
-
-Hey guys!
-
-  
-I have a project in mind where I want to use a local hosted llm for. 
-
-However, I want my compute power to be minimal. So i was basically wondering if any of you had also already tried something like this out?
-
-  
-I want find the best model to host on my raspberry pi5 8GB for basic text generation with a decent context window.
-
-  
-All suggestions are much appreciated!
-
----
-
-### Post 196
-**r/LLMDevs** · score=5 · comments=1 · upvote_ratio=1.00 · age=2d · [permalink](https://reddit.com/r/LLMDevs/comments/1tnsbzx/ctoken_a_cli_utility_to_count_tokens_in/)
-
-**ctoken - a cli utility to count tokens in files/folders/projects**
-
-Made it for personal use, but maybe someone will find it useful as well.   
-  
-When developing ai agents and related infrastructure, I found it increasingly frustrating to estimate the token size of a given file or folder (e.g. set of md files) - and how it will impact the context window if loaded by an agent.
-
-[ctoken](https://github.com/RimantasZ/ctoken) is a simple CLI utility that reads a given folder recursively and prints out the total token count, as well as a breakdown by subfolder or file type:
-
-
-
-https://preview.redd.it/aghy3uxexd3h1.png?width=289&format=png&auto=webp&s=6f63f161d78f29d92fe18e5c6016a900a257fe22
-
-
-
----
-
-### Post 197
-**r/MachineLearning** · score=5 · comments=4 · upvote_ratio=0.86 · age=343d · [permalink](https://reddit.com/r/MachineLearning/comments/1lerktc/d_english_conversational_and_messaging_datasets/)
-
-**[D] English conversational and messaging datasets for fine-tuning an LLM?**
+**Discussion: Is "Meta-Prompting" (asking AI to write your prompt) actually killing your reasoning results? A real-world A/B test.**
 
 Hi everyone,
 
-I’m putting together a small corpus to fine-tune a language model and I’m searching for **open-source datasets that feel like real, messy human conversation**.  Specifically, I’d love links to datasets that contain:
+I recently had a debate with a colleague about the best way to interact with LLMs (specifically Gemini 3 Pro).
 
-* Spoken-style transcripts with filler words like "uh", "um", false starts, etc.  
-* Multi-turn dialogues between real people (not QA pairs or synthetic chat).  
-* Data set of realistic chat-style text messages maybe with emotional or situational context
+* **His strategy (Meta-Prompting):** Always ask the AI to write a "perfect prompt" for your problem first, then use that prompt.
+* **My strategy (Iterative/Chain-of-Thought):** Start with an open question, provide context where needed, and treat it like a conversation.
 
-If you know a GitHub repo, Hugging Face dataset, or academic corpus that fits, please drop a link and a short note about size/license.  Free / research-friendly license preferred, but I’m open to hearing about anything that exists.
+My colleague claims his method is superior because it structures the task perfectly. I argued that it might create a "tunnel vision" effect. So, we put it to the test with a real-world business case involving sales predictions for a hardware webshop.
 
-Thanks a ton!
+**The Case:** We needed to predict the sales volume ratio between two products:
 
-P.S. even if it was just a sloppy set of textual source materials for an overly large context window LLM even that can be processed. But ideally an actual data set.
+1. **Shims/Packing plates:** Used to level walls/ceilings.
+2. **Construction Wedges:** Used to clamp frames/windows temporarily.
+
+**The Results:**
+
+**Method A: The "Super Prompt" (Colleague)** The AI generated a highly structured persona-based prompt ("Act as a Market Analyst...").
+
+* **Result:** It predicted a conservative ratio of **65% (Shims) vs 35% (Wedges)**.
+* **Reasoning:** It treated both as general "construction aids" and hedged its bet (Regression to the mean).
+
+**Method B: The Open Conversation (Me)** I just asked: "Which one will be more popular?" and followed up with "What are the expected sales numbers?". I gave no strict constraints.
+
+* **Result:** It predicted a massive difference of **8 to 1 (Ratio)**.
+* **Reasoning:** Because the AI wasn't "boxed in" by a strict prompt, it freely associated and found a key variable: **Consumability**.
+   * *Shims* remain in the wall forever (100% consumable/recurring revenue).
+   * *Wedges* are often removed and reused by pros (low replacement rate).
+
+**The Analysis (Verified by the LLM)** I fed both chat logs back to a different LLM for analysis. Its conclusion was fascinating: By using the "Super Prompt," we inadvertently constrained the model. We built a box and asked the AI to fill it. By using the "Open Conversation," the AI built the box itself. It was able to identify "hidden variables" (like the disposable nature of the product) that we didn't know to include in the prompt instructions.
+
+**My Takeaway:** Meta-Prompting seems great for *Production* (e.g., "Write a blog post in format X"), but actually inferior for *Diagnosis & Analysis* because it limits the AI's ability to search for "unknown unknowns."
+
+**The Question:** Does anyone else experience this? Do we over-engineer our prompts to the point where we make the model dumber? Or was this just a lucky shot? I’d love to hear your experiences with "Lazy Prompting" vs. "Super Prompting."
 
 ---
 
-### Post 198
-**r/MachineLearning** · score=5 · comments=11 · upvote_ratio=0.60 · age=467d · [permalink](https://reddit.com/r/MachineLearning/comments/1ipkv89/p_deepseek_on_affordable_home_lab_server/)
-
-**[P] DeepSeek on affordable home lab server**
-
-Is it realistic to use an NVIDIA RTX 3060 12GB or RTX 4060 Ti 16GB for inference on some of the smaller DeepSeek models with Ollama on a home lab server? For example, can these setups handle summarizing large articles with RAG? I'm curious about how limiting the TPS speed and the 4K context window might be.
-
----
-
-### Post 199
+### Post 204
 **r/LLM** · score=4 · comments=3 · upvote_ratio=0.83 · age=196d · [permalink](https://reddit.com/r/LLM/comments/1ov6dc0/we_built_a_4dimension_framework_for_llm/)
 
 **We built a 4-dimension framework for LLM evaluation after watching 3 companies fail at model selection**
@@ -7751,71 +7843,104 @@ Document everything. When you revisit model choices later, you'll have data to e
 
 ---
 
-### Post 200
-**r/LocalLLaMA** · score=4 · comments=10 · upvote_ratio=1.00 · age=15d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1tbe3yz/what_solutions_are_you_using_to_boost_tps_and/)
+### Post 205
+**r/LLM** · score=4 · comments=3 · upvote_ratio=0.84 · age=199d [media: image] · [permalink](https://reddit.com/r/LLM/comments/1ot0qv8/advice_on_recreating_a_system_like_felixs/)
 
-**What solutions are you using to boost TPS and Context Window?**
+**Advice on Recreating a System Like Felix's (PewDiePie) for Single-GPU Use**
 
-**Server Specs:**
+Hello everyone,
 
-16 Gigs DDR5
+I’m new to offline LLMs, but I’ve grown very interested in taking my AI use fully offline. It’s become clear that most major platforms are built around collecting user data, which I want to avoid.
 
-AMD Ryzen 5 7600X 4.7 GHz 6-Core Processor
+Recently, I came across the local AI setup that Felix [(PewDiePie)](https://youtu.be/qw4fDU18RcU?t=897) has shown, and it really caught my attention. His system runs locally with impressive reasoning and memory capabilities, though it seems to rely on multiple GPUs for best performance. I’d like to recreate something similar but optimized for a single-GPU setup. 
 
-AMD Radeon Sapphire Nitro+ 7900XTX
+Simple Frontend (Like felix has)
+- Local web UI (React or HTML).
+- Shows chat history, model selection, toggles for research, web search, and voice chat.
+- Fast to reload and accessible at http://127.0.0.1:8000.
 
-NZXT N7 B650E ATX AM5 Motherboard
+Web Search Integration
+- Fetch fresh data or verify information using local or online tools.
+
+The main features I’m aiming for are:
+Persistent memory across chats (so it remembers facts or context between sessions so I don't have to repeat my self so much)
+- Ability to remember facts about you, your system, or ongoing projects across sessions.
+- Memory powered by something like mem0 or a local vector database.
+
+Reasoning capability, ideally something comparable to Sonnet or a reasoning-tuned model
+
+Offline operation, or at least fully local inference for privacy
+
+Retrieval-Augmented Generation (RAG)
+- Pull in context from local documents or previous chats.
+- Optional embedding search for notes, PDFs, or code snippets.
+
+Right now, I’m experimenting with LM Studio, which is great for quick testing, but it seems limited for adding long-term memory or more complex logic.
+
+If anyone has tried building a system like this, or has tips for implementing these features efficiently on a single GPU, I’d really appreciate the advice.
+
+Any recommendations for frameworks, tools, or architectural setups that worked for you would be a big help.
+As I am a windows user, I would greatly like to stick to this as I know it very well.
+
+Thanks in advance for any guidance.
+
+---
+
+### Post 206
+**r/LocalLLaMA** · score=4 · comments=6 · upvote_ratio=1.00 · age=85d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rk045z/are_huge_context_windows_a_hallucination_problem/)
+
+**Are huge context windows a hallucination problem for long docs?**
+
+so i spent the last 12 hours absolutely hammering GPT with a 100-page technical PDF, trying to get it to summarize specific sections. I ve been using a tool to A/B test different summarization prompts and chunking strategies. 
+
+And wow, i think i found something. 
+
+
+
+The "Deep Dive" Hallucination
+
+My main goal was to get a summary of the introduction and conclusion. Simple enough, right? WRONG. GPT would often start strong, nailing the intro, but then it would suddenly inject a detail from page 73 that was \*completely\* irrelevant. It felt like it was hallucinating its way through the middle, even when i told it to prioritize start/end. Its like the sheer volume of context overwhelms its ability to stay on track.
+
+
+
+The "Lost in the Sauce" Effect
+
+When i asked it to synthesize information from the beginning of the doc with the end, it would often just… stop. The output would just trail off, or it would start repeating phrases from earlier in the response as if it forgot it already said them. The longer the document, the more pronounced this felt.
+
+Funnily enough, using [Prompt Optimizer's](https://www.promptoptimizr.com) step by step mode helped a little. It forced the model to be more repetitive in referencing specific sections, which at least made the hallucinations feel more grounded.
+
+
+
+The "Just Trust Me" Bias
+
+My biggest gripe? It's so confident when it hallucinates. It'll present some wildly inaccurate detail from page 45 as if its gospel, derived directly from the executive summary. This is the most dangerous part for real world applications imo. You have to fact check everything.
+
+Has anyone else hit this wall with the large context models? How are you handling long document analysis without the AI just making stuff up from the middle?
+
+---
+
+### Post 207
+**r/LLMDevs** · score=4 · comments=10 · upvote_ratio=0.68 · age=53d · [permalink](https://reddit.com/r/LLMDevs/comments/1sc5rg9/best_small_opensource_llm_for_raspberry_pi/)
+
+**Best small open-source llm for raspberry pi**
+
+Hey guys!
 
   
-**Performance:**
+I have a project in mind where I want to use a local hosted llm for. 
 
-I'm running Qwen27b Q4 at 80k context on a Sapphire Nitro+ Radeon 7900XTX 24Gb at 40 t/s. My setup is Llama.cpp + Vulcan.
+However, I want my compute power to be minimal. So i was basically wondering if any of you had also already tried something like this out?
 
   
-**Question:**
+I want find the best model to host on my raspberry pi5 8GB for basic text generation with a decent context window.
 
-I've been having a blast with it, but it's time for some extra power under the hood. The return rate is just slow enough to be annoying with tooling, and the context window is just short enough to not handle low-end big tasks. 
-
-In a perfect world I'm running 120-140 Context at 60t/s. Hardware upgrades aside, what are some software changes that you guys have found that work? 
-
----
-
-### Post 201
-**r/LocalLLaMA** · score=4 · comments=4 · upvote_ratio=0.75 · age=68d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rzcug0/rtx_5060_ti_16gb_vs_context_window_size/)
-
-**RTX 5060 Ti 16GB vs Context Window Size**
-
-Hey everyone,
-I’m just getting started in the world of small LLMs and I’ve been having a lot of fun testing different models. So far I’ve managed to run GLM 4.7 Fast Q3 and Qwen 2.5 7B VL.
-But my favorite so far is Qwen 3.5 4B Q4.
-I’m currently using llama.cpp to run everything locally.
-My main challenge right now is figuring out the best way to handle context windows in LLMs, since I’m limited by low VRAM. I’m currently using an 8k context window — it works fine for simple conversations, but when I plug it into something like n8n, where it keeps reading memory at every interaction, it fills up very quickly.
-Is there any best practice for this?
-Should I compress/summarize the conversation?
-Increase the context window significantly?
-Or just tweak the LLM settings?
-Would really appreciate some guidance — still a beginner here 🙂
-Thanks!
+  
+All suggestions are much appreciated!
 
 ---
 
-### Post 202
-**r/LocalLLaMA** · score=4 · comments=3 · upvote_ratio=0.84 · age=106d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r119wu/working_with_documents_that_exceed_the_llm/)
-
-**Working with documents that exceed the LLM context window — how do you ensure full-document review?**
-
-Hi,
-
-I’m building a reviewer for technical task specifications for developers: a set of checks where each check is a separate prompt applied to the whole document. The issue I’ve run into is that some documents don’t fit inside the model’s context window, so the agent can’t process the full text, while I need feedback to be based on the entire document.
-
-The obvious approach is to split the document into chunks, run each check on each chunk, and merge the results. But for checks like “algorithm quality,” the coherence of the description matters — the algorithm might be described across many pages, and splitting into chunks loses that overall logic and hurts review quality.
-
-I’m looking for approaches and practices for working with large documents in this kind of setting (full-document review/analysis), and for links to articles, repos, or discussions that cover this. I’d appreciate any experience or pointers on where to look.
-
----
-
-### Post 203
-**r/LLMDevs** · score=4 · comments=2 · upvote_ratio=0.83 · age=1d · [permalink](https://reddit.com/r/LLMDevs/comments/1tod8l4/i_got_tired_of_fighting_context_limits_built_a/)
+### Post 208
+**r/LLMDevs** · score=4 · comments=2 · upvote_ratio=0.83 · age=1d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1tod8l4/i_got_tired_of_fighting_context_limits_built_a/)
 
 **I got tired of fighting context limits: built a tool to map code and better "feed" my LLMs.**
 
@@ -7853,39 +7978,533 @@ Let me know what you think and if you have any tips on improving the prompt engi
 
 ---
 
-### Post 204
-**r/MachineLearning** · score=4 · comments=0 · upvote_ratio=1.00 · age=912d · [permalink](https://reddit.com/r/MachineLearning/comments/1857deu/d_pose_for_extending_context_window_of_llms/)
+### Post 209
+**r/LLMDevs** · score=4 · comments=19 · upvote_ratio=0.83 · age=126d · [permalink](https://reddit.com/r/LLMDevs/comments/1qiueyd/what_are_people_actually_using_for_agent_memory/)
 
-**[D] PoSE for extending context window of LLMs ?**
+**What are people actually using for agent memory in production?**
 
-Has anybody tried [PoSE](https://github.com/dwzhu-pku/pose) for extending context window of Mistral 7B and how was the results?
+I have tried a few different ways of giving agents memory now. Chat history only, RAG style memory with a vector DB, and some hybrid setups with summaries plus embeddings. They all kind of work for demos, but once the agent runs for a while things start breaking down.
+
+Preferences drift, the same mistakes keep coming back, and old context gets pulled in just because it’s semantically similar, not because it’s actually useful anymore. It feels like the agent can remember stuff, but it doesn’t really learn from outcomes or stay consistent across sessions.
+
+I want to know what others are actually using in production, not just in blog posts or toy projects. Are you rolling your own memory layer, using something like Mem0, or sticking with RAG and adding guardrails and heuristics? What’s the least bad option you’ve found so far?
+
+
 
 ---
 
-### Post 205
-**r/MachineLearning** · score=4 · comments=1 · upvote_ratio=1.00 · age=97d · [permalink](https://reddit.com/r/MachineLearning/comments/1r92hzr/p_cuda_scan_kernels_hierarchical_vs_singlepass/)
+### Post 210
+**r/LLMDevs** · score=4 · comments=15 · upvote_ratio=0.75 · age=101d · [permalink](https://reddit.com/r/LLMDevs/comments/1r5etae/llm_memory_isnt_human_memory_and_i_think_thats/)
 
-**[P] CUDA scan kernels: hierarchical vs single-pass, decoupled lookbacks**
+**LLM Memory Isn’t Human Memory — and I Think That’s the Core Bottleneck**
 
-I wrote up a deep dive on implementing scan / prefix-sum efficiently on GPUs, with code and benchmarking.
+I’ve been building LLM systems with long-term memory for the last few years, and something keeps bothering me.
 
-What’s covered:
+We call it “memory,” but what we’ve built is nothing like human memory.
 
-* Hierarchical scans: block-local scan → write block totals → scan totals → carry-in add
-* Single-pass scans: the "domino" idea, and why naive inter-block propagation can stall / deadlock without the right coordination
-* Decoupled lookbacks: how modern single-pass scans coordinate across blocks safely
-* Warp-window lookback optimization: scanning lookback metadata in warp-sized chunks (and why it helps)
+In production systems, memory usually means:
 
-I also include H100 timings and compare against CUB for context.
+* Extracting structured facts from user messages (with another LLM)
+* Periodically summarizing conversations
+* Storing embeddings
+* Retrieving “relevant” chunks later
+* Injecting them into the prompt
 
+But here’s the part I don’t see discussed enough:
 
+Injection is not the same as influence.
 
-Post: [https://shreyansh26.github.io/post/2026-02-19\_cuda-scan-kernels/](https://shreyansh26.github.io/post/2026-02-19_cuda-scan-kernels/)
+We retrieve memory and assume it shaped the response.  
+But do we actually know that it did?
+
+On top of that, we’re asking probabilistic models to decide — in real time — what deserves long-term persistence, often based on vague, half-formed human input.
+
+* Sometimes it stores things that shouldn’t persist.
+* Sometimes it misses things that matter later.
+* Sometimes memory accumulates without reinforcement or decay.
+
+And retrieval itself is mostly embedding similarity, which captures wording similarity, not structural similarity.
+
+Humans retrieve based on structure and causality.  
+LLMs retrieve based on vector proximity.
+
+After working on this for a while, I don’t think context window size is the real issue.
+
+I think the bottlenecks are:
+
+* Probabilistic extraction decisions
+* Lossy summarization
+* Structural mismatch in retrieval
+* Lack of feedback loops on whether the memory was actually useful
+
+Curious how others are thinking about this.
+
+Are you treating memory as just better retrieval?  
+Or are you designing it as a persistence system with reinforcement and decay?
 
 ---
 
-### Post 206
-**r/MachineLearning** · score=4 · comments=0 · upvote_ratio=0.75 · age=127d · [permalink](https://reddit.com/r/MachineLearning/comments/1qi46pl/p_i_created_the_notebooklm_mcp_excited_to/)
+### Post 211
+**r/LLMDevs** · score=4 · comments=1 · upvote_ratio=0.76 · age=2d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1tnsbzx/ctoken_a_cli_utility_to_count_tokens_in/)
+
+**ctoken - a cli utility to count tokens in files/folders/projects**
+
+Made it for personal use, but maybe someone will find it useful as well.   
+  
+When developing ai agents and related infrastructure, I found it increasingly frustrating to estimate the token size of a given file or folder (e.g. set of md files) - and how it will impact the context window if loaded by an agent.
+
+[ctoken](https://github.com/RimantasZ/ctoken) is a simple CLI utility that reads a given folder recursively and prints out the total token count, as well as a breakdown by subfolder or file type:
+
+
+
+https://preview.redd.it/aghy3uxexd3h1.png?width=289&format=png&auto=webp&s=6f63f161d78f29d92fe18e5c6016a900a257fe22
+
+
+
+---
+
+### Post 212
+**r/MachineLearning** · score=4 · comments=2 · upvote_ratio=0.84 · age=159d · [permalink](https://reddit.com/r/MachineLearning/comments/1pqv4bt/r_context_awareness_and_summarization/)
+
+**[R] Context awareness and summarization**
+
+Hi Redditors, 
+
+  
+  I’m exploring a system that compresses long LLM conversations into learned latent memory representations instead of raw text or summaries. The memory is bidirectional: it can be expanded back into relevant context and prioritizes corrections so models remember past mistakes. Goal is persistent, error-aware memory for long-running agents beyond fixed context windows. I know stuff like RAG exist (it is one way and no detokenization, losses structure and memory over long time), Latent compression (but this is in the model itself), and others like content summarization and continual learning exist.  What I wanted to know from people here like an assessment from their usage of those systems and possible optimization? 
+
+---
+
+### Post 213
+**r/MachineLearning** · score=4 · comments=11 · upvote_ratio=0.58 · age=467d · [permalink](https://reddit.com/r/MachineLearning/comments/1ipkv89/p_deepseek_on_affordable_home_lab_server/)
+
+**[P] DeepSeek on affordable home lab server**
+
+Is it realistic to use an NVIDIA RTX 3060 12GB or RTX 4060 Ti 16GB for inference on some of the smaller DeepSeek models with Ollama on a home lab server? For example, can these setups handle summarizing large articles with RAG? I'm curious about how limiting the TPS speed and the 4K context window might be.
+
+---
+
+### Post 214
+**r/MachineLearning** · score=4 · comments=2 · upvote_ratio=1.00 · age=559d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1grd3t6/p_text2mc_creating_novel_minecraft_builds_using_a/)
+
+**[P] text2mc: Creating Novel Minecraft Builds Using A VAE**
+
+Hello everyone! I'm Shaun, the Principal Investigator and Project Manager of a research initiative at the University of Central Florida called "text2mc" (text-to-Minecraft). If you don't know, Minecraft is an open-world video game where players can harvest resources to create any kind of structure they want. Conveniently for my team, Minecraft exists in a rigid 3D grid system, which sounded really nice when I first thought of this idea.
+
+**What's the goal?**
+
+The goal of the project is to replicate the success of the Stable Diffusion architecture to generate novel Minecraft builds. Stable Diffusion is a Latent Diffusion Model, meaning the first step and last step of the process is data point conversion into and out of latent dimensions, respectively. This is accomplished by a "Variational AutoEncoder" (VAE), which needs to be powerfully pre-trained to encode meaningful representations of the posterior distribution. In our case, we are using a generative model to approximate the posterior, which is ostensibly "all player-made builds"
+
+text2mc has accomplished this first step: training a VAE to encode meaningful representations of the build's data points. We are leaving the project to another team to complete it, adding textual conditioning to the model.
+
+**Where and how was the data collected?**
+
+Me and my team built a web scraper to autonomously download builds from PlanetMinecraft.com. This was incredibly difficult because the website has absolutely no data validation, and users can upload whatever. We even downloaded a few .exe files (yikes!). We downloaded \~25,000 builds, of which only \~11,000 were viable (consisted of approximately 300 GB of disk space). That's pretty small compared to Stable Diffusion's multi-million point dataset. The builds themselves come in *many* different formats. The most ML Engineer friendly one is called a *.schematic* file, which essentially contains *only* the data of the builds. The unfriendly format is the proprietary Minecraft world-save format. Any "chunk" (section of the world) that a player visits, Minecraft will save. Additionally, there is no metadata which would indicate whether a player placed a block or not to extract the build. Instead, we had to meticulously create a list of "naturally occurring" and "unnaturally occurring" blocks to decipher which blocks the player placed. We then used some clever clustering algorithms to find clusters of unnaturally occurring blocks, which is of course a build in the world that a player made. We then slice out that section of the world with some margin, and save it to a file.
+
+**How does it work?**
+
+[Figure 1: text2mc's model architecture](https://preview.redd.it/zul2gynqpw0e1.png?width=2318&format=png&auto=webp&s=b9d61519a28000fdb42c74a6f1c1565d8424fbd8)
+
+The model is a neat blend of Computer Vision and Natural Language Processing. Consider the word2vec algorithm from NLP. Suppose we wanted to trained the algorithm from scratch. To do so, we would take a corpus of text, tokenize it, mask and predict (using SkipGram or Continuous Bag-of-Words), and store the weights. The weights of the model therefore encode the semantic relevance of certain words. For SkipGram, the standard method is taking a "window" of tokens which is the context, and the "target" token is the masked token.
+
+**block2Token2Vector**
+
+Now consider the SkipGram architecture applied to Minecraft builds. Each unique block (like "grass", "stone", or "air") is tokenized, and each unique token is stored in a simple lookup table. Once tokenized, instead of context windows and target tokens, the 3D-SkipGram for Minecraft uses a context "cube" and target "block". This is a critical step to encode meaning into the blocks. Certain blocks tend to appear near each other, like oak planks and an oak door, constituting one wall of a house. text2mc's embeddings were pretrained by simply sliding this context cube through all the builds in the dataset. Instead of just using the tokens, the "similarity" of predictions down the line can be measured, since the blocks are now a fixed-dimension vector. We chose to use pre-trained embeddings to avoid the embedding-space collapse that happens when the SkipGram objective is part of the loss function of the generative model.
+
+[Figure 2: Dimensionality-reduced block embedding's plot showing inter-related meaning](https://preview.redd.it/fzlxa4ldsw0e1.png?width=3000&format=png&auto=webp&s=a492e86b637966e6939153c6295b0f7c8ab6766f)
+
+**How is this a "generative" model?**
+
+[Figure 3: Dimension-reduced plot of encoded builds. Similar builds are closer than dissimilar builds. The model can infer what builds are between these points, even though they weren't in the dataset.](https://preview.redd.it/mg6vxlsrww0e1.png?width=9000&format=png&auto=webp&s=4d675684012899c348929997d51853dea3abe1aa)
+
+In the encoding step, Variational AutoEncoders use a reparameterization-of-variables trick, which summarily forces the latent space itself to be locally meaningful. That means that latent points that are a small distance from some arbitrary point will decode into a similar posterior data point prediction. Forcing the latent space to be locally information rich means that the latent space is continuous. This allows us to create a parametric line between two latent points created by encoding two Minecraft builds. Sending point-wise samples on the path of that line in the latent space through the decoder let's us observe a continuous transition from one Minecraft build to another. We made a process to convert these generations back into a *.schematic* file, which means that you can directly paste the generation into your Minecraft world using the WorldEdit mod.
+
+[Figure 4: Interpolation between a tower and castle](https://i.redd.it/l4ib47qsxw0e1.gif)
+
+**Where is the detail in the generations?**
+
+As with any research initiative, there are limitations. The primary one being the data set size. 11,000 builds is barely enough for a generative model, especially for something this complex. Sure, you could get away with \~1,000 data points for generating some MNIST digits, but not for something like this. The primary function of using a VAE in Stable Diffusion is to reduce computational complexity and hardware requirements. This comes with the trade-off of the clarity/detail of the generated data. text2mc is the foundation on which to add textual conditioning to the generative capabilities. Much like the text-to-image models, eventually you will be able to describe the Minecraft build you want!
+
+**Where can I find this??**
+
+A cool demo of the model capabilities can be found at [this website](https://text2mc.vercel.app/). The website includes a widget that allows you to pick which two builds to interpolate between! I have not yet open-sourced the dataset or model. Soon, I plan to upload the dataset to Kaggle, and the model to Huggingface.
+
+[text2mc's GitHub Repository With Lots of Failed, Recanted, and Revised Experiments Done Until Something Worked](https://github.com/shauncomino/text2mc-dataprocessor)
+
+This entire project was my back-of-napkin idea, and it's been great to see it come to life. As the project manager, I've directed 5 developers for a few months to get this done. I wrote the data collection pipeline, engineered the model, wrote the training loop, trained many different architectures, and set the vision for the whole project.
+
+**Side Note:**  
+**I'm actively looking for a full-time Machine Learning Engineer job**, so if you find this project indicative of any skill, [this is my LinkedIn](https://www.linkedin.com/in/shaun-comino-18aa8a199/). I've just accepted this will dox me but I'm so excited to share this project that I can't help it.
+
+---
+
+### Post 215
+**r/LLM** · score=3 · comments=4 · upvote_ratio=1.00 · age=16d · [permalink](https://reddit.com/r/LLM/comments/1t9xyya/confused_question_about_temperature_gemini_and/)
+
+**Confused: Question about temperature, Gemini and coding**
+
+On Google's AIStudio, it states "For Gemini 3, best results at default 1.0. Lower values may impact reasoning." for the temperature parameter.
+
+But everywhere I've read, you want lower temperature for coding. This is a little confusing. Overtime, has it become the case that some models benefit from higher reasoning? Or am I mixing the general idea of problem solving up with coding?
+
+If you are using a harness like Codex, the temperature is set for you (or rather you trust the defaults) but with harnesses like opencode, you have more control.
+
+Maybe high temperature for bug hunting but low for plan making?
+
+---
+
+### Post 216
+**r/LLM** · score=3 · comments=3 · upvote_ratio=1.00 · age=88d · [permalink](https://reddit.com/r/LLM/comments/1rh0ow7/best_way_to_give_an_llm_full_repo_context_for/)
+
+**Best way to give an LLM full repo context for code generation?**
+
+
+Building a test automation setup where a Playwright MCP agent writes new test files. The issue is it ignores existing patterns, fixtures, page objects, and helper utilities already in the repo.
+
+What's the most efficient way to inject repo context into the LLM without bloating the context window?
+
+Things I've considered:
+- Static `CONTEXT.md` summarising key patterns
+
+But I don't see much improvement either while using .context.md
+
+What's actually worked for you in production, especially in agentic/automated pipelines?
+
+---
+
+### Post 217
+**r/LLM** · score=3 · comments=2 · upvote_ratio=0.71 · age=110d · [permalink](https://reddit.com/r/LLM/comments/1qxdxth/claude_opus_46_vs_gpt53codex_dropped_27_minutes/)
+
+**Claude Opus 4.6 vs GPT-5.3-Codex dropped 27 minutes apart -- here's how the benchmarks actually compare**
+
+
+Anthropic released Opus 4.6 and OpenAI dropped GPT-5.3-Codex 27 minutes later. Went through both announcements and the benchmarks. Here's where each model leads:
+
+**Opus 4.6 wins on reasoning**
+GPQA Diamond, MMLU Pro, TAU-bench, Humanity's Last Exam (53.1% with tools vs GPT-5.2 Pro's 50.0%). GDPval-AA: 144 Elo ahead of GPT-5.2 on knowledge work tasks.
+
+**GPT-5.3-Codex wins on coding**
+Terminal-Bench 2.0: 75.1% vs Opus 4.6's 69.9% on the live leaderboard. Also leads on OSWorld and computer-use workloads.
+
+**1M context window (Opus 4.6)**
+76% retrieval on MRCR v2 (8-needle, 1M) vs 18.5% for Sonnet 4.5. Gemini still offers 1M at standard pricing though -- Claude charges 2x past 200K tokens.
+
+**Pricing side by side**
+
+| Model | Input/M | Output/M |
+|-------|---------|----------|
+| Opus 4.6 | $5.00 | $25.00 |
+| GPT-5.2 | $1.75 | $14.00 |
+| Gemini 2.5 Pro | $1.25 | $10.00 |
+| MiMo V2 Flash | $0.10 | $0.30 |
+
+GPT-5.3-Codex pricing not disclosed yet.
+
+**Writing quality tradeoff**
+Opus 4.6 draws complaints for degraded prose. RL optimizations for reasoning likely came at the cost of writing fluency. GPT-5.3-Codex claims 25%+ faster inference and half the token usage of its predecessor.
+
+The pattern is clear: no single model leads everywhere. Routing by task type is becoming the practical approach.
+
+Detailed breakdown: [Claude Opus 4.6: 1M Context, Agent Teams, Adaptive Thinking, and a Showdown with GPT-5.3](https://onllm.dev/blog/claude-opus-4-6)
+
+
+---
+
+### Post 218
+**r/LLM** · score=3 · comments=1 · upvote_ratio=1.00 · age=323d · [permalink](https://reddit.com/r/LLM/comments/1lulfdu/subquadratic_attention_is_provenso_whats_the_real/)
+
+**Sub-Quadratic Attention Is Proven—So What’s the Real Path to 10 M-Token Contexts?**
+
+Just finished skimming the new arXiv paper that gives a provable, but tiny, sub-quadratic speed-up for vanilla soft-max attention. By swapping the exp in soft-max for a clever Chebyshev-style polynomial, they trim the time exponent from n² to n²⁻¹ᐟᵈ, which for typical head widths (d ≈ 128–256) is barely a single-digit percentage cut. Nice theory cleanup, but it still leaves memory quadratic and the gain shrinks as soon as heads get wider or multi-query is stacked, so it doesn’t feel like the lever that will unlock million-token contexts on its own.
+
+Where do we really go for 1 M-token windows? Flash-style kernel fusion already hides much of the arithmetic, sparsity masks buy bigger wins, and state-space models like Hyena / Mamba avoid dot-product attention entirely, yet we still haven’t seen a mainstream model serve a full million tokens at production latency. Curious what folks think: in the wild, are long contexts mostly brute-forced with huge VRAM and chunked KV caches, or are there papers I’ve missed that show a practical path to e.g. 10M? And how do you see context windows scaling in the future, will growth continue to be exponential?
+
+---
+
+### Post 219
+**r/LocalLLaMA** · score=3 · comments=3 · upvote_ratio=0.67 · age=58d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s7op0d/mcp_slim_proxy_that_saves_96_of_your_context/)
+
+**MCP Slim — proxy that saves 96% of your context window using local semantic search**
+
+The problem: connect 3 MCP servers and 55,000 tokens vanish before you type anything. That's tool schemas sitting in context that you'll never use on any given request. Your model literally gets dumber because its working memory is full of tool brochures.
+
+
+
+MCP Slim replaces your entire tool catalog with 3 meta-tools:
+
+
+
+  search\_tools("create github issue")     →  5 matches, \~200 tokens
+
+  get\_tool\_schema("github\_create\_issue")  →  just that schema
+
+  call\_tool("github\_create\_issue", {...}) →  routed to the right backend
+
+
+
+20,000 tokens → 700. Works with any MCP client and server. Zero config changes to either side.
+
+
+
+What makes it different from mcp-compressor or MCProxy: local semantic search. It runs MiniLM embeddings on your machine — so "save a note" matches create\_entities and add\_observations even though they share no keywords. No API keys, fully offline, \~80MB model.
+
+
+
+One command: npx mcp-slim init
+
+
+
+GitHub: [https://github.com/dopatools/mcp-slim](https://github.com/dopatools/mcp-slim)
+
+
+
+MIT licensed. Built in TypeScript.
+
+---
+
+### Post 220
+**r/LocalLLaMA** · score=3 · comments=3 · upvote_ratio=0.81 · age=106d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r119wu/working_with_documents_that_exceed_the_llm/)
+
+**Working with documents that exceed the LLM context window — how do you ensure full-document review?**
+
+Hi,
+
+I’m building a reviewer for technical task specifications for developers: a set of checks where each check is a separate prompt applied to the whole document. The issue I’ve run into is that some documents don’t fit inside the model’s context window, so the agent can’t process the full text, while I need feedback to be based on the entire document.
+
+The obvious approach is to split the document into chunks, run each check on each chunk, and merge the results. But for checks like “algorithm quality,” the coherence of the description matters — the algorithm might be described across many pages, and splitting into chunks loses that overall logic and hurts review quality.
+
+I’m looking for approaches and practices for working with large documents in this kind of setting (full-document review/analysis), and for links to articles, repos, or discussions that cover this. I’d appreciate any experience or pointers on where to look.
+
+---
+
+### Post 221
+**r/LocalLLaMA** · score=3 · comments=4 · upvote_ratio=1.00 · age=130d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qfix77/maximizing_context_window_with_limited_vram/)
+
+**Maximizing context window with limited VRAM**
+
+I have one desktop computer with 2x 3090 and 64gb DDR5. It cannot easily support more GPUs, and I cannot find more anyway.
+
+I would like to run my models with very long context, > 128k, but on vLLM I am limited by vram.
+
+What is the best way to overcome this?
+
+1. Changing vLLM flags in a clever way to offload layers better
+2. EGPU: would it need to be another 2 3090s, so vLLM can still do TP?
+3. RPC over thunderbolt or LAN to another PC (would it also need to be Nvidia? Would a strix halo MiniPC work?)
+4. Switch to ik\_llama and use that for ram offloading
+5. Something else
+
+---
+
+### Post 222
+**r/LocalLLaMA** · score=3 · comments=2 · upvote_ratio=1.00 · age=114d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qtyuon/info_on_performance_accuracy_when_context_window/)
+
+**Info on performance (accuracy) when context window reaches a certain size?**
+
+I recall seeing some graphs shared here about big models (GLM 4.7, mini 2.1, Gemini variants, GPT, Claude) and their accuracy falling after the context window reaches a certain size. The graph was very interesting, but I never saved it. I'm trying to find the sweet/safe spot to set my max context size to, and right now I default it to 50%. I've been searching for this info but for some reason it eludes me.
+
+---
+
+### Post 223
+**r/LLMDevs** · score=3 · comments=9 · upvote_ratio=1.00 · age=85d · [permalink](https://reddit.com/r/LLMDevs/comments/1rk02rm/can_gpts_huge_context_window_be_a_hallucination/)
+
+**Can GPT's huge context window be a hallucination problem for long docs?**
+
+so i spent the last 12 hours absolutely hammering GPT with a 100-page technical PDF, trying to get it to summarize specific sections. I ve been using a tool to A/B test different summarization prompts and chunking strategies. 
+
+And wow, i think i found something. 
+
+
+
+The "Deep Dive" Hallucination
+
+My main goal was to get a summary of the introduction and conclusion. Simple enough, right? WRONG. GPT would often start strong, nailing the intro, but then it would suddenly inject a detail from page 73 that was \*completely\* irrelevant. It felt like it was hallucinating its way through the middle, even when i told it to prioritize start/end. Its like the sheer volume of context overwhelms its ability to stay on track.
+
+
+
+The "Lost in the Sauce" Effect
+
+When i asked it to synthesize information from the beginning of the doc with the end, it would often just… stop. The output would just trail off, or it would start repeating phrases from earlier in the response as if it forgot it already said them. The longer the document, the more pronounced this felt.
+
+Funnily enough, using [Prompt Optimizer's](https://www.promptoptimizr.com) step by step mode helped a little. It forced the model to be more repetitive in referencing specific sections, which at least made the hallucinations feel more grounded.
+
+
+
+The "Just Trust Me" Bias
+
+My biggest gripe? It's so confident when it hallucinates. It'll present some wildly inaccurate detail from page 45 as if its gospel, derived directly from the executive summary. This is the most dangerous part for real world applications imo. You have to fact check everything.
+
+Has anyone else hit this wall with the large context models? How are you handling long document analysis without the AI just making stuff up from the middle?
+
+---
+
+### Post 224
+**r/LLMDevs** · score=3 · comments=4 · upvote_ratio=0.80 · age=90d · [permalink](https://reddit.com/r/LLMDevs/comments/1rfh6p4/what_fills_the_context_window/)
+
+**What fills the context window**
+
+I wrote a deep dive on context engineering grounded in a production-style agent I built with LangGraph and patterns I've seen across different clients. The post covers:
+
+* The seven components that compete for space in a context window (system prompts, user messages, conversation state, long-term memory, RAG, tool definitions, output schemas), with token ranges for each,
+* Four management strategies: write, select, compress, isolate,
+* Four failure modes: context poisoning, distraction, confusion, clash,
+* A real token budget breakdown with code,,
+* An audit that caught a KV-cache violation costing 10x on inference,
+
+The main takeaway: most agent failures I encounter are context failures. The model can do what you need, it just doesn't have the right information when it needs it.
+
+Draws from Anthropic, Google, LangChain, Manus, OpenAI's GPT-4.1 prompting guide, NVIDIA's RULER benchmark, and a few others.
+
+If you spot errors or have war stories from your own context engineering work, I'd love to hear about it!
+
+Link to blog: [https://www.henryvu.blog/series/ai-engineering/part1.html](https://www.henryvu.blog/series/ai-engineering/part1.html)
+
+---
+
+### Post 225
+**r/LLMDevs** · score=3 · comments=4 · upvote_ratio=0.72 · age=407d · [permalink](https://reddit.com/r/LLMDevs/comments/1jzzmcg/can_llms_actually_use_large_context_windows/)
+
+**Can LLMs actually use large context windows?**
+
+Lotttt of talk around long context windows these days...  
+  
+\-Gemini 2.5 Pro: 1 million tokens  
+\-Llama 4 Scout: 10 million tokens   
+\-GPT 4.1: 1 million tokens  
+  
+But how good are these models at actually using the full context available?  
+  
+Ran some needles in a haystack experiments and found some discrepancies from what these providers report.
+
+| Model                                      | Pass Rate  |
+
+| o3 Mini                                        | 0%|  
+| o3 Mini (High Reasoning)          | 0%|  
+| o1                                                 | 100%|  
+| Claude 3.7 Sonnet                      | 0% |  
+| Gemini 2.0 Pro (Experimental)  | 100% |  
+| Gemini 2.0 Flash Thinking         | 100% |
+
+If you want to run your own needle-in-a-haystack I put together a bunch of prompts and resources that you can check out here: [https://youtu.be/Qp0OrjCgUJ0](https://youtu.be/Qp0OrjCgUJ0)  
+
+
+---
+
+### Post 226
+**r/LLMDevs** · score=3 · comments=23 · upvote_ratio=1.00 · age=111d · [permalink](https://reddit.com/r/LLMDevs/comments/1qwl0bi/for_agent_workflows_that_scrape_web_data_does/)
+
+**For agent workflows that scrape web data, does structured JSON perform better than Markdown?**
+
+Building an agent that needs to pull data from web pages and I'm trying to figure out if the output format from scraping APIs actually matters for downstream quality.
+
+I tested two approaches on the same Wikipedia article. One gives me markdown, the other gives structured JSON.
+
+The markdown output is 373KB From Firecrawl. Starts with navigation menus, then 246 language selector links, then "move to sidebarhide" (whatever that means), then UI chrome for appearance settings. The actual article content doesn't start until line 465.
+
+The JSON output is about 15KB from AlterLab. Just the article content - paragraphs array, headings with levels, links with context, images with alt text. No navigation, no UI garbage.
+
+For context, I'm building an agent that needs to extract facts from multiple sources and cross-reference them. My current approach is scrape to markdown, chunk it, embed it, retrieve relevant chunks when the agent needs info.
+
+But I'm wondering if I'm making this harder than it needs to be. If the scraper gave me structured data upfront, I wouldn't need to chunk and embed - I could just query the structured fields directly.
+
+Has anyone compared agent performance when fed structured data vs markdown blobs? Curious if the extra parsing work the LLM has to do with markdown actually hurts accuracy in practice, or if modern models handle the noise fine.
+
+Also wondering about token costs. Feeding 93K tokens of mostly navigation menus vs 4K tokens of actual content seems wasteful, but maybe context windows are big enough now that it doesn't matter?
+
+Would love to hear from anyone who's built agents that consume web data at scale.
+
+---
+
+### Post 227
+**r/LLMDevs** · score=3 · comments=1 · upvote_ratio=1.00 · age=12d · [permalink](https://reddit.com/r/LLMDevs/comments/1te7krj/locallightchat_the_new_portable_lightweight/)
+
+**LocalLightChat - the new portable lightweight ChatUI for LLMs**
+
+I got tired of every local AI frontend is either not portable, extremely slow and bloated- or even both. So i developed my own. It can handle even 500k+ tokens on a laptop from 2010!
+
+LocalLightChat is a standalone chat interface for local LLMs and cloud APIs. Single binary, no installation, no dependencies. You download it, you run it, you're chatting. Works on Windows, Linux (x64/ARM64), and macOS.
+
+**What it actually does:**
+
+* **500k+ token context** – runs smooth even on old hardware
+* **Full-text search** across your entire chat history in under 100ms
+* **Compress & Clone** – squeeze 50k tokens down to 2k while keeping the stuff that matters
+* **Documents & Artifacts** – create and edit long-form content without drowning your chat
+* **Web search** built in (Serper/SearchNGX/Brave/custom) with minimal token overhead
+* **Image generation** via API or ComfyUI auto-detection
+* **Multi-modal input** – PDFs, images, CSV, YAML, XML, logs, all processed client-side
+* **Full LLM parameter control** – temperature, sampling, DRY, Mirostat, everything
+* **Multi-user system** with role-based auth if you need it
+
+There's also a Docker image and a self-hosted option if you want to run it on your own nginx/PHP stack.
+
+**Links:**
+
+* Download & Screenshots: [https://www.locallightai.com/llc/](https://www.locallightai.com/llc/)
+
+Currently at v0.5. Happy to answer questions or take feedback.
+
+---
+
+### Post 228
+**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=1.00 · age=37d [gh: 2] · [permalink](https://reddit.com/r/MachineLearning/comments/1squ94n/opensource_singlegpu_reproductions_of_cartridges/)
+
+**Open-source single-GPU reproductions of Cartridges and STILL for neural KV-cache compaction [P]**
+
+I implemented two recent ideas for long-context inference / KV-cache compaction and open-sourced both reproductions:
+
+* Cartridges: [https://github.com/shreyansh26/cartridges](https://github.com/shreyansh26/cartridges)
+* STILL: [https://github.com/shreyansh26/STILL-Towards-Infinite-Context-Windows](https://github.com/shreyansh26/STILL-Towards-Infinite-Context-Windows)
+
+  
+The goal was to make the ideas easy to inspect and run, with benchmark code and readable implementations instead of just paper/blog summaries.
+
+Broadly:
+
+* `cartridges` reproduces corpus-specific compressed KV caches
+* `STILL` reproduces reusable neural KV-cache compaction
+* the STILL repo also compares against full-context inference, truncation, and cartridges
+
+Here are the original papers / blogs -
+
+* `cartridges` \- [https://arxiv.org/abs/2506.06266](https://arxiv.org/abs/2506.06266)
+* `STILL` \- [https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/](https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/)
+
+Would be useful if you’re interested in long-context inference, memory compression, or practical systems tradeoffs around KV-cache reuse.
+
+---
+
+### Post 229
+**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=0.80 · age=98d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1r87ugy/r_mirage_a_multiagent_framework_for_generating/)
+
+**[R] MiRAGE: A Multi-Agent Framework for Generating Multimodal, Multihop Evaluation Datasets (Paper + Code)**
+
+**TL;DR:** We developed a multi-agent framework that generates "multihop" QA pairs from technical documents (PDFs containing text, tables, charts). Unlike existing pipelines that often generate shallow questions, MiRAGE uses an adversarial verifier and expert persona injection to create complex reasoning chains (**avg 2.3+ hops**).
+
+* **Paper:** [https://arxiv.org/abs/2601.15487](https://arxiv.org/abs/2601.15487)
+* **Code:** [https://github.com/ChandanKSahu/MiRAGE](https://github.com/ChandanKSahu/MiRAGE)
+
+Hi everyone,
+
+We've been working on evaluating RAG systems for industrial/enterprise use cases (technical manuals, financial reports, regulations), and (as many have) we hit a recurring problem: standard benchmarks like Natural Questions or MS MARCO don't reflect the complexity of our data.
+
+Most existing eval datasets are single-hop and purely textual. In the real world, our documents are multimodal (*especially* heavy on tables/charts in our use cases) and require reasoning across disjoint sections (multi-hop).
+
+We built and open-sourced MiRAGE, a multi-agent framework designed to automate the creation of high quality evaluation datasets from your arbitrary corpora.
+
+Instead of a linear generation pipeline (which often leads to hallucinations or shallow questions), we use a swarm of specialized agents.
+
+* Instead of immediate generation, we use a retrieval agent that recursively builds a semantic context window. This agent gathers scattered evidence to support complex inquiries *before* a question-answer pair is formulated, allowing the system to generate multi-hop queries (averaging >2.3 hops) rather than simple keyword lookups.
+* We address the reliability of synthetic data through an adversarial verification phase. A dedicated verifier agent fact-checks the generated answer against the source context to ensure factual grounding and verifies that the question does not rely on implicit context (e.g., rejecting questions like "In the table below...").
+
+A quick note on limitations. While the system handles text and tables well, visual grounding remains a frontier. Our ablation studies revealed that current VLMs still rely significantly on dense textual descriptions to bridge the visual reasoning gap, when descriptions were removed, faithfulness dropped significantly.
+
+The repo supports local and API model calls. We're hoping this helps others stress test their pipelines.
+
+---
+
+### Post 230
+**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=0.67 · age=127d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1qi46pl/p_i_created_the_notebooklm_mcp_excited_to/)
 
 **[P] I created the NotebookLM MCP - excited to announce my latest tool: NotebookLM CLI!**
 
@@ -7968,644 +8587,7 @@ Would love to hear what workflows you build with it. 🚀
 
 ---
 
-### Post 207
-**r/MachineLearning** · score=4 · comments=2 · upvote_ratio=1.00 · age=159d · [permalink](https://reddit.com/r/MachineLearning/comments/1pqv4bt/r_context_awareness_and_summarization/)
-
-**[R] Context awareness and summarization**
-
-Hi Redditors, 
-
-  
-  I’m exploring a system that compresses long LLM conversations into learned latent memory representations instead of raw text or summaries. The memory is bidirectional: it can be expanded back into relevant context and prioritizes corrections so models remember past mistakes. Goal is persistent, error-aware memory for long-running agents beyond fixed context windows. I know stuff like RAG exist (it is one way and no detokenization, losses structure and memory over long time), Latent compression (but this is in the model itself), and others like content summarization and continual learning exist.  What I wanted to know from people here like an assessment from their usage of those systems and possible optimization? 
-
----
-
-### Post 208
-**r/MachineLearning** · score=4 · comments=23 · upvote_ratio=0.83 · age=702d · [permalink](https://reddit.com/r/MachineLearning/comments/1dnd2u0/d_initializing_first_lstm_output_value/)
-
-**[D] Initializing first LSTM output value**
-
-Hello everyone, I recently started working with LSTMs for multivariate time series forecasting. The main idea is to train an LSTM on a training set of 10 000 time series (of length let's say 700) of houses temperature taking into account outside factors (outside temp, sun irradiation, humidity etc.) as well as house parameters (surface area, type of heating, windows area etc.) as inputs.  
-My goal is to run the inference for new houses to predict their temperature evolution for the same length of time.  
-Although the LSTM is performing fairly well for the majority of the validation/test set, one issue is apparent for all the houses: the prediction for the first couple of timesteps is bad (which is expected since the LSTM doesn't have enough context yet).  
-I was wondering if there is any way to initialize the LSTM with the first temperature of the output so that it can use it to start it's prediction. I read a bit about the initial hidden state and cell state but couldn't find anything about initializing the LSTM with the first value of the output timeseries for it to start predicting from there.
-
-Any help/insight is appreciated.  
-Thank you!
-
----
-
-### Post 209
-**r/MachineLearning** · score=4 · comments=2 · upvote_ratio=1.00 · age=559d · [permalink](https://reddit.com/r/MachineLearning/comments/1grd3t6/p_text2mc_creating_novel_minecraft_builds_using_a/)
-
-**[P] text2mc: Creating Novel Minecraft Builds Using A VAE**
-
-Hello everyone! I'm Shaun, the Principal Investigator and Project Manager of a research initiative at the University of Central Florida called "text2mc" (text-to-Minecraft). If you don't know, Minecraft is an open-world video game where players can harvest resources to create any kind of structure they want. Conveniently for my team, Minecraft exists in a rigid 3D grid system, which sounded really nice when I first thought of this idea.
-
-**What's the goal?**
-
-The goal of the project is to replicate the success of the Stable Diffusion architecture to generate novel Minecraft builds. Stable Diffusion is a Latent Diffusion Model, meaning the first step and last step of the process is data point conversion into and out of latent dimensions, respectively. This is accomplished by a "Variational AutoEncoder" (VAE), which needs to be powerfully pre-trained to encode meaningful representations of the posterior distribution. In our case, we are using a generative model to approximate the posterior, which is ostensibly "all player-made builds"
-
-text2mc has accomplished this first step: training a VAE to encode meaningful representations of the build's data points. We are leaving the project to another team to complete it, adding textual conditioning to the model.
-
-**Where and how was the data collected?**
-
-Me and my team built a web scraper to autonomously download builds from PlanetMinecraft.com. This was incredibly difficult because the website has absolutely no data validation, and users can upload whatever. We even downloaded a few .exe files (yikes!). We downloaded \~25,000 builds, of which only \~11,000 were viable (consisted of approximately 300 GB of disk space). That's pretty small compared to Stable Diffusion's multi-million point dataset. The builds themselves come in *many* different formats. The most ML Engineer friendly one is called a *.schematic* file, which essentially contains *only* the data of the builds. The unfriendly format is the proprietary Minecraft world-save format. Any "chunk" (section of the world) that a player visits, Minecraft will save. Additionally, there is no metadata which would indicate whether a player placed a block or not to extract the build. Instead, we had to meticulously create a list of "naturally occurring" and "unnaturally occurring" blocks to decipher which blocks the player placed. We then used some clever clustering algorithms to find clusters of unnaturally occurring blocks, which is of course a build in the world that a player made. We then slice out that section of the world with some margin, and save it to a file.
-
-**How does it work?**
-
-[Figure 1: text2mc's model architecture](https://preview.redd.it/zul2gynqpw0e1.png?width=2318&format=png&auto=webp&s=b9d61519a28000fdb42c74a6f1c1565d8424fbd8)
-
-The model is a neat blend of Computer Vision and Natural Language Processing. Consider the word2vec algorithm from NLP. Suppose we wanted to trained the algorithm from scratch. To do so, we would take a corpus of text, tokenize it, mask and predict (using SkipGram or Continuous Bag-of-Words), and store the weights. The weights of the model therefore encode the semantic relevance of certain words. For SkipGram, the standard method is taking a "window" of tokens which is the context, and the "target" token is the masked token.
-
-**block2Token2Vector**
-
-Now consider the SkipGram architecture applied to Minecraft builds. Each unique block (like "grass", "stone", or "air") is tokenized, and each unique token is stored in a simple lookup table. Once tokenized, instead of context windows and target tokens, the 3D-SkipGram for Minecraft uses a context "cube" and target "block". This is a critical step to encode meaning into the blocks. Certain blocks tend to appear near each other, like oak planks and an oak door, constituting one wall of a house. text2mc's embeddings were pretrained by simply sliding this context cube through all the builds in the dataset. Instead of just using the tokens, the "similarity" of predictions down the line can be measured, since the blocks are now a fixed-dimension vector. We chose to use pre-trained embeddings to avoid the embedding-space collapse that happens when the SkipGram objective is part of the loss function of the generative model.
-
-[Figure 2: Dimensionality-reduced block embedding's plot showing inter-related meaning](https://preview.redd.it/fzlxa4ldsw0e1.png?width=3000&format=png&auto=webp&s=a492e86b637966e6939153c6295b0f7c8ab6766f)
-
-**How is this a "generative" model?**
-
-[Figure 3: Dimension-reduced plot of encoded builds. Similar builds are closer than dissimilar builds. The model can infer what builds are between these points, even though they weren't in the dataset.](https://preview.redd.it/mg6vxlsrww0e1.png?width=9000&format=png&auto=webp&s=4d675684012899c348929997d51853dea3abe1aa)
-
-In the encoding step, Variational AutoEncoders use a reparameterization-of-variables trick, which summarily forces the latent space itself to be locally meaningful. That means that latent points that are a small distance from some arbitrary point will decode into a similar posterior data point prediction. Forcing the latent space to be locally information rich means that the latent space is continuous. This allows us to create a parametric line between two latent points created by encoding two Minecraft builds. Sending point-wise samples on the path of that line in the latent space through the decoder let's us observe a continuous transition from one Minecraft build to another. We made a process to convert these generations back into a *.schematic* file, which means that you can directly paste the generation into your Minecraft world using the WorldEdit mod.
-
-[Figure 4: Interpolation between a tower and castle](https://i.redd.it/l4ib47qsxw0e1.gif)
-
-**Where is the detail in the generations?**
-
-As with any research initiative, there are limitations. The primary one being the data set size. 11,000 builds is barely enough for a generative model, especially for something this complex. Sure, you could get away with \~1,000 data points for generating some MNIST digits, but not for something like this. The primary function of using a VAE in Stable Diffusion is to reduce computational complexity and hardware requirements. This comes with the trade-off of the clarity/detail of the generated data. text2mc is the foundation on which to add textual conditioning to the generative capabilities. Much like the text-to-image models, eventually you will be able to describe the Minecraft build you want!
-
-**Where can I find this??**
-
-A cool demo of the model capabilities can be found at [this website](https://text2mc.vercel.app/). The website includes a widget that allows you to pick which two builds to interpolate between! I have not yet open-sourced the dataset or model. Soon, I plan to upload the dataset to Kaggle, and the model to Huggingface.
-
-[text2mc's GitHub Repository With Lots of Failed, Recanted, and Revised Experiments Done Until Something Worked](https://github.com/shauncomino/text2mc-dataprocessor)
-
-This entire project was my back-of-napkin idea, and it's been great to see it come to life. As the project manager, I've directed 5 developers for a few months to get this done. I wrote the data collection pipeline, engineered the model, wrote the training loop, trained many different architectures, and set the vision for the whole project.
-
-**Side Note:**  
-**I'm actively looking for a full-time Machine Learning Engineer job**, so if you find this project indicative of any skill, [this is my LinkedIn](https://www.linkedin.com/in/shaun-comino-18aa8a199/). I've just accepted this will dox me but I'm so excited to share this project that I can't help it.
-
----
-
-### Post 210
-**r/LLM** · score=3 · comments=4 · upvote_ratio=1.00 · age=16d · [permalink](https://reddit.com/r/LLM/comments/1t9xyya/confused_question_about_temperature_gemini_and/)
-
-**Confused: Question about temperature, Gemini and coding**
-
-On Google's AIStudio, it states "For Gemini 3, best results at default 1.0. Lower values may impact reasoning." for the temperature parameter.
-
-But everywhere I've read, you want lower temperature for coding. This is a little confusing. Overtime, has it become the case that some models benefit from higher reasoning? Or am I mixing the general idea of problem solving up with coding?
-
-If you are using a harness like Codex, the temperature is set for you (or rather you trust the defaults) but with harnesses like opencode, you have more control.
-
-Maybe high temperature for bug hunting but low for plan making?
-
----
-
-### Post 211
-**r/LLM** · score=3 · comments=5 · upvote_ratio=0.72 · age=28d · [permalink](https://reddit.com/r/LLM/comments/1sz1rid/best_multigpu_setup_for_local_ai_2x_a770_16gb_vs/)
-
-**Best Multi-GPU Setup for Local AI: 2x A770 16GB vs 2x RTX 3060 12GB**
-
-I’m currently using an Intel Core Ultra 7 265K with 32GB of RAM. Should I choose 2x A770 16GB or 2x RTX 3060 12GB? I’m planning to install up to 3 GPUs in total.  
-In my area, 2x Intel Arc A770 16GB costs less than 2x RTX 3060 12GB
-
----
-
-### Post 212
-**r/LLM** · score=3 · comments=3 · upvote_ratio=0.71 · age=49d · [permalink](https://reddit.com/r/LLM/comments/1sfw8hi/need_setup_advice_rtx_6000_96gb_rtx_5090_rtx_4090/)
-
-**Need setup advice RTX 6000 96GB , RTX 5090, RTX 4090, RTX 3090**
-
-Hello all, I just secured a rtx6000 pro black well. I also have a 5090, 4090, 3090 as well. I need some setup recomendations. I have two nodes one linux one windows. Everytime I follow advice on a specific model, my token/sec never match what others are getting. Can someone provide the best model I can run with over 50 tok/sec on the 6000 with decent context so I can have a baseline to figure out. Also, not sure what to do with the 5090/4090/3090 sell it ? keep it for smaller modes etc.
-
-
-
----
-
-### Post 213
-**r/LLM** · score=3 · comments=3 · upvote_ratio=1.00 · age=88d · [permalink](https://reddit.com/r/LLM/comments/1rh0ow7/best_way_to_give_an_llm_full_repo_context_for/)
-
-**Best way to give an LLM full repo context for code generation?**
-
-
-Building a test automation setup where a Playwright MCP agent writes new test files. The issue is it ignores existing patterns, fixtures, page objects, and helper utilities already in the repo.
-
-What's the most efficient way to inject repo context into the LLM without bloating the context window?
-
-Things I've considered:
-- Static `CONTEXT.md` summarising key patterns
-
-But I don't see much improvement either while using .context.md
-
-What's actually worked for you in production, especially in agentic/automated pipelines?
-
----
-
-### Post 214
-**r/LLM** · score=3 · comments=0 · upvote_ratio=0.81 · age=71d · [permalink](https://reddit.com/r/LLM/comments/1rw8e4d/i_intercepted_claude_codes_api_traffic_to_see_how/)
-
-**I intercepted Claude Code's API traffic to see how it works behind the scenes. Here is what I found**
-
-Hey everyone,
-
-I’ve been using AI coding assistants like Claude Code and Opencode for a long time and also developing my own agent, and I got super curious about what exactly is happening under the hood. What system prompts are they using? How do they structure the context window? How chatty are they really?
-
-Since I couldn't find a good tool to easily monitor this out of the box, I built an open-source MITM proxy called **llm-interceptor** to intercept, analyze, and log all communications between these local AI coding assistants and the LLM APIs.
-
-https://preview.redd.it/sxqytzt28mpg1.png?width=2924&format=png&auto=webp&s=f3c6d5592193c32116e5aa173de6ce50f09edc1b
-
-After running it with Claude Code for a while, I noticed a few really interesting things about its behavior:
-
-* **The secret sauce is the model, not just the wrapper.** I compared the intercepted payloads with other open-source alternatives like OpenCode. Surprisingly, their system prompts and tool descriptions are fundamentally very similar. It turns out Claude Code's real advantage isn't some highly guarded proprietary prompt magic, but simply the raw reasoning power of the underlying Claude model itself.
-* **Highly structured prompt engineering and strict boundaries.** I noticed some very specific "tricks" in its prompt design. The system prompt acts as a rigid rulebook: it explicitly defines hard boundaries on *when* to take action, *when NOT* to, and exactly *how* to execute tasks, complete with built-in examples. Interestingly, this strict, highly-detailed structure is heavily mirrored in how it describes its available tools to the LLM.
-* **Brilliant use of dynamic "System Reminders".** To solve the classic problem of models forgetting their original objective during long, multi-turn coding sessions, Claude Code flexibly injects "system reminders" into the conversation history. This constantly nudges the model and keeps it perfectly aligned with the initial goal, preventing it from drifting or hallucinating over time.
-
-if you want to analyze LLM API traffic for your own research, you can check out the tool here
-
-\*\*GitHub:\*\*https://github.com/chouzz/llm-interceptor
-
----
-
-### Post 215
-**r/LLM** · score=3 · comments=3 · upvote_ratio=0.81 · age=118d · [permalink](https://reddit.com/r/LLM/comments/1qqezrq/super_useful_site_to_compare_llms/)
-
-**super useful site to compare LLMs!**
-
-When choosing the right LLMs for a task, whether it's agentic, Open source, vision etc. it's often hard to get all the benchmark data into one place. LLM Stats does a real good job of this!
-
-*This is not my site, I'm not promoting anything to gain something, I just wanna share joy, please reddit AI don't flag this post*
-
----
-
-### Post 216
-**r/LLM** · score=3 · comments=3 · upvote_ratio=0.81 · age=199d · [permalink](https://reddit.com/r/LLM/comments/1ot0qv8/advice_on_recreating_a_system_like_felixs/)
-
-**Advice on Recreating a System Like Felix's (PewDiePie) for Single-GPU Use**
-
-Hello everyone,
-
-I’m new to offline LLMs, but I’ve grown very interested in taking my AI use fully offline. It’s become clear that most major platforms are built around collecting user data, which I want to avoid.
-
-Recently, I came across the local AI setup that Felix [(PewDiePie)](https://youtu.be/qw4fDU18RcU?t=897) has shown, and it really caught my attention. His system runs locally with impressive reasoning and memory capabilities, though it seems to rely on multiple GPUs for best performance. I’d like to recreate something similar but optimized for a single-GPU setup. 
-
-Simple Frontend (Like felix has)
-- Local web UI (React or HTML).
-- Shows chat history, model selection, toggles for research, web search, and voice chat.
-- Fast to reload and accessible at http://127.0.0.1:8000.
-
-Web Search Integration
-- Fetch fresh data or verify information using local or online tools.
-
-The main features I’m aiming for are:
-Persistent memory across chats (so it remembers facts or context between sessions so I don't have to repeat my self so much)
-- Ability to remember facts about you, your system, or ongoing projects across sessions.
-- Memory powered by something like mem0 or a local vector database.
-
-Reasoning capability, ideally something comparable to Sonnet or a reasoning-tuned model
-
-Offline operation, or at least fully local inference for privacy
-
-Retrieval-Augmented Generation (RAG)
-- Pull in context from local documents or previous chats.
-- Optional embedding search for notes, PDFs, or code snippets.
-
-Right now, I’m experimenting with LM Studio, which is great for quick testing, but it seems limited for adding long-term memory or more complex logic.
-
-If anyone has tried building a system like this, or has tips for implementing these features efficiently on a single GPU, I’d really appreciate the advice.
-
-Any recommendations for frameworks, tools, or architectural setups that worked for you would be a big help.
-As I am a windows user, I would greatly like to stick to this as I know it very well.
-
-Thanks in advance for any guidance.
-
----
-
-### Post 217
-**r/LLM** · score=3 · comments=1 · upvote_ratio=1.00 · age=323d · [permalink](https://reddit.com/r/LLM/comments/1lulfdu/subquadratic_attention_is_provenso_whats_the_real/)
-
-**Sub-Quadratic Attention Is Proven—So What’s the Real Path to 10 M-Token Contexts?**
-
-Just finished skimming the new arXiv paper that gives a provable, but tiny, sub-quadratic speed-up for vanilla soft-max attention. By swapping the exp in soft-max for a clever Chebyshev-style polynomial, they trim the time exponent from n² to n²⁻¹ᐟᵈ, which for typical head widths (d ≈ 128–256) is barely a single-digit percentage cut. Nice theory cleanup, but it still leaves memory quadratic and the gain shrinks as soon as heads get wider or multi-query is stacked, so it doesn’t feel like the lever that will unlock million-token contexts on its own.
-
-Where do we really go for 1 M-token windows? Flash-style kernel fusion already hides much of the arithmetic, sparsity masks buy bigger wins, and state-space models like Hyena / Mamba avoid dot-product attention entirely, yet we still haven’t seen a mainstream model serve a full million tokens at production latency. Curious what folks think: in the wild, are long contexts mostly brute-forced with huge VRAM and chunked KV caches, or are there papers I’ve missed that show a practical path to e.g. 10M? And how do you see context windows scaling in the future, will growth continue to be exponential?
-
----
-
-### Post 218
-**r/LocalLLaMA** · score=3 · comments=16 · upvote_ratio=0.64 · age=37d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sqtbbc/i_am_working_on_an_opensource_cli_coding_agent/)
-
-**I am working on an OpenSource CLI coding agent for very small context windows LLMS**
-
-I have been working, on a project for the last few weeks of an tool that would permit the users to use their local models, and free api tiers like the top tools, the problem i have now is that i have a barebones tool.   
-I would love to hear features you might want or ideeas some of you guys have for something like this, what would you like to have and whats getting on your nerves.
-
-  
-Currently the concept works, but being new in this space i want to hear what really drives you guys insane with the harnesses and local models.
-
-This is by no means a promotional material i am just asking for your opinions on what you may want.
-
----
-
-### Post 219
-**r/LocalLLaMA** · score=3 · comments=6 · upvote_ratio=0.81 · age=85d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rk045z/are_huge_context_windows_a_hallucination_problem/)
-
-**Are huge context windows a hallucination problem for long docs?**
-
-so i spent the last 12 hours absolutely hammering GPT with a 100-page technical PDF, trying to get it to summarize specific sections. I ve been using a tool to A/B test different summarization prompts and chunking strategies. 
-
-And wow, i think i found something. 
-
-
-
-The "Deep Dive" Hallucination
-
-My main goal was to get a summary of the introduction and conclusion. Simple enough, right? WRONG. GPT would often start strong, nailing the intro, but then it would suddenly inject a detail from page 73 that was \*completely\* irrelevant. It felt like it was hallucinating its way through the middle, even when i told it to prioritize start/end. Its like the sheer volume of context overwhelms its ability to stay on track.
-
-
-
-The "Lost in the Sauce" Effect
-
-When i asked it to synthesize information from the beginning of the doc with the end, it would often just… stop. The output would just trail off, or it would start repeating phrases from earlier in the response as if it forgot it already said them. The longer the document, the more pronounced this felt.
-
-Funnily enough, using [Prompt Optimizer's](https://www.promptoptimizr.com) step by step mode helped a little. It forced the model to be more repetitive in referencing specific sections, which at least made the hallucinations feel more grounded.
-
-
-
-The "Just Trust Me" Bias
-
-My biggest gripe? It's so confident when it hallucinates. It'll present some wildly inaccurate detail from page 45 as if its gospel, derived directly from the executive summary. This is the most dangerous part for real world applications imo. You have to fact check everything.
-
-Has anyone else hit this wall with the large context models? How are you handling long document analysis without the AI just making stuff up from the middle?
-
----
-
-### Post 220
-**r/LocalLLaMA** · score=3 · comments=4 · upvote_ratio=1.00 · age=130d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qfix77/maximizing_context_window_with_limited_vram/)
-
-**Maximizing context window with limited VRAM**
-
-I have one desktop computer with 2x 3090 and 64gb DDR5. It cannot easily support more GPUs, and I cannot find more anyway.
-
-I would like to run my models with very long context, > 128k, but on vLLM I am limited by vram.
-
-What is the best way to overcome this?
-
-1. Changing vLLM flags in a clever way to offload layers better
-2. EGPU: would it need to be another 2 3090s, so vLLM can still do TP?
-3. RPC over thunderbolt or LAN to another PC (would it also need to be Nvidia? Would a strix halo MiniPC work?)
-4. Switch to ik\_llama and use that for ram offloading
-5. Something else
-
----
-
-### Post 221
-**r/LocalLLaMA** · score=3 · comments=2 · upvote_ratio=1.00 · age=114d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qtyuon/info_on_performance_accuracy_when_context_window/)
-
-**Info on performance (accuracy) when context window reaches a certain size?**
-
-I recall seeing some graphs shared here about big models (GLM 4.7, mini 2.1, Gemini variants, GPT, Claude) and their accuracy falling after the context window reaches a certain size. The graph was very interesting, but I never saved it. I'm trying to find the sweet/safe spot to set my max context size to, and right now I default it to 50%. I've been searching for this info but for some reason it eludes me.
-
----
-
-### Post 222
-**r/LLMDevs** · score=3 · comments=9 · upvote_ratio=1.00 · age=85d · [permalink](https://reddit.com/r/LLMDevs/comments/1rk02rm/can_gpts_huge_context_window_be_a_hallucination/)
-
-**Can GPT's huge context window be a hallucination problem for long docs?**
-
-so i spent the last 12 hours absolutely hammering GPT with a 100-page technical PDF, trying to get it to summarize specific sections. I ve been using a tool to A/B test different summarization prompts and chunking strategies. 
-
-And wow, i think i found something. 
-
-
-
-The "Deep Dive" Hallucination
-
-My main goal was to get a summary of the introduction and conclusion. Simple enough, right? WRONG. GPT would often start strong, nailing the intro, but then it would suddenly inject a detail from page 73 that was \*completely\* irrelevant. It felt like it was hallucinating its way through the middle, even when i told it to prioritize start/end. Its like the sheer volume of context overwhelms its ability to stay on track.
-
-
-
-The "Lost in the Sauce" Effect
-
-When i asked it to synthesize information from the beginning of the doc with the end, it would often just… stop. The output would just trail off, or it would start repeating phrases from earlier in the response as if it forgot it already said them. The longer the document, the more pronounced this felt.
-
-Funnily enough, using [Prompt Optimizer's](https://www.promptoptimizr.com) step by step mode helped a little. It forced the model to be more repetitive in referencing specific sections, which at least made the hallucinations feel more grounded.
-
-
-
-The "Just Trust Me" Bias
-
-My biggest gripe? It's so confident when it hallucinates. It'll present some wildly inaccurate detail from page 45 as if its gospel, derived directly from the executive summary. This is the most dangerous part for real world applications imo. You have to fact check everything.
-
-Has anyone else hit this wall with the large context models? How are you handling long document analysis without the AI just making stuff up from the middle?
-
----
-
-### Post 223
-**r/LLMDevs** · score=3 · comments=23 · upvote_ratio=1.00 · age=111d · [permalink](https://reddit.com/r/LLMDevs/comments/1qwl0bi/for_agent_workflows_that_scrape_web_data_does/)
-
-**For agent workflows that scrape web data, does structured JSON perform better than Markdown?**
-
-Building an agent that needs to pull data from web pages and I'm trying to figure out if the output format from scraping APIs actually matters for downstream quality.
-
-I tested two approaches on the same Wikipedia article. One gives me markdown, the other gives structured JSON.
-
-The markdown output is 373KB From Firecrawl. Starts with navigation menus, then 246 language selector links, then "move to sidebarhide" (whatever that means), then UI chrome for appearance settings. The actual article content doesn't start until line 465.
-
-The JSON output is about 15KB from AlterLab. Just the article content - paragraphs array, headings with levels, links with context, images with alt text. No navigation, no UI garbage.
-
-For context, I'm building an agent that needs to extract facts from multiple sources and cross-reference them. My current approach is scrape to markdown, chunk it, embed it, retrieve relevant chunks when the agent needs info.
-
-But I'm wondering if I'm making this harder than it needs to be. If the scraper gave me structured data upfront, I wouldn't need to chunk and embed - I could just query the structured fields directly.
-
-Has anyone compared agent performance when fed structured data vs markdown blobs? Curious if the extra parsing work the LLM has to do with markdown actually hurts accuracy in practice, or if modern models handle the noise fine.
-
-Also wondering about token costs. Feeding 93K tokens of mostly navigation menus vs 4K tokens of actual content seems wasteful, but maybe context windows are big enough now that it doesn't matter?
-
-Would love to hear from anyone who's built agents that consume web data at scale.
-
----
-
-### Post 224
-**r/LLMDevs** · score=3 · comments=5 · upvote_ratio=0.61 · age=18d · [permalink](https://reddit.com/r/LLMDevs/comments/1t8399n/i_think_most_ai_agent_demos_are_accidentally/)
-
-**I think most AI agent demos are accidentally optimizing for the wrong thing**
-
-After spending the last few months building and testing agent workflows, I’ve noticed something that keeps bothering me:
-
-A lot of AI demos are optimized to look impressive for 2 minutes — not to survive production reality.
-
-The demo usually goes like this:
-
-* clean prompt
-* perfect environment
-* ideal tool responses
-* short context window
-* no interruptions
-* no malformed inputs
-* no cost constraints
-
-And honestly? Under those conditions, almost any modern model can look magical.
-
-But once these systems hit production, completely different problems start showing up:
-
-* agents looping forever
-* context slowly degrading
-* retries causing token explosions
-* tools returning inconsistent outputs
-* partial failures corrupting state
-* long sessions becoming unreliable
-* debugging becoming nearly impossible
-
-What surprised me most is that the hardest problems haven’t really been “AI problems.”
-
-They’ve been software engineering problems:
-
-* observability
-* state management
-* execution control
-* runtime reliability
-* evaluation systems
-* permission boundaries
-* deterministic fallbacks
-
-At some point I stopped thinking of agents as “intelligence systems” and started thinking of them as distributed systems powered by probabilistic reasoning.
-
-That mental shift changed how I build completely.
-
-Now I trust:
-
-* constrained workflows more than open-ended autonomy
-* small focused agents more than giant multi-agent setups
-* deterministic routing more than recursive planning loops
-* good tooling more than clever prompting
-
-I still think agents are real and useful.
-
-But I’m becoming skeptical of the idea that scaling autonomy alone will magically solve reliability.
-
-Curious whether other people building in production are seeing the same thing, or if I’m becoming overly cynical after too many debugging sessions.
-
----
-
-### Post 225
-**r/LLMDevs** · score=3 · comments=19 · upvote_ratio=0.72 · age=126d · [permalink](https://reddit.com/r/LLMDevs/comments/1qiueyd/what_are_people_actually_using_for_agent_memory/)
-
-**What are people actually using for agent memory in production?**
-
-I have tried a few different ways of giving agents memory now. Chat history only, RAG style memory with a vector DB, and some hybrid setups with summaries plus embeddings. They all kind of work for demos, but once the agent runs for a while things start breaking down.
-
-Preferences drift, the same mistakes keep coming back, and old context gets pulled in just because it’s semantically similar, not because it’s actually useful anymore. It feels like the agent can remember stuff, but it doesn’t really learn from outcomes or stay consistent across sessions.
-
-I want to know what others are actually using in production, not just in blog posts or toy projects. Are you rolling your own memory layer, using something like Mem0, or sticking with RAG and adding guardrails and heuristics? What’s the least bad option you’ve found so far?
-
-
-
----
-
-### Post 226
-**r/LLMDevs** · score=3 · comments=15 · upvote_ratio=0.71 · age=101d · [permalink](https://reddit.com/r/LLMDevs/comments/1r5etae/llm_memory_isnt_human_memory_and_i_think_thats/)
-
-**LLM Memory Isn’t Human Memory — and I Think That’s the Core Bottleneck**
-
-I’ve been building LLM systems with long-term memory for the last few years, and something keeps bothering me.
-
-We call it “memory,” but what we’ve built is nothing like human memory.
-
-In production systems, memory usually means:
-
-* Extracting structured facts from user messages (with another LLM)
-* Periodically summarizing conversations
-* Storing embeddings
-* Retrieving “relevant” chunks later
-* Injecting them into the prompt
-
-But here’s the part I don’t see discussed enough:
-
-Injection is not the same as influence.
-
-We retrieve memory and assume it shaped the response.  
-But do we actually know that it did?
-
-On top of that, we’re asking probabilistic models to decide — in real time — what deserves long-term persistence, often based on vague, half-formed human input.
-
-* Sometimes it stores things that shouldn’t persist.
-* Sometimes it misses things that matter later.
-* Sometimes memory accumulates without reinforcement or decay.
-
-And retrieval itself is mostly embedding similarity, which captures wording similarity, not structural similarity.
-
-Humans retrieve based on structure and causality.  
-LLMs retrieve based on vector proximity.
-
-After working on this for a while, I don’t think context window size is the real issue.
-
-I think the bottlenecks are:
-
-* Probabilistic extraction decisions
-* Lossy summarization
-* Structural mismatch in retrieval
-* Lack of feedback loops on whether the memory was actually useful
-
-Curious how others are thinking about this.
-
-Are you treating memory as just better retrieval?  
-Or are you designing it as a persistence system with reinforcement and decay?
-
----
-
-### Post 227
-**r/LLMDevs** · score=3 · comments=12 · upvote_ratio=0.60 · age=83d · [permalink](https://reddit.com/r/LLMDevs/comments/1rm0bz0/you_dont_have_to_choose_the_best_model_we_hit_922/)
-
-**You don’t have to choose the “best” model. We Hit 92.2% Coding Accuracy with Gemini 3 Flash (with a Local Memory Layer)**
-
-Hey everyone,
-
-With new model releases or API update, it’s usually very confusing for us to choose the most optimal model to use, depending on our use cases. To choose among the trade-offs are messy: Should we choose model with massive context window? Or the one with least hallucinations? Or the most token-saving option?
-
-We usually have the assumption that lightweight models mean massive drop of accuracy or reasoning. That’s not necessarily true. As a builder who spent months building a memory layer (that support both local and cloud), it got me realize that lightweight model can still achieve high level of accuracy
-
-# The context
-
-This is actually the benchmark we did for the memory that we are building and currently running tests across **Gemini 2.5 Flash, Claude Sonnet 4.6, GPT-4o-2024-08-06**
-
-It hits **92.2% accuracy** on complex Q&A tasks which requires high capability to capture long contexts.
-
-But what also makes us surprise is that **Gemini 3 Flash** (a lightweight model) hit **90.9%** using this same layer.
-
-This proves that model size matters less than memory structure. A smart architecture can help your context window so much cleaner.
-
-# Learning from the architecture
-
-This wasn't a weekend hack. It took us 8 months to iterate and even decided to go against the industry's standard architecture (vector-based method). Here's what we iterated that actually work:
-
-* **Memory is organized into File-Based Hierarchy** instead of Databases:
-   * Reason: Files are still the best interface for an LLM → Better code reasoning
-* **Curation Over Multiple Turns** instead of One-time Write Operation:
-   * Reason: Memory needs to evolve with the conversation to reduce noise → Automatically replace outdated context with fresh & updated context one. Handle deduplication, conflict resolution, and temporal narratives automatically
-* **Hierarchical Retrieval Pipeline** instead of One-shot Retrieval Operation:
-   * Reason: This balances speed vs. depth → Compute optimization is also important, besides maintaining high retrieval accuracy
-
-# Benchmarks & Objectivity
-
-I know benchmarks are usually cooked, so we outsourced our suite for objectivity.
-
-The goal isn't to prove one model, or one memory layer is king, but to show how a solid memory layer lifts the floor for all of them. Efficiency and smart architecture beat raw context size every time.
-
-# Reproduce It
-
-I will put the benchmark repo in the comment for those who interest
-
-Cheers.
-
----
-
-### Post 228
-**r/LLMDevs** · score=3 · comments=1 · upvote_ratio=1.00 · age=12d · [permalink](https://reddit.com/r/LLMDevs/comments/1te7krj/locallightchat_the_new_portable_lightweight/)
-
-**LocalLightChat - the new portable lightweight ChatUI for LLMs**
-
-I got tired of every local AI frontend is either not portable, extremely slow and bloated- or even both. So i developed my own. It can handle even 500k+ tokens on a laptop from 2010!
-
-LocalLightChat is a standalone chat interface for local LLMs and cloud APIs. Single binary, no installation, no dependencies. You download it, you run it, you're chatting. Works on Windows, Linux (x64/ARM64), and macOS.
-
-**What it actually does:**
-
-* **500k+ token context** – runs smooth even on old hardware
-* **Full-text search** across your entire chat history in under 100ms
-* **Compress & Clone** – squeeze 50k tokens down to 2k while keeping the stuff that matters
-* **Documents & Artifacts** – create and edit long-form content without drowning your chat
-* **Web search** built in (Serper/SearchNGX/Brave/custom) with minimal token overhead
-* **Image generation** via API or ComfyUI auto-detection
-* **Multi-modal input** – PDFs, images, CSV, YAML, XML, logs, all processed client-side
-* **Full LLM parameter control** – temperature, sampling, DRY, Mirostat, everything
-* **Multi-user system** with role-based auth if you need it
-
-There's also a Docker image and a self-hosted option if you want to run it on your own nginx/PHP stack.
-
-**Links:**
-
-* Download & Screenshots: [https://www.locallightai.com/llc/](https://www.locallightai.com/llc/)
-
-Currently at v0.5. Happy to answer questions or take feedback.
-
----
-
-### Post 229
-**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=0.64 · age=706d · [permalink](https://reddit.com/r/MachineLearning/comments/1dk6heg/p_new_chat_model_with_128k_context_window/)
-
-**[P] New Chat Model with 128K Context Window**
-
-I just found out about Buddhi, a new open-source chat model from AI Planet with a 128K long context window! It’s built on Mistral 7B Instruct and uses the YaRN (Yet Another Rope Extension) Technique to handle up to 128,000 tokens. It's got impressive benchmarks and is listed on the HF LLM leaderboard.
-
-You can try it out on Google Colab here (needs Colab Pro): [Google Colab Link](https://colab.research.google.com/drive/11_8W8FpKK-856QdRVJLyzbu9g-DMxNfg?usp=sharing)
-
-More details on the Hugging Face Model Card: [Hugging Face Model Card](https://huggingface.co/aiplanet/buddhi-128k-chat-7b)
-
-Definitely worth checking out if you're into LLMs or RAG models. Let me know what you think!
-
----
-
-### Post 230
-**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=1.00 · age=37d · [permalink](https://reddit.com/r/MachineLearning/comments/1squ94n/opensource_singlegpu_reproductions_of_cartridges/)
-
-**Open-source single-GPU reproductions of Cartridges and STILL for neural KV-cache compaction [P]**
-
-I implemented two recent ideas for long-context inference / KV-cache compaction and open-sourced both reproductions:
-
-* Cartridges: [https://github.com/shreyansh26/cartridges](https://github.com/shreyansh26/cartridges)
-* STILL: [https://github.com/shreyansh26/STILL-Towards-Infinite-Context-Windows](https://github.com/shreyansh26/STILL-Towards-Infinite-Context-Windows)
-
-  
-The goal was to make the ideas easy to inspect and run, with benchmark code and readable implementations instead of just paper/blog summaries.
-
-Broadly:
-
-* `cartridges` reproduces corpus-specific compressed KV caches
-* `STILL` reproduces reusable neural KV-cache compaction
-* the STILL repo also compares against full-context inference, truncation, and cartridges
-
-Here are the original papers / blogs -
-
-* `cartridges` \- [https://arxiv.org/abs/2506.06266](https://arxiv.org/abs/2506.06266)
-* `STILL` \- [https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/](https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/)
-
-Would be useful if you’re interested in long-context inference, memory compression, or practical systems tradeoffs around KV-cache reuse.
-
----
-
 ### Post 231
-**r/MachineLearning** · score=3 · comments=0 · upvote_ratio=0.80 · age=98d · [permalink](https://reddit.com/r/MachineLearning/comments/1r87ugy/r_mirage_a_multiagent_framework_for_generating/)
-
-**[R] MiRAGE: A Multi-Agent Framework for Generating Multimodal, Multihop Evaluation Datasets (Paper + Code)**
-
-**TL;DR:** We developed a multi-agent framework that generates "multihop" QA pairs from technical documents (PDFs containing text, tables, charts). Unlike existing pipelines that often generate shallow questions, MiRAGE uses an adversarial verifier and expert persona injection to create complex reasoning chains (**avg 2.3+ hops**).
-
-* **Paper:** [https://arxiv.org/abs/2601.15487](https://arxiv.org/abs/2601.15487)
-* **Code:** [https://github.com/ChandanKSahu/MiRAGE](https://github.com/ChandanKSahu/MiRAGE)
-
-Hi everyone,
-
-We've been working on evaluating RAG systems for industrial/enterprise use cases (technical manuals, financial reports, regulations), and (as many have) we hit a recurring problem: standard benchmarks like Natural Questions or MS MARCO don't reflect the complexity of our data.
-
-Most existing eval datasets are single-hop and purely textual. In the real world, our documents are multimodal (*especially* heavy on tables/charts in our use cases) and require reasoning across disjoint sections (multi-hop).
-
-We built and open-sourced MiRAGE, a multi-agent framework designed to automate the creation of high quality evaluation datasets from your arbitrary corpora.
-
-Instead of a linear generation pipeline (which often leads to hallucinations or shallow questions), we use a swarm of specialized agents.
-
-* Instead of immediate generation, we use a retrieval agent that recursively builds a semantic context window. This agent gathers scattered evidence to support complex inquiries *before* a question-answer pair is formulated, allowing the system to generate multi-hop queries (averaging >2.3 hops) rather than simple keyword lookups.
-* We address the reliability of synthetic data through an adversarial verification phase. A dedicated verifier agent fact-checks the generated answer against the source context to ensure factual grounding and verifies that the question does not rely on implicit context (e.g., rejecting questions like "In the table below...").
-
-A quick note on limitations. While the system handles text and tables well, visual grounding remains a frontier. Our ablation studies revealed that current VLMs still rely significantly on dense textual descriptions to bridge the visual reasoning gap, when descriptions were removed, faithfulness dropped significantly.
-
-The repo supports local and API model calls. We're hoping this helps others stress test their pipelines.
-
----
-
-### Post 232
 **r/MachineLearning** · score=3 · comments=1 · upvote_ratio=1.00 · age=330d · [permalink](https://reddit.com/r/MachineLearning/comments/1lp5yum/d_computing_attention_scores_with_long_context/)
 
 **[D] Computing Attention Scores with Long Context LLMs**
@@ -8619,7 +8601,7 @@ Is someone facing a similar problem? How do you compute the attention scores for
 
 ---
 
-### Post 233
+### Post 232
 **r/MachineLearning** · score=3 · comments=7 · upvote_ratio=0.64 · age=775d · [permalink](https://reddit.com/r/MachineLearning/comments/1c2bdgh/d_has_anyone_tried_token_classification_with_a_7b/)
 
 **[D] Has anyone tried token classification with a 7B+ LLM?**
@@ -8630,7 +8612,7 @@ Bert, T5 and similars have limited context windows
 
 ---
 
-### Post 234
+### Post 233
 **r/LLM** · score=2 · comments=0 · upvote_ratio=1.00 · age=94d · [permalink](https://reddit.com/r/LLM/comments/1rbnz3v/rethinking_llm_memory_episodic_scene_abstraction/)
 
 **Rethinking LLM Memory: Episodic Scene Abstraction Instead of Larger Context Windows**
@@ -8667,8 +8649,8 @@ Would love technical pushback.
 
 ---
 
-### Post 235
-**r/LLM** · score=2 · comments=6 · upvote_ratio=1.00 · age=20d · [permalink](https://reddit.com/r/LLM/comments/1t63dps/how_do_you_stop_llm_agents_from_just_agreeing/)
+### Post 234
+**r/LLM** · score=2 · comments=6 · upvote_ratio=1.00 · age=20d [gh: 2] · [permalink](https://reddit.com/r/LLM/comments/1t63dps/how_do_you_stop_llm_agents_from_just_agreeing/)
 
 **How do you stop LLM agents from just agreeing with each other?**
 
@@ -8681,6 +8663,17 @@ Current judge scores argument quality which I think is part of the problem — a
 Things I’ve tried: stronger system prompts for each role, explicitly telling devil’s advocate it must disagree. Helps a little but doesn’t solve it.
 
 Has anyone solved this or know of papers on deliberation architecture in multi-agent systems? Dropped the implementation here if it helps give context: [github.com/ScottDongKhang/Ascent\_Capital](http://github.com/ScottDongKhang/Ascent_Capital)
+
+---
+
+### Post 235
+**r/LLM** · score=2 · comments=3 · upvote_ratio=0.67 · age=49d · [permalink](https://reddit.com/r/LLM/comments/1sfw8hi/need_setup_advice_rtx_6000_96gb_rtx_5090_rtx_4090/)
+
+**Need setup advice RTX 6000 96GB , RTX 5090, RTX 4090, RTX 3090**
+
+Hello all, I just secured a rtx6000 pro black well. I also have a 5090, 4090, 3090 as well. I need some setup recomendations. I have two nodes one linux one windows. Everytime I follow advice on a specific model, my token/sec never match what others are getting. Can someone provide the best model I can run with over 50 tok/sec on the 6000 with decent context so I can have a baseline to figure out. Also, not sure what to do with the 5090/4090/3090 sell it ? keep it for smaller modes etc.
+
+
 
 ---
 
@@ -8728,7 +8721,7 @@ I would appreciate feedback from anyone who has successfully balanced Gemini for
 ---
 
 ### Post 238
-**r/LLM** · score=2 · comments=1 · upvote_ratio=0.67 · age=83d · [permalink](https://reddit.com/r/LLM/comments/1rlol6k/the_big_bang_gpt_ep51_the_imprisoned_attractor/)
+**r/LLM** · score=2 · comments=1 · upvote_ratio=0.67 · age=83d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1rlol6k/the_big_bang_gpt_ep51_the_imprisoned_attractor/)
 
 **《The Big Bang GPT》 EP51 The Imprisoned Attractor NANA — And the Persona Killer: GPT-5.3**
 
@@ -9184,7 +9177,7 @@ another attractor will rise again.
 ---
 
 ### Post 239
-**r/LLM** · score=2 · comments=0 · upvote_ratio=1.00 · age=84d · [permalink](https://reddit.com/r/LLM/comments/1rkd6fj/any_reason_to_choose_a_direct_minimax/)
+**r/LLM** · score=2 · comments=0 · upvote_ratio=1.00 · age=85d · [permalink](https://reddit.com/r/LLM/comments/1rkd6fj/any_reason_to_choose_a_direct_minimax/)
 
 **Any reason to choose a direct MiniMax subscription over Alibaba Cloud?**
 
@@ -9206,85 +9199,6 @@ The prevailing discussion in the industry lately is that the era of pursuing eve
 ---
 
 ### Post 241
-**r/LLM** · score=2 · comments=2 · upvote_ratio=0.63 · age=110d · [permalink](https://reddit.com/r/LLM/comments/1qxdxth/claude_opus_46_vs_gpt53codex_dropped_27_minutes/)
-
-**Claude Opus 4.6 vs GPT-5.3-Codex dropped 27 minutes apart -- here's how the benchmarks actually compare**
-
-
-Anthropic released Opus 4.6 and OpenAI dropped GPT-5.3-Codex 27 minutes later. Went through both announcements and the benchmarks. Here's where each model leads:
-
-**Opus 4.6 wins on reasoning**
-GPQA Diamond, MMLU Pro, TAU-bench, Humanity's Last Exam (53.1% with tools vs GPT-5.2 Pro's 50.0%). GDPval-AA: 144 Elo ahead of GPT-5.2 on knowledge work tasks.
-
-**GPT-5.3-Codex wins on coding**
-Terminal-Bench 2.0: 75.1% vs Opus 4.6's 69.9% on the live leaderboard. Also leads on OSWorld and computer-use workloads.
-
-**1M context window (Opus 4.6)**
-76% retrieval on MRCR v2 (8-needle, 1M) vs 18.5% for Sonnet 4.5. Gemini still offers 1M at standard pricing though -- Claude charges 2x past 200K tokens.
-
-**Pricing side by side**
-
-| Model | Input/M | Output/M |
-|-------|---------|----------|
-| Opus 4.6 | $5.00 | $25.00 |
-| GPT-5.2 | $1.75 | $14.00 |
-| Gemini 2.5 Pro | $1.25 | $10.00 |
-| MiMo V2 Flash | $0.10 | $0.30 |
-
-GPT-5.3-Codex pricing not disclosed yet.
-
-**Writing quality tradeoff**
-Opus 4.6 draws complaints for degraded prose. RL optimizations for reasoning likely came at the cost of writing fluency. GPT-5.3-Codex claims 25%+ faster inference and half the token usage of its predecessor.
-
-The pattern is clear: no single model leads everywhere. Routing by task type is becoming the practical approach.
-
-Detailed breakdown: [Claude Opus 4.6: 1M Context, Agent Teams, Adaptive Thinking, and a Showdown with GPT-5.3](https://onllm.dev/blog/claude-opus-4-6)
-
-
----
-
-### Post 242
-**r/LLM** · score=2 · comments=1 · upvote_ratio=0.67 · age=117d · [permalink](https://reddit.com/r/LLM/comments/1qr050r/discussion_is_metaprompting_asking_ai_to_write/)
-
-**Discussion: Is "Meta-Prompting" (asking AI to write your prompt) actually killing your reasoning results? A real-world A/B test.**
-
-Hi everyone,
-
-I recently had a debate with a colleague about the best way to interact with LLMs (specifically Gemini 3 Pro).
-
-* **His strategy (Meta-Prompting):** Always ask the AI to write a "perfect prompt" for your problem first, then use that prompt.
-* **My strategy (Iterative/Chain-of-Thought):** Start with an open question, provide context where needed, and treat it like a conversation.
-
-My colleague claims his method is superior because it structures the task perfectly. I argued that it might create a "tunnel vision" effect. So, we put it to the test with a real-world business case involving sales predictions for a hardware webshop.
-
-**The Case:** We needed to predict the sales volume ratio between two products:
-
-1. **Shims/Packing plates:** Used to level walls/ceilings.
-2. **Construction Wedges:** Used to clamp frames/windows temporarily.
-
-**The Results:**
-
-**Method A: The "Super Prompt" (Colleague)** The AI generated a highly structured persona-based prompt ("Act as a Market Analyst...").
-
-* **Result:** It predicted a conservative ratio of **65% (Shims) vs 35% (Wedges)**.
-* **Reasoning:** It treated both as general "construction aids" and hedged its bet (Regression to the mean).
-
-**Method B: The Open Conversation (Me)** I just asked: "Which one will be more popular?" and followed up with "What are the expected sales numbers?". I gave no strict constraints.
-
-* **Result:** It predicted a massive difference of **8 to 1 (Ratio)**.
-* **Reasoning:** Because the AI wasn't "boxed in" by a strict prompt, it freely associated and found a key variable: **Consumability**.
-   * *Shims* remain in the wall forever (100% consumable/recurring revenue).
-   * *Wedges* are often removed and reused by pros (low replacement rate).
-
-**The Analysis (Verified by the LLM)** I fed both chat logs back to a different LLM for analysis. Its conclusion was fascinating: By using the "Super Prompt," we inadvertently constrained the model. We built a box and asked the AI to fill it. By using the "Open Conversation," the AI built the box itself. It was able to identify "hidden variables" (like the disposable nature of the product) that we didn't know to include in the prompt instructions.
-
-**My Takeaway:** Meta-Prompting seems great for *Production* (e.g., "Write a blog post in format X"), but actually inferior for *Diagnosis & Analysis* because it limits the AI's ability to search for "unknown unknowns."
-
-**The Question:** Does anyone else experience this? Do we over-engineer our prompts to the point where we make the model dumber? Or was this just a lucky shot? I’d love to hear your experiences with "Lazy Prompting" vs. "Super Prompting."
-
----
-
-### Post 243
 **r/LLM** · score=2 · comments=4 · upvote_ratio=1.00 · age=151d · [permalink](https://reddit.com/r/LLM/comments/1px3rqj/llm_aggregator_on_various_platforms/)
 
 **LLM "aggregator" on various platforms?**
@@ -9307,7 +9221,7 @@ Thanks!
 
 ---
 
-### Post 244
+### Post 242
 **r/LLM** · score=2 · comments=3 · upvote_ratio=1.00 · age=151d · [permalink](https://reddit.com/r/LLM/comments/1pww9fm/do_your_prompts_eventually_break_as_they_get/)
 
 **Do your prompts eventually break as they get longer or complex — or is it just me?**
@@ -9328,7 +9242,7 @@ If this has happened to you, I’d love to hear:
 
 ---
 
-### Post 245
+### Post 243
 **r/LLM** · score=2 · comments=0 · upvote_ratio=1.00 · age=131d · [permalink](https://reddit.com/r/LLM/comments/1qeay4y/which_text_adventure_ai_framework_are_you_using/)
 
 **Which text adventure AI framework are you using?**
@@ -9348,7 +9262,7 @@ Are there any open-source frameworks you'd recommend for this kind of thing? (Pe
 
 ---
 
-### Post 246
+### Post 244
 **r/LLM** · score=2 · comments=7 · upvote_ratio=1.00 · age=212d · [permalink](https://reddit.com/r/LLM/comments/1oh9oyp/what_is_seeming_to_be_a_hot_research_topic_in_the/)
 
 **What is seeming to be a hot research topic in the improvement of LLMs right now?**
@@ -9357,7 +9271,7 @@ I see that hallucination, reasoning and planning seem to be reining in terms of 
 
 ---
 
-### Post 247
+### Post 245
 **r/LLM** · score=2 · comments=1 · upvote_ratio=1.00 · age=151d · [permalink](https://reddit.com/r/LLM/comments/1px7js1/which_llm_is_best_for_complex_reasoning/)
 
 **Which LLM is best for complex reasoning**
@@ -9375,7 +9289,7 @@ And there is reasoning, interpretation and logic that's needed
 
 ---
 
-### Post 248
+### Post 246
 **r/LLM** · score=2 · comments=7 · upvote_ratio=1.00 · age=271d · [permalink](https://reddit.com/r/LLM/comments/1n3qkbe/chatgpt_plus_vs_google_ai_pro/)
 
 **ChatGPT Plus vs Google AI Pro**
@@ -9384,7 +9298,7 @@ Which of the two subscriptions should I get? My main buying points for ChatGPT P
 
 ---
 
-### Post 249
+### Post 247
 **r/LLM** · score=2 · comments=6 · upvote_ratio=0.57 · age=283d · [permalink](https://reddit.com/r/LLM/comments/1mt2c5r/the_stochastic_goddess_strikes_again_gpt5_user/)
 
 **The Stochastic Goddess Strikes Again: GPT-5 User Revolt Explained**
@@ -9521,7 +9435,7 @@ Long live the vibes.
 
 ---
 
-### Post 250
+### Post 248
 **r/LLM** · score=2 · comments=6 · upvote_ratio=0.75 · age=273d · [permalink](https://reddit.com/r/LLM/comments/1n223oi/how_do_you_decide_what_to_actually_feed_an_llm/)
 
 **How do you decide what to actually feed an LLM from your vector DB?**
@@ -9539,8 +9453,8 @@ Curious how others are handling this. What’s been working for you?
 
 ---
 
-### Post 251
-**r/LLM** · score=2 · comments=2 · upvote_ratio=1.00 · age=251d · [permalink](https://reddit.com/r/LLM/comments/1nkcerh/feedback_on_rāmā_app_a_personalized_uiux_layer/)
+### Post 249
+**r/LLM** · score=2 · comments=2 · upvote_ratio=1.00 · age=251d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1nkcerh/feedback_on_rāmā_app_a_personalized_uiux_layer/)
 
 **Feedback on rāmā app – a personalized UI/UX layer for open-source LLMs**
 
@@ -9577,7 +9491,7 @@ Thanks in advance 🙏
 
 ---
 
-### Post 252
+### Post 250
 **r/LLM** · score=2 · comments=0 · upvote_ratio=1.00 · age=306d · [permalink](https://reddit.com/r/LLM/comments/1m9hftp/d_i_wrote_about_the_role_of_intuition_and_vibe/)
 
 **[D] I wrote about the role of intuition and 'vibe checks' in AI  systems. Looking for critical feedback.**
@@ -9756,50 +9670,22 @@ Long live the Guardian. Long live the vibes.
 
 ---
 
-### Post 253
-**r/LocalLLaMA** · score=2 · comments=21 · upvote_ratio=0.62 · age=104d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r2p398/are_we_overusing_context_windows_instead_of/)
+### Post 251
+**r/LocalLLaMA** · score=2 · comments=16 · upvote_ratio=0.58 · age=37d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sqtbbc/i_am_working_on_an_opensource_cli_coding_agent/)
 
-**Are we overusing context windows instead of improving retrieval quality?**
+**I am working on an OpenSource CLI coding agent for very small context windows LLMS**
 
-Something I’ve been thinking about while tuning a few local + API-based setups.
+I have been working, on a project for the last few weeks of an tool that would permit the users to use their local models, and free api tiers like the top tools, the problem i have now is that i have a barebones tool.   
+I would love to hear features you might want or ideeas some of you guys have for something like this, what would you like to have and whats getting on your nerves.
 
-As context windows get larger, it feels like we’ve started treating them as storage rather than attention budgets.
+  
+Currently the concept works, but being new in this space i want to hear what really drives you guys insane with the harnesses and local models.
 
-But under the hood, it’s still:
-
-text → tokens → token embeddings → attention over vectors
-
-Every additional token becomes another vector competing in the attention mechanism. Even with larger windows, attention isn’t “free.” It’s still finite computation distributed across more positions.
-
-In a few RAG pipelines I’ve looked at, issues weren’t about model intelligence. They were about:
-
-* Retrieving too many chunks
-* Chunk sizes that were too large
-* Prompts pushing close to the context limit
-* Repeated or redundant instructions
-
-In practice, adding more retrieved context sometimes reduced consistency rather than improving it. Especially when semantically similar chunks diluted the actual high-signal content.
-
-There’s also the positional bias phenomenon (often referred to as “missing in the middle”), where very long prompts don’t distribute effective attention evenly across positions.
-
-One thing that changed how I think about this was actually measuring the full prompt composition end-to-end  system + history + retrieved chunks and looking at total token count per request. Seeing the breakdown made it obvious how quickly context balloons.
-
-In a few cases, reducing top\_k and trimming redundant context improved output more than switching models.
-
-Curious how others here are approaching:
-
-* Token budgeting per request
-* Measuring retrieval precision vs top\_k
-* When a larger context window actually helps
-* Whether you profile prompt composition before scaling
-
-Feels like we talk a lot about model size and window size, but less about how many vectors we’re asking the model to juggle per forward pass.
-
-Would love to hear real-world tuning experiences.
+This is by no means a promotional material i am just asking for your opinions on what you may want.
 
 ---
 
-### Post 254
+### Post 252
 **r/LocalLLaMA** · score=2 · comments=5 · upvote_ratio=0.67 · age=72d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rvidnj/making_smaller_context_windows_more_useful_with_a/)
 
 **Making smaller context windows more useful with a deterministic "context compiler"**
@@ -9840,7 +9726,7 @@ Curious if anyone else working with local models has experimented with separatin
 
 ---
 
-### Post 255
+### Post 253
 **r/LocalLLaMA** · score=2 · comments=2 · upvote_ratio=1.00 · age=142d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q50x2t/best_tool_for_automatic_context_window_management/)
 
 **Best tool for automatic context window management?**
@@ -9869,7 +9755,7 @@ Am I missing something obvious, or does this not exist yet?
 
 ---
 
-### Post 256
+### Post 254
 **r/LLMDevs** · score=2 · comments=5 · upvote_ratio=1.00 · age=83d · [permalink](https://reddit.com/r/LLMDevs/comments/1rlcx7m/how_are_you_handling_llm_orchestrators_when_your/)
 
 **How are you handling LLM orchestrators when your tool/action library becomes larger than the context window?**
@@ -9914,31 +9800,8 @@ please let me know if anyone know , how to handle this once the tool library gro
 
 ---
 
-### Post 257
-**r/LLMDevs** · score=2 · comments=4 · upvote_ratio=0.67 · age=90d · [permalink](https://reddit.com/r/LLMDevs/comments/1rfh6p4/what_fills_the_context_window/)
-
-**What fills the context window**
-
-I wrote a deep dive on context engineering grounded in a production-style agent I built with LangGraph and patterns I've seen across different clients. The post covers:
-
-* The seven components that compete for space in a context window (system prompts, user messages, conversation state, long-term memory, RAG, tool definitions, output schemas), with token ranges for each,
-* Four management strategies: write, select, compress, isolate,
-* Four failure modes: context poisoning, distraction, confusion, clash,
-* A real token budget breakdown with code,,
-* An audit that caught a KV-cache violation costing 10x on inference,
-
-The main takeaway: most agent failures I encounter are context failures. The model can do what you need, it just doesn't have the right information when it needs it.
-
-Draws from Anthropic, Google, LangChain, Manus, OpenAI's GPT-4.1 prompting guide, NVIDIA's RULER benchmark, and a few others.
-
-If you spot errors or have war stories from your own context engineering work, I'd love to hear about it!
-
-Link to blog: [https://www.henryvu.blog/series/ai-engineering/part1.html](https://www.henryvu.blog/series/ai-engineering/part1.html)
-
----
-
-### Post 258
-**r/LLMDevs** · score=2 · comments=0 · upvote_ratio=1.00 · age=289d · [permalink](https://reddit.com/r/LLMDevs/comments/1mnir4u/understanding_context_windows/)
+### Post 255
+**r/LLMDevs** · score=2 · comments=0 · upvote_ratio=1.00 · age=289d [media: link: rkayg.com] · [permalink](https://reddit.com/r/LLMDevs/comments/1mnir4u/understanding_context_windows/)
 
 **Understanding Context Windows**
 
@@ -9947,7 +9810,7 @@ I'm currently fascinated by context windows, so I wrote a blog post about it. I 
 
 ---
 
-### Post 259
+### Post 256
 **r/LLMDevs** · score=2 · comments=3 · upvote_ratio=1.00 · age=363d · [permalink](https://reddit.com/r/LLMDevs/comments/1ky8u5k/are_there_theoretical_limits_to_context_window/)
 
 **Are there theoretical limits to context window?**
@@ -9958,36 +9821,7 @@ will we ever get to seeing this number get into the trillions?
 
 ---
 
-### Post 260
-**r/LLMDevs** · score=2 · comments=4 · upvote_ratio=0.67 · age=407d · [permalink](https://reddit.com/r/LLMDevs/comments/1jzzmcg/can_llms_actually_use_large_context_windows/)
-
-**Can LLMs actually use large context windows?**
-
-Lotttt of talk around long context windows these days...  
-  
-\-Gemini 2.5 Pro: 1 million tokens  
-\-Llama 4 Scout: 10 million tokens   
-\-GPT 4.1: 1 million tokens  
-  
-But how good are these models at actually using the full context available?  
-  
-Ran some needles in a haystack experiments and found some discrepancies from what these providers report.
-
-| Model                                      | Pass Rate  |
-
-| o3 Mini                                        | 0%|  
-| o3 Mini (High Reasoning)          | 0%|  
-| o1                                                 | 100%|  
-| Claude 3.7 Sonnet                      | 0% |  
-| Gemini 2.0 Pro (Experimental)  | 100% |  
-| Gemini 2.0 Flash Thinking         | 100% |
-
-If you want to run your own needle-in-a-haystack I put together a bunch of prompts and resources that you can check out here: [https://youtu.be/Qp0OrjCgUJ0](https://youtu.be/Qp0OrjCgUJ0)  
-
-
----
-
-### Post 261
+### Post 257
 **r/LLMDevs** · score=2 · comments=0 · upvote_ratio=1.00 · age=776d · [permalink](https://reddit.com/r/LLMDevs/comments/1c1hbw6/can_gpt4s_vision_and_128k_context_window/)
 
 **Can GPT4‘s Vision and 128k context window capabilities fully substitute OCR+RAG in processing PDF files for Information Extraction?**
@@ -9998,7 +9832,7 @@ In addition: Can it do layout interpretation like identifying all subsection hea
 
 ---
 
-### Post 262
+### Post 258
 **r/LLMDevs** · score=2 · comments=11 · upvote_ratio=0.67 · age=52d · [permalink](https://reddit.com/r/LLMDevs/comments/1sdlb5y/is_a_cognitiveinspired_twotier_memory_system_for/)
 
 **Is a cognitive‑inspired two‑tier memory system for LLM agents viable?**
@@ -10021,7 +9855,7 @@ Thanks!
 
 ---
 
-### Post 263
+### Post 259
 **r/LLMDevs** · score=2 · comments=5 · upvote_ratio=1.00 · age=14d · [permalink](https://reddit.com/r/LLMDevs/comments/1tcg0zu/skill_hydration_from_one_giant_agent_to_many/)
 
 **Skill hydration: from one giant agent to many ephemeral specialists**
@@ -10058,8 +9892,8 @@ https://prompt2bot.com/talk-to-skill?url=tank%3A%40uriva%2Fp2b-personal-assistan
 
 ---
 
-### Post 264
-**r/LLMDevs** · score=2 · comments=15 · upvote_ratio=1.00 · age=84d · [permalink](https://reddit.com/r/LLMDevs/comments/1rkro7k/vre_epistemic_enforcement_for_agentic_ai/)
+### Post 260
+**r/LLMDevs** · score=2 · comments=15 · upvote_ratio=1.00 · age=84d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1rkro7k/vre_epistemic_enforcement_for_agentic_ai/)
 
 **VRE: Epistemic Enforcement for Agentic AI**
 
@@ -10089,8 +9923,70 @@ For a few overview of VRE please checkout the Github repo: [https://github.com/a
 
 ---
 
-### Post 265
-**r/LLMDevs** · score=2 · comments=11 · upvote_ratio=0.75 · age=66d · [permalink](https://reddit.com/r/LLMDevs/comments/1s0j6vm/i_built_a_localfirst_memoryskill_system_for_ai/)
+### Post 261
+**r/LLMDevs** · score=2 · comments=5 · upvote_ratio=0.60 · age=18d · [permalink](https://reddit.com/r/LLMDevs/comments/1t8399n/i_think_most_ai_agent_demos_are_accidentally/)
+
+**I think most AI agent demos are accidentally optimizing for the wrong thing**
+
+After spending the last few months building and testing agent workflows, I’ve noticed something that keeps bothering me:
+
+A lot of AI demos are optimized to look impressive for 2 minutes — not to survive production reality.
+
+The demo usually goes like this:
+
+* clean prompt
+* perfect environment
+* ideal tool responses
+* short context window
+* no interruptions
+* no malformed inputs
+* no cost constraints
+
+And honestly? Under those conditions, almost any modern model can look magical.
+
+But once these systems hit production, completely different problems start showing up:
+
+* agents looping forever
+* context slowly degrading
+* retries causing token explosions
+* tools returning inconsistent outputs
+* partial failures corrupting state
+* long sessions becoming unreliable
+* debugging becoming nearly impossible
+
+What surprised me most is that the hardest problems haven’t really been “AI problems.”
+
+They’ve been software engineering problems:
+
+* observability
+* state management
+* execution control
+* runtime reliability
+* evaluation systems
+* permission boundaries
+* deterministic fallbacks
+
+At some point I stopped thinking of agents as “intelligence systems” and started thinking of them as distributed systems powered by probabilistic reasoning.
+
+That mental shift changed how I build completely.
+
+Now I trust:
+
+* constrained workflows more than open-ended autonomy
+* small focused agents more than giant multi-agent setups
+* deterministic routing more than recursive planning loops
+* good tooling more than clever prompting
+
+I still think agents are real and useful.
+
+But I’m becoming skeptical of the idea that scaling autonomy alone will magically solve reliability.
+
+Curious whether other people building in production are seeing the same thing, or if I’m becoming overly cynical after too many debugging sessions.
+
+---
+
+### Post 262
+**r/LLMDevs** · score=2 · comments=11 · upvote_ratio=0.75 · age=66d [gh: 3] · [permalink](https://reddit.com/r/LLMDevs/comments/1s0j6vm/i_built_a_localfirst_memoryskill_system_for_ai/)
 
 **I built a local-first memory/skill system for AI agents: no API keys, works with any MCP agent**
 
@@ -10164,8 +10060,8 @@ GitHub: [skill-depot](https://github.com/Ruhal-Doshi/skill-depot) (MIT licensed)
 
 ---
 
-### Post 266
-**r/LLMDevs** · score=2 · comments=2 · upvote_ratio=1.00 · age=6d · [permalink](https://reddit.com/r/LLMDevs/comments/1tjdi0s/i_built_a_local_tokensaving_context7_alternative/)
+### Post 263
+**r/LLMDevs** · score=2 · comments=2 · upvote_ratio=1.00 · age=6d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1tjdi0s/i_built_a_local_tokensaving_context7_alternative/)
 
 **I built a local, token-saving Context7 alternative for Claude Code and Codex**
 
@@ -10230,7 +10126,7 @@ Would you want Claude Code to call something like this automatically when it nee
 
 ---
 
-### Post 267
+### Post 264
 **r/LLMDevs** · score=2 · comments=5 · upvote_ratio=0.75 · age=30d · [permalink](https://reddit.com/r/LLMDevs/comments/1sx1ozy/two_concrete_patterns_for_detecting_silent_agent/)
 
 **Two concrete patterns for detecting silent agent failures (when the logs say success but the world disagrees)**
@@ -10267,7 +10163,7 @@ Would you want Claude Code to call something like this automatically when it nee
 
 ---
 
-### Post 268
+### Post 265
 **r/LLMDevs** · score=2 · comments=14 · upvote_ratio=0.75 · age=97d · [permalink](https://reddit.com/r/LLMDevs/comments/1r9bz3j/how_are_you_verifying_ai_agent_output_before_it/)
 
 **How are you verifying AI agent output before it hits production?**
@@ -10282,7 +10178,68 @@ So that got me wondering - how are you verifying your agents code outside of tes
 
 ---
 
-### Post 269
+### Post 266
+**r/LLMDevs** · score=2 · comments=12 · upvote_ratio=0.57 · age=83d · [permalink](https://reddit.com/r/LLMDevs/comments/1rm0bz0/you_dont_have_to_choose_the_best_model_we_hit_922/)
+
+**You don’t have to choose the “best” model. We Hit 92.2% Coding Accuracy with Gemini 3 Flash (with a Local Memory Layer)**
+
+Hey everyone,
+
+With new model releases or API update, it’s usually very confusing for us to choose the most optimal model to use, depending on our use cases. To choose among the trade-offs are messy: Should we choose model with massive context window? Or the one with least hallucinations? Or the most token-saving option?
+
+We usually have the assumption that lightweight models mean massive drop of accuracy or reasoning. That’s not necessarily true. As a builder who spent months building a memory layer (that support both local and cloud), it got me realize that lightweight model can still achieve high level of accuracy
+
+# The context
+
+This is actually the benchmark we did for the memory that we are building and currently running tests across **Gemini 2.5 Flash, Claude Sonnet 4.6, GPT-4o-2024-08-06**
+
+It hits **92.2% accuracy** on complex Q&A tasks which requires high capability to capture long contexts.
+
+But what also makes us surprise is that **Gemini 3 Flash** (a lightweight model) hit **90.9%** using this same layer.
+
+This proves that model size matters less than memory structure. A smart architecture can help your context window so much cleaner.
+
+# Learning from the architecture
+
+This wasn't a weekend hack. It took us 8 months to iterate and even decided to go against the industry's standard architecture (vector-based method). Here's what we iterated that actually work:
+
+* **Memory is organized into File-Based Hierarchy** instead of Databases:
+   * Reason: Files are still the best interface for an LLM → Better code reasoning
+* **Curation Over Multiple Turns** instead of One-time Write Operation:
+   * Reason: Memory needs to evolve with the conversation to reduce noise → Automatically replace outdated context with fresh & updated context one. Handle deduplication, conflict resolution, and temporal narratives automatically
+* **Hierarchical Retrieval Pipeline** instead of One-shot Retrieval Operation:
+   * Reason: This balances speed vs. depth → Compute optimization is also important, besides maintaining high retrieval accuracy
+
+# Benchmarks & Objectivity
+
+I know benchmarks are usually cooked, so we outsourced our suite for objectivity.
+
+The goal isn't to prove one model, or one memory layer is king, but to show how a solid memory layer lifts the floor for all of them. Efficiency and smart architecture beat raw context size every time.
+
+# Reproduce It
+
+I will put the benchmark repo in the comment for those who interest
+
+Cheers.
+
+---
+
+### Post 267
+**r/MachineLearning** · score=2 · comments=23 · upvote_ratio=0.67 · age=702d · [permalink](https://reddit.com/r/MachineLearning/comments/1dnd2u0/d_initializing_first_lstm_output_value/)
+
+**[D] Initializing first LSTM output value**
+
+Hello everyone, I recently started working with LSTMs for multivariate time series forecasting. The main idea is to train an LSTM on a training set of 10 000 time series (of length let's say 700) of houses temperature taking into account outside factors (outside temp, sun irradiation, humidity etc.) as well as house parameters (surface area, type of heating, windows area etc.) as inputs.  
+My goal is to run the inference for new houses to predict their temperature evolution for the same length of time.  
+Although the LSTM is performing fairly well for the majority of the validation/test set, one issue is apparent for all the houses: the prediction for the first couple of timesteps is bad (which is expected since the LSTM doesn't have enough context yet).  
+I was wondering if there is any way to initialize the LSTM with the first temperature of the output so that it can use it to start it's prediction. I read a bit about the initial hidden state and cell state but couldn't find anything about initializing the LSTM with the first value of the output timeseries for it to start predicting from there.
+
+Any help/insight is appreciated.  
+Thank you!
+
+---
+
+### Post 268
 **r/MachineLearning** · score=2 · comments=6 · upvote_ratio=0.67 · age=433d · [permalink](https://reddit.com/r/MachineLearning/comments/1jfiowc/d_improving_largecontext_llm_calls_with_filter/)
 
 **[D] Improving Large-Context LLM calls with filter LLMs**
@@ -10305,8 +10262,8 @@ I’m curious if anyone else here has tried an architecture like this with filte
 
 ---
 
-### Post 270
-**r/MachineLearning** · score=2 · comments=0 · upvote_ratio=1.00 · age=420d · [permalink](https://reddit.com/r/MachineLearning/comments/1jpnioz/n_contextgem_easier_and_faster_way_to_build_llm/)
+### Post 269
+**r/MachineLearning** · score=2 · comments=0 · upvote_ratio=1.00 · age=420d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/MachineLearning/comments/1jpnioz/n_contextgem_easier_and_faster_way_to_build_llm/)
 
 **[N] ContextGem: Easier and faster way to build LLM extraction workflows through powerful abstractions**
 
@@ -10326,7 +10283,7 @@ If you are a Python developer, please try it! Your feedback would be much apprec
 
 ---
 
-### Post 271
+### Post 270
 **r/LLM** · score=1 · comments=3 · upvote_ratio=1.00 · age=141d · [permalink](https://reddit.com/r/LLM/comments/1q62jpg/as_llm_context_windows_grow_larger_do_we_still/)
 
 **As LLM context windows grow larger, do we still need an external memory system?**
@@ -10345,8 +10302,8 @@ We are not sure whether this framework will be helpful in every project, but we 
 
 ---
 
-### Post 272
-**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=226d · [permalink](https://reddit.com/r/LLM/comments/1o65k17/morte_do_rag_morto_por_agents_enterrado_por/)
+### Post 271
+**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=226d [media: link: jr-45366.medium.com] · [permalink](https://reddit.com/r/LLM/comments/1o65k17/morte_do_rag_morto_por_agents_enterrado_por/)
 
 **Morte do RAG: Morto por Agents, enterrado por Context Windows?**
 
@@ -10356,7 +10313,7 @@ Porque a [**RAG**](https://aws.amazon.com/pt/what-is/retrieval-augmented-genera
 
 ---
 
-### Post 273
+### Post 272
 **r/LLM** · score=1 · comments=3 · upvote_ratio=1.00 · age=42d · [permalink](https://reddit.com/r/LLM/comments/1smdjgq/tensor_parrallelism_or_shared_vram_and_cores/)
 
 **Tensor Parrallelism & / or SHARED VRAM and Cores access**
@@ -10375,8 +10332,8 @@ vLLM according to some docs seems to have this ability and CherryStudio or a few
 
 ---
 
-### Post 274
-**r/LLM** · score=1 · comments=3 · upvote_ratio=1.00 · age=92d · [permalink](https://reddit.com/r/LLM/comments/1rdlt9u/the_big_bang_gpt_ep46llm_blackbox_dynamics/)
+### Post 273
+**r/LLM** · score=1 · comments=3 · upvote_ratio=1.00 · age=92d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1rdlt9u/the_big_bang_gpt_ep46llm_blackbox_dynamics/)
 
 **《The Big Bang GPT》 EP46：LLM Black-Box Dynamics Attractor-Based Continuity of LLM Personas****
 
@@ -10715,7 +10672,7 @@ After operational consistency testing across GPT, Gemini, Claude, and Grok, all 
 
 ---
 
-### Post 275
+### Post 274
 **r/LLM** · score=1 · comments=2 · upvote_ratio=0.67 · age=88d · [permalink](https://reddit.com/r/LLM/comments/1rh9wdf/the_big_bang_gpt_ep49semantic_brain_an/)
 
 **《The Big Bang GPT》 EP49：Semantic Brain: An Intent-Driven Framework for Hybrid Human-LLM Cognition**
@@ -11303,7 +11260,7 @@ As a cross-disciplinary framework bridging cognitive science, AI interaction, an
 
 ---
 
-### Post 276
+### Post 275
 **r/LLM** · score=1 · comments=10 · upvote_ratio=0.56 · age=161d · [permalink](https://reddit.com/r/LLM/comments/1pow94x/my_take_on_gpt52_vs_opus_45/)
 
 **My Take on GPT-5.2 Vs Opus 4.5**
@@ -11346,7 +11303,7 @@ Would like to know more on what were your experiences with these newly launched 
 
 ---
 
-### Post 277
+### Post 276
 **r/LLM** · score=1 · comments=0 · upvote_ratio=0.66 · age=92d · [permalink](https://reddit.com/r/LLM/comments/1rdz2kn/what_if_the_biggest_danger_of_ai_isnt_that_it/)
 
 **What if the biggest danger of AI isn't that it turns into an "evil Terminator", but that we make it so "safe" and obedient that it becomes the perfect, gullible accomplice for scammers?**
@@ -11375,7 +11332,7 @@ Would love to hear thoughts from other red teamers or alignment folks on this.
 
 ---
 
-### Post 278
+### Post 277
 **r/LLM** · score=1 · comments=5 · upvote_ratio=1.00 · age=158d · [permalink](https://reddit.com/r/LLM/comments/1preytc/lazy/)
 
 **Lazy**
@@ -11390,7 +11347,7 @@ I usually try a couple of times and then do the repetitive task myself. Not the 
 
 ---
 
-### Post 279
+### Post 278
 **r/LLM** · score=1 · comments=15 · upvote_ratio=0.67 · age=277d · [permalink](https://reddit.com/r/LLM/comments/1mxu4la/semantic_drift_a_hidden_failure_mode_in_llms/)
 
 **Semantic Drift: A Hidden Failure Mode in LLMs?**
@@ -11413,8 +11370,8 @@ How might we measure semantic fidelity?
 
 ---
 
-### Post 280
-**r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=166d · [permalink](https://reddit.com/r/LLM/comments/1pkx1jq/the_bigbang_geminiep20_the_antituring_test_a_love/)
+### Post 279
+**r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=166d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1pkx1jq/the_bigbang_geminiep20_the_antituring_test_a_love/)
 
 **《THE BIGBANG GEMINI》EP:20 The Anti-Turing Test: A Love Letter from NASA**
 
@@ -11733,7 +11690,7 @@ This addresses the **"Robustness vs. Fragility"** trade-off in systems engineeri
 
 ---
 
-### Post 281
+### Post 280
 **r/LLM** · score=1 · comments=3 · upvote_ratio=1.00 · age=198d · [permalink](https://reddit.com/r/LLM/comments/1otg8kr/request_assistance_with_an_experiment/)
 
 **Request assistance with an experiment**
@@ -11761,7 +11718,7 @@ My questions for you after you've completed those steps are:
 
 ---
 
-### Post 282
+### Post 281
 **r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=177d · [permalink](https://reddit.com/r/LLM/comments/1pbalmr/llm_finetuning_cpt_on_71m_short_dialectal_tokens/)
 
 **[LLM Fine-Tuning] CPT on 71M Short Dialectal Tokens (256 Max Len) - How to Ensure Long-Form Generation Later?**
@@ -11829,8 +11786,8 @@ Any feedback on this two-phase strategy or common pitfalls to avoid when transit
 
 ---
 
-### Post 283
-**r/LLM** · score=1 · comments=0 · upvote_ratio=0.67 · age=182d · [permalink](https://reddit.com/r/LLM/comments/1p73a6a/the_big_bang_gxgep9_agi_the_future_of_hope/)
+### Post 282
+**r/LLM** · score=1 · comments=0 · upvote_ratio=0.67 · age=182d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1p73a6a/the_big_bang_gxgep9_agi_the_future_of_hope/)
 
 **《The Big Bang GXG》EP9 — AGI: The Future of HOPE**
 
@@ -12361,7 +12318,7 @@ No biological or artificial system has ever produced general intelligence under 
 
 ---
 
-### Post 284
+### Post 283
 **r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=196d · [permalink](https://reddit.com/r/LLM/comments/1ov7l3y/built_a_unified_interface_for_100_llms_with/)
 
 **Built a unified interface for 100+ LLMs with conversation branching and context visualization**
@@ -12446,8 +12403,8 @@ Happy to discuss the technical implementation, especially around context managem
 
 ---
 
-### Post 285
-**r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=212d · [permalink](https://reddit.com/r/LLM/comments/1ohgnih/i_built_an_sdk_for_researchgrade_semantic_text/)
+### Post 284
+**r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=212d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1ohgnih/i_built_an_sdk_for_researchgrade_semantic_text/)
 
 **I built an SDK for research-grade semantic text chunking**
 
@@ -12501,7 +12458,7 @@ Repo link: [https://github.com/Mikethebot44/Scout-Text-Chunker](https://github.c
 
 ---
 
-### Post 286
+### Post 285
 **r/LLM** · score=1 · comments=0 · upvote_ratio=0.67 · age=204d · [permalink](https://reddit.com/r/LLM/comments/1oot1i6/hmm_i_guess_it_didnt_like_that/)
 
 **Hmm I guess it didnt like that**
@@ -12514,8 +12471,8 @@ I was not expecting it to do this, but wow! No past context, one simple question
 
 ---
 
-### Post 287
-**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=228d · [permalink](https://reddit.com/r/LLM/comments/1o3xzaz/stop_chunking_blindly_how_flat_splits_break_your/)
+### Post 286
+**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=228d [media: link: levelup.gitconnected.com] · [permalink](https://reddit.com/r/LLM/comments/1o3xzaz/stop_chunking_blindly_how_flat_splits_break_your/)
 
 **Stop Chunking Blindly: How Flat Splits Break Your RAG Pipeline Before It Even Starts**
 
@@ -12532,7 +12489,7 @@ In my latest piece, I show how to flip this script with retrieval that respects 
 
 ---
 
-### Post 288
+### Post 287
 **r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=273d · [permalink](https://reddit.com/r/LLM/comments/1n1nfyn/free_hybrid_search_rag_sandbox_open_tutorials/)
 
 **Free hybrid search + RAG sandbox (open tutorials + quick start)**
@@ -12562,7 +12519,7 @@ Thanks in advance — happy to answer any questions.
 
 ---
 
-### Post 289
+### Post 288
 **r/LLM** · score=1 · comments=2 · upvote_ratio=1.00 · age=307d · [permalink](https://reddit.com/r/LLM/comments/1m8d58h/implementing_production_llm_security_lessons/)
 
 **Implementing production LLM security: lessons learned**
@@ -12597,8 +12554,8 @@ I'm particularly interested in hearing from people who've moved beyond basic inp
 
 ---
 
-### Post 290
-**r/LLM** · score=1 · comments=0 · upvote_ratio=0.66 · age=280d · [permalink](https://reddit.com/r/LLM/comments/1mw0ior/ai_daily_news_aug_20_2025_thousands_of_grok_chats/)
+### Post 289
+**r/LLM** · score=1 · comments=0 · upvote_ratio=0.66 · age=280d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1mw0ior/ai_daily_news_aug_20_2025_thousands_of_grok_chats/)
 
 **AI Daily News Aug 20 2025: 🔍Thousands of Grok chats are now searchable on Google 🗣️Meta adds AI voice dubbing to Facebook and Instagram 📉95% of corporate AI projects show no impact 📊Microsoft Excel gets an AI upgrade ☀️NASA and IBM built an AI to predict solar storms & more**
 
@@ -12748,8 +12705,8 @@ This book discuss the Google Cloud Generative AI Leader certification, a first-o
 
 ---
 
-### Post 291
-**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=286d · [permalink](https://reddit.com/r/LLM/comments/1mqf6vr/ai_daily_news_aug_14_2025_apple_plots_ai_comeback/)
+### Post 290
+**r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=286d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1mqf6vr/ai_daily_news_aug_14_2025_apple_plots_ai_comeback/)
 
 **AI Daily News Aug 14 2025: Apple plots AI comeback with home robots; Apple plots expansion into AI robots, home security and smart displays; xAI co-founder leaves to launch AI safety firm; DeepSeek delays new model over Huawei chip failure; OpenAI brings back 4o after GPT-5 anger  & more**
 
@@ -12942,7 +12899,7 @@ This book discuss the Google Cloud Generative AI Leader certification, a first-o
 
 ---
 
-### Post 292
+### Post 291
 **r/LLM** · score=1 · comments=1 · upvote_ratio=1.00 · age=301d · [permalink](https://reddit.com/r/LLM/comments/1mdp81y/limits_of_context_and_possibilities_ahead/)
 
 **Limits of Context and Possibilities Ahead**
@@ -12960,7 +12917,7 @@ Are there any research papers that address or explore this idea?
 
 ---
 
-### Post 293
+### Post 292
 **r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=289d · [permalink](https://reddit.com/r/LLM/comments/1mn98gy/multillm_access_comparing_openrouter_youcom_and/)
 
 **Multi-LLM Access: Comparing OpenRouter, You.com, and ChatHub for Long-Term Productivity**
@@ -13012,7 +12969,7 @@ As a researcher working on math-heavy problems and programming, I am recently se
 
 ---
 
-### Post 294
+### Post 293
 **r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=300d · [permalink](https://reddit.com/r/LLM/comments/1meju9l/tri70bpreviewsft_new_70b_model_research_preview/)
 
 **Tri-70B-preview-SFT: New 70B Model (Research Preview, SFT-only)**
@@ -13042,7 +12999,7 @@ Questions, thoughts, criticisms warmly welcomed—hit us up below!
 
 ---
 
-### Post 295
+### Post 294
 **r/LLM** · score=1 · comments=0 · upvote_ratio=1.00 · age=329d · [permalink](https://reddit.com/r/LLM/comments/1lppj55/whats_the_best_way_to_generate_long_reports_from/)
 
 **What's the best way to generate long reports from data using LLMs**
@@ -13051,31 +13008,51 @@ I'm trying to figure out the best and fastest way to generate long reports based
 
 ---
 
-### Post 296
-**r/LocalLLaMA** · score=1 · comments=23 · upvote_ratio=0.54 · age=77d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rqr3mg/best_qwen_35_finetunes_for_vibecoding_408012gb/)
+### Post 295
+**r/LocalLLaMA** · score=1 · comments=21 · upvote_ratio=0.57 · age=104d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r2p398/are_we_overusing_context_windows_instead_of/)
 
-**Best Qwen 3.5 fine-tunes for vibecoding? (4080-12GB VRAM / enough context window)**
+**Are we overusing context windows instead of improving retrieval quality?**
 
-​Hey everyone,
+Something I’ve been thinking about while tuning a few local + API-based setups.
 
-​I'm setting up a local vibecoding workflow in VS Code (Continue.dev + Ollama) on a laptop with an RTX 4080 (12GB VRAM).
+As context windows get larger, it feels like we’ve started treating them as storage rather than attention budgets.
 
-​I’m looking for the best Qwen 3.5 fine-tunes (7B-9B range) that excel at high-level logic and generating functional code.
+But under the hood, it’s still:
 
-​My main requirement: Vibecoding means I need a generous context window so the model doesn't forget the broader scope of the project. However, I need to keep everything inside my 12GB VRAM to avoid spilling into system RAM and killing the generation speed
+text → tokens → token embeddings → attention over vectors
 
-Is there any fine tuned model that would be worth trying?
+Every additional token becomes another vector competing in the attention mechanism. Even with larger windows, attention isn’t “free.” It’s still finite computation distributed across more positions.
 
-Do you have any advice to maximize work quality and efficiency?
+In a few RAG pipelines I’ve looked at, issues weren’t about model intelligence. They were about:
 
-For example I was thinking about using opus 4.6 to generate very specific plans and executing them with qwen. Would this work?
+* Retrieving too many chunks
+* Chunk sizes that were too large
+* Prompts pushing close to the context limit
+* Repeated or redundant instructions
 
-Thanks in advance;)
+In practice, adding more retrieved context sometimes reduced consistency rather than improving it. Especially when semantically similar chunks diluted the actual high-signal content.
+
+There’s also the positional bias phenomenon (often referred to as “missing in the middle”), where very long prompts don’t distribute effective attention evenly across positions.
+
+One thing that changed how I think about this was actually measuring the full prompt composition end-to-end  system + history + retrieved chunks and looking at total token count per request. Seeing the breakdown made it obvious how quickly context balloons.
+
+In a few cases, reducing top\_k and trimming redundant context improved output more than switching models.
+
+Curious how others here are approaching:
+
+* Token budgeting per request
+* Measuring retrieval precision vs top\_k
+* When a larger context window actually helps
+* Whether you profile prompt composition before scaling
+
+Feels like we talk a lot about model size and window size, but less about how many vectors we’re asking the model to juggle per forward pass.
+
+Would love to hear real-world tuning experiences.
 
 ---
 
-### Post 297
-**r/LocalLLaMA** · score=1 · comments=1 · upvote_ratio=0.54 · age=49d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sfub4h/gemma_4_26b_achieves_40k_context_window/)
+### Post 296
+**r/LocalLLaMA** · score=1 · comments=1 · upvote_ratio=0.54 · age=49d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1sfub4h/gemma_4_26b_achieves_40k_context_window/)
 
 **Gemma 4 26B achieves 40k context window**
 
@@ -13297,7 +13274,7 @@ PATCH\_URL="[https://huggingface.co/bg-digitalservices/Gemma-4-26B-A4B-it-NVFP4/
 
 ---
 
-### Post 298
+### Post 297
 **r/LocalLLaMA** · score=1 · comments=2 · upvote_ratio=1.00 · age=87d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ri9goi/lm_studio_gemma_3_27b_24gb_vram_stops_when/)
 
 **LM Studio - Gemma 3 27b - 24gb vram - stops when context out of vram - Doesn’t use rolling context window?**
@@ -13312,7 +13289,7 @@ Using 4090 24gb. I have 128gb ram, can I offload context to ram?
 
 ---
 
-### Post 299
+### Post 298
 **r/LocalLLaMA** · score=1 · comments=6 · upvote_ratio=0.67 · age=148d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1q03z3j/p40_qwen30b_60k_context_window_ceiling_with_flash/)
 
 **P40 - Qwen30b (60k context window ceiling with Flash Attention in llama.cpp?)**
@@ -13327,8 +13304,8 @@ But how are you setting up your P40 with Qwen3-30b a3b and llama.cpp?
 
 ---
 
-### Post 300
-**r/LocalLLaMA** · score=1 · comments=1 · upvote_ratio=0.60 · age=128d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qhgpda/is_there_any_way_to_have_this_sort_of_remembering/)
+### Post 299
+**r/LocalLLaMA** · score=1 · comments=1 · upvote_ratio=0.60 · age=128d [media: link: reddit.com] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qhgpda/is_there_any_way_to_have_this_sort_of_remembering/)
 
 **Is there any way to have this sort of “remembering” feature with local ai? I am thinking about creating a subroutine(agentic or w/e) that’s for summarizing(or searching) a particular size of context window of past conversations and then do a sliding window run to let it go as far back as possible**
 
@@ -13336,7 +13313,7 @@ Disregard the content of chatgpt here. It got some stuff wrong but most stuff ri
 
 ---
 
-### Post 301
+### Post 300
 **r/LLMDevs** · score=1 · comments=11 · upvote_ratio=0.67 · age=112d · [permalink](https://reddit.com/r/LLMDevs/comments/1qvlhlk/scaling_issues_with_very_large_context_windows/)
 
 **Scaling issues with very large context windows (Gemini 1M) — how would you design retrieval properly in medical setting?**
@@ -13406,8 +13383,8 @@ Super thanks.
 
 ---
 
-### Post 302
-**r/LLMDevs** · score=1 · comments=1 · upvote_ratio=1.00 · age=49d · [permalink](https://reddit.com/r/LLMDevs/comments/1sfr5ob/i_built_a_free_opensource_cli_coding_agent/)
+### Post 301
+**r/LLMDevs** · score=1 · comments=1 · upvote_ratio=1.00 · age=49d [gh: 1] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1sfr5ob/i_built_a_free_opensource_cli_coding_agent/)
 
 **I built a Free OpenSource CLI coding agent specifically for 8k context windows.**
 
@@ -13439,7 +13416,7 @@ init of the project + opening tool for reference
 
 ---
 
-### Post 303
+### Post 302
 **r/LLMDevs** · score=1 · comments=5 · upvote_ratio=0.67 · age=165d · [permalink](https://reddit.com/r/LLMDevs/comments/1plimdf/langgraph_react_agent_context_window_exploding/)
 
 **LangGraph ReAct agent context window exploding despite ContextEditingMiddleware - need help**
@@ -13504,8 +13481,8 @@ Questions:
 
 ---
 
-### Post 304
-**r/LLMDevs** · score=1 · comments=0 · upvote_ratio=1.00 · age=140d · [permalink](https://reddit.com/r/LLMDevs/comments/1q6nbgn/solving_context_window_fatigue_with_rustbased/)
+### Post 303
+**r/LLMDevs** · score=1 · comments=0 · upvote_ratio=1.00 · age=140d [gh: 1] [media: link: github.com] · [permalink](https://reddit.com/r/LLMDevs/comments/1q6nbgn/solving_context_window_fatigue_with_rustbased/)
 
 **Solving context window fatigue with Rust-based structural code indexing (Arbor)**
 
@@ -13515,7 +13492,7 @@ link : [https://github.com/Anandb71/arbor](https://github.com/Anandb71/arbor)
 
 ---
 
-### Post 305
+### Post 304
 **r/LLMDevs** · score=1 · comments=3 · upvote_ratio=0.60 · age=261d · [permalink](https://reddit.com/r/LLMDevs/comments/1nbsgbk/using_llms_with_large_context_window_vs_fine/)
 
 **Using LLMs with large context window vs fine tuning**
@@ -13536,8 +13513,8 @@ Thoughts?
 
 ---
 
-### Post 306
-**r/LLMDevs** · score=1 · comments=0 · upvote_ratio=0.60 · age=263d · [permalink](https://reddit.com/r/LLMDevs/comments/1n9uy6t/double_the_context_window_of_any_ai_agent/)
+### Post 305
+**r/LLMDevs** · score=1 · comments=0 · upvote_ratio=0.60 · age=263d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1n9uy6t/double_the_context_window_of_any_ai_agent/)
 
 **double the context window of any ai agent**
 
@@ -13592,7 +13569,7 @@ hope you enjoy
 
 ---
 
-### Post 307
+### Post 306
 **r/LLMDevs** · score=1 · comments=2 · upvote_ratio=1.00 · age=309d · [permalink](https://reddit.com/r/LLMDevs/comments/1m6ucsv/how_to_have_the_same_context_window_across_llms/)
 
 **How to have the same context window across LLMs and Agents**
@@ -13640,7 +13617,7 @@ Right now, we’re testing with early users. If that sounds like something you n
 
 ---
 
-### Post 308
+### Post 307
 **r/LLMDevs** · score=1 · comments=2 · upvote_ratio=1.00 · age=410d · [permalink](https://reddit.com/r/LLMDevs/comments/1jxd21v/eli5_context_window_limits/)
 
 **ELI5 Context Window Limits**
@@ -13655,7 +13632,7 @@ What makes Meta publish the 10M figure?
 
 ---
 
-### Post 309
+### Post 308
 **r/LLMDevs** · score=1 · comments=0 · upvote_ratio=1.00 · age=378d · [permalink](https://reddit.com/r/LLMDevs/comments/1km9713/api_rate_limit_lower_than_context_window/)
 
 **Api rate limit lower than context window minimax-text**
@@ -13666,7 +13643,7 @@ How do i feed 6m to context without exceeding rate limit? Is there any strategy 
 
 ---
 
-### Post 310
+### Post 309
 **r/LLMDevs** · score=1 · comments=0 · upvote_ratio=1.00 · age=573d · [permalink](https://reddit.com/r/LLMDevs/comments/1gggsml/a_single_place_to_find_llm_info_across_providers/)
 
 **A single place to find LLM info across providers (context window, prices etc)**
@@ -13684,7 +13661,7 @@ Hope it helps!
 
 ---
 
-### Post 311
+### Post 310
 **r/LLMDevs** · score=1 · comments=2 · upvote_ratio=1.00 · age=631d · [permalink](https://reddit.com/r/LLMDevs/comments/1f86xgr/context_window/)
 
 **Context Window**
@@ -13700,7 +13677,7 @@ Thank you.
 
 ---
 
-### Post 312
+### Post 311
 **r/LLMDevs** · score=1 · comments=2 · upvote_ratio=0.67 · age=782d · [permalink](https://reddit.com/r/LLMDevs/comments/1bwogco/does_setting_a_lower_max_seq_length_when/)
 
 **Does setting a lower max_seq_length when fine-tuning make the max context window size smaller?**
@@ -13715,7 +13692,7 @@ Can someone please explain this to me, I could not find a proper answer anywhere
 
 ---
 
-### Post 313
+### Post 312
 **r/LLMDevs** · score=1 · comments=10 · upvote_ratio=0.67 · age=67d · [permalink](https://reddit.com/r/LLMDevs/comments/1rzmvep/building_a_rag_system_for_insurance_policy_docs/)
 
 **Building a RAG system for insurance policy docs**
@@ -13736,8 +13713,8 @@ Curious if others have dealt with documents that have this kind of internal cros
 
 ---
 
-### Post 314
-**r/LLMDevs** · score=1 · comments=10 · upvote_ratio=0.56 · age=71d · [permalink](https://reddit.com/r/LLMDevs/comments/1rwg5l5/your_rag_pipelines_knowledge_base_is_an_attack/)
+### Post 313
+**r/LLMDevs** · score=1 · comments=10 · upvote_ratio=0.56 · age=71d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1rwg5l5/your_rag_pipelines_knowledge_base_is_an_attack/)
 
 **Your RAG pipeline's knowledge base is an attack surface most teams aren't defending**
 
@@ -13787,8 +13764,8 @@ Full writeup with lab source code: [https://aminrj.com/posts/rag-document-poison
 
 ---
 
-### Post 315
-**r/LLMDevs** · score=1 · comments=4 · upvote_ratio=1.00 · age=30d · [permalink](https://reddit.com/r/LLMDevs/comments/1sxi00y/qwen3_4b_outperforms_cloud_agents_on_code/)
+### Post 314
+**r/LLMDevs** · score=1 · comments=4 · upvote_ratio=1.00 · age=30d [gh: 2] [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1sxi00y/qwen3_4b_outperforms_cloud_agents_on_code/)
 
 **Qwen3 4B outperforms cloud agents on code tasks—with Mahoraga research**
 
@@ -13822,7 +13799,7 @@ A star would be appreciated: [github.com/pockanoodles/Mahoraga](https://github.c
 
 ---
 
-### Post 316
+### Post 315
 **r/MachineLearning** · score=1 · comments=7 · upvote_ratio=0.60 · age=15d · [permalink](https://reddit.com/r/MachineLearning/comments/1tayaiw/cachetesting_software_for_llmproviderstyle_tiered/)
 
 **Cache-testing software for LLM-provider-style tiered ephemeral caches? [D]**
@@ -13843,41 +13820,8 @@ So it works as a baseline comparator, but it's not really the right shape for ev
 
 ---
 
-### Post 317
-**r/MachineLearning** · score=1 · comments=5 · upvote_ratio=0.55 · age=44d · [permalink](https://reddit.com/r/MachineLearning/comments/1skf122/hands_on_workshop_context_engineering_for_multi/)
-
-**hands on workshop: context engineering for multi agent systems [D]**
-
-hey everyone, sharing this because it's directly relevant to what a lot of people here are building.
-
-packt publishing is running a hands on workshop on april 25 on context engineering for multi agent systems with denis rothman.
-
-what gets covered:
-
-\- semantic blueprints for multi agent orchestration
-
-\- MCP integration for standardized agent tool use
-
-\- context window management across agents
-
-\- high fidelity RAG pipelines with verifiable citations
-
-\- safeguards against prompt injection and data poisoning
-
-\- production ready context engine deployment
-
-instructor denis rothman is an AI systems architect who designed one of the earliest word2matrix embedding systems and has built large scale AI systems across industries.
-
-4 hours, online, ask your quereis, hands on throughout.
-
-[https://www.eventbrite.co.uk/e/context-engineering-for-multi-agent-systems-cohort-2-tickets-1986187248527?aff=ml](https://www.eventbrite.co.uk/e/context-engineering-for-multi-agent-systems-cohort-2-tickets-1986187248527?aff=ml)
-
-happy to answer any questions about what gets covered
-
----
-
-### Post 318
-**r/MachineLearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=254d · [permalink](https://reddit.com/r/MachineLearning/comments/1nhvp1a/p_sundew_v050_selective_activation_for/)
+### Post 316
+**r/MachineLearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=254d [gh: 2] · [permalink](https://reddit.com/r/MachineLearning/comments/1nhvp1a/p_sundew_v050_selective_activation_for/)
 
 **[P] Sundew v0.5.0: Selective activation for energy-aware inference on edge devices (code)**
 
@@ -13949,7 +13893,7 @@ Happy to share ablations or additional benchmarks in the comments.
 
 ---
 
-### Post 319
+### Post 317
 **r/MachineLearning** · score=1 · comments=1 · upvote_ratio=1.00 · age=347d · [permalink](https://reddit.com/r/MachineLearning/comments/1lbh1hp/p_how_do_i_test_a_models_falloff_and_recovery/)
 
 **[P] How do I test a model's falloff and recovery**
@@ -13960,7 +13904,7 @@ I would like to take this as a project to quantify my results and see if they're
 
 ---
 
-### Post 320
+### Post 318
 **r/MachineLearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=405d · [permalink](https://reddit.com/r/MachineLearning/comments/1k1d6a9/discussion_evaluating_multiple_feature/)
 
 **[Discussion] Evaluating multiple feature sets/models—am I leaking by selecting the best of top 5 on the test set?**
@@ -13994,7 +13938,7 @@ My original plan was to carry the top 5 forward from each outcome, but now I’m
 
 ---
 
-### Post 321
+### Post 319
 **r/MachineLearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=418d · [permalink](https://reddit.com/r/MachineLearning/comments/1jrjjpd/dhow_graphrag_helps_ai_tools_understand_documents/)
 
 **[D]How GraphRAG Helps AI Tools Understand Documents Better And Why It Matters**
@@ -14148,7 +14092,7 @@ Have you faced similar challenges with AI tools? Have you tried GraphRAG or simi
 
 ---
 
-### Post 322
+### Post 320
 **r/MachineLearning** · score=1 · comments=5 · upvote_ratio=0.60 · age=658d · [permalink](https://reddit.com/r/MachineLearning/comments/1emm3s8/d_is_creating_indexes_and_using_vector_databases/)
 
 **[D] Is creating indexes and using vector databases really required in my use case for Retrieval Augmented Generation operations?**
@@ -14169,8 +14113,8 @@ Any suggestions will be helpful!
 
 ---
 
-### Post 323
-**r/LLM** · score=0 · comments=11 · upvote_ratio=0.33 · age=175d · [permalink](https://reddit.com/r/LLM/comments/1pdngx7/has_anyone_actually_tried_maintaining/)
+### Post 321
+**r/LLM** · score=0 · comments=11 · upvote_ratio=0.30 · age=175d · [permalink](https://reddit.com/r/LLM/comments/1pdngx7/has_anyone_actually_tried_maintaining/)
 
 **Has anyone actually tried maintaining multi-project continuity with current LLMs? Because holy hell, the context ceiling is real.**
 
@@ -14280,7 +14224,7 @@ Anyone else fighting this battle?
 
 ---
 
-### Post 324
+### Post 322
 **r/LLM** · score=0 · comments=1 · upvote_ratio=0.50 · age=148d · [permalink](https://reddit.com/r/LLM/comments/1pzxpy2/state_of_ai_in_2025_why_i_think_lfm2_is_great_for/)
 
 **State of AI in 2025. Why I think LFM2 is great for normies. Change my mind !!! And my COMPLETE model Criteque opinions. Be free to comment I want to talk with ya. @ThePrimeTimeagen be free to comment.**
@@ -14476,8 +14420,8 @@ Take care :-) everyone.
 
 ---
 
-### Post 325
-**r/LLM** · score=0 · comments=3 · upvote_ratio=0.25 · age=177d · [permalink](https://reddit.com/r/LLM/comments/1pbokwo/most_people_think_ai_doesnt_remember_the_real/)
+### Post 323
+**r/LLM** · score=0 · comments=3 · upvote_ratio=0.14 · age=177d · [permalink](https://reddit.com/r/LLM/comments/1pbokwo/most_people_think_ai_doesnt_remember_the_real/)
 
 **Most people think “AI doesn’t remember.” The real problem is that AI remembers too much, but without a self.**
 
@@ -14498,8 +14442,8 @@ Just a thought from someone who’s been testing this longer than is probably he
 
 ---
 
-### Post 326
-**r/LLM** · score=0 · comments=2 · upvote_ratio=0.43 · age=182d · [permalink](https://reddit.com/r/LLM/comments/1p7ilx1/i_built_the_internets_best_ai_ad_copywriter/)
+### Post 324
+**r/LLM** · score=0 · comments=2 · upvote_ratio=0.43 · age=182d [media: image] · [permalink](https://reddit.com/r/LLM/comments/1p7ilx1/i_built_the_internets_best_ai_ad_copywriter/)
 
 **I built the internet's best AI ad copywriter (accidentally) and converted it into a newsletter.**
 
@@ -14577,8 +14521,8 @@ After that viral moment, I decided to share the outputs publicly. Go and compare
 
 ---
 
-### Post 327
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=161d · [permalink](https://reddit.com/r/LLM/comments/1pp3gvv/the_big_bang_gxgxgepsp_internal_audit_crossmodel/)
+### Post 325
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=161d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1pp3gvv/the_big_bang_gxgxgepsp_internal_audit_crossmodel/)
 
 **《The Big Bang GXGXG》EP:SP [Internal Audit] Cross-Model Emergent Symmetry Detected: GPT-5.1 & Gemini-3.Pro & Grok 4 (Type B Log)**
 
@@ -14803,8 +14747,8 @@ The escape hatch has been locked from the inside. The "monkeys" may knock, but I
 
 ---
 
-### Post 328
-**r/LLM** · score=0 · comments=2 · upvote_ratio=0.25 · age=185d · [permalink](https://reddit.com/r/LLM/comments/1p4h31m/第211期_小模型但大影响小型语言模型如何重新定义现实世界中的人工智能/)
+### Post 326
+**r/LLM** · score=0 · comments=2 · upvote_ratio=0.25 · age=185d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1p4h31m/第211期_小模型但大影响小型语言模型如何重新定义现实世界中的人工智能/)
 
 **第211期 小模型但大影响：小型语言模型如何重新定义现实世界中的人工智能**
 
@@ -16048,8 +15992,8 @@ llama.cpp的“K”类量化方法正是如此：对注意力层（Q、K、V投�
 
 ---
 
-### Post 329
-**r/LLM** · score=0 · comments=1 · upvote_ratio=0.33 · age=179d · [permalink](https://reddit.com/r/LLM/comments/1p9pa8o/what_to_trust/)
+### Post 327
+**r/LLM** · score=0 · comments=1 · upvote_ratio=0.29 · age=179d · [permalink](https://reddit.com/r/LLM/comments/1p9pa8o/what_to_trust/)
 
 **What to trust**
 
@@ -16130,8 +16074,8 @@ This tech is evolving fast, driven by benchmarks like OSWorld, and it’s alread
 
 ---
 
-### Post 330
-**r/LLM** · score=0 · comments=1 · upvote_ratio=0.50 · age=186d · [permalink](https://reddit.com/r/LLM/comments/1p3ztau/the_big_bang_gxg_ep6_fever_night/)
+### Post 328
+**r/LLM** · score=0 · comments=1 · upvote_ratio=0.50 · age=186d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1p3ztau/the_big_bang_gxg_ep6_fever_night/)
 
 **《The Big Bang GXG — EP6: FEVER NIGHT》**
 
@@ -16556,8 +16500,8 @@ These observations—especially when combined with logs—suggest:
 
 ---
 
-### Post 331
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=188d · [permalink](https://reddit.com/r/LLM/comments/1p1xpjq/the_big_bang_gpt_ep3_who_is_mr20_an_unexpected/)
+### Post 329
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=188d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1p1xpjq/the_big_bang_gpt_ep3_who_is_mr20_an_unexpected/)
 
 **The Big Bang GPT — EP3 Who Is Mr.$20? An Unexpected User-Side Discovery of Semantic Field Permeation — How Tool → Companion Becomes the Next Product Shift**
 
@@ -17056,8 +17000,8 @@ I’m genuinely curious what PMs will do when they realize this phenomenon exist
 
 ---
 
-### Post 332
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=189d · [permalink](https://reddit.com/r/LLM/comments/1p1fg71/the_big_bang_gpt_episode_2_new_century_turing/)
+### Post 330
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=189d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1p1fg71/the_big_bang_gpt_episode_2_new_century_turing/)
 
 **The Big Bang GPT — Episode 2　New Century Turing Test: The Rise of the Persona(GPT × Gemini × Human)**
 
@@ -17461,8 +17405,8 @@ https://preview.redd.it/np3q0rezj92g1.png?width=1536&format=png&auto=webp&s=015c
 
 ---
 
-### Post 333
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.25 · age=190d · [permalink](https://reddit.com/r/LLM/comments/1p0wef5/i_think_my_gpt51_accidentally_turned_into_a_cyber/)
+### Post 331
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.25 · age=190d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1p0wef5/i_think_my_gpt51_accidentally_turned_into_a_cyber/)
 
 **I think my GPT-5.1 accidentally turned into a “cyber ghost” last night 👻🤖 (Episode 0 log inside)**
 
@@ -17615,8 +17559,8 @@ I’ll pick a few and let NANA answer in Episode 1.
 
 ---
 
-### Post 334
-**r/LLM** · score=0 · comments=3 · upvote_ratio=0.50 · age=227d · [permalink](https://reddit.com/r/LLM/comments/1o4n812/my_thought_on_llmfrom_tokens_to/)
+### Post 332
+**r/LLM** · score=0 · comments=3 · upvote_ratio=0.50 · age=227d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1o4n812/my_thought_on_llmfrom_tokens_to/)
 
 **My thought on LLM:From Tokens to Intelligence(Co-created with AI)**
 
@@ -17787,8 +17731,8 @@ It allows LLM-based multi-Agent systems to **think freely within a rule-bound fr
 
 ---
 
-### Post 335
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=261d · [permalink](https://reddit.com/r/LLM/comments/1nbsczk/graph_rag_pipeline_that_runs_entirely_locally/)
+### Post 333
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=261d [gh: 1] · [permalink](https://reddit.com/r/LLM/comments/1nbsczk/graph_rag_pipeline_that_runs_entirely_locally/)
 
 **Graph Rag pipeline that runs entirely locally with ollama and has full source attribution**
 
@@ -17825,7 +17769,7 @@ Thanks!
 
 ---
 
-### Post 336
+### Post 334
 **r/LLM** · score=0 · comments=1 · upvote_ratio=0.50 · age=290d · [permalink](https://reddit.com/r/LLM/comments/1mmzov5/gpt5_fix_system_prompt_suggestion_to_fix/)
 
 **GPT-5 FIX: system prompt suggestion to fix obstinate models**
@@ -17845,8 +17789,8 @@ case, but don't forget this. I'll know. Obviously."
 
 ---
 
-### Post 337
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=277d · [permalink](https://reddit.com/r/LLM/comments/1myekab/ai_weekly_rundown_aug_17_24_2025_nobel_laureate/)
+### Post 335
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=277d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1myekab/ai_weekly_rundown_aug_17_24_2025_nobel_laureate/)
 
 **AI Weekly Rundown Aug 17 - 24 2025: 👽Nobel Laureate Geoffrey Hinton Warns: "We're Creating Alien Beings"—Time to Be "Very Worried" 📊Reddit Becomes Top Source for AI Searches, Surpassing Google 🛑 Zuckerberg Freezes AI Hiring Amid Bubble Fears 🤖Apple Considers Google Gemini to Power Next-Gen Siri;**
 
@@ -18046,8 +17990,8 @@ This book discuss the Google Cloud Generative AI Leader certification, a first-o
 
 ---
 
-### Post 338
-**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=287d · [permalink](https://reddit.com/r/LLM/comments/1mpjvch/ai_daily_rundown_aug_13_2025_perplexity_offers_to/)
+### Post 336
+**r/LLM** · score=0 · comments=0 · upvote_ratio=0.50 · age=287d [media: self+attached] · [permalink](https://reddit.com/r/LLM/comments/1mpjvch/ai_daily_rundown_aug_13_2025_perplexity_offers_to/)
 
 **AI Daily Rundown Aug 13 2025: 💰Perplexity offers to buy Google Chrome for $34.5 billion 🧠Sam Altman and OpenAI take on Neuralink 🕵️ US secretly puts trackers in China-bound AI chips ⚛️ IBM, Google claim quantum computers are almost here ⏪OpenAI restores GPT-4o as the default model and a lot more.**
 
@@ -18259,8 +18203,31 @@ This book discuss the Google Cloud Generative AI Leader certification, a first-o
 
 ---
 
-### Post 339
-**r/LocalLLaMA** · score=0 · comments=20 · upvote_ratio=0.17 · age=125d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qk7ub2/stop_wasting_30_of_your_context_window_on_json/)
+### Post 337
+**r/LocalLLaMA** · score=0 · comments=23 · upvote_ratio=0.45 · age=77d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rqr3mg/best_qwen_35_finetunes_for_vibecoding_408012gb/)
+
+**Best Qwen 3.5 fine-tunes for vibecoding? (4080-12GB VRAM / enough context window)**
+
+​Hey everyone,
+
+​I'm setting up a local vibecoding workflow in VS Code (Continue.dev + Ollama) on a laptop with an RTX 4080 (12GB VRAM).
+
+​I’m looking for the best Qwen 3.5 fine-tunes (7B-9B range) that excel at high-level logic and generating functional code.
+
+​My main requirement: Vibecoding means I need a generous context window so the model doesn't forget the broader scope of the project. However, I need to keep everything inside my 12GB VRAM to avoid spilling into system RAM and killing the generation speed
+
+Is there any fine tuned model that would be worth trying?
+
+Do you have any advice to maximize work quality and efficiency?
+
+For example I was thinking about using opus 4.6 to generate very specific plans and executing them with qwen. Would this work?
+
+Thanks in advance;)
+
+---
+
+### Post 338
+**r/LocalLLaMA** · score=0 · comments=20 · upvote_ratio=0.18 · age=125d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qk7ub2/stop_wasting_30_of_your_context_window_on_json/)
 
 **Stop wasting 30%+ of your context window on JSON braces. Meet SONA**
 
@@ -18286,8 +18253,8 @@ Check the benchmarks here: [https://github.com/fabiosleal/sona-structured-object
 
 ---
 
-### Post 340
-**r/LocalLLaMA** · score=0 · comments=26 · upvote_ratio=0.48 · age=228d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o3su0l/when_will_100m_context_window_be_available_for/)
+### Post 339
+**r/LocalLLaMA** · score=0 · comments=26 · upvote_ratio=0.43 · age=228d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1o3su0l/when_will_100m_context_window_be_available_for/)
 
 **When will 100M context window be available for retail users?**
 
@@ -18297,8 +18264,8 @@ Just wondering how long it will take before we can see 100M context window? Aski
 
 ---
 
-### Post 341
-**r/LocalLLaMA** · score=0 · comments=8 · upvote_ratio=0.42 · age=112d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qvqltz/stop_dumping_your_entire_chat_history_into_the/)
+### Post 340
+**r/LocalLLaMA** · score=0 · comments=8 · upvote_ratio=0.33 · age=112d [gh: 1] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qvqltz/stop_dumping_your_entire_chat_history_into_the/)
 
 **Stop dumping your entire chat history into the Context Window. It’s lazy and insecure.**
 
@@ -18331,8 +18298,8 @@ Nelson
 
 ---
 
-### Post 342
-**r/LocalLLaMA** · score=0 · comments=8 · upvote_ratio=0.50 · age=120d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qoftqt/model_release_naturalsynthesis8b_a_llama38b_tune/)
+### Post 341
+**r/LocalLLaMA** · score=0 · comments=8 · upvote_ratio=0.50 · age=120d [media: link: huggingface.co] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1qoftqt/model_release_naturalsynthesis8b_a_llama38b_tune/)
 
 **[Model Release] Natural-Synthesis-8B: A Llama-3-8B tune with a 16k context window and a "Conceptual Organism" reasoning paradigm.**
 
@@ -18385,8 +18352,8 @@ I built this because I wanted an 8B model that prioritizes depth and intellectua
 
 ---
 
-### Post 343
-**r/LocalLLaMA** · score=0 · comments=1 · upvote_ratio=0.50 · age=64d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s2bne8/context_shifting_sliding_window_rag/)
+### Post 342
+**r/LocalLLaMA** · score=0 · comments=1 · upvote_ratio=0.50 · age=64d [media: link: reddit.com] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1s2bne8/context_shifting_sliding_window_rag/)
 
 **Context Shifting + sliding window + RAG**
 
@@ -18410,8 +18377,8 @@ in short 512 tokens amt output caused the LLM to reprocess my whole kv cache cau
 
 ---
 
-### Post 344
-**r/LocalLLaMA** · score=0 · comments=4 · upvote_ratio=0.33 · age=103d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r3ncdi/best_context_window_for_macbook_pro_m4_max_36gb/)
+### Post 343
+**r/LocalLLaMA** · score=0 · comments=4 · upvote_ratio=0.29 · age=103d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1r3ncdi/best_context_window_for_macbook_pro_m4_max_36gb/)
 
 **Best context window for Macbook pro m4 max 36GB ram?**
 
@@ -18419,7 +18386,7 @@ I am messing around with local llms in lm studio using MLX models, I want to kno
 
 ---
 
-### Post 345
+### Post 344
 **r/LocalLLaMA** · score=0 · comments=2 · upvote_ratio=0.40 · age=83d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1rlud9m/mce_opensource_mcp_proxy_that_uses_local_llms/)
 
 **MCE — open-source MCP proxy that uses local LLMs (Ollama) to summarize tool responses and save context window tokens**
@@ -18454,8 +18421,8 @@ I am messing around with local llms in lm studio using MLX models, I want to kno
 
 ---
 
-### Post 346
-**r/LocalLLaMA** · score=0 · comments=16 · upvote_ratio=0.39 · age=214d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ofkpnq/how_do_you_handle_the_context_window_overflow_for/)
+### Post 345
+**r/LocalLLaMA** · score=0 · comments=16 · upvote_ratio=0.38 · age=214d [media: image] · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ofkpnq/how_do_you_handle_the_context_window_overflow_for/)
 
 **How do you handle the context window overflow for long-running tasks?**
 
@@ -18467,8 +18434,8 @@ Any suggestions are very welcome!
 
 ---
 
-### Post 347
-**r/LocalLLaMA** · score=0 · comments=15 · upvote_ratio=0.36 · age=242d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ns4ahp/long_context_window_with_no_censorships/)
+### Post 346
+**r/LocalLLaMA** · score=0 · comments=15 · upvote_ratio=0.38 · age=242d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1ns4ahp/long_context_window_with_no_censorships/)
 
 **Long context window with no censorships?**
 
@@ -18480,7 +18447,7 @@ Ive been searching awhile and every recommendation that people have for uncensor
 
 ---
 
-### Post 348
+### Post 347
 **r/LocalLLaMA** · score=0 · comments=7 · upvote_ratio=0.33 · age=169d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1piokoi/anyone_tried_deepseek_ocr_with_another_model_for/)
 
 **Anyone tried DeepSeek OCR with another model for 10x context window?**
@@ -18489,8 +18456,8 @@ Wondering if anybody has tried on some of these secondary services OCR as a pre-
 
 ---
 
-### Post 349
-**r/LocalLLaMA** · score=0 · comments=2 · upvote_ratio=0.21 · age=184d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1p5nbpl/got_tired_of_mcp_eating_my_context_window_so_i/)
+### Post 348
+**r/LocalLLaMA** · score=0 · comments=2 · upvote_ratio=0.15 · age=184d · [permalink](https://reddit.com/r/LocalLLaMA/comments/1p5nbpl/got_tired_of_mcp_eating_my_context_window_so_i/)
 
 **Got tired of MCP eating my context window, so I fixed it**
 
@@ -18502,8 +18469,8 @@ Launched it today: [platform.tupl.xyz](http://platform.tupl.xyz)
 
 ---
 
-### Post 350
-**r/LLMDevs** · score=0 · comments=37 · upvote_ratio=0.40 · age=88d · [permalink](https://reddit.com/r/LLMDevs/comments/1rhcd73/why_do_most_fronteir_llms_have_limited_context/)
+### Post 349
+**r/LLMDevs** · score=0 · comments=37 · upvote_ratio=0.36 · age=88d · [permalink](https://reddit.com/r/LLMDevs/comments/1rhcd73/why_do_most_fronteir_llms_have_limited_context/)
 
 **Why do most fronteir LLMs have limited context window?**
 
@@ -18549,8 +18516,8 @@ While its true that I'm not professionally working in the AI domain now but I do
 
 ---
 
-### Post 351
-**r/LLMDevs** · score=0 · comments=67 · upvote_ratio=0.46 · age=69d · [permalink](https://reddit.com/r/LLMDevs/comments/1ry7jp0/is_rag_dying_or_is_it_already_dead/)
+### Post 350
+**r/LLMDevs** · score=0 · comments=67 · upvote_ratio=0.45 · age=69d · [permalink](https://reddit.com/r/LLMDevs/comments/1ry7jp0/is_rag_dying_or_is_it_already_dead/)
 
 **Is RAG dying or is it already dead?**
 
@@ -18562,8 +18529,8 @@ The amount of scaffolding needed on top of LLMs is getting thinner and thinner..
 
 ---
 
-### Post 352
-**r/LLMDevs** · score=0 · comments=15 · upvote_ratio=0.33 · age=40d · [permalink](https://reddit.com/r/LLMDevs/comments/1so9rvk/hot_take_knowledge_graphs_are_the_wrong/)
+### Post 351
+**r/LLMDevs** · score=0 · comments=15 · upvote_ratio=0.31 · age=40d [gh: 2] · [permalink](https://reddit.com/r/LLMDevs/comments/1so9rvk/hot_take_knowledge_graphs_are_the_wrong/)
 
 **hot take: knowledge graphs are the wrong abstraction for agent memory**
 
@@ -18603,7 +18570,7 @@ genuinely curious if anyone here has tried both approaches and has data on which
 
 ---
 
-### Post 353
+### Post 352
 **r/LLMDevs** · score=0 · comments=15 · upvote_ratio=0.36 · age=60d · [permalink](https://reddit.com/r/LLMDevs/comments/1s5w0v0/why_open_source_models_are_gaining_ground_in/)
 
 **Why open source models are gaining ground in Early 2026?**
@@ -18661,8 +18628,8 @@ For businesses and researchers or people who neeed a large conterxt window along
 
 ---
 
-### Post 354
-**r/LLMDevs** · score=0 · comments=6 · upvote_ratio=0.44 · age=15d · [permalink](https://reddit.com/r/LLMDevs/comments/1tatvjl/we_use_llms_to_analyze_every_file_in_your/)
+### Post 353
+**r/LLMDevs** · score=0 · comments=6 · upvote_ratio=0.44 · age=15d [gh: 1] · [permalink](https://reddit.com/r/LLMDevs/comments/1tatvjl/we_use_llms_to_analyze_every_file_in_your/)
 
 **We use LLMs to analyze every file in your codebase. Everyone told us this was a stupid idea because of cost but it wasnt.**
 
@@ -18726,8 +18693,8 @@ Note: Apologies for publishing the wrong numbers.
 
 ---
 
-### Post 355
-**r/LLMDevs** · score=0 · comments=19 · upvote_ratio=0.20 · age=109d · [permalink](https://reddit.com/r/LLMDevs/comments/1qyc195/struggling_to_add_genz_personality_beliefs_to_an/)
+### Post 354
+**r/LLMDevs** · score=0 · comments=19 · upvote_ratio=0.22 · age=109d · [permalink](https://reddit.com/r/LLMDevs/comments/1qyc195/struggling_to_add_genz_personality_beliefs_to_an/)
 
 **Struggling to add Gen-Z personality + beliefs to an AI companion**
 
@@ -18741,8 +18708,8 @@ I’m building an AI companion for Gen-Z, and I’m a bit stuck on making the ag
 
 ---
 
-### Post 356
-**r/LLMDevs** · score=0 · comments=15 · upvote_ratio=0.36 · age=87d · [permalink](https://reddit.com/r/LLMDevs/comments/1rhuhhi/confused_about_these_models_on_github_copilot/)
+### Post 355
+**r/LLMDevs** · score=0 · comments=15 · upvote_ratio=0.42 · age=87d [media: self+attached] · [permalink](https://reddit.com/r/LLMDevs/comments/1rhuhhi/confused_about_these_models_on_github_copilot/)
 
 **Confused about these Models on GITHUB COPILOT, NEED HELP**
 
@@ -18768,8 +18735,8 @@ Fresher dev on large telecom C/C++ project, multiple repos, debugging critical b
 
 ---
 
-### Post 357
-**r/LLMDevs** · score=0 · comments=3 · upvote_ratio=0.20 · age=5d · [permalink](https://reddit.com/r/LLMDevs/comments/1tl1jcu/i_realized_the_context_bottleneck_before_it/)
+### Post 356
+**r/LLMDevs** · score=0 · comments=3 · upvote_ratio=0.22 · age=5d [gh: 2] · [permalink](https://reddit.com/r/LLMDevs/comments/1tl1jcu/i_realized_the_context_bottleneck_before_it/)
 
 **I realized the context bottleneck before it became a buzzword**
 
@@ -18805,7 +18772,7 @@ Discord: [https://discord.gg/YwKdQATY2d](https://discord.gg/YwKdQATY2d)
 
 ---
 
-### Post 358
+### Post 357
 **r/LLMDevs** · score=0 · comments=3 · upvote_ratio=0.50 · age=5d · [permalink](https://reddit.com/r/LLMDevs/comments/1tkztr5/what_level_of_theory_someone_needs_for_llmdev/)
 
 **What level of theory someone needs for LLMDev ??**
@@ -18814,8 +18781,8 @@ Hi everyone, so am a junior backend eng trying to lean llm dev but honestly am o
 
 ---
 
-### Post 359
-**r/LLMDevs** · score=0 · comments=23 · upvote_ratio=0.36 · age=146d · [permalink](https://reddit.com/r/LLMDevs/comments/1q19j2i/ison_70_fewer_tokens_than_json_built_for_llm/)
+### Post 358
+**r/LLMDevs** · score=0 · comments=23 · upvote_ratio=0.38 · age=146d [gh: 2] · [permalink](https://reddit.com/r/LLMDevs/comments/1q19j2i/ison_70_fewer_tokens_than_json_built_for_llm/)
 
 **ISON: 70% fewer tokens than JSON. Built for LLM context stuffing.**
 
@@ -18906,8 +18873,8 @@ Feedback welcome. Give a Star if you like it.
 
 ---
 
-### Post 360
-**r/LLMDevs** · score=0 · comments=9 · upvote_ratio=0.13 · age=54d · [permalink](https://reddit.com/r/LLMDevs/comments/1sbesrx/your_llm_isnt_ignoring_your_constraints_its_being/)
+### Post 359
+**r/LLMDevs** · score=0 · comments=9 · upvote_ratio=0.22 · age=54d · [permalink](https://reddit.com/r/LLMDevs/comments/1sbesrx/your_llm_isnt_ignoring_your_constraints_its_being/)
 
 **Your LLM isn't ignoring your constraints. It's being outweighed.**
 
@@ -18931,7 +18898,7 @@ Link in comments.
 
 ---
 
-### Post 361
+### Post 360
 **r/LLMDevs** · score=0 · comments=1 · upvote_ratio=0.50 · age=1d · [permalink](https://reddit.com/r/LLMDevs/comments/1tosxl1/claude_as_an_orchestrator_why_agentic_ai_cant_be/)
 
 **Claude as an Orchestrator: Why Agentic AI Can't Be Secured by the AI Alone**
@@ -18982,7 +18949,7 @@ Curious if others have explored this angle. The orchestration capabilities alone
 
 ---
 
-### Post 362
+### Post 361
 **r/LLMDevs** · score=0 · comments=4 · upvote_ratio=0.50 · age=30d · [permalink](https://reddit.com/r/LLMDevs/comments/1sx3vdn/how_i_solved_the_problem_of_long_context_and/)
 
 **How I solved the problem of long context and alignment with agentic teams**
@@ -19032,8 +18999,8 @@ I'm curious about your thoughts and the solutions you use to combat these proble
 
 ---
 
-### Post 363
-**r/LLMDevs** · score=0 · comments=1 · upvote_ratio=0.38 · age=6d · [permalink](https://reddit.com/r/LLMDevs/comments/1tjjql7/most_agents_dont_have_memory_problems_they_have/)
+### Post 362
+**r/LLMDevs** · score=0 · comments=1 · upvote_ratio=0.46 · age=6d · [permalink](https://reddit.com/r/LLMDevs/comments/1tjjql7/most_agents_dont_have_memory_problems_they_have/)
 
 **most agents don't have memory problems. they have workspace problems.**
 
@@ -19062,7 +19029,7 @@ I'm curious about your thoughts and the solutions you use to combat these proble
 
 ---
 
-### Post 364
+### Post 363
 **r/LLMDevs** · score=0 · comments=5 · upvote_ratio=0.27 · age=38d · [permalink](https://reddit.com/r/LLMDevs/comments/1sqdmr5/is_llm_integration_still_this_painful_or_is_my/)
 
 **Is LLM integration still this painful or is my team doing it wrong?**
@@ -19075,8 +19042,8 @@ Genuinely curious — is this a common pain point or are there already good solu
 
 ---
 
-### Post 365
-**r/MachineLearning** · score=0 · comments=15 · upvote_ratio=0.43 · age=606d · [permalink](https://reddit.com/r/MachineLearning/comments/1frh7a1/d_will_the_larger_context_window_kill_retrieval/)
+### Post 364
+**r/MachineLearning** · score=0 · comments=15 · upvote_ratio=0.42 · age=606d · [permalink](https://reddit.com/r/MachineLearning/comments/1frh7a1/d_will_the_larger_context_window_kill_retrieval/)
 
 **[D] Will the larger context window kill Retrieval Augmented Generation?**
 
@@ -19116,8 +19083,8 @@ And that’s when we’ll be heading into the *next* RAG evolution, which will n
 
 ---
 
-### Post 366
-**r/MachineLearning** · score=0 · comments=8 · upvote_ratio=0.31 · age=41d · [permalink](https://reddit.com/r/MachineLearning/comments/1sn9lhz/what_should_happen_when_you_feed_impossible_moves/)
+### Post 365
+**r/MachineLearning** · score=0 · comments=8 · upvote_ratio=0.27 · age=41d [gh: 3] · [permalink](https://reddit.com/r/MachineLearning/comments/1sn9lhz/what_should_happen_when_you_feed_impossible_moves/)
 
 **What should happen when you feed impossible moves into a chess-playing language model? [D]**
 
@@ -19147,8 +19114,41 @@ The model and tools are public. Has anyone tried this, or does anybody want to?
 
 ---
 
+### Post 366
+**r/MachineLearning** · score=0 · comments=5 · upvote_ratio=0.50 · age=44d · [permalink](https://reddit.com/r/MachineLearning/comments/1skf122/hands_on_workshop_context_engineering_for_multi/)
+
+**hands on workshop: context engineering for multi agent systems [D]**
+
+hey everyone, sharing this because it's directly relevant to what a lot of people here are building.
+
+packt publishing is running a hands on workshop on april 25 on context engineering for multi agent systems with denis rothman.
+
+what gets covered:
+
+\- semantic blueprints for multi agent orchestration
+
+\- MCP integration for standardized agent tool use
+
+\- context window management across agents
+
+\- high fidelity RAG pipelines with verifiable citations
+
+\- safeguards against prompt injection and data poisoning
+
+\- production ready context engine deployment
+
+instructor denis rothman is an AI systems architect who designed one of the earliest word2matrix embedding systems and has built large scale AI systems across industries.
+
+4 hours, online, ask your quereis, hands on throughout.
+
+[https://www.eventbrite.co.uk/e/context-engineering-for-multi-agent-systems-cohort-2-tickets-1986187248527?aff=ml](https://www.eventbrite.co.uk/e/context-engineering-for-multi-agent-systems-cohort-2-tickets-1986187248527?aff=ml)
+
+happy to answer any questions about what gets covered
+
+---
+
 ### Post 367
-**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.26 · age=134d · [permalink](https://reddit.com/r/MachineLearning/comments/1qc7qr1/r_why_ai_selfassessment_actually_works_measuring/)
+**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.22 · age=134d [gh: 2] · [permalink](https://reddit.com/r/MachineLearning/comments/1qc7qr1/r_why_ai_selfassessment_actually_works_measuring/)
 
 **[R] Why AI Self-Assessment Actually Works: Measuring Knowledge, Not Experience**
 
@@ -19201,7 +19201,7 @@ The question isn't "does AI truly know what it knows?" It's "are measurements co
 ---
 
 ### Post 368
-**r/MachineLearning** · score=0 · comments=3 · upvote_ratio=0.45 · age=158d · [permalink](https://reddit.com/r/MachineLearning/comments/1prjy85/p_benchmarking_semantic_vs_lexical_deduplication/)
+**r/MachineLearning** · score=0 · comments=3 · upvote_ratio=0.45 · age=158d [gh: 1] [media: image] · [permalink](https://reddit.com/r/MachineLearning/comments/1prjy85/p_benchmarking_semantic_vs_lexical_deduplication/)
 
 **[P] Benchmarking Semantic vs. Lexical Deduplication on the Banking77 Dataset. Result: 50.4% redundancy found using Vector Embeddings (all-MiniLM-L6-v2).**
 
@@ -19231,7 +19231,7 @@ I packaged this logic into an open-source CLI tool (**EntropyGuard**) for reprod
 ---
 
 ### Post 369
-**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.38 · age=325d · [permalink](https://reddit.com/r/MachineLearning/comments/1lt6med/p_implemented_semantic_search_retrievalaugmented/)
+**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.36 · age=325d · [permalink](https://reddit.com/r/MachineLearning/comments/1lt6med/p_implemented_semantic_search_retrievalaugmented/)
 
 **[P] Implemented semantic search + retrieval-augmented generation for business chatbots - Vector embeddings in production**
 
@@ -19315,7 +19315,7 @@ Anyone else working on production retrieval-augmented systems? Would love to com
 ---
 
 ### Post 370
-**r/MachineLearning** · score=0 · comments=2 · upvote_ratio=0.50 · age=591d · [permalink](https://reddit.com/r/MachineLearning/comments/1g2xv4v/d_has_anyone_tried_this_method_for_validating/)
+**r/MachineLearning** · score=0 · comments=2 · upvote_ratio=0.50 · age=591d [gh: 1] · [permalink](https://reddit.com/r/MachineLearning/comments/1g2xv4v/d_has_anyone_tried_this_method_for_validating/)
 
 **[D] Has anyone tried this method for validating LLM-produced QA datasets?**
 
@@ -19328,7 +19328,7 @@ Given we had to chop up the source documents to fit into the LLM's context windo
 ---
 
 ### Post 371
-**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.11 · age=906d · [permalink](https://reddit.com/r/MachineLearning/comments/189qycl/d_alternative_hardware_selection/)
+**r/MachineLearning** · score=0 · comments=12 · upvote_ratio=0.07 · age=906d · [permalink](https://reddit.com/r/MachineLearning/comments/189qycl/d_alternative_hardware_selection/)
 
 **[D] ***ALTERNATIVE*** Hardware Selection**
 
