@@ -133,3 +133,15 @@ Usage (from worktree root):
 ```
 
 Writes 10 reports to `08_layer4_top5_per_sub_reports/tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
+
+### 09_garbage_filter_probe.py
+
+Topic-independent structural garbage filter pipeline applied to the 200 posts from Probe 8. No API calls — parses the 10 existing MDs. Applies 8 filters in tier-order (F1A: no-body marker; F2A: upvote_ratio < 0.70; F2B: score < 5 AND comments < 5; F3A-F3D: title regex patterns; F4A: title-hash crosspost dedup within tupel). First-fires rule: each post is labeled by the first matching filter. Measures True-Positives (garbage correctly dropped) and False-Positives (USEFUL/PARTIAL falsely dropped) against the 200-post ground-truth from `eyeball_classification_report.md`.
+
+Usage (from worktree root):
+
+```bash
+python3 dev/subreddit_discovery/09_garbage_filter_probe.py
+```
+
+Writes report to `09_garbage_filter_probe_reports/2026-05-27_initial.md`.
