@@ -112,7 +112,7 @@ Writes report to `06_api_anomaly_probe_reports/<YYYY-MM-DD>_initial.md`.
 
 ### 07_pool_dump_for_eyeball.py
 
-Full post-pool dump for all 7 queries across the manually-picked subs from `picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, with title, sub, score, comments, age_days, body_preview (300 chars), and permalink. Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
+Full post-pool dump for all 7 queries across the manually-picked subs from `picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, as per-post blocks: sub, score, comments, upvote_ratio, age_days, permalink, full selftext (no truncation). Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
 
 Usage (from worktree root):
 
