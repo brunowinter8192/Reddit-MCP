@@ -32,6 +32,7 @@ No fix in production code — that decision is downstream of this investigation.
 | Oberbegriff-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 | Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
 | Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/subreddit_discovery_2026-05-27.md` |
+| Content search via `/r/<sub>/search` inside manually-picked subs delivers usable post-recall after dedup (≥ N unique posts per query) for end-user content needs | Unverified — probe ran; review report | — |
 
 ## Scripts
 
@@ -84,3 +85,15 @@ Usage (from worktree root):
 ```
 
 Writes report to `04_final_two_endpoint_dedup_reports/<YYYY-MM-DD>_initial.md`.
+
+### 05_probe_content_search.py
+
+Final pipeline-validation probe — runs content-search inside manually-picked subs from `picked_subs.md` (hardcoded), dedup posts by `id`, reports per-query yield and top-10 by score. Closes the discovery → content loop empirically. 25 calls total (one per picked sub across 7 queries). Uses `/r/<sub>/search.json` with `restrict_sr=true`.
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/05_probe_content_search.py
+```
+
+Writes report to `05_probe_content_search_reports/<YYYY-MM-DD>_initial.md`.
