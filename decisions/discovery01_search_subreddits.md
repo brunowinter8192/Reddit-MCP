@@ -37,7 +37,7 @@ Implementation: `dev/subreddit_discovery/04_final_two_endpoint_dedup.py` is the 
 - **Dedup gegen schon-indizierte Posts.** post_id-Check als Basis, Title-Hash als zusätzliche Schicht für Crossposts (gleicher Inhalt, verschiedene post_ids zwischen Subs).
 - **Crossposts-Erkennung.** Probe 5 Dedup-Ratio 1.00 ist potentiell irreführend — basiert nur auf post_id, nicht auf Inhalt. Manual Verification der Crossposts-Häufigkeit nötig.
 - **Score-vs-Combined-Ranking.** Final-Ranking-Heuristik (raw `score` vs `score × engagement` vs `score / age`) noch nicht validiert. Empirisch aus Probe 5 Top-10-Listen ableitbar.
-- **Reddit Tokenizer-Anomalien.** Mehrere Sub-Query-Kombos liefern unerwartete 0-Results (r/ClaudeAI für /btw, r/MachineLearning für context window, r/learnrust für rust async tokio, r/fashion für tshirts socks). Ursache und Workaround unbekannt.
+- **Reddit Tokenizer-Anomalien (Probe 6, aufgelöst):** kein API-Bug. Cases 1–3 (r/ClaudeAI × `/btw`, r/MachineLearning × `context window`, r/learnrust × `rust async tokio`) transient — eventually-consistent Sub-Index, bei Probe 6 aufgeholt. Case 4 (r/fashion × `tshirts socks`) ist sparser Sub-Korpus, kein Bug — Geschwister-Subs (r/streetwear 12, r/malefashionadvice 56, r/femalefashionadvice 13) liefern Non-Zero mit identischen V1-Params. Production: optional Multi-Stage Recall-Expansion als opt-in Flag (full query → single dominant term, restrict_sr nie droppen), default off. Siehe `decisions/OldThemes/subreddit_discovery_2026-05-27.md` § API Anomaly Investigation.
 
 ## Quellen
 

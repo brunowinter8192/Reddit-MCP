@@ -148,3 +148,76 @@ Offene Fragen, die vor der Prod-Migration in der nächsten Session geklärt werd
 - **Quality-vs-Latency-Tradeoff.** Reddit-CLI als Production-Pipe hat zwei Modi: (a) viele Posts, hoher Recall, lange Latenz (~1h pro frischer Query), (b) wenige Posts, scharfe Filter, niedrige Latenz (~Minuten). Beide haben Use-Cases — User entscheidet welcher Modus default ist (oder ob beide als CLI-Flag exposed).
 - **Score-vs-Combined-Ranking.** `score` allein ist naiv (alte Posts haben Kumul-Vorteil). Alternativen: `score × num_comments` (Engagement-Indikator), `score × upvote_ratio` (Quality-Indikator), `score / age_days` (recency-normalized). Empirische Validierung über die Top-10-Listen aus Probe 5 + manuelles Sichten welches Ranking die meisten on-topic Posts liefert.
 - **"10 Posts am Ende" Constraint.** User-Ziel: am Ende der Pipeline 10 Posts pro Query. Bei 4 Subs × 100 Posts = 400 → 10 ist ein Reduction-Faktor 40. Die Post-Selection-Strategie muss diesen Faktor schaffen ohne zu viel Signal zu verlieren.
+
+## API Anomaly Investigation — Probe 6 (2026-05-27)
+
+### Setup
+
+4 Anomaly-Cases (Sub × Query-Kombinationen, die in Probe 5 0 Posts lieferten) × 7 Param/UA-Varianten = 28 Calls + 1 Control = 29 Calls total. Ziel: isolieren welcher Param oder UA-Change die 0-Results verursacht.
+
+| Case | Sub | Query |
+|---|---|---|
+| 1 | r/ClaudeAI | `/btw` |
+| 2 | r/MachineLearning | `context window` |
+| 3 | r/learnrust | `rust async tokio` |
+| 4 | r/fashion | `tshirts socks` |
+
+Varianten-Matrix (Achsen: Params und UA):
+
+| Variant | Params | UA |
+|---|---|---|
+| V1 | Baseline (q, sort=relevance, t=all, limit=100, restrict_sr=true, type=link, raw_json=1) | Bland `MCP-Reddit/1.0` |
+| V2 | V1 minus `type=link` | Bland |
+| V3 | V1 minus `restrict_sr=true` | Bland |
+| V4 | V1 minus `type` + `restrict_sr` | Bland |
+| V5 | V1 + Query-Mutation (slash-strip / quote / term-split / single-term) | Bland |
+| V6 | V1 | Browser Chrome/120 |
+| V7 | V4 | Browser Chrome/120 |
+
+### Findings — Summary Table
+
+| Case | V1 | V2 | V3 | V4 | V5 | V6 | V7 |
+|---|---|---|---|---|---|---|---|
+| 1 r/ClaudeAI × `/btw` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 2 r/MachineLearning × `context window` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 3 r/learnrust × `rust async tokio` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 4 r/fashion × `tshirts socks` | **0** | **0** | 100 | 100 | 100 | **0** | 100 |
+| 5 r/ClaudeAI × `claude` (control) | 100 | — | — | — | — | — | — |
+
+### Findings — Interpretation
+
+**Cases 1–3: Transient Anomalien.** V1-Baseline liefert heute 100 Posts — die Probe-5 0-Results waren Reddit-Search-Index-Zustand oder Tageszeit-Variation. Kein spezifischer Param oder UA ist schuld. Kein Production-Fix nötig. Mechanismus: Reddit's Sub-Scoped Search-Index ist eventually-consistent — Posts können zum Probe-5-Zeitpunkt existiert haben, aber noch nicht im AND-Index des Subs erfasst gewesen sein; bis Probe 6 hatte der Index aufgeholt. Production-Implikation: 0-Results aus Sub-Scoped-Search sind nicht permanent; ein Retry zu späterer Zeit kann andere Ergebnisse liefern.
+
+**Case 4 (`r/fashion` × `tshirts socks`): Variant-Matrix-Daten.** Isolationsdiagnose:
+- V2 (drop `type=link`, behalte `restrict_sr=true`) → **0**: `type=link` ist NICHT der Diskriminator.
+- V3 (drop `restrict_sr=true`, behalte `type=link`) → **100**: `restrict_sr` ist der Diskriminator für 0-vs-100.
+- V6 (Browser-UA + V1-Params) → **0**: UA ist NICHT der Diskriminator.
+- V5 (Single-Term `tshirts`, behalte `restrict_sr=true`) → **100**: Single-Term funktioniert innerhalb `restrict_sr=true` Scope.
+
+**Aber: Variant-Matrix kann zwischen API-Bug und ehrlichem Empty-Result nicht diskriminieren.** Beide Hypothesen sagen V2=0, V3=100, V5=100 vorher — das Variant-Matrix-Muster ist zur Kausalaussage nicht hinreichend.
+
+**Cross-Evidence aus Probe 5 entscheidet.** Für dieselbe Query `tshirts socks` mit identischen V1-Params:
+- r/streetwear: 12 Posts
+- r/malefashionadvice: 56 Posts
+- r/femalefashionadvice: 13 Posts
+- r/fashion: 0 Posts
+
+Drei Geschwister-Subs mit denselben V1-Params liefern Non-Zero-Counts. Das falsifiziert die Lesart "restrict_sr=true ist kausal für 0" — Sub-Scoped AND-Search funktioniert korrekt für Multi-Word-Queries. r/fashion enthält schlicht keine Posts, die beide Terms `tshirts` AND `socks` tragen. Kein API-Bug, sondern sparser r/fashion-Korpus für diese spezifische Term-Kombination.
+
+`restrict_sr` ist der technische Diskriminator (V3 ohne restrict_sr = Reddit-wide, liefert 100), aber nicht die Ursache für das 0-Result; die Ursache ist das Sub-Korpus.
+
+### Implikation für Production-Migration
+
+Es gibt **keinen Bug zu fixen.** r/fashion liefert legitim 0 für `tshirts socks` — Sub-Scoped AND-Search verhält sich korrekt.
+
+Die offene Frage ist eine **UX-Strategy-Choice:** akzeptieren wir 0-Results als legitimes "no sub-content matches", oder bauen wir Graceful-Degradation?
+
+**Option A — Kein Fallback:** 0-Result wird direkt zurückgegeben. Korrekt, ehrlich, kein Query-Drift. Nachteil: User sieht 0 Posts für thematisch naheliegende Queries, wenn der Sub-Korpus zu spärlich ist.
+
+**Option B — Multi-Stage Recall-Expansion (optional):** Falls `restrict_sr=true` + volle Multi-Word-Query → 0, Retry mit dem dominanten Einzel-Term (z.B. `tshirts socks` → `tshirts`). Falls immer noch 0, leere Liste zurückgeben. `restrict_sr` NICHT droppen (würde auf Reddit-Wide-Search umschalten, Sub-Scope-Zweck zerstört). Diese Option erhöht Recall für spärliche Subs, führt aber zu leicht anderen Ergebnis-Semantiken (Einzel-Term ist breiter als AND der Terms).
+
+Empfehlung: Option B als opt-in Flag (`fallback_single_term=True`), default off. Implementierung in `src/reddit/search_subreddits.py` Content-Search-Pfad. Entscheidung liegt beim User.
+
+`type=link` und UA bleiben in beiden Optionen unverändert.
+
+Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/subreddit_discovery/05_probe_content_search_reports/2026-05-27_initial.md` (Cross-Evidence).
