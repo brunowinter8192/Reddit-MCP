@@ -2,21 +2,22 @@
 
 Query: `rust async tokio`
 Subs queried: r/rust, r/learnrust, r/rust_gamedev
-Pool size: 220 posts (after dedup)
+Pool size: 202 posts (after dedup + body filter)
+Dropped (no body): 18 posts
 Dedup ratio: 1.00
 
 ## Per-Sub Contribution
 
-| Sub | Raw | Contribution |
-|---|---|---|
-| r/rust | 100 | 100 |
-| r/learnrust | 100 | 100 |
-| r/rust_gamedev | 20 | 20 |
+| Sub | Raw | With body | Contribution |
+|---|---|---|---|
+| r/rust | 100 | 84 | 84 |
+| r/learnrust | 100 | 100 | 100 |
+| r/rust_gamedev | 20 | 18 | 18 |
 
 ## Full Pool (sorted by score desc)
 
 ### Post 1
-**r/rust** · score=922 · comments=382 · upvote_ratio=0.89 · age=50d · [permalink](https://reddit.com/r/rust/comments/1seu7p2/unpopular_opinion_rust_should_have_a_larger/)
+**r/rust** · score=923 · comments=382 · upvote_ratio=0.89 · age=50d · [permalink](https://reddit.com/r/rust/comments/1seu7p2/unpopular_opinion_rust_should_have_a_larger/)
 
 **Unpopular opinion: Rust should have a larger standard library**
 
@@ -39,7 +40,7 @@ While we're at it with unpopular opinions, can Rust steal Zig's IO idea so we do
 ---
 
 ### Post 2
-**r/rust** · score=837 · comments=184 · upvote_ratio=0.93 · age=388d · [permalink](https://reddit.com/r/rust/comments/1kegysp/im_tired_of_async_web_frameworks_so_i_built/)
+**r/rust** · score=838 · comments=184 · upvote_ratio=0.93 · age=388d · [permalink](https://reddit.com/r/rust/comments/1kegysp/im_tired_of_async_web_frameworks_so_i_built/)
 
 **🚫 I’m Tired of Async Web Frameworks, So I Built Feather**
 
@@ -60,7 +61,7 @@ If you’ve ever thought *"why does this need to be async?"*, Feather might be f
 ---
 
 ### Post 3
-**r/rust** · score=392 · comments=120 · upvote_ratio=0.93 · age=205d · [permalink](https://reddit.com/r/rust/comments/1onks5m/i_was_tired_of_50ms_shell_latency_so_i_built_a/)
+**r/rust** · score=393 · comments=120 · upvote_ratio=0.93 · age=205d · [permalink](https://reddit.com/r/rust/comments/1onks5m/i_was_tired_of_50ms_shell_latency_so_i_built_a/)
 
 **I was tired of 50ms+ shell latency, so I built a sub-millisecond prompt in Rust (prmt)**
 
@@ -142,7 +143,7 @@ I built this to solve my own problem, but I'm hoping others find it useful too. 
 ---
 
 ### Post 4
-**r/rust** · score=382 · comments=46 · upvote_ratio=0.95 · age=106d · [permalink](https://reddit.com/r/rust/comments/1r1emah/rewrote_my_nodejs_data_generator_in_rust_20x/)
+**r/rust** · score=386 · comments=46 · upvote_ratio=0.95 · age=106d · [permalink](https://reddit.com/r/rust/comments/1r1emah/rewrote_my_nodejs_data_generator_in_rust_20x/)
 
 **Rewrote my Node.js data generator in Rust. 20x faster, but the 15MB binary (vs 500MB node_modules) is the real win.**
 
@@ -184,7 +185,7 @@ Happy to answer questions about the rewrite or the specific `sqlx` pain points I
 ---
 
 ### Post 5
-**r/rust** · score=369 · comments=139 · upvote_ratio=0.82 · age=7d · [permalink](https://reddit.com/r/rust/comments/1tipknk/rmux_native_terminal_multiplexer_in_rust/)
+**r/rust** · score=366 · comments=139 · upvote_ratio=0.82 · age=7d · [permalink](https://reddit.com/r/rust/comments/1tipknk/rmux_native_terminal_multiplexer_in_rust/)
 
 **RMUX: native terminal multiplexer in Rust (Linux/macOS/Windows) with a programmable SDK**
 
@@ -224,38 +225,7 @@ Install: `cargo install rmux --locked`
 ---
 
 ### Post 6
-**r/rust** · score=362 · comments=17 · upvote_ratio=0.99 · age=1730d · [permalink](https://reddit.com/r/rust/comments/pfhj56/crust_of_rust_asyncawait_video/)
-
-**Crust of Rust: async/await [video]**
-
-(no body — link/image post)
-
----
-
-### Post 7
-**r/rust** · score=358 · comments=32 · upvote_ratio=0.99 · age=1848d · [permalink](https://reddit.com/r/rust/comments/n5qs83/tokioconsole_a_new_debugging_tool_for_async_rust/)
-
-**tokio-console: a new debugging tool for async Rust**
-
-(no body — link/image post)
-
----
-
-### Post 8
-**r/rust** · score=346 · comments=29 · upvote_ratio=0.99 · age=2495d · [permalink](https://reddit.com/r/rust/comments/ciy9o3/psa_tokio_hyper_and_hypertls_all_support/)
-
-**PSA: Tokio, Hyper and Hyper-tls all support async/await and std::future on master now!**
-
-I was excited to notice that the core libraries I use (most notably tokio, hyper, hyper-tls) for a little Rust project of mine ([https://github.com/jsdw/weave](https://github.com/jsdw/weave)) now support \`std::future\` and async/await on their master branches. 
-
-As a result, I've been able to throw away all of the futures 0.1 and compatibility layer stuff and migrate fully to the new Futures! At present, this means pointing to github branches rather than cargo packages, but I've not run into any issues doing so, and it's been exciting getting to see what the future holds (pun intended)! 
-
-What libraries are you guys waiting on to support the new std::futures stuff?
-
----
-
-### Post 9
-**r/rust** · score=338 · comments=201 · upvote_ratio=0.80 · age=756d · [permalink](https://reddit.com/r/rust/comments/1chlsi6/rust_is_great_as_long_as_you_dont_have_to_async/)
+**r/rust** · score=340 · comments=201 · upvote_ratio=0.80 · age=756d · [permalink](https://reddit.com/r/rust/comments/1chlsi6/rust_is_great_as_long_as_you_dont_have_to_async/)
 
 **Rust is great as long as you don't have to async**
 
@@ -275,8 +245,21 @@ Disclaimer: I am not a Rust expert, but i ve been programming for 25+ years in m
 
 ---
 
-### Post 10
-**r/rust** · score=336 · comments=78 · upvote_ratio=0.93 · age=348d · [permalink](https://reddit.com/r/rust/comments/1lagmig/hot_take_tokio_and_asyncawait_are_great/)
+### Post 7
+**r/rust** · score=340 · comments=29 · upvote_ratio=0.99 · age=2495d · [permalink](https://reddit.com/r/rust/comments/ciy9o3/psa_tokio_hyper_and_hypertls_all_support/)
+
+**PSA: Tokio, Hyper and Hyper-tls all support async/await and std::future on master now!**
+
+I was excited to notice that the core libraries I use (most notably tokio, hyper, hyper-tls) for a little Rust project of mine ([https://github.com/jsdw/weave](https://github.com/jsdw/weave)) now support \`std::future\` and async/await on their master branches. 
+
+As a result, I've been able to throw away all of the futures 0.1 and compatibility layer stuff and migrate fully to the new Futures! At present, this means pointing to github branches rather than cargo packages, but I've not run into any issues doing so, and it's been exciting getting to see what the future holds (pun intended)! 
+
+What libraries are you guys waiting on to support the new std::futures stuff?
+
+---
+
+### Post 8
+**r/rust** · score=337 · comments=78 · upvote_ratio=0.93 · age=348d · [permalink](https://reddit.com/r/rust/comments/1lagmig/hot_take_tokio_and_asyncawait_are_great/)
 
 **Hot take: Tokio and async-await are great.**
 
@@ -290,17 +273,8 @@ Tokio is also 9/10; now that it has ostensibly won the executor wars, wish peopl
 
 ---
 
-### Post 11
-**r/rust** · score=320 · comments=16 · upvote_ratio=1.00 · age=2484d · [permalink](https://reddit.com/r/rust/comments/cnrzb6/ann_tokio_v020alpha1_now_with_async_await/)
-
-**[ANN] Tokio v0.2.0-alpha.1; now with async & await.**
-
-(no body — link/image post)
-
----
-
-### Post 12
-**r/rust** · score=297 · comments=15 · upvote_ratio=0.97 · age=207d · [permalink](https://reddit.com/r/rust/comments/1olokba/async_rust_explained_without_tokio_or_smol/)
+### Post 9
+**r/rust** · score=298 · comments=15 · upvote_ratio=0.97 · age=207d · [permalink](https://reddit.com/r/rust/comments/1olokba/async_rust_explained_without_tokio_or_smol/)
 
 **Async Rust explained without Tokio or Smol**
 
@@ -310,8 +284,8 @@ We go through Pin, Futures, Executors, Wakers  async/awake, Join and common gotc
 
 ---
 
-### Post 13
-**r/rust** · score=280 · comments=46 · upvote_ratio=0.90 · age=1d · [permalink](https://reddit.com/r/rust/comments/1tou27c/13k_lines_of_rust_later_from_toy_compiler_to/)
+### Post 10
+**r/rust** · score=294 · comments=46 · upvote_ratio=0.91 · age=1d · [permalink](https://reddit.com/r/rust/comments/1tou27c/13k_lines_of_rust_later_from_toy_compiler_to/)
 
 **13K Lines of Rust Later: From Toy Compiler to Production Runtime in 90 Days**
 
@@ -346,7 +320,7 @@ Happy to go deep on the suspension mechanism or the inline caches. Feedback welc
 
 ---
 
-### Post 14
+### Post 11
 **r/rust** · score=262 · comments=306 · upvote_ratio=0.84 · age=278d · [permalink](https://reddit.com/r/rust/comments/1mx8izf/does_rust_complexity_ever_bother_you/)
 
 **Does Rust complexity ever bother you?**
@@ -365,35 +339,8 @@ Again this is not to critcize Rust. I like the language. But I feel too many peo
 
 ---
 
-### Post 15
-**r/rust** · score=249 · comments=23 · upvote_ratio=0.98 · age=1623d · [permalink](https://reddit.com/r/rust/comments/ri70lk/my_heart_is_making_a_small_jump_long_awaited/)
-
-**My heart is making a small jump: Long awaited *cough* tokio-rs/console: a debugger for async rust just released initially!**
-
-(no body — link/image post)
-
----
-
-### Post 16
-**r/rust** · score=233 · comments=19 · upvote_ratio=0.97 · age=1390d · [permalink](https://reddit.com/r/rust/comments/whj1zr/fang_async_background_processing_for_rust/)
-
-**Fang, async background processing for Rust**
-
-(no body — link/image post)
-
----
-
-### Post 17
-**r/rust** · score=223 · comments=33 · upvote_ratio=0.99 · age=2324d · [permalink](https://reddit.com/r/rust/comments/ep0mgf/announcing_v02_of_sqlx_the_async_pure_safe_rust/)
-
-**Announcing v0.2 of SQLx (the async, pure, safe Rust SQL crate featuring compile-time checked queries without a DSL), now with support for Tokio, TLS, and transactions**
-
-(no body — link/image post)
-
----
-
-### Post 18
-**r/rust** · score=210 · comments=22 · upvote_ratio=0.97 · age=343d · [permalink](https://reddit.com/r/rust/comments/1lf0bof/rewriting_kafka_in_rust_async_insights_and/)
+### Post 12
+**r/rust** · score=206 · comments=22 · upvote_ratio=0.97 · age=343d · [permalink](https://reddit.com/r/rust/comments/1lf0bof/rewriting_kafka_in_rust_async_insights_and/)
 
 **Rewriting Kafka in Rust Async: Insights and Lessons Learned in Rust**
 
@@ -415,8 +362,8 @@ Below is a concise TL;DR summary.
 
 ---
 
-### Post 19
-**r/rust** · score=182 · comments=49 · upvote_ratio=0.97 · age=2119d · [permalink](https://reddit.com/r/rust/comments/i5hppj/smol_vs_tokio_vs_asyncstd/)
+### Post 13
+**r/rust** · score=181 · comments=49 · upvote_ratio=0.97 · age=2119d · [permalink](https://reddit.com/r/rust/comments/i5hppj/smol_vs_tokio_vs_asyncstd/)
 
 **smol vs tokio vs async-std;**
 
@@ -454,26 +401,8 @@ Thanks for reading; I'm looking forward to being corrected :)
 
 ---
 
-### Post 20
-**r/rust** · score=180 · comments=55 · upvote_ratio=0.98 · age=3584d · [permalink](https://reddit.com/r/rust/comments/4vzomj/announcing_tokio_a_finagle_inspired_network/)
-
-**Announcing Tokio: A Finagle inspired network application framework for Rust.**
-
-(no body — link/image post)
-
----
-
-### Post 21
-**r/rust** · score=151 · comments=27 · upvote_ratio=0.98 · age=2327d · [permalink](https://reddit.com/r/rust/comments/enphc2/an_update_on_rust_database_connectivity_rdbc_and/)
-
-**An update on Rust Database Connectivity (RDBC) and news about the move to Tokio**
-
-(no body — link/image post)
-
----
-
-### Post 22
-**r/rust** · score=147 · comments=61 · upvote_ratio=0.90 · age=983d · [permalink](https://reddit.com/r/rust/comments/16kzqpi/why_is_async_code_in_rust_considered_especially/)
+### Post 14
+**r/rust** · score=150 · comments=61 · upvote_ratio=0.90 · age=983d · [permalink](https://reddit.com/r/rust/comments/16kzqpi/why_is_async_code_in_rust_considered_especially/)
 
 **Why is async code in Rust considered especially hard compared to Go or just threads?**
 
@@ -495,8 +424,8 @@ And why spawning a new thread in Rust (2.) is more difficult or more dangerous (
 
 ---
 
-### Post 23
-**r/rust** · score=141 · comments=30 · upvote_ratio=0.97 · age=3044d · [permalink](https://reddit.com/r/rust/comments/7syxw4/rust_2018_core_embeddedsimd_intermesiate/)
+### Post 15
+**r/rust** · score=136 · comments=30 · upvote_ratio=0.97 · age=3044d · [permalink](https://reddit.com/r/rust/comments/7syxw4/rust_2018_core_embeddedsimd_intermesiate/)
 
 **Rust 2018: Core, Embedded+SIMD, Intermesiate documenation, Async**
 
@@ -572,17 +501,8 @@ I guess this didn't turn out that short! Finally as a bonus point on tooling: as
 
 ---
 
-### Post 24
-**r/rust** · score=115 · comments=135 · upvote_ratio=0.90 · age=3331d · [permalink](https://reddit.com/r/rust/comments/657wfa/moving_to_tcpstream_bye_tokio_adventures_in_rust/)
-
-**Moving to TCPStream, Bye Tokio! – Adventures in Rust**
-
-(no body — link/image post)
-
----
-
-### Post 25
-**r/rust** · score=111 · comments=119 · upvote_ratio=0.80 · age=214d · [permalink](https://reddit.com/r/rust/comments/1ofwjuw/whats_the_usecase_for_tokio_and_async/)
+### Post 16
+**r/rust** · score=106 · comments=119 · upvote_ratio=0.80 · age=214d · [permalink](https://reddit.com/r/rust/comments/1ofwjuw/whats_the_usecase_for_tokio_and_async/)
 
 **What's the use-case for tokio and async ?**
 
@@ -596,22 +516,7 @@ What's async and tokio are for? What am I missing?
 
 ---
 
-### Post 26
-**r/rust** · score=105 · comments=15 · upvote_ratio=0.98 · age=2096d · [permalink](https://reddit.com/r/rust/comments/ijh0mw/oxidizer_a_rust_async_orm_based_on_tokiopostgres/)
-
-**Oxidizer: A rust async orm based on tokio-postgres and refinery**
-
-Hi folks! I've been working with a couple of friends (vandre and davysson) on a Rust orm based on tokio-postgres and refinery.
-
-It's fully async (thanks to tokio-postgres) and has one handy macro to generate the necessary code. It supports relations (many-to-one, many-to-many and one-to-one) and has an experimental migrations support (thanks to refinery).
-
-Please refer to the docs [https://oxidizer.rs/](https://oxidizer.rs/)  and the repo [https://github.com/oxidizer-rs/oxidizer](https://github.com/oxidizer-rs/oxidizer)
-
-This is our first "big" Rust project and I would love to hear feedback from you guys. Where we should improve and which new features it would be nice to include in the future.
-
----
-
-### Post 27
+### Post 17
 **r/rust_gamedev** · score=104 · comments=4 · upvote_ratio=0.95 · age=241d · [permalink](https://reddit.com/r/rust_gamedev/comments/1nsp6j3/i_built_a_godotstyle_nodescene_system_in_rust/)
 
 **I built a Godot-style Node/Scene system in Rust. Here's a look at the API and how it differs from ECS**
@@ -718,26 +623,8 @@ It's been a fantastic learning experience, and the performance for single-thread
 
 ---
 
-### Post 28
-**r/rust** · score=103 · comments=9 · upvote_ratio=0.83 · age=89d · [permalink](https://reddit.com/r/rust/comments/1rgcwsn/the_evolution_of_async_rust_from_tokio_to/)
-
-**The Evolution of Async Rust: From Tokio to High-Level Applications**
-
-(no body — link/image post)
-
----
-
-### Post 29
-**r/rust** · score=102 · comments=30 · upvote_ratio=0.98 · age=2284d · [permalink](https://reddit.com/r/rust/comments/f8s43z/new_version_of_thrussh_ssh_clientserver_library/)
-
-**New version of Thrussh (SSH client+server library in pure Rust) now compatible with async/await and Tokio 0.2**
-
-(no body — link/image post)
-
----
-
-### Post 30
-**r/rust** · score=101 · comments=27 · upvote_ratio=0.95 · age=282d · [permalink](https://reddit.com/r/rust/comments/1mtf9c5/introducing_theta_an_async_actor_framework_for/)
+### Post 18
+**r/rust** · score=103 · comments=27 · upvote_ratio=0.95 · age=282d · [permalink](https://reddit.com/r/rust/comments/1mtf9c5/introducing_theta_an_async_actor_framework_for/)
 
 **Introducing Theta, an async actor framework for Rust**
 
@@ -777,8 +664,23 @@ Would love to hear your thoughts! What features would you want to see in an acto
 
 ---
 
-### Post 31
-**r/rust** · score=97 · comments=43 · upvote_ratio=0.92 · age=785d · [permalink](https://reddit.com/r/rust/comments/1btrw38/kameo_an_async_actor_library_built_on_tokio/)
+### Post 19
+**r/rust** · score=103 · comments=15 · upvote_ratio=0.98 · age=2096d · [permalink](https://reddit.com/r/rust/comments/ijh0mw/oxidizer_a_rust_async_orm_based_on_tokiopostgres/)
+
+**Oxidizer: A rust async orm based on tokio-postgres and refinery**
+
+Hi folks! I've been working with a couple of friends (vandre and davysson) on a Rust orm based on tokio-postgres and refinery.
+
+It's fully async (thanks to tokio-postgres) and has one handy macro to generate the necessary code. It supports relations (many-to-one, many-to-many and one-to-one) and has an experimental migrations support (thanks to refinery).
+
+Please refer to the docs [https://oxidizer.rs/](https://oxidizer.rs/)  and the repo [https://github.com/oxidizer-rs/oxidizer](https://github.com/oxidizer-rs/oxidizer)
+
+This is our first "big" Rust project and I would love to hear feedback from you guys. Where we should improve and which new features it would be nice to include in the future.
+
+---
+
+### Post 20
+**r/rust** · score=98 · comments=43 · upvote_ratio=0.92 · age=785d · [permalink](https://reddit.com/r/rust/comments/1btrw38/kameo_an_async_actor_library_built_on_tokio/)
 
 **Kameo - an Async Actor library built on Tokio**
 
@@ -842,7 +744,7 @@ Finally, Kameo has a concept of ["queries"](https://docs.rs/kameo/latest/kameo/t
 
 ---
 
-### Post 32
+### Post 21
 **r/rust** · score=97 · comments=64 · upvote_ratio=0.94 · age=1175d · [permalink](https://reddit.com/r/rust/comments/11mk07f/is_async_runtime_tokio_overhead_significant_for_a/)
 
 **Is async runtime (Tokio) overhead significant for a "real-time" video stream server?**
@@ -861,8 +763,30 @@ I also appreciate high-level advice and pointers to good learning resources for 
 
 ---
 
-### Post 33
-**r/rust** · score=92 · comments=51 · upvote_ratio=0.83 · age=51d · [permalink](https://reddit.com/r/rust/comments/1sdslqy/distributing_a_closedsource_rust_library_with/)
+### Post 22
+**r/rust** · score=95 · comments=83 · upvote_ratio=0.83 · age=1484d · [permalink](https://reddit.com/r/rust/comments/ui7ayd/why_does_rust_not_have_a_standard_async_runtime/)
+
+**Why does Rust not have a standard async runtime?**
+
+Before Rust, I've used languages that have async capabilities as a part of whatever the runtime it's running in (.NET, NodeJS, Python, Dart). It's the first time that I've used a language that relies on third parties to provide an async runtime. I understand that async runtimes are separated so that it doesn't bloat the resulting binary if you don't need the feature but why does it not have a standard runtime even if you have to install it separately?
+
+---
+
+### Post 23
+**r/rust** · score=89 · comments=0 · upvote_ratio=0.98 · age=233d · [permalink](https://reddit.com/r/rust/comments/1nznj8s/async_rust_with_tokio_io_streams_backpressure/)
+
+**Async Rust with Tokio I/O Streams: Backpressure, Concurrency, and Ergonomics**
+
+I just published a blog post about async I/O in Tokio — covering how backpressure, concurrency, and I/O loops interact under the hood.
+
+If you’ve ever wondered why \`select!\` might block reads, or how to design ergonomic async streams in Rust, this might resonate.
+
+Would love to hear feedback, alternative patterns, or war stories from folks building async systems.
+
+---
+
+### Post 24
+**r/rust** · score=88 · comments=51 · upvote_ratio=0.83 · age=51d · [permalink](https://reddit.com/r/rust/comments/1sdslqy/distributing_a_closedsource_rust_library_with/)
 
 **Distributing a closed-source Rust library with async - is there a viable path?**
 
@@ -896,49 +820,8 @@ Thanks!
 
 ---
 
-### Post 34
-**r/rust** · score=92 · comments=83 · upvote_ratio=0.83 · age=1484d · [permalink](https://reddit.com/r/rust/comments/ui7ayd/why_does_rust_not_have_a_standard_async_runtime/)
-
-**Why does Rust not have a standard async runtime?**
-
-Before Rust, I've used languages that have async capabilities as a part of whatever the runtime it's running in (.NET, NodeJS, Python, Dart). It's the first time that I've used a language that relies on third parties to provide an async runtime. I understand that async runtimes are separated so that it doesn't bloat the resulting binary if you don't need the feature but why does it not have a standard runtime even if you have to install it separately?
-
----
-
-### Post 35
-**r/rust** · score=92 · comments=0 · upvote_ratio=0.98 · age=233d · [permalink](https://reddit.com/r/rust/comments/1nznj8s/async_rust_with_tokio_io_streams_backpressure/)
-
-**Async Rust with Tokio I/O Streams: Backpressure, Concurrency, and Ergonomics**
-
-I just published a blog post about async I/O in Tokio — covering how backpressure, concurrency, and I/O loops interact under the hood.
-
-If you’ve ever wondered why \`select!\` might block reads, or how to design ergonomic async streams in Rust, this might resonate.
-
-Would love to hear feedback, alternative patterns, or war stories from folks building async systems.
-
----
-
-### Post 36
-**r/learnrust** · score=82 · comments=5 · upvote_ratio=0.93 · age=340d · [permalink](https://reddit.com/r/learnrust/comments/1lgyexn/learned_rust_by_building_a_redis_clone_from/)
-
-**Learned Rust by building a Redis clone from scratch.**
-
-I figured the best way to actually *learn* Rust was to build something real, so I decided to make a Redis-like database from scratch. It was a ton of fun and I learned a lot.
-
-I wrote up my whole journey and thought I'd share it here. In the post, I get into some of the tricky (but fun) parts, like:
-
-* Setting up a concurrent TCP server with Tokio.
-* Juggling shared data between async tasks with `Arc<Mutex<T>>`.
-* Figuring out a simple way to save data to disk using a "dirty" flag.
-
-Full article is here if you want to see how it went: [https://medium.com/rustaceans/my-journey-into-rust-building-a-redis-like-in-memory-database-from-scratch-a622c755065d](https://medium.com/rustaceans/my-journey-into-rust-building-a-redis-like-in-memory-database-from-scratch-a622c755065d)
-
-Let me know what you think! Happy to answer any questions about it.
-
----
-
-### Post 37
-**r/rust** · score=78 · comments=79 · upvote_ratio=0.69 · age=3267d · [permalink](https://reddit.com/r/rust/comments/6hkyet/dear_tokio_futures_and_async/)
+### Post 25
+**r/rust** · score=80 · comments=79 · upvote_ratio=0.69 · age=3267d · [permalink](https://reddit.com/r/rust/comments/6hkyet/dear_tokio_futures_and_async/)
 
 **Dear Tokio, futures, and async**
 
@@ -960,8 +843,38 @@ Trying to bake this in to core Rust is uncharacteristically premature.  Iterate 
 
 ---
 
-### Post 38
-**r/rust** · score=76 · comments=0 · upvote_ratio=0.96 · age=422d · [permalink](https://reddit.com/r/rust/comments/1jo8x8e/inside_scylladb_rust_driver_10_a_fully_async/)
+### Post 26
+**r/learnrust** · score=80 · comments=5 · upvote_ratio=0.92 · age=340d · [permalink](https://reddit.com/r/learnrust/comments/1lgyexn/learned_rust_by_building_a_redis_clone_from/)
+
+**Learned Rust by building a Redis clone from scratch.**
+
+I figured the best way to actually *learn* Rust was to build something real, so I decided to make a Redis-like database from scratch. It was a ton of fun and I learned a lot.
+
+I wrote up my whole journey and thought I'd share it here. In the post, I get into some of the tricky (but fun) parts, like:
+
+* Setting up a concurrent TCP server with Tokio.
+* Juggling shared data between async tasks with `Arc<Mutex<T>>`.
+* Figuring out a simple way to save data to disk using a "dirty" flag.
+
+Full article is here if you want to see how it went: [https://medium.com/rustaceans/my-journey-into-rust-building-a-redis-like-in-memory-database-from-scratch-a622c755065d](https://medium.com/rustaceans/my-journey-into-rust-building-a-redis-like-in-memory-database-from-scratch-a622c755065d)
+
+Let me know what you think! Happy to answer any questions about it.
+
+---
+
+### Post 27
+**r/rust** · score=74 · comments=77 · upvote_ratio=0.83 · age=695d · [permalink](https://reddit.com/r/rust/comments/1dsynnr/is_there_any_way_to_actually_debug_async_rust/)
+
+**Is there any way to actually debug async Rust?**
+
+I've been learning Rust for a bit of time using the "From zero to production" book, in which you make a web app, and I'm using the setup of vscodium + rust-analyzer + codelldb. Problem is, debugging any sort of async code (which is ALL code in a backend project), is an absolutely terrible experience: I get thrown out of the current statement into some random macro-expanded tokio code with no ability to look at anything. And no, using dbg! everywhere to dump all variables isn't debugging, not even close.
+
+I may be setting high standards, but I'm coming from .NET where async is the default and debugging async code in all major IDEs (rider, VS) is as normal as sync code, so this is strange to me. The IDE experience overall seems just significantly worse, Rider was on a whole another level compared to vscodium (admittedly, never used vim so can't judge that).
+
+---
+
+### Post 28
+**r/rust** · score=74 · comments=0 · upvote_ratio=0.96 · age=422d · [permalink](https://reddit.com/r/rust/comments/1jo8x8e/inside_scylladb_rust_driver_10_a_fully_async/)
 
 **Inside ScyllaDB Rust Driver 1.0: A Fully Async Shard-Aware CQL Driver Using Tokio**
 
@@ -981,77 +894,8 @@ A look at the engineering challenges and design decisions behind ScyllaDB Rust D
 
 ---
 
-### Post 39
-**r/rust_gamedev** · score=70 · comments=41 · upvote_ratio=0.96 · age=1397d · [permalink](https://reddit.com/r/rust_gamedev/comments/wc53za/learning_rust_udemy_course_giveaway/)
-
-**Learning Rust? Udemy course giveaway.**
-
-I love Rust, and I love collaborating with other Rustaceans! Come join in the fun! If you or your friend, classmate, coworker, family member, or acquaintance have been thinking about learning Rust, now is the time! My courses are short, content-rich, and entertaining (well, at least *I* think so 😉).
-
-In celebration of the [Bevy 0.8 release](https://www.reddit.com/r/rust/comments/wc0sqc/bevy_08/) (today!), I'm repeating [last month's](https://www.reddit.com/r/rust/comments/vk191v/want_to_learn_rust/) giveaway and giving away my courses for free. The courses don't directly use/teach Bevy, but I'm using Bevy for my own indie game dev projects (follow me on [patreon](https://www.patreon.com/nathanstocks) or [twitter](https://twitter.com/nathanstocks) if you are interested in my game progress).
-
-# The Free Stuff
-
-The links below are each good for either 5 days or 1000 redemptions, whichever comes first. Last time we hit the 1000 redemptions in \~4 days, but that was in /r/rust ... so I don't know if we'll get the same exposure in this subreddit.
-
-* [Ultimate Rust Crash Course](https://www.udemy.com/course/ultimate-rust-crash-course/?couponCode=BEVY08) (Free)
-* [Ultimate Rust 2: Intermediate Concepts](https://www.udemy.com/course/ultimate-rust-2/?couponCode=BEVY08) (Free)
-
-P.S. In the past, some folks have told me that they would rather pay full price. If you are that kind of person, then 1) Wow! Thank you! That's super generous of you. And 2) You can use these links to pay full price:  [first course](https://www.udemy.com/course/ultimate-rust-crash-course/?referralCode=AF30FAD8C6CCCC2C94F0), [second course](https://www.udemy.com/course/ultimate-rust-2/?referralCode=8ED694EBE5637F954414).
-
----
-
-### Post 40
-**r/rust** · score=69 · comments=77 · upvote_ratio=0.82 · age=695d · [permalink](https://reddit.com/r/rust/comments/1dsynnr/is_there_any_way_to_actually_debug_async_rust/)
-
-**Is there any way to actually debug async Rust?**
-
-I've been learning Rust for a bit of time using the "From zero to production" book, in which you make a web app, and I'm using the setup of vscodium + rust-analyzer + codelldb. Problem is, debugging any sort of async code (which is ALL code in a backend project), is an absolutely terrible experience: I get thrown out of the current statement into some random macro-expanded tokio code with no ability to look at anything. And no, using dbg! everywhere to dump all variables isn't debugging, not even close.
-
-I may be setting high standards, but I'm coming from .NET where async is the default and debugging async code in all major IDEs (rider, VS) is as normal as sync code, so this is strange to me. The IDE experience overall seems just significantly worse, Rider was on a whole another level compared to vscodium (admittedly, never used vim so can't judge that).
-
----
-
-### Post 41
-**r/rust** · score=67 · comments=11 · upvote_ratio=0.92 · age=995d · [permalink](https://reddit.com/r/rust/comments/16amxqm/rust_chat_server_with_tui_client_an_async/)
-
-**Rust Chat Server with TUI Client: An Async Adventure and Request for Feedback**
-
-## Introduction
-
-Hello Rust community! About a month ago, I started building a chat server and a TUI client to dive into Rust's async and concurrency features. Although it's not a monumental open-source contribution, I hope it serves as a non-trivial, full-stack example in Rust. I'm really looking to improve my skills and would greatly appreciate any insights or feedback from Rustaceans at all levels. Your perspectives are the most valuable part of this project for me.
-
-[Rust Chat Server - Demo](https://i.redd.it/atd5b6tgkfmb1.gif)
-
-## Project Overview
-
-[Yengas/rust-chat-server](https://github.com/Yengas/rust-chat-server) is an anonymous chat server that organizes conversations into a global list of rooms. Similar to Discord but with a twist: it's anonymous, operates on a single server instance, and is ephemeral.
-
-## Chat Server Components
-
-1. **Comms Library**: This component defines events and commands for the server. It takes advantage of Cargo "features" to optionally compile TCP logic, and employs [Tokio Streams](https://tokio.rs/tokio/tutorial/streams) for robust, cancel-safe event and command streams.
-2. **Server Binary**: Inspired by the Actor model, this server handles multi-room chats and orchestrates both room and user session management through distinct modules.
-3. **TUI Client**: This terminal-based UI cleanly separates state management from rendering. Utilizing [Flux Architecture](https://facebookarchive.github.io/flux/docs/in-depth-overview/) principles and [ratatui-org/ratatui](https://github.com/ratatui-org/ratatui) for rendering.
-
-I tried to maintain a strict architecture matching my use-case, instead of aiming for something generic. This approach allowed for a meaningful separation of concerns without additional complexity. I did not worry about scaling the server horizontally nor implementing the actor model / flux architecture perfectly.
-
-## Experience and Performance
-
-* Rust met my expectations by offering a syntax reminiscent of Typescript and Scala, along with asynchronous capabilities like green threads and channels similar to Golang. Meanwhile, it provided memory usage and binary footprint better than most of the languages I've worked with.
-* The notion of cancel safety in asynchronous programming was new and surprising, though it didn't make things overly complicated.
-* TUI development proved more time-consuming than anticipated. Being accustomed to web and React programming, structuring the TUI was a different ball game.
-* On the performance front, I ran stress tests locally on my M2 Pro. Despite running stress test binary, server and TUI on the same machine; Rust and Tokio handled over 10k users. On a 4$ DigitalOcean VPS, I achieved **500k writes** and **1M reads**  (per minute) at 100% CPU utilization, running the stress test from another VPS.
-
-## Conclusion
-
-Due to my focus on immutability and message-passing, coding in Rust felt quite similar to my experiences with Typescript, Scala, and Golang. I'm really curious how those more experienced in Rust would tackle a similar project. I'm definitely looking forward to your insights on architecture, code structure, and quality!
-
-Cheers!
-
----
-
-### Post 42
-**r/rust** · score=66 · comments=32 · upvote_ratio=0.86 · age=1106d · [permalink](https://reddit.com/r/rust/comments/13k2muf/in_rust_future_is_known_to_be_lazy_is_it_specific/)
+### Post 29
+**r/rust** · score=72 · comments=32 · upvote_ratio=0.87 · age=1106d · [permalink](https://reddit.com/r/rust/comments/13k2muf/in_rust_future_is_known_to_be_lazy_is_it_specific/)
 
 **In Rust, Future is known to be lazy. Is it specific to tokio runtime?**
 
@@ -1097,35 +941,66 @@ void main() async {
 
 ---
 
-### Post 43
-**r/rust** · score=66 · comments=21 · upvote_ratio=0.95 · age=1498d · [permalink](https://reddit.com/r/rust/comments/u7xx0n/how_to_use_async_rust_for_nonio_tasks/)
+### Post 30
+**r/rust_gamedev** · score=70 · comments=41 · upvote_ratio=0.96 · age=1397d · [permalink](https://reddit.com/r/rust_gamedev/comments/wc53za/learning_rust_udemy_course_giveaway/)
 
-**How to use async Rust for non-IO tasks?**
+**Learning Rust? Udemy course giveaway.**
 
-I'm working on a project that requires lots of small simulations to share a big shared resource: a GPU. Each similation repeatedly has a small job it wants to run, but it's more efficient if these jobs are batched before being sent off. Each simulation also has some CPU runtime cost to prepare the next job, so these should be run on a small threadpool. The GPU processing is a lot like IO, the CPU just has to sit around and wait for the result.
+I love Rust, and I love collaborating with other Rustaceans! Come join in the fun! If you or your friend, classmate, coworker, family member, or acquaintance have been thinking about learning Rust, now is the time! My courses are short, content-rich, and entertaining (well, at least *I* think so 😉).
 
-For some sense of scale, there are about 8 CPU cores running a total of 4000 jobs, and the GPU thread waits until there are 1024 jobs ready to go. I've got this system to work by manually writing out state machines and a bunch of crossbeam channel communication, but the code is a bit of a mess to say the least.
+In celebration of the [Bevy 0.8 release](https://www.reddit.com/r/rust/comments/wc0sqc/bevy_08/) (today!), I'm repeating [last month's](https://www.reddit.com/r/rust/comments/vk191v/want_to_learn_rust/) giveaway and giving away my courses for free. The courses don't directly use/teach Bevy, but I'm using Bevy for my own indie game dev projects (follow me on [patreon](https://www.patreon.com/nathanstocks) or [twitter](https://twitter.com/nathanstocks) if you are interested in my game progress).
 
-This seems exactly what async was designed for: multiplexing lots of small tasks onto a couple of threads in order to hide "IO" latency, while keeping the code almost as readable as blocking code.
+# The Free Stuff
 
-I'm not sure how to actually go about implementing this: Most resources I find are about starting to use eg. tokio, its build-in threadpool and io worker threads, its existing futures etc. I'm not sure this is what I actually need, since I'm not doing any real IO. I should at least write my own Future, probably Waker, but do I need to write a thread pool that runs the tasks from scratch as well?
+The links below are each good for either 5 days or 1000 redemptions, whichever comes first. Last time we hit the 1000 redemptions in \~4 days, but that was in /r/rust ... so I don't know if we'll get the same exposure in this subreddit.
 
-In short, I'm looking for some resources or a starting point on how to set up a more custom async system.
+* [Ultimate Rust Crash Course](https://www.udemy.com/course/ultimate-rust-crash-course/?couponCode=BEVY08) (Free)
+* [Ultimate Rust 2: Intermediate Concepts](https://www.udemy.com/course/ultimate-rust-2/?couponCode=BEVY08) (Free)
 
-**Edit:**
-
-It turns out everything was a lot simpler than I expected. tokio has `tokio::sync::oneshot::channel`, which easily allows you to communicate between a simple blocking thread that handles the GPU execution, and the async world.  This means it's not necessary to write a custom runtime, or even a Waker or Future at all. The futures crate has something similar if you want to avoid using tokio.
-
-This small demo seems to work great: https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&gist=23d94a7a29da67ed1bcb192e5a5830a7. I use the runtime builder so I can opt-out of the default IO and time theads tokio spawns.
-
-This still requires a dedicated thread to block on the GPU and job collection, but that's fine since in practice you want only one or a few threads communicating with the GPU anyway.
-
-Thanks everyone for the help!
+P.S. In the past, some folks have told me that they would rather pay full price. If you are that kind of person, then 1) Wow! Thank you! That's super generous of you. And 2) You can use these links to pay full price:  [first course](https://www.udemy.com/course/ultimate-rust-crash-course/?referralCode=AF30FAD8C6CCCC2C94F0), [second course](https://www.udemy.com/course/ultimate-rust-2/?referralCode=8ED694EBE5637F954414).
 
 ---
 
-### Post 44
-**r/rust** · score=64 · comments=11 · upvote_ratio=0.96 · age=838d · [permalink](https://reddit.com/r/rust/comments/1amnbhp/asyncif_proofofconcept_async_keyword_generics_in/)
+### Post 31
+**r/rust** · score=69 · comments=11 · upvote_ratio=0.93 · age=995d · [permalink](https://reddit.com/r/rust/comments/16amxqm/rust_chat_server_with_tui_client_an_async/)
+
+**Rust Chat Server with TUI Client: An Async Adventure and Request for Feedback**
+
+## Introduction
+
+Hello Rust community! About a month ago, I started building a chat server and a TUI client to dive into Rust's async and concurrency features. Although it's not a monumental open-source contribution, I hope it serves as a non-trivial, full-stack example in Rust. I'm really looking to improve my skills and would greatly appreciate any insights or feedback from Rustaceans at all levels. Your perspectives are the most valuable part of this project for me.
+
+[Rust Chat Server - Demo](https://i.redd.it/atd5b6tgkfmb1.gif)
+
+## Project Overview
+
+[Yengas/rust-chat-server](https://github.com/Yengas/rust-chat-server) is an anonymous chat server that organizes conversations into a global list of rooms. Similar to Discord but with a twist: it's anonymous, operates on a single server instance, and is ephemeral.
+
+## Chat Server Components
+
+1. **Comms Library**: This component defines events and commands for the server. It takes advantage of Cargo "features" to optionally compile TCP logic, and employs [Tokio Streams](https://tokio.rs/tokio/tutorial/streams) for robust, cancel-safe event and command streams.
+2. **Server Binary**: Inspired by the Actor model, this server handles multi-room chats and orchestrates both room and user session management through distinct modules.
+3. **TUI Client**: This terminal-based UI cleanly separates state management from rendering. Utilizing [Flux Architecture](https://facebookarchive.github.io/flux/docs/in-depth-overview/) principles and [ratatui-org/ratatui](https://github.com/ratatui-org/ratatui) for rendering.
+
+I tried to maintain a strict architecture matching my use-case, instead of aiming for something generic. This approach allowed for a meaningful separation of concerns without additional complexity. I did not worry about scaling the server horizontally nor implementing the actor model / flux architecture perfectly.
+
+## Experience and Performance
+
+* Rust met my expectations by offering a syntax reminiscent of Typescript and Scala, along with asynchronous capabilities like green threads and channels similar to Golang. Meanwhile, it provided memory usage and binary footprint better than most of the languages I've worked with.
+* The notion of cancel safety in asynchronous programming was new and surprising, though it didn't make things overly complicated.
+* TUI development proved more time-consuming than anticipated. Being accustomed to web and React programming, structuring the TUI was a different ball game.
+* On the performance front, I ran stress tests locally on my M2 Pro. Despite running stress test binary, server and TUI on the same machine; Rust and Tokio handled over 10k users. On a 4$ DigitalOcean VPS, I achieved **500k writes** and **1M reads**  (per minute) at 100% CPU utilization, running the stress test from another VPS.
+
+## Conclusion
+
+Due to my focus on immutability and message-passing, coding in Rust felt quite similar to my experiences with Typescript, Scala, and Golang. I'm really curious how those more experienced in Rust would tackle a similar project. I'm definitely looking forward to your insights on architecture, code structure, and quality!
+
+Cheers!
+
+---
+
+### Post 32
+**r/rust** · score=65 · comments=11 · upvote_ratio=0.96 · age=838d · [permalink](https://reddit.com/r/rust/comments/1amnbhp/asyncif_proofofconcept_async_keyword_generics_in/)
 
 **async-if: proof-of-concept "async keyword generics" in stable Rust**
 
@@ -1154,8 +1029,8 @@ You can see how it's implemented [here](https://github.com/71/async-if). I'm cur
 
 ---
 
-### Post 45
-**r/rust_gamedev** · score=64 · comments=12 · upvote_ratio=0.98 · age=277d · [permalink](https://reddit.com/r/rust_gamedev/comments/1my52m2/insights_from_shipping_a_realtime_strategy_game/)
+### Post 33
+**r/rust_gamedev** · score=64 · comments=12 · upvote_ratio=0.99 · age=277d · [permalink](https://reddit.com/r/rust_gamedev/comments/1my52m2/insights_from_shipping_a_realtime_strategy_game/)
 
 **Insights from Shipping a Real-Time Strategy Game with Rust**
 
@@ -1241,8 +1116,35 @@ That’s as much as I could think of, for now. It was mostly a lot of fun, makin
 
 ---
 
-### Post 46
-**r/rust** · score=59 · comments=8 · upvote_ratio=0.95 · age=1174d · [permalink](https://reddit.com/r/rust/comments/11nyax9/bridging_async_and_sync_rust_code_a_lesson/)
+### Post 34
+**r/rust** · score=62 · comments=21 · upvote_ratio=0.94 · age=1498d · [permalink](https://reddit.com/r/rust/comments/u7xx0n/how_to_use_async_rust_for_nonio_tasks/)
+
+**How to use async Rust for non-IO tasks?**
+
+I'm working on a project that requires lots of small simulations to share a big shared resource: a GPU. Each similation repeatedly has a small job it wants to run, but it's more efficient if these jobs are batched before being sent off. Each simulation also has some CPU runtime cost to prepare the next job, so these should be run on a small threadpool. The GPU processing is a lot like IO, the CPU just has to sit around and wait for the result.
+
+For some sense of scale, there are about 8 CPU cores running a total of 4000 jobs, and the GPU thread waits until there are 1024 jobs ready to go. I've got this system to work by manually writing out state machines and a bunch of crossbeam channel communication, but the code is a bit of a mess to say the least.
+
+This seems exactly what async was designed for: multiplexing lots of small tasks onto a couple of threads in order to hide "IO" latency, while keeping the code almost as readable as blocking code.
+
+I'm not sure how to actually go about implementing this: Most resources I find are about starting to use eg. tokio, its build-in threadpool and io worker threads, its existing futures etc. I'm not sure this is what I actually need, since I'm not doing any real IO. I should at least write my own Future, probably Waker, but do I need to write a thread pool that runs the tasks from scratch as well?
+
+In short, I'm looking for some resources or a starting point on how to set up a more custom async system.
+
+**Edit:**
+
+It turns out everything was a lot simpler than I expected. tokio has `tokio::sync::oneshot::channel`, which easily allows you to communicate between a simple blocking thread that handles the GPU execution, and the async world.  This means it's not necessary to write a custom runtime, or even a Waker or Future at all. The futures crate has something similar if you want to avoid using tokio.
+
+This small demo seems to work great: https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&gist=23d94a7a29da67ed1bcb192e5a5830a7. I use the runtime builder so I can opt-out of the default IO and time theads tokio spawns.
+
+This still requires a dedicated thread to block on the GPU and job collection, but that's fine since in practice you want only one or a few threads communicating with the GPU anyway.
+
+Thanks everyone for the help!
+
+---
+
+### Post 35
+**r/rust** · score=58 · comments=8 · upvote_ratio=0.95 · age=1174d · [permalink](https://reddit.com/r/rust/comments/11nyax9/bridging_async_and_sync_rust_code_a_lesson/)
 
 **Bridging Async and Sync Rust Code - A lesson learned while working with Tokio**
 
@@ -1268,50 +1170,7 @@ If you want to find a cool Rust project that is friendly for new starters to con
 
 ---
 
-### Post 47
-**r/rust** · score=57 · comments=15 · upvote_ratio=0.81 · age=1242d · [permalink](https://reddit.com/r/rust/comments/100oasp/an_idea_to_make_async_rust_more_intuitive_for/)
-
-**An idea to make async Rust more intuitive for beginners**
-
-My company has been adopting Rust, making heavy use of async and streams. I keep getting frustration from newer engineers at one particular pattern, that intuitively feels like it should work.
-
-Here's a simple example:
-
-    async fn print_async(message: &str) {
-        tokio::task::spawn(async {
-            println!("{message}");
-        })
-        .await
-        .unwrap();
-    }
-
-The problem is that tokio's spawn function requires the future to be `'static`. This feels frustrating, as it's easy to think "I await right there in the function, so message will live long enough!"
-
-## A possible solution?
-
-I'm not even sure if this would be feasible, but could we add a way for the spawn function to associate the lifetime of the input future with the returned `JoinHandle`?
-
-Instead of this:
-
-    pub fn spawn<T>(future: T) -> JoinHandle<T::Output>
-    where
-        T: Future + Send + 'static,
-        T::Output: Send + 'static;
-
-The signature might be something like this:
-
-    pub fn spawn<T>(future: T) -> JoinHandle<T::Output>
-    where
-        T: Future + Send + 'await,
-        T::Output: Send + 'await;
-
-The idea being that a reserved `'await` lifetime signals to rust that the future must live long enough for the returned `JoinHandle` to be awaited.  (We'd of course need to handle multiple return types, IntoFuture, and other problems, this syntax is just to convey the concept)
-
-Something like this would be especially useful when working with streams, and would hopefully fill another of those "it feels like this should work" moments.
-
----
-
-### Post 48
+### Post 36
 **r/rust** · score=55 · comments=10 · upvote_ratio=0.91 · age=329d · [permalink](https://reddit.com/r/rust/comments/1lqfla2/i_just_integrated_tokio_async_power_into_godot/)
 
 **I just integrated tokio async power into Godot Engine**
@@ -1391,31 +1250,51 @@ This implementation establishes async functions as a first-class feature in gdex
 
 ---
 
-### Post 49
-**r/rust** · score=54 · comments=9 · upvote_ratio=0.92 · age=1319d · [permalink](https://reddit.com/r/rust/comments/y5p1i0/puff_a_framework_for_making_it_seamless_to_build/)
+### Post 37
+**r/rust** · score=54 · comments=15 · upvote_ratio=0.81 · age=1242d · [permalink](https://reddit.com/r/rust/comments/100oasp/an_idea_to_make_async_rust_more_intuitive_for/)
 
-**Puff - A Framework for making it seamless to build a hybrid Rust/Python/Django application using greenlets and Tokio**
+**An idea to make async Rust more intuitive for beginners**
 
-https://github.com/hansonkd/puff
+My company has been adopting Rust, making heavy use of async and streams. I keep getting frustration from newer engineers at one particular pattern, that intuitively feels like it should work.
 
-Hello all, I wanted to share with you my experiment for the past few months. It's an attempt at unifying Rust and Python into a harmonious single framework with clear boundaries and safety. Puff has multi-node PubSub, WSGI, Redis, Postgres compatible Python libraries implemented in Rust built in.
+Here's a simple example:
 
-The idea of Puff is that Python has some very mature web frameworks and ORMs like Django that can manage the database tables, generate Admin interfaces, and have lots and lots of documentation. So Puff wants to utilize those Python libraries, but provide a convenient way to optimize the critical part of the app without a bunch of tooling overhead. This framework provides structure to make this happen seamlessly.
+    async fn print_async(message: &str) {
+        tokio::task::spawn(async {
+            println!("{message}");
+        })
+        .await
+        .unwrap();
+    }
 
-Puff makes 100% of python packages and 100% of rust packages compatible with each other and only a line of code away.
+The problem is that tokio's spawn function requires the future to be `'static`. This feels frustrating, as it's easy to think "I await right there in the function, so message will live long enough!"
 
-At a high level, Puff runs python multiple concurrent functions on one thread using Greenlets and relies on Rusts' Tokio family of async functions to do any IO or blocking operations.
+## A possible solution?
 
-Puff can run an Axum server which can intercept requests in Rust before they make it to your WSGI application.
+I'm not even sure if this would be feasible, but could we add a way for the spawn function to associate the lifetime of the input future with the returned `JoinHandle`?
 
-A killer feature of Puff is the powerful GraphQL engine. Puff's GraphQL interface allows you to return Django queries as SQL strings and offload all computation of the resulting data structures onto Tokio. Subscriptions with websockets are supported.
+Instead of this:
 
-So far this is just an experiment, but I'm really excited about the potential. Rust and Python go together like peanut butter and jelly.
+    pub fn spawn<T>(future: T) -> JoinHandle<T::Output>
+    where
+        T: Future + Send + 'static,
+        T::Output: Send + 'static;
+
+The signature might be something like this:
+
+    pub fn spawn<T>(future: T) -> JoinHandle<T::Output>
+    where
+        T: Future + Send + 'await,
+        T::Output: Send + 'await;
+
+The idea being that a reserved `'await` lifetime signals to rust that the future must live long enough for the returned `JoinHandle` to be awaited.  (We'd of course need to handle multiple return types, IntoFuture, and other problems, this syntax is just to convey the concept)
+
+Something like this would be especially useful when working with streams, and would hopefully fill another of those "it feels like this should work" moments.
 
 ---
 
-### Post 50
-**r/rust_gamedev** · score=52 · comments=56 · upvote_ratio=0.97 · age=2236d · [permalink](https://reddit.com/r/rust_gamedev/comments/fzuv71/two_new_gamedev_libraries_turbulence_and_goggles/)
+### Post 38
+**r/rust_gamedev** · score=54 · comments=56 · upvote_ratio=0.97 · age=2236d · [permalink](https://reddit.com/r/rust_gamedev/comments/fzuv71/two_new_gamedev_libraries_turbulence_and_goggles/)
 
 **Two new gamedev libraries: 'turbulence' and 'goggles'**
 
@@ -1433,52 +1312,8 @@ Any questions or feedback is welcome!
 
 ---
 
-### Post 51
-**r/rust** · score=51 · comments=5 · upvote_ratio=0.95 · age=101d · [permalink](https://reddit.com/r/rust/comments/1r5cpml/i_built_tokiofsm_proc_macro_for_compiletime/)
-
-**I built tokio-fsm: proc macro for compile-time validated async state machines**
-
-Tired of writing the same event loop + channel + timeout boilerplate for every stateful async workflow. tokio-fsm discovers states/events from your code and validates transitions at compile time. I am inspired by the work I found myself doing recently and thought there is a gap, plus I love compile-time macros.
-
-```rust
-#[fsm(initial = Idle)]
-impl Connection {
-    type Context = ConnectionCtx;
-    type Error = std::io::Error;
-
-    #[on(state = Idle, event = Connect)]
-    async fn start(&mut self) -> Transition<Connecting> {
-        Transition::to(Connecting)
-    }
-
-    #[on(state = Connecting, event = Success)]
-    #[state_timeout(duration = "30s")]
-    async fn connected(&mut self) -> Transition<Active> {
-        Transition::to(Active)
-    }
-}
-```
-
-Invalid transitions = compile errors. Unreachable states = compile errors. Built-in timeouts, channels, background tasks.
-
-**Realistic example:** [Axum order processing](https://github.com/abhishekshree/tokio-fsm/tree/main/examples/axum_fsm) showing multi-instance FSM management via HTTP.
-
-- Crates: https://crates.io/crates/tokio-fsm
-- Docs: https://docs.rs/tokio-fsm
-- Repo: https://github.com/abhishekshree/tokio-fsm
-
-**Looking for feedback on:**
-
-- API ergonomics (does `#[on(state = X, event = Y)]` feel natural?)
-- Missing features for real-world usage
-- Documentation gaps
-
-Issues/PRs welcome. Still learning Rust ecosystem best practices.
-
----
-
-### Post 52
-**r/rust** · score=51 · comments=32 · upvote_ratio=0.81 · age=368d · [permalink](https://reddit.com/r/rust/comments/1kukn9r/tokio_async_slow/)
+### Post 39
+**r/rust** · score=53 · comments=32 · upvote_ratio=0.82 · age=368d · [permalink](https://reddit.com/r/rust/comments/1kukn9r/tokio_async_slow/)
 
 **Tokio async slow?**
 
@@ -1495,8 +1330,8 @@ Here is result of my benchmark:
 
 ---
 
-### Post 53
-**r/rust** · score=50 · comments=7 · upvote_ratio=0.93 · age=1086d · [permalink](https://reddit.com/r/rust/comments/142shj8/best_practice_for_constraining_an_async_block_to/)
+### Post 40
+**r/rust** · score=53 · comments=7 · upvote_ratio=0.96 · age=1086d · [permalink](https://reddit.com/r/rust/comments/142shj8/best_practice_for_constraining_an_async_block_to/)
 
 **Best practice for constraining an `async` block to a single thread when using Tokio?**
 
@@ -1551,8 +1386,185 @@ tokio::task::spawn_blocking({
 
 ---
 
-### Post 54
-**r/rust** · score=49 · comments=4 · upvote_ratio=0.93 · age=64d · [permalink](https://reddit.com/r/rust/comments/1s290fd/i_written_a_collection_of_miniassignments_with/)
+### Post 41
+**r/rust** · score=53 · comments=9 · upvote_ratio=0.93 · age=1319d · [permalink](https://reddit.com/r/rust/comments/y5p1i0/puff_a_framework_for_making_it_seamless_to_build/)
+
+**Puff - A Framework for making it seamless to build a hybrid Rust/Python/Django application using greenlets and Tokio**
+
+https://github.com/hansonkd/puff
+
+Hello all, I wanted to share with you my experiment for the past few months. It's an attempt at unifying Rust and Python into a harmonious single framework with clear boundaries and safety. Puff has multi-node PubSub, WSGI, Redis, Postgres compatible Python libraries implemented in Rust built in.
+
+The idea of Puff is that Python has some very mature web frameworks and ORMs like Django that can manage the database tables, generate Admin interfaces, and have lots and lots of documentation. So Puff wants to utilize those Python libraries, but provide a convenient way to optimize the critical part of the app without a bunch of tooling overhead. This framework provides structure to make this happen seamlessly.
+
+Puff makes 100% of python packages and 100% of rust packages compatible with each other and only a line of code away.
+
+At a high level, Puff runs python multiple concurrent functions on one thread using Greenlets and relies on Rusts' Tokio family of async functions to do any IO or blocking operations.
+
+Puff can run an Axum server which can intercept requests in Rust before they make it to your WSGI application.
+
+A killer feature of Puff is the powerful GraphQL engine. Puff's GraphQL interface allows you to return Django queries as SQL strings and offload all computation of the resulting data structures onto Tokio. Subscriptions with websockets are supported.
+
+So far this is just an experiment, but I'm really excited about the potential. Rust and Python go together like peanut butter and jelly.
+
+---
+
+### Post 42
+**r/rust** · score=51 · comments=5 · upvote_ratio=0.96 · age=101d · [permalink](https://reddit.com/r/rust/comments/1r5cpml/i_built_tokiofsm_proc_macro_for_compiletime/)
+
+**I built tokio-fsm: proc macro for compile-time validated async state machines**
+
+Tired of writing the same event loop + channel + timeout boilerplate for every stateful async workflow. tokio-fsm discovers states/events from your code and validates transitions at compile time. I am inspired by the work I found myself doing recently and thought there is a gap, plus I love compile-time macros.
+
+```rust
+#[fsm(initial = Idle)]
+impl Connection {
+    type Context = ConnectionCtx;
+    type Error = std::io::Error;
+
+    #[on(state = Idle, event = Connect)]
+    async fn start(&mut self) -> Transition<Connecting> {
+        Transition::to(Connecting)
+    }
+
+    #[on(state = Connecting, event = Success)]
+    #[state_timeout(duration = "30s")]
+    async fn connected(&mut self) -> Transition<Active> {
+        Transition::to(Active)
+    }
+}
+```
+
+Invalid transitions = compile errors. Unreachable states = compile errors. Built-in timeouts, channels, background tasks.
+
+**Realistic example:** [Axum order processing](https://github.com/abhishekshree/tokio-fsm/tree/main/examples/axum_fsm) showing multi-instance FSM management via HTTP.
+
+- Crates: https://crates.io/crates/tokio-fsm
+- Docs: https://docs.rs/tokio-fsm
+- Repo: https://github.com/abhishekshree/tokio-fsm
+
+**Looking for feedback on:**
+
+- API ergonomics (does `#[on(state = X, event = Y)]` feel natural?)
+- Missing features for real-world usage
+- Documentation gaps
+
+Issues/PRs welcome. Still learning Rust ecosystem best practices.
+
+---
+
+### Post 43
+**r/rust** · score=47 · comments=10 · upvote_ratio=0.95 · age=1290d · [permalink](https://reddit.com/r/rust/comments/yv1r0x/i_wrote_a_status_bar_generator_to_learn_async/)
+
+**I wrote a status bar generator to learn async Rust, and Rust continues to amaze me**
+
+You can see the source code [here](https://github.com/julianandrews/yablocks). It's a tool for generating status bar output for text-based status bars like [dzen2](https://github.com/minos-org/dzen2), [xmobar](https://codeberg.org/xmobar/xmobar), or [lemonbar](https://github.com/LemonBoy/bar). Feedback welcome!
+
+I've been programming in Rust a lot lately for hobby projects, but have a lot more experience working with Python, Typescript, and C++. There is zero chance I could have written anything half as reliable and correct any of those languages even given twice the time.
+
+Highlights:
+
+- Between `tokio` and `futures` I was able to write an event based system to handle data from any number of sources that was concise, efficient and easy to reason about.
+- Rust bindings on low-ish level libraries like `rtnetlink` or `libpulse-binding` made it possible for me to discover and use the APIs mostly by looking at the types exposed on docs.rs. I shudder at the thought of trying to handle netlink messages without Rust's help.
+- The borrow checker prevented me from making a ton of mistakes while implementing the pulse audio volume monitor. In C++ my code would have had some serious bugs, it would have taken me days to fix them, and I never would have been very confident I was doing it right. Pulse audio is complex and unforgiving, but Rust made it manageable.
+- `serde` + `toml` made writing and parsing complicated config a joy.
+
+I expected writing this in Rust to be a good experience, but I'm still shocked by just how easy it was. I've got exactly the program I set out to write, it works really well, and about the only downside is that I want to keep fiddling, but the program is pretty much just done. I've got nothing left to fiddle with!
+
+---
+
+### Post 44
+**r/rust** · score=44 · comments=50 · upvote_ratio=0.87 · age=22d · [permalink](https://reddit.com/r/rust/comments/1t47l6y/rewriting_a_production_nodejs_backend_in_rust/)
+
+**Rewriting a production Node.js backend in Rust (Axum + Tokio) — good idea for learning?**
+
+Hi all,
+
+I’m currently learning Rust and want to go beyond exercises and toy problems by working on something real.
+
+I’ve already built a Medium-style blogging platform with a Node.js/Express backend. It includes things like Redis caching, background jobs (for syncing view counts), OAuth 2.0 authentication, and media handling via Cloudinary. The system is live and working well.
+
+Instead of starting a fresh Rust project, I’m considering **rebuilding the backend using Axum + Tokio** as a way to deeply understand async Rust in a real-world scenario.
+
+My goal isn’t to fix performance issues — it’s to learn how Rust handles:
+
+* async execution and concurrency
+* state management in a web server
+* error handling compared to Node.js
+* structuring a production-style backend
+
+A few things I’m unsure about:
+
+* Is rewriting an existing, working project a good way to learn Rust, or would starting from scratch be more effective?
+* For those who’ve used Axum, are there any gotchas when coming from an Express/Node.js background?
+* How different (or difficult) is async Rust compared to async/await in JavaScript in practice?
+* Would you recommend rethinking the architecture entirely, or trying a closer “translation” first and iterating?
+
+For reference:
+
+* Live project: [https://dev-blog-post.vercel.app](https://dev-blog-post.vercel.app/)
+* Repo: [https://github.com/Halloloid/Dev-Blog-Post](https://github.com/Halloloid/Dev-Blog-Post)
+
+Would really appreciate honest feedback — even if the answer is ***this approach isn’t worth it***.
+
+Thanks!
+
+---
+
+### Post 45
+**r/rust** · score=44 · comments=25 · upvote_ratio=0.87 · age=22d · [permalink](https://reddit.com/r/rust/comments/1t4oo77/portable_async_rust_abstraction_as_a_complement/)
+
+**Portable Async Rust: abstraction as a complement to standardization**
+
+I consult R&D teams on tech strategy. For them the biggest pain point seems to be vendor lock-in, they don't want to put serious money into something they don't own as a whole. And their common answer to that problem is *abstraction*.
+
+This is the point where I used to heavily disagree, because I think we live in a world of over-abstraction at scale. Engineers build wrappers of wrappers of wrappers, and very soon we end up wrapped.
+
+That doesn't correlate with my understanding of efficiency. From an efficiency standpoint there's only one real answer to vendor lock-in: **standardization**.
+
+So I built a proof of concept around the question: *can abstraction be a complement to standardization, instead of a substitute for it?*
+
+The bet: don't stack abstractions on top of other abstractions. Abstract on top of a **standard**. In async Rust, that standard is the `Future` trait. Tokio, Embassy and WASM all implement it. A thin trait layer over that one shared standard should be enough to make a single codebase portable across all three, with zero runtime cost.
+
+# Proof of Concept
+
+Four traits, no platform dependencies: `RuntimeAdapter` (identity), `Spawn` (task creation), `TimeOps` (clocks and sleep), `Logger` (structured output). A generic `Runtime` trait glues them together and is monomorphized away at compile time.
+
+Portable code never imports a concrete adapter. It receives a `RuntimeContext<R>` and uses accessors:
+
+    /// This async fn compiles unchanged for Tokio, Embassy and WASM.
+    /// `R: Runtime` is the only bound. No platform imports.
+    async fn heartbeat<R: Runtime>(ctx: RuntimeContext<R>) {
+        let time = ctx.time();
+        let log  = ctx.log();
+        
+        let start = time.now();
+        loop {
+            time.sleep(time.secs(5)).await;
+            let uptime = time.duration_since(time.now(), start);
+            log.info(&format!("alive — uptime: {:?}", uptime));
+        }
+    }
+
+`ctx.time().sleep(...)` resolves at compile time to `tokio::time::sleep` or `embassy_time::Timer::after` — no dynamic dispatch, no vtable. The abstraction disappears in the binary.
+
+Two trade-offs I'm not yet happy with:
+
+1. `Send + Sync` **bounds leak into single-threaded targets.** The traits are designed for the most demanding target (multi-threaded Tokio), so Embassy and WASM need scoped `unsafe impl Send/Sync` in their adapter crates, justified by the single-threaded executor contract.
+2. **Dynamic spawning on a static executor.** Embassy is statically declared by design (`#[embassy_executor::task]`, fixed pool size). To accept arbitrary boxed futures we use a generic task runner with `Pin::new_unchecked` — sound because the boxed future is owned and never moved after pinning, but it does push against Embassy's idiom.
+
+The cleaner long-term fix for both is upstream: a `Spawn` abstraction in the `futures` ecosystem and Embassy gaining a dynamic task variant. Until then, the adapter layer carries the weight.
+
+The PoC is open source. Happy to share the repo and the running setup — ~~DM me~~.
+
+**Edit:** repo for those asking, the Embassy adapter is the most interesting one (where the static-pool trade-off shows up): [https://github.com/aimdb-dev/aimdb/tree/main/aimdb-embassy-adapter/src](https://github.com/aimdb-dev/aimdb/tree/main/aimdb-embassy-adapter/src)
+
+What's your take on *abstraction as a complement to standardization?*
+
+---
+
+### Post 46
+**r/rust** · score=44 · comments=4 · upvote_ratio=0.90 · age=64d · [permalink](https://reddit.com/r/rust/comments/1s290fd/i_written_a_collection_of_miniassignments_with/)
 
 **I written a collection of mini-assignments with solutions for learning Tokio and async Rust**
 
@@ -1609,136 +1621,8 @@ The solutions are posted, but you should try to implement them yourself first! :
 
 ---
 
-### Post 55
-**r/rust** · score=48 · comments=10 · upvote_ratio=0.93 · age=1290d · [permalink](https://reddit.com/r/rust/comments/yv1r0x/i_wrote_a_status_bar_generator_to_learn_async/)
-
-**I wrote a status bar generator to learn async Rust, and Rust continues to amaze me**
-
-You can see the source code [here](https://github.com/julianandrews/yablocks). It's a tool for generating status bar output for text-based status bars like [dzen2](https://github.com/minos-org/dzen2), [xmobar](https://codeberg.org/xmobar/xmobar), or [lemonbar](https://github.com/LemonBoy/bar). Feedback welcome!
-
-I've been programming in Rust a lot lately for hobby projects, but have a lot more experience working with Python, Typescript, and C++. There is zero chance I could have written anything half as reliable and correct any of those languages even given twice the time.
-
-Highlights:
-
-- Between `tokio` and `futures` I was able to write an event based system to handle data from any number of sources that was concise, efficient and easy to reason about.
-- Rust bindings on low-ish level libraries like `rtnetlink` or `libpulse-binding` made it possible for me to discover and use the APIs mostly by looking at the types exposed on docs.rs. I shudder at the thought of trying to handle netlink messages without Rust's help.
-- The borrow checker prevented me from making a ton of mistakes while implementing the pulse audio volume monitor. In C++ my code would have had some serious bugs, it would have taken me days to fix them, and I never would have been very confident I was doing it right. Pulse audio is complex and unforgiving, but Rust made it manageable.
-- `serde` + `toml` made writing and parsing complicated config a joy.
-
-I expected writing this in Rust to be a good experience, but I'm still shocked by just how easy it was. I've got exactly the program I set out to write, it works really well, and about the only downside is that I want to keep fiddling, but the program is pretty much just done. I've got nothing left to fiddle with!
-
----
-
-### Post 56
-**r/rust** · score=45 · comments=50 · upvote_ratio=0.88 · age=22d · [permalink](https://reddit.com/r/rust/comments/1t47l6y/rewriting_a_production_nodejs_backend_in_rust/)
-
-**Rewriting a production Node.js backend in Rust (Axum + Tokio) — good idea for learning?**
-
-Hi all,
-
-I’m currently learning Rust and want to go beyond exercises and toy problems by working on something real.
-
-I’ve already built a Medium-style blogging platform with a Node.js/Express backend. It includes things like Redis caching, background jobs (for syncing view counts), OAuth 2.0 authentication, and media handling via Cloudinary. The system is live and working well.
-
-Instead of starting a fresh Rust project, I’m considering **rebuilding the backend using Axum + Tokio** as a way to deeply understand async Rust in a real-world scenario.
-
-My goal isn’t to fix performance issues — it’s to learn how Rust handles:
-
-* async execution and concurrency
-* state management in a web server
-* error handling compared to Node.js
-* structuring a production-style backend
-
-A few things I’m unsure about:
-
-* Is rewriting an existing, working project a good way to learn Rust, or would starting from scratch be more effective?
-* For those who’ve used Axum, are there any gotchas when coming from an Express/Node.js background?
-* How different (or difficult) is async Rust compared to async/await in JavaScript in practice?
-* Would you recommend rethinking the architecture entirely, or trying a closer “translation” first and iterating?
-
-For reference:
-
-* Live project: [https://dev-blog-post.vercel.app](https://dev-blog-post.vercel.app/)
-* Repo: [https://github.com/Halloloid/Dev-Blog-Post](https://github.com/Halloloid/Dev-Blog-Post)
-
-Would really appreciate honest feedback — even if the answer is ***this approach isn’t worth it***.
-
-Thanks!
-
----
-
-### Post 57
-**r/rust** · score=45 · comments=8 · upvote_ratio=0.92 · age=512d · [permalink](https://reddit.com/r/rust/comments/1hqfjb1/bridging_async_and_sync_rust_code_a_lesson/)
-
-**Bridging Async and Sync Rust Code — A lesson learned while working with Tokio**
-
-(no body — link/image post)
-
----
-
-### Post 58
-**r/rust** · score=44 · comments=25 · upvote_ratio=0.88 · age=22d · [permalink](https://reddit.com/r/rust/comments/1t4oo77/portable_async_rust_abstraction_as_a_complement/)
-
-**Portable Async Rust: abstraction as a complement to standardization**
-
-I consult R&D teams on tech strategy. For them the biggest pain point seems to be vendor lock-in, they don't want to put serious money into something they don't own as a whole. And their common answer to that problem is *abstraction*.
-
-This is the point where I used to heavily disagree, because I think we live in a world of over-abstraction at scale. Engineers build wrappers of wrappers of wrappers, and very soon we end up wrapped.
-
-That doesn't correlate with my understanding of efficiency. From an efficiency standpoint there's only one real answer to vendor lock-in: **standardization**.
-
-So I built a proof of concept around the question: *can abstraction be a complement to standardization, instead of a substitute for it?*
-
-The bet: don't stack abstractions on top of other abstractions. Abstract on top of a **standard**. In async Rust, that standard is the `Future` trait. Tokio, Embassy and WASM all implement it. A thin trait layer over that one shared standard should be enough to make a single codebase portable across all three, with zero runtime cost.
-
-# Proof of Concept
-
-Four traits, no platform dependencies: `RuntimeAdapter` (identity), `Spawn` (task creation), `TimeOps` (clocks and sleep), `Logger` (structured output). A generic `Runtime` trait glues them together and is monomorphized away at compile time.
-
-Portable code never imports a concrete adapter. It receives a `RuntimeContext<R>` and uses accessors:
-
-    /// This async fn compiles unchanged for Tokio, Embassy and WASM.
-    /// `R: Runtime` is the only bound. No platform imports.
-    async fn heartbeat<R: Runtime>(ctx: RuntimeContext<R>) {
-        let time = ctx.time();
-        let log  = ctx.log();
-        
-        let start = time.now();
-        loop {
-            time.sleep(time.secs(5)).await;
-            let uptime = time.duration_since(time.now(), start);
-            log.info(&format!("alive — uptime: {:?}", uptime));
-        }
-    }
-
-`ctx.time().sleep(...)` resolves at compile time to `tokio::time::sleep` or `embassy_time::Timer::after` — no dynamic dispatch, no vtable. The abstraction disappears in the binary.
-
-Two trade-offs I'm not yet happy with:
-
-1. `Send + Sync` **bounds leak into single-threaded targets.** The traits are designed for the most demanding target (multi-threaded Tokio), so Embassy and WASM need scoped `unsafe impl Send/Sync` in their adapter crates, justified by the single-threaded executor contract.
-2. **Dynamic spawning on a static executor.** Embassy is statically declared by design (`#[embassy_executor::task]`, fixed pool size). To accept arbitrary boxed futures we use a generic task runner with `Pin::new_unchecked` — sound because the boxed future is owned and never moved after pinning, but it does push against Embassy's idiom.
-
-The cleaner long-term fix for both is upstream: a `Spawn` abstraction in the `futures` ecosystem and Embassy gaining a dynamic task variant. Until then, the adapter layer carries the weight.
-
-The PoC is open source. Happy to share the repo and the running setup — ~~DM me~~.
-
-**Edit:** repo for those asking, the Embassy adapter is the most interesting one (where the static-pool trade-off shows up): [https://github.com/aimdb-dev/aimdb/tree/main/aimdb-embassy-adapter/src](https://github.com/aimdb-dev/aimdb/tree/main/aimdb-embassy-adapter/src)
-
-What's your take on *abstraction as a complement to standardization?*
-
----
-
-### Post 59
-**r/rust_gamedev** · score=44 · comments=1 · upvote_ratio=0.98 · age=1354d · [permalink](https://reddit.com/r/rust_gamedev/comments/xbb2t5/progress_update_for_game_server_emulator/)
-
-**Progress update for game server emulator**
-
-(no body — link/image post)
-
----
-
-### Post 60
-**r/rust** · score=43 · comments=20 · upvote_ratio=0.81 · age=363d · [permalink](https://reddit.com/r/rust/comments/1kytg48/do_tasks_in_rust_get_yielded_by_the_async_runtime/)
+### Post 47
+**r/rust** · score=43 · comments=20 · upvote_ratio=0.82 · age=363d · [permalink](https://reddit.com/r/rust/comments/1kytg48/do_tasks_in_rust_get_yielded_by_the_async_runtime/)
 
 **Do tasks in rust get yielded by the async runtime?**
 
@@ -1746,48 +1630,8 @@ Imagine you have lots of tasks that spend most of their time waiting on IO, but 
 
 ---
 
-### Post 61
-**r/rust_gamedev** · score=43 · comments=9 · upvote_ratio=0.98 · age=753d · [permalink](https://reddit.com/r/rust_gamedev/comments/1cka6n8/informal_rust_gamedev_in_2024_survey_results/)
-
-**Informal Rust Gamedev in 2024 Survey Results**
-
-Hi! I ran the survey that I [previously posted](https://www.reddit.com/r/rust_gamedev/comments/1cg5oc5/informal_survey_for_rust_game_dev_in_2024_what/) for 5 days, and with 410 responses, we now have results! The [full results](https://docs.google.com/spreadsheets/d/1wU4OS06w7qDSv9ONSTRbOkT5DNZt7_SRTeWYz1ar9p8/edit?usp=sharing) are available if you want to dig through them or do some proper analysis. Ping me if you do and I'll promote it!  
-
-
-Take all of these findings with a fairly grain of salt: the sampling strategy is ad hoc, I spent about 30 minutes designing the survey, the graphs are absolutely terrible, and there's no statistical analysis. Still, interesting to see!  
-
-
-Brief summary with very rough percentages:  
-
-
-* 20% of respondents are still learning, 30% are hobbyists with a serious project, 10% just use Rust to make game engines, 20% are commercial Rust game devs in some form, and 10% or so use Rust gamedev tools for not games (hi Foresight Spatial Labs!)
-* 70% of respondents use Bevy, about 20% use no engine or a custom engine of some sort, 3% use macroquad, and all other engines are below 1%
-* Problems were rated 0-5, where 0 was least severe and 5 was most severe
-
-  
-| **Problem**                                                | **Average severity** |
-|------------------------------------------------------------|----------------------|
-| Missing features in the engine I use                       |                 2.48 |
-| Long compile and iteration times                           |                 2.47 |
-| Poor tooling for artists and game designers                |                 2.31 |
-| Inadequate learning materials or docs                      |                 2.01 |
-| Problems in platform-abstracting crates like winit or wgpu |                 1.38 |
-| Problems with Rust itself (other than compile times)       |                 1.32 |
-| Immature mobile support                                    |                 1.28 |
-| Lack of console support                                    |                 1.12 |
-| Immature web support                                       |                 1.10 |
-| Bugs in the engine I use                                   |                 0.91 |
-| Difficulty hiring experts who know Rust                    |                 0.65 |
-| Poor performance                                           |                 0.59 |
-| Difficulty paying to get open source problems fixed        |                 0.55 |
-
-
-* What would you improve about Rust itself is the most chaotic question. Some common responses focused on the orphan rule, long compile times, variadics, better scripting or hot reloading support, less painful async and better delegation functionality. Go check the spreadsheet for the full list of answers to debate!
-
----
-
-### Post 62
-**r/rust** · score=40 · comments=15 · upvote_ratio=0.85 · age=368d · [permalink](https://reddit.com/r/rust/comments/1kui91y/nx9dnsserver_is_a_highperformance_fully/)
+### Post 48
+**r/rust** · score=41 · comments=15 · upvote_ratio=0.86 · age=368d · [permalink](https://reddit.com/r/rust/comments/1kui91y/nx9dnsserver_is_a_highperformance_fully/)
 
 **nx9-dns-server is a high-performance, fully RFC-compliant authoritative DNS server, purpose-built to serve the any domain and its subdomains. This server is implemented in Rust, leveraging modern async networking and a robust SQLite backend for DNS record management.**
 
@@ -2248,8 +2092,197 @@ Replace `anydomain.tld` with your actual domain throughout the configuration and
 
 ---
 
-### Post 63
-**r/rust** · score=37 · comments=6 · upvote_ratio=0.86 · age=274d · [permalink](https://reddit.com/r/rust/comments/1n13nld/announcing_yfinancers_a_modern_async_rust_client/)
+### Post 49
+**r/rust_gamedev** · score=41 · comments=9 · upvote_ratio=0.95 · age=753d · [permalink](https://reddit.com/r/rust_gamedev/comments/1cka6n8/informal_rust_gamedev_in_2024_survey_results/)
+
+**Informal Rust Gamedev in 2024 Survey Results**
+
+Hi! I ran the survey that I [previously posted](https://www.reddit.com/r/rust_gamedev/comments/1cg5oc5/informal_survey_for_rust_game_dev_in_2024_what/) for 5 days, and with 410 responses, we now have results! The [full results](https://docs.google.com/spreadsheets/d/1wU4OS06w7qDSv9ONSTRbOkT5DNZt7_SRTeWYz1ar9p8/edit?usp=sharing) are available if you want to dig through them or do some proper analysis. Ping me if you do and I'll promote it!  
+
+
+Take all of these findings with a fairly grain of salt: the sampling strategy is ad hoc, I spent about 30 minutes designing the survey, the graphs are absolutely terrible, and there's no statistical analysis. Still, interesting to see!  
+
+
+Brief summary with very rough percentages:  
+
+
+* 20% of respondents are still learning, 30% are hobbyists with a serious project, 10% just use Rust to make game engines, 20% are commercial Rust game devs in some form, and 10% or so use Rust gamedev tools for not games (hi Foresight Spatial Labs!)
+* 70% of respondents use Bevy, about 20% use no engine or a custom engine of some sort, 3% use macroquad, and all other engines are below 1%
+* Problems were rated 0-5, where 0 was least severe and 5 was most severe
+
+  
+| **Problem**                                                | **Average severity** |
+|------------------------------------------------------------|----------------------|
+| Missing features in the engine I use                       |                 2.48 |
+| Long compile and iteration times                           |                 2.47 |
+| Poor tooling for artists and game designers                |                 2.31 |
+| Inadequate learning materials or docs                      |                 2.01 |
+| Problems in platform-abstracting crates like winit or wgpu |                 1.38 |
+| Problems with Rust itself (other than compile times)       |                 1.32 |
+| Immature mobile support                                    |                 1.28 |
+| Lack of console support                                    |                 1.12 |
+| Immature web support                                       |                 1.10 |
+| Bugs in the engine I use                                   |                 0.91 |
+| Difficulty hiring experts who know Rust                    |                 0.65 |
+| Poor performance                                           |                 0.59 |
+| Difficulty paying to get open source problems fixed        |                 0.55 |
+
+
+* What would you improve about Rust itself is the most chaotic question. Some common responses focused on the orphan rule, long compile times, variadics, better scripting or hot reloading support, less painful async and better delegation functionality. Go check the spreadsheet for the full list of answers to debate!
+
+---
+
+### Post 50
+**r/rust** · score=40 · comments=35 · upvote_ratio=0.92 · age=2314d · [permalink](https://reddit.com/r/rust/comments/etsnh8/futures_and_tokio_and_asyncstd_having_duplicate/)
+
+**`futures` and `tokio` (and `async-std`) having duplicate traits and functionality?**
+
+I have noticed that `futures`, `tokio`, and `async-std` all have large amounts of overlapping/duplicate functionality. They all have their own `Stream` trait and their own async i/o traits. Why? And how well do they interoperate?
+
+They also all provide executors, both single and multi threaded. How to choose? Why so many competing implementations?
+
+I am using `tokio` because it seems to have the most mature support for dealing with external processes, fs i/o, and other local unix things. However, I noticed that tokio does not provide utility helpers on futures, like the `join!` and `select!` macros, or the many other useful concurrency primitives in `futures`, so I am using the `futures` lib for those.
+
+(most of the non-networking stuff in `async-std` is labelled "unstable" in the docs and I am not writing a networking app, so I am not looking at it any more)
+
+I just noticed the duplicate functionality and I wanted to ask, because the Rust async ecosystem is confusing me with all these libs, which all have the same goal of providing the foundations for async.
+
+-------------------------
+
+Background (if you have any advice, would be nice):
+
+I am trying to convert some software I have (naively) written using OS threads, to use async/await instead. It is not a network app or a CPU hog, but a daemon running on my server to manage a local collection of files. It needs to spawn and monitor many external processes. All its threads mostly sit idly waiting on processes, fs i/o, or channels.
+
+(speaking of which, does anyone know of an async-based equivalent to `notify` for watching for FS events?)
+
+I am doing this because the current version spawns far too many threads (>1000) and I've had panics from reaching OS limits and from memory allocation failures with all the stacks for them.
+
+I think it is easier and more elegant to use async/await for this, as the problem is naturally expressed in terms of concurrent tasks (hence why I ended up with so many threads), rather than trying to limit the amount of threads somehow, which would be uglier.
+
+---
+
+### Post 51
+**r/rust** · score=37 · comments=2 · upvote_ratio=0.96 · age=569d · [permalink](https://reddit.com/r/rust/comments/1gjm1dt/schemers_a_workinprogress_implementation_of_r6rs/)
+
+**Scheme-rs: a work-in-progress implementation of R6RS scheme designed to fully leverage the async Rust ecosystem**
+
+[Github link](https://github.com/maplant/scheme-rs)
+
+
+A little over a year ago I started working on an interpreter for R6RS Scheme designed to fit nicely into async Rust projects, specifically ones that use Tokio (for now). It's largely incomplete and I haven't worked on it a while, but it feels novel enough that it felt like a shame to not release it or announce it anywhere. I'm sure I'll get back to finishing it eventually.
+
+
+Basically, you can think of it as a version of Scheme that let's you use Tokio/async Rust features: spawn tasks, await futures, etc. Or, alternatively, you can think of it as a version of async Rust where all values are GC'd, all futures are shared, and the syntax is uh, Scheme.
+
+
+Again, it's super incomplete. There's basically nothing there for actually getting work done. But the bones feel strong. Today I spent some time implementing async functions as Scheme builtins: \`await\`, \`sleep\`, \`spawn\` and \`join\` and it was incredibly painless. Also tail calls work fine.
+
+
+Anyway, I hope someone finds this at least interesting, maybe as a starting off point for their own project.
+
+---
+
+### Post 52
+**r/rust** · score=35 · comments=4 · upvote_ratio=0.95 · age=119d · [permalink](https://reddit.com/r/rust/comments/1qp88he/hitbox_020_async_http_caching_framework_for_rust/)
+
+**Hitbox 0.2.0 - Async HTTP caching framework for Rust with Tower middleware support**
+
+Hi Rustaceans!
+
+We're excited to announce **hitbox 0.2.0** \- a complete rewrite of our async caching framework, now with first-class Tower middleware support.
+
+# What is Hitbox?
+
+Hitbox brings declarative HTTP caching to Rust - for both servers and clients. Define what to cache, how to cache and how to generate keys - Hitbox handles the rest transparently through a type-safe state machine, keeping your code free of caching logic.
+
+# What's New in 0.2.0
+
+**Complete Architecture Rewrite:**
+
+* Migrated from actix to Tower/tokio ecosystem
+* Type-safe FSM for cache state transitions
+* Modular design with separate crates for core, backends, and integrations
+
+**Multiple Backend Support:**
+
+* `hitbox-moka` \- High-performance in-memory cache with byte-based eviction
+* `hitbox-redis` \- Redis backend with cluster support
+* `hitbox-feoxdb` \- Embedded persistent cache with per-key TTL
+* Composition backend - chain multiple backends (L1/L2 caching)
+
+**HTTP Support (**`hitbox-http`**):**
+
+* Cacheable HTTP request/response types
+* Flexible predicates for request/response filtering (method, headers, status codes, body content)
+* Pluggable key extractors (method, path, headers, query, body with jq expressions)
+
+**Framework Integrations:**
+
+* `hitbox-tower` \- Tower middleware for axum, hyper
+* `hitbox-reqwest` \- Middleware for reqwest HTTP client
+
+**Features:**
+
+* Stale-while-revalidate with background refresh
+* Dogpile/stampede prevention
+* Configurable serialization (Bincode, rkyv, RON)
+* Optional compression (gzip, zstd)
+* Observability with metrics and tracing
+
+# Quick Example (Axum)
+
+    use std::time::Duration;
+    
+    use axum::{Router, routing::get};
+    use hitbox::Config;
+    use hitbox::Neutral;
+    use hitbox::policy::PolicyConfig;
+    use hitbox_http::extractors::Method as MethodExtractor;
+    use hitbox_http::extractors::path::PathExtractor;
+    use hitbox_http::predicates::request::Method;
+    use hitbox_http::predicates::response::{StatusClass, StatusCodePredicate};
+    use hitbox_moka::MokaBackend;
+    use hitbox_tower::Cache;
+    
+    #[tokio::main]
+    async fn main() {
+        // Configure in-memory cache backend (100 MB limit)
+        let backend = MokaBackend::builder()
+            .max_bytes(100 * 1024 * 1024)
+            .build();
+    
+        // Define caching policy
+        let config = Config::builder()
+            .request_predicate(Method::new(http::Method::GET).unwrap())
+            .response_predicate(Neutral::new().status_code_class(StatusClass::Success))
+            .extractor(MethodExtractor::new().path("/api/{resource}"))
+            .policy(PolicyConfig::builder().ttl(Duration::from_secs(60)).build())
+            .build();
+    
+        let app = Router::new()
+            .route("/api/data", get(handler))
+            .layer(Cache::builder().backend(backend).config(config).build());
+    
+        let listener = tokio::net::TcpListener::bind("0.0.0.0:3000").await.unwrap();
+        axum::serve(listener, app).await.unwrap();
+    }
+    
+    async fn handler() -> &'static str {
+        "Hello, cached world!"
+    }
+
+# Links
+
+* [GitHub](https://github.com/hit-box/hitbox)
+* [Documentation](https://docs.rs/hitbox)
+* [Examples](https://github.com/hit-box/hitbox/tree/main/examples/examples)
+
+What caching patterns do you use in your projects? We'd love to hear what features would be most useful for your use cases!
+
+---
+
+### Post 53
+**r/rust** · score=35 · comments=6 · upvote_ratio=0.84 · age=274d · [permalink](https://reddit.com/r/rust/comments/1n13nld/announcing_yfinancers_a_modern_async_rust_client/)
 
 **Announcing yfinance-rs: A modern, async Rust client for the Yahoo Finance API**
 
@@ -2353,136 +2386,8 @@ Thanks for checking it out!
 
 ---
 
-### Post 64
-**r/rust** · score=36 · comments=35 · upvote_ratio=0.92 · age=2314d · [permalink](https://reddit.com/r/rust/comments/etsnh8/futures_and_tokio_and_asyncstd_having_duplicate/)
-
-**`futures` and `tokio` (and `async-std`) having duplicate traits and functionality?**
-
-I have noticed that `futures`, `tokio`, and `async-std` all have large amounts of overlapping/duplicate functionality. They all have their own `Stream` trait and their own async i/o traits. Why? And how well do they interoperate?
-
-They also all provide executors, both single and multi threaded. How to choose? Why so many competing implementations?
-
-I am using `tokio` because it seems to have the most mature support for dealing with external processes, fs i/o, and other local unix things. However, I noticed that tokio does not provide utility helpers on futures, like the `join!` and `select!` macros, or the many other useful concurrency primitives in `futures`, so I am using the `futures` lib for those.
-
-(most of the non-networking stuff in `async-std` is labelled "unstable" in the docs and I am not writing a networking app, so I am not looking at it any more)
-
-I just noticed the duplicate functionality and I wanted to ask, because the Rust async ecosystem is confusing me with all these libs, which all have the same goal of providing the foundations for async.
-
--------------------------
-
-Background (if you have any advice, would be nice):
-
-I am trying to convert some software I have (naively) written using OS threads, to use async/await instead. It is not a network app or a CPU hog, but a daemon running on my server to manage a local collection of files. It needs to spawn and monitor many external processes. All its threads mostly sit idly waiting on processes, fs i/o, or channels.
-
-(speaking of which, does anyone know of an async-based equivalent to `notify` for watching for FS events?)
-
-I am doing this because the current version spawns far too many threads (>1000) and I've had panics from reaching OS limits and from memory allocation failures with all the stacks for them.
-
-I think it is easier and more elegant to use async/await for this, as the problem is naturally expressed in terms of concurrent tasks (hence why I ended up with so many threads), rather than trying to limit the amount of threads somehow, which would be uglier.
-
----
-
-### Post 65
-**r/rust** · score=35 · comments=4 · upvote_ratio=0.95 · age=119d · [permalink](https://reddit.com/r/rust/comments/1qp88he/hitbox_020_async_http_caching_framework_for_rust/)
-
-**Hitbox 0.2.0 - Async HTTP caching framework for Rust with Tower middleware support**
-
-Hi Rustaceans!
-
-We're excited to announce **hitbox 0.2.0** \- a complete rewrite of our async caching framework, now with first-class Tower middleware support.
-
-# What is Hitbox?
-
-Hitbox brings declarative HTTP caching to Rust - for both servers and clients. Define what to cache, how to cache and how to generate keys - Hitbox handles the rest transparently through a type-safe state machine, keeping your code free of caching logic.
-
-# What's New in 0.2.0
-
-**Complete Architecture Rewrite:**
-
-* Migrated from actix to Tower/tokio ecosystem
-* Type-safe FSM for cache state transitions
-* Modular design with separate crates for core, backends, and integrations
-
-**Multiple Backend Support:**
-
-* `hitbox-moka` \- High-performance in-memory cache with byte-based eviction
-* `hitbox-redis` \- Redis backend with cluster support
-* `hitbox-feoxdb` \- Embedded persistent cache with per-key TTL
-* Composition backend - chain multiple backends (L1/L2 caching)
-
-**HTTP Support (**`hitbox-http`**):**
-
-* Cacheable HTTP request/response types
-* Flexible predicates for request/response filtering (method, headers, status codes, body content)
-* Pluggable key extractors (method, path, headers, query, body with jq expressions)
-
-**Framework Integrations:**
-
-* `hitbox-tower` \- Tower middleware for axum, hyper
-* `hitbox-reqwest` \- Middleware for reqwest HTTP client
-
-**Features:**
-
-* Stale-while-revalidate with background refresh
-* Dogpile/stampede prevention
-* Configurable serialization (Bincode, rkyv, RON)
-* Optional compression (gzip, zstd)
-* Observability with metrics and tracing
-
-# Quick Example (Axum)
-
-    use std::time::Duration;
-    
-    use axum::{Router, routing::get};
-    use hitbox::Config;
-    use hitbox::Neutral;
-    use hitbox::policy::PolicyConfig;
-    use hitbox_http::extractors::Method as MethodExtractor;
-    use hitbox_http::extractors::path::PathExtractor;
-    use hitbox_http::predicates::request::Method;
-    use hitbox_http::predicates::response::{StatusClass, StatusCodePredicate};
-    use hitbox_moka::MokaBackend;
-    use hitbox_tower::Cache;
-    
-    #[tokio::main]
-    async fn main() {
-        // Configure in-memory cache backend (100 MB limit)
-        let backend = MokaBackend::builder()
-            .max_bytes(100 * 1024 * 1024)
-            .build();
-    
-        // Define caching policy
-        let config = Config::builder()
-            .request_predicate(Method::new(http::Method::GET).unwrap())
-            .response_predicate(Neutral::new().status_code_class(StatusClass::Success))
-            .extractor(MethodExtractor::new().path("/api/{resource}"))
-            .policy(PolicyConfig::builder().ttl(Duration::from_secs(60)).build())
-            .build();
-    
-        let app = Router::new()
-            .route("/api/data", get(handler))
-            .layer(Cache::builder().backend(backend).config(config).build());
-    
-        let listener = tokio::net::TcpListener::bind("0.0.0.0:3000").await.unwrap();
-        axum::serve(listener, app).await.unwrap();
-    }
-    
-    async fn handler() -> &'static str {
-        "Hello, cached world!"
-    }
-
-# Links
-
-* [GitHub](https://github.com/hit-box/hitbox)
-* [Documentation](https://docs.rs/hitbox)
-* [Examples](https://github.com/hit-box/hitbox/tree/main/examples/examples)
-
-What caching patterns do you use in your projects? We'd love to hear what features would be most useful for your use cases!
-
----
-
-### Post 66
-**r/rust** · score=35 · comments=37 · upvote_ratio=0.84 · age=944d · [permalink](https://reddit.com/r/rust/comments/17h46nf/is_it_possible_to_avoid_async_runtime_in_a_rust/)
+### Post 54
+**r/rust** · score=34 · comments=37 · upvote_ratio=0.83 · age=944d · [permalink](https://reddit.com/r/rust/comments/17h46nf/is_it_possible_to_avoid_async_runtime_in_a_rust/)
 
 **Is it possible to avoid Async Runtime in a Rust project**
 
@@ -2501,29 +2406,8 @@ My question is two-fold:
 
 ---
 
-### Post 67
-**r/rust** · score=35 · comments=2 · upvote_ratio=0.94 · age=569d · [permalink](https://reddit.com/r/rust/comments/1gjm1dt/schemers_a_workinprogress_implementation_of_r6rs/)
-
-**Scheme-rs: a work-in-progress implementation of R6RS scheme designed to fully leverage the async Rust ecosystem**
-
-[Github link](https://github.com/maplant/scheme-rs)
-
-
-A little over a year ago I started working on an interpreter for R6RS Scheme designed to fit nicely into async Rust projects, specifically ones that use Tokio (for now). It's largely incomplete and I haven't worked on it a while, but it feels novel enough that it felt like a shame to not release it or announce it anywhere. I'm sure I'll get back to finishing it eventually.
-
-
-Basically, you can think of it as a version of Scheme that let's you use Tokio/async Rust features: spawn tasks, await futures, etc. Or, alternatively, you can think of it as a version of async Rust where all values are GC'd, all futures are shared, and the syntax is uh, Scheme.
-
-
-Again, it's super incomplete. There's basically nothing there for actually getting work done. But the bones feel strong. Today I spent some time implementing async functions as Scheme builtins: \`await\`, \`sleep\`, \`spawn\` and \`join\` and it was incredibly painless. Also tail calls work fine.
-
-
-Anyway, I hope someone finds this at least interesting, maybe as a starting off point for their own project.
-
----
-
-### Post 68
-**r/rust** · score=30 · comments=14 · upvote_ratio=0.86 · age=946d · [permalink](https://reddit.com/r/rust/comments/17f5qaa/anything_like_write_your_own_tokioasyncstd/)
+### Post 55
+**r/rust** · score=31 · comments=14 · upvote_ratio=0.88 · age=946d · [permalink](https://reddit.com/r/rust/comments/17f5qaa/anything_like_write_your_own_tokioasyncstd/)
 
 **Anything like write your own tokio/async-std?**
 
@@ -2533,8 +2417,8 @@ Thank you
 
 ---
 
-### Post 69
-**r/rust_gamedev** · score=29 · comments=3 · upvote_ratio=1.00 · age=1716d · [permalink](https://reddit.com/r/rust_gamedev/comments/po8o06/websocket_physics_example_using_tokiotungstenite/)
+### Post 56
+**r/rust_gamedev** · score=29 · comments=3 · upvote_ratio=0.98 · age=1716d · [permalink](https://reddit.com/r/rust_gamedev/comments/po8o06/websocket_physics_example_using_tokiotungstenite/)
 
 **Websocket physics example using tokio-tungstenite and rapier.rs**
 
@@ -2550,43 +2434,8 @@ https://i.redd.it/a7a2tjbqhin71.gif
 
 ---
 
-### Post 70
-**r/rust_gamedev** · score=28 · comments=19 · upvote_ratio=0.94 · age=1846d · [permalink](https://reddit.com/r/rust_gamedev/comments/n6yw61/threads_or_tokio_for_networking/)
-
-**Threads or Tokio for Networking?**
-
-Hi!
-
-I just started a new project and I'm unsure whether or not I should use Tokio for the game server or just use threads.
-
-Personally, I find threads easier in Rust. In general I find threads easier to grasp than async / await but that's besides the point. Might as well get comfortable with it if that's the way.
-
-So, for game server networking stuff, would you suggest threads or async? Is one obviously more performant (assuming that there's a fair amount of traffic in game servers. It's not like the connections are idle for a very long time)? I'm really not sure if I get any benefit out of tokio. I'm probably not doing many database requests. I'm probably not reading lots of files from the file system server side. Do I then get something out of it? 
-
-Thanks.
-
----
-
-### Post 71
-**r/rust** · score=27 · comments=10 · upvote_ratio=0.90 · age=325d · [permalink](https://reddit.com/r/rust/comments/1lt3vyg/lfshardedringbuf_an_async_lockfree_sharded_ring/)
-
-**lf-shardedringbuf - An Async, Lock-Free, Sharded Ring Buffer in Rust**
-
-Hey there! 
-
-I was working on my own implementation of an asynchronous ring buffer ([lf-shardedringbuf](https://github.com/asder8215/lf-shardedringbuf)) that can perform concurrent operations and approaches enqueuing and dequeuing in shards. It heavily relies on Tokio's [task\_local](https://docs.rs/tokio/latest/tokio/macro.task_local.html) variables to promote fairness and reduce contention on the shards that enquerer tasks and dequerer tasks operate on. Moreover, I have specific shard policies laid out (i.e., Sweep or ShiftBy) that could benefit someone working in a SPSC, MPSC, or MPMC environment.
-
-I still have to perform rigorous testing on this data structure and ensure that everything works correctly (plus documentation!), but I was hoping to hear any feedback or the sorts on what I have here. I'm also relatively new to working in Rust (having only a few side projects on my name) and working on open source projects, so if there is anything that I am doing awkwardly or areas that I should improve on, I am open to suggestions.
-
-Here are the links to my repo/crates.io:
-
-* Repo: [https://github.com/asder8215/lf-shardedringbuf](https://github.com/asder8215/lf-shardedringbuf)
-* Crates.io: https://crates.io/crates/lf-shardedringbuf
-
----
-
-### Post 72
-**r/rust** · score=27 · comments=3 · upvote_ratio=0.97 · age=662d · [permalink](https://reddit.com/r/rust/comments/1eizpss/async_raft_implementation_in_rust_lang/)
+### Post 57
+**r/rust** · score=28 · comments=3 · upvote_ratio=0.97 · age=662d · [permalink](https://reddit.com/r/rust/comments/1eizpss/async_raft_implementation_in_rust_lang/)
 
 **Async Raft implementation in Rust lang**
 
@@ -2608,7 +2457,39 @@ please take a look and help me make it better [https://github.com/spacewalkhq/r
 
 ---
 
-### Post 73
+### Post 58
+**r/rust** · score=27 · comments=10 · upvote_ratio=0.92 · age=325d · [permalink](https://reddit.com/r/rust/comments/1lt3vyg/lfshardedringbuf_an_async_lockfree_sharded_ring/)
+
+**lf-shardedringbuf - An Async, Lock-Free, Sharded Ring Buffer in Rust**
+
+Hey there! 
+
+I was working on my own implementation of an asynchronous ring buffer ([lf-shardedringbuf](https://github.com/asder8215/lf-shardedringbuf)) that can perform concurrent operations and approaches enqueuing and dequeuing in shards. It heavily relies on Tokio's [task\_local](https://docs.rs/tokio/latest/tokio/macro.task_local.html) variables to promote fairness and reduce contention on the shards that enquerer tasks and dequerer tasks operate on. Moreover, I have specific shard policies laid out (i.e., Sweep or ShiftBy) that could benefit someone working in a SPSC, MPSC, or MPMC environment.
+
+I still have to perform rigorous testing on this data structure and ensure that everything works correctly (plus documentation!), but I was hoping to hear any feedback or the sorts on what I have here. I'm also relatively new to working in Rust (having only a few side projects on my name) and working on open source projects, so if there is anything that I am doing awkwardly or areas that I should improve on, I am open to suggestions.
+
+Here are the links to my repo/crates.io:
+
+* Repo: [https://github.com/asder8215/lf-shardedringbuf](https://github.com/asder8215/lf-shardedringbuf)
+* Crates.io: https://crates.io/crates/lf-shardedringbuf
+
+---
+
+### Post 59
+**r/rust** · score=27 · comments=44 · upvote_ratio=0.83 · age=1049d · [permalink](https://reddit.com/r/rust/comments/14ykj8z/how_much_of_a_reason_do_you_have_to_give_the/)
+
+**How much of a reason do you have to give the async rust app more than 1 CPU in k8s**
+
+So basically the question in the header.   
+But more detailed: "Why bother spawning an event loop per thread(which is what multi-threaded runtimes are) if you can just spawn more pods with a single CPU and one event loop? Assuming you have no CPU-intensive tasks. But even if you have - what's the difference between blocking one event loop in a thread/core or one event loop in a pod with a single core."  
+Context: NodeJs. You have no reason to give your node app more than 1 cpu. Making a cluster of nodejs processes which is what some people do has no reason either when you are inside the k8s since you can just spawn more pods with cpu:1  
+
+
+[Asked](https://www.reddit.com/r/scala/comments/14qjty9/how_much_reason_is_there_to_be_multithreaded_in/) a similar question on scala sub since tokio and cats-effect do very similar things but no real answer except that a lot of scala/java libraries do need blocking threads and if you want to use those you better have ~~all the cores~~ more than 1 core
+
+---
+
+### Post 60
 **r/learnrust** · score=27 · comments=11 · upvote_ratio=0.97 · age=1842d · [permalink](https://reddit.com/r/learnrust/comments/na7c3o/my_first_rust_app/)
 
 **My first Rust app**
@@ -2637,31 +2518,25 @@ Thanks for taking your time and giving me feedback!
 
 ---
 
-### Post 74
-**r/rust** · score=26 · comments=44 · upvote_ratio=0.81 · age=1049d · [permalink](https://reddit.com/r/rust/comments/14ykj8z/how_much_of_a_reason_do_you_have_to_give_the/)
+### Post 61
+**r/rust_gamedev** · score=27 · comments=19 · upvote_ratio=0.93 · age=1846d · [permalink](https://reddit.com/r/rust_gamedev/comments/n6yw61/threads_or_tokio_for_networking/)
 
-**How much of a reason do you have to give the async rust app more than 1 CPU in k8s**
+**Threads or Tokio for Networking?**
 
-So basically the question in the header.   
-But more detailed: "Why bother spawning an event loop per thread(which is what multi-threaded runtimes are) if you can just spawn more pods with a single CPU and one event loop? Assuming you have no CPU-intensive tasks. But even if you have - what's the difference between blocking one event loop in a thread/core or one event loop in a pod with a single core."  
-Context: NodeJs. You have no reason to give your node app more than 1 cpu. Making a cluster of nodejs processes which is what some people do has no reason either when you are inside the k8s since you can just spawn more pods with cpu:1  
+Hi!
 
+I just started a new project and I'm unsure whether or not I should use Tokio for the game server or just use threads.
 
-[Asked](https://www.reddit.com/r/scala/comments/14qjty9/how_much_reason_is_there_to_be_multithreaded_in/) a similar question on scala sub since tokio and cats-effect do very similar things but no real answer except that a lot of scala/java libraries do need blocking threads and if you want to use those you better have ~~all the cores~~ more than 1 core
+Personally, I find threads easier in Rust. In general I find threads easier to grasp than async / await but that's besides the point. Might as well get comfortable with it if that's the way.
 
----
+So, for game server networking stuff, would you suggest threads or async? Is one obviously more performant (assuming that there's a fair amount of traffic in game servers. It's not like the connections are idle for a very long time)? I'm really not sure if I get any benefit out of tokio. I'm probably not doing many database requests. I'm probably not reading lots of files from the file system server side. Do I then get something out of it? 
 
-### Post 75
-**r/rust** · score=26 · comments=12 · upvote_ratio=0.88 · age=1287d · [permalink](https://reddit.com/r/rust/comments/yy3ch6/building_robust_server_with_async_rust_and_tokio/)
-
-**Building Robust Server with Async Rust and Tokio**
-
-(no body — link/image post)
+Thanks.
 
 ---
 
-### Post 76
-**r/rust_gamedev** · score=26 · comments=0 · upvote_ratio=0.96 · age=390d · [permalink](https://reddit.com/r/rust_gamedev/comments/1kd0k99/gamedev_log_geological_climate_world_generation/)
+### Post 62
+**r/rust_gamedev** · score=26 · comments=0 · upvote_ratio=0.94 · age=390d · [permalink](https://reddit.com/r/rust_gamedev/comments/1kd0k99/gamedev_log_geological_climate_world_generation/)
 
 **[GameDev log] Geological & Climate World Generation Update + Async Loading Question**
 
@@ -2746,118 +2621,8 @@ Thanks for reading! Looking forward to your thoughts and advice.
 
 ---
 
-### Post 77
-**r/learnrust** · score=25 · comments=1 · upvote_ratio=1.00 · age=66d · [permalink](https://reddit.com/r/learnrust/comments/1s0xetr/i_built_a_collection_of_miniassignments_for/)
-
-**I built a collection of mini-assignments for learning Tokio and async Rust**
-
-I've been deep-diving into the Tokio runtime, and to help solidify what I've learned, I started building a series of "mini-assignments."
-
-These are small, practical projects designed to be well-defined and contained within a single file - perfect for anyone who prefers learning by doing over just reading docs.
-
-I've completed four assignments so far and am currently working on the fifth. Each one focuses on a different core concept:
-
-- Concurrent Web Fetcher
-- Rate-Limited Task Queue
-- Chat Server
-- Graceful Shutdown
-
-**An example assignment:**
-
-```text
-// Assignment 1: Concurrent Web Fetcher
-//
-// Objective: Build a CLI tool that fetches multiple URLs concurrently and
-// reports results.
-//
-// Requirements:
-//
-//  1. Accept a hardcoded list of at least 5 URLs (or take them from
-//     command-line args - your choice)
-//  2. Fetch all URLs concurrently using tokio::spawn and reqwest
-//  3. For each URL, print:
-//      - The URL
-//      - The HTTP status code (or the error if the request failed)
-//      - How long that individual request took
-//  4. After all requests complete, print the total elapsed time
-//  5. Handle errors gracefully — a single failed URL should not crash the
-//     program
-//
-// Hints:
-//
-//  - You'll need to add tokio (with full features) and reqwest to your
-//    Cargo.toml
-//  - std::time::Instant is fine for timing
-//  - Think about what type JoinHandle returns and how to collect results
-//
-// Grading criteria:
-//
-//  - All URLs fetched concurrently (not sequentially!)
-//  - Errors are handled, not unwrap()'d
-//  - Clean, idiomatic code
-```
-
-I'm sharing the repo for anyone else looking for a structured way to learn async Rust. If you have suggestions for other "assignments" that would be good for intermediate learners, feel free to share.
-
----
-
-### Post 78
-**r/learnrust** · score=25 · comments=14 · upvote_ratio=0.92 · age=2122d · [permalink](https://reddit.com/r/learnrust/comments/i3glax/rust_equivalent_of_jss_promiseall/)
-
-**Rust equivalent of JS's Promise.all**
-
-Hello,
-
-I come from Node world and I am slowly trying to get  into rust and it's async  and I am still a little bit lost.
-
-Currently I am trying to implement something, which in JS is known as Promise.all [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Promise/all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
-
-Promise.all is actually a promise that takes an array of promises as an input (an iterable). Then it gets resolved when all the promises get resolved or any one of them gets rejected.
-
-for example:
-
-```
-const getUser = (id) => new Promise((resolve) => setTimeout(() => resolve({id}), 200));
-
-const specificIds = [1, 2, 3, 4, 5, 6];
-const loop = async () => {
-    const users = [];
-    for (let i = 0; i < specificIds.length; i++) {
-        const user = await getUser(i);
-        users.push(user);
-    }
-    console.log('loop done');
-};
-
-const all = async () => {
-    const promises = specificIds.map((id) => getUser(id));
-    const users = await Promise.all(promises);
-    console.log('.all done');
-};
-
-loop();
-all();
-```
-
-thanks to Promise.all execution of 'all' is waaay faster than awaiting multiple times.
-
-I am wondering how can I achieve same functionality using rust's async? Should I use tokio for that, or rust has some build in feature which allows me to execute those async task in parallel?
-
----
-
-### Post 79
-**r/rust** · score=24 · comments=26 · upvote_ratio=0.76 · age=825d · [permalink](https://reddit.com/r/rust/comments/1ax5038/what_is_the_performance_cost_of_running_rust/)
-
-**what is the performance cost of running rust programs with a runtime for async in the binary? (tokio, smol async-std etc.)**
-
->more specifically -- on principle and in particular implementations -- are these runtimes "lazy" or "zero cost" etc in some sense? no cost if no async calls actually used and awaited? or is there always necessarily a runtime overhead in having such a runtime in there?
-
-
-
----
-
-### Post 80
-**r/rust** · score=23 · comments=13 · upvote_ratio=0.63 · age=264d · [permalink](https://reddit.com/r/rust/comments/1n9ctc3/we_built_an_opensource_s3native_sql_query/)
+### Post 63
+**r/rust** · score=25 · comments=13 · upvote_ratio=0.64 · age=264d · [permalink](https://reddit.com/r/rust/comments/1n9ctc3/we_built_an_opensource_s3native_sql_query/)
 
 **We built an open-source, S3-native SQL query executor in Rust. Here's a deep dive into our async architecture.**
 
@@ -3033,22 +2798,128 @@ Blog: [https://www.databend.com/blog/engineering/rust-for-big-data-how-we-built-
 
 ---
 
-### Post 81
-**r/rust** · score=23 · comments=30 · upvote_ratio=0.86 · age=816d · [permalink](https://reddit.com/r/rust/comments/1b54d4w/new_to_rust_questions_about_async/)
+### Post 64
+**r/rust** · score=25 · comments=26 · upvote_ratio=0.78 · age=825d · [permalink](https://reddit.com/r/rust/comments/1ax5038/what_is_the_performance_cost_of_running_rust/)
 
-**New to Rust, questions about async**
+**what is the performance cost of running rust programs with a runtime for async in the binary? (tokio, smol async-std etc.)**
 
-Hey everyone, I’ve been spending the better part of two weeks learning Rust and I’m planning on creating a dedicated game server with Rust. I come from a background in JavaScript which is definitely on the other end of the spectrum but having memory management and so many different types has been a joy to work with. Borrowing system is brilliant and I’m enjoying my experience with Rust
+>more specifically -- on principle and in particular implementations -- are these runtimes "lazy" or "zero cost" etc in some sense? no cost if no async calls actually used and awaited? or is there always necessarily a runtime overhead in having such a runtime in there?
 
-However, searching the subreddit I see a lot of negativity surrounding async and I’m curious what y’all think I should do regarding my project. 
 
-For my project I plan on using a tcp listening server and having a max player count per server of 250-500 players. It’s a 2D Tile based open World Game with turn based combat so no need for physics or things of that nature. 
-
-I have looked into tokio but unsure if I should use it or the async standard library. I feel like async is the right direction considering the number of concurrent connections. 
 
 ---
 
-### Post 82
+### Post 65
+**r/learnrust** · score=25 · comments=1 · upvote_ratio=1.00 · age=66d · [permalink](https://reddit.com/r/learnrust/comments/1s0xetr/i_built_a_collection_of_miniassignments_for/)
+
+**I built a collection of mini-assignments for learning Tokio and async Rust**
+
+I've been deep-diving into the Tokio runtime, and to help solidify what I've learned, I started building a series of "mini-assignments."
+
+These are small, practical projects designed to be well-defined and contained within a single file - perfect for anyone who prefers learning by doing over just reading docs.
+
+I've completed four assignments so far and am currently working on the fifth. Each one focuses on a different core concept:
+
+- Concurrent Web Fetcher
+- Rate-Limited Task Queue
+- Chat Server
+- Graceful Shutdown
+
+**An example assignment:**
+
+```text
+// Assignment 1: Concurrent Web Fetcher
+//
+// Objective: Build a CLI tool that fetches multiple URLs concurrently and
+// reports results.
+//
+// Requirements:
+//
+//  1. Accept a hardcoded list of at least 5 URLs (or take them from
+//     command-line args - your choice)
+//  2. Fetch all URLs concurrently using tokio::spawn and reqwest
+//  3. For each URL, print:
+//      - The URL
+//      - The HTTP status code (or the error if the request failed)
+//      - How long that individual request took
+//  4. After all requests complete, print the total elapsed time
+//  5. Handle errors gracefully — a single failed URL should not crash the
+//     program
+//
+// Hints:
+//
+//  - You'll need to add tokio (with full features) and reqwest to your
+//    Cargo.toml
+//  - std::time::Instant is fine for timing
+//  - Think about what type JoinHandle returns and how to collect results
+//
+// Grading criteria:
+//
+//  - All URLs fetched concurrently (not sequentially!)
+//  - Errors are handled, not unwrap()'d
+//  - Clean, idiomatic code
+```
+
+I'm sharing the repo for anyone else looking for a structured way to learn async Rust. If you have suggestions for other "assignments" that would be good for intermediate learners, feel free to share.
+
+---
+
+### Post 66
+**r/learnrust** · score=25 · comments=14 · upvote_ratio=0.94 · age=2122d · [permalink](https://reddit.com/r/learnrust/comments/i3glax/rust_equivalent_of_jss_promiseall/)
+
+**Rust equivalent of JS's Promise.all**
+
+Hello,
+
+I come from Node world and I am slowly trying to get  into rust and it's async  and I am still a little bit lost.
+
+Currently I am trying to implement something, which in JS is known as Promise.all [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Promise/all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
+
+Promise.all is actually a promise that takes an array of promises as an input (an iterable). Then it gets resolved when all the promises get resolved or any one of them gets rejected.
+
+for example:
+
+```
+const getUser = (id) => new Promise((resolve) => setTimeout(() => resolve({id}), 200));
+
+const specificIds = [1, 2, 3, 4, 5, 6];
+const loop = async () => {
+    const users = [];
+    for (let i = 0; i < specificIds.length; i++) {
+        const user = await getUser(i);
+        users.push(user);
+    }
+    console.log('loop done');
+};
+
+const all = async () => {
+    const promises = specificIds.map((id) => getUser(id));
+    const users = await Promise.all(promises);
+    console.log('.all done');
+};
+
+loop();
+all();
+```
+
+thanks to Promise.all execution of 'all' is waaay faster than awaiting multiple times.
+
+I am wondering how can I achieve same functionality using rust's async? Should I use tokio for that, or rust has some build in feature which allows me to execute those async task in parallel?
+
+---
+
+### Post 67
+**r/rust** · score=23 · comments=6 · upvote_ratio=0.73 · age=371d · [permalink](https://reddit.com/r/rust/comments/1krywci/mastering_tokio_streams_a_guide_to_asynchronous/)
+
+**Mastering Tokio Streams: A Guide to Asynchronous Sequences in Rust**
+
+Asynchronous programming has revolutionized how we build scalable, high-performance systems, especially in the realm of backend development where handling dynamic, time-sensitive data is a daily challenge. Rust, with its focus on safety and efficiency, has embraced this paradigm through its async/await syntax, and **Tokio**, the leading async runtime, provides the tools to make it shine. Among Tokio’s powerful abstractions, **streams** stand out as a key mechanism for processing asynchronous sequences of data — think real-time network packets, log entries, or event streams.
+
+[https://medium.com/@Murtza/mastering-tokio-streams-a-comprehensive-guide-to-asynchronous-sequences-in-rust-3835d517a64e](https://medium.com/@Murtza/mastering-tokio-streams-a-comprehensive-guide-to-asynchronous-sequences-in-rust-3835d517a64e)
+
+---
+
+### Post 68
 **r/learnrust** · score=23 · comments=29 · upvote_ratio=0.76 · age=699d · [permalink](https://reddit.com/r/learnrust/comments/1dpv6wx/just_slap_arcmutext_on_everything/)
 
 **Just slap Arc<Mutex<T>> on everyThing**
@@ -3079,76 +2950,23 @@ But today I finally spawned a thread, started a loop and inside of had two way c
 
 ---
 
-### Post 83
-**r/rust** · score=22 · comments=6 · upvote_ratio=0.73 · age=371d · [permalink](https://reddit.com/r/rust/comments/1krywci/mastering_tokio_streams_a_guide_to_asynchronous/)
+### Post 69
+**r/rust** · score=22 · comments=30 · upvote_ratio=0.86 · age=816d · [permalink](https://reddit.com/r/rust/comments/1b54d4w/new_to_rust_questions_about_async/)
 
-**Mastering Tokio Streams: A Guide to Asynchronous Sequences in Rust**
+**New to Rust, questions about async**
 
-Asynchronous programming has revolutionized how we build scalable, high-performance systems, especially in the realm of backend development where handling dynamic, time-sensitive data is a daily challenge. Rust, with its focus on safety and efficiency, has embraced this paradigm through its async/await syntax, and **Tokio**, the leading async runtime, provides the tools to make it shine. Among Tokio’s powerful abstractions, **streams** stand out as a key mechanism for processing asynchronous sequences of data — think real-time network packets, log entries, or event streams.
+Hey everyone, I’ve been spending the better part of two weeks learning Rust and I’m planning on creating a dedicated game server with Rust. I come from a background in JavaScript which is definitely on the other end of the spectrum but having memory management and so many different types has been a joy to work with. Borrowing system is brilliant and I’m enjoying my experience with Rust
 
-[https://medium.com/@Murtza/mastering-tokio-streams-a-comprehensive-guide-to-asynchronous-sequences-in-rust-3835d517a64e](https://medium.com/@Murtza/mastering-tokio-streams-a-comprehensive-guide-to-asynchronous-sequences-in-rust-3835d517a64e)
+However, searching the subreddit I see a lot of negativity surrounding async and I’m curious what y’all think I should do regarding my project. 
 
----
+For my project I plan on using a tcp listening server and having a max player count per server of 250-500 players. It’s a 2D Tile based open World Game with turn based combat so no need for physics or things of that nature. 
 
-### Post 84
-**r/rust_gamedev** · score=21 · comments=7 · upvote_ratio=1.00 · age=1608d · [permalink](https://reddit.com/r/rust_gamedev/comments/rsue3p/what_websocket_crate_to_use_with_macroquad_tokio/)
-
-**What websocket crate to use with Macroquad? Tokio is incompatible**
-
-***Solved***: I ended up going with the original `tungstenite` crate. Configuring the TCP socket to be non-blocking helps the Macroquad game run smoothly.
-
-On my server, I used Tokio for websockets. I tried implementing it on my Macroquad game client as well, but I have discovered that they are [incompatible](https://github.com/not-fl3/macroquad/issues/182) because Tokio is a multi-threaded runtime, while Macroquad is single-threaded so that it can work with WASM. There are some workarounds provided at the link, but I would prefer to use another capable websockets crate if possible.
-
-There is a chart of [rust websocket crates](https://github.com/flosse/rust-web-framework-comparison#websocket-libraries), but I am not sure how to determine which ones would be compatible with macroquad.
-
-Which WebSockets crate is best to use with Macroquad?
-
-***Edit***: Just discovered `web-sys` in Rust’s `wasm-bindgen` crate. It seems like it could work well with Macroquad but I have not tried implementing it yet.
+I have looked into tokio but unsure if I should use it or the async standard library. I feel like async is the right direction considering the number of concurrent connections. 
 
 ---
 
-### Post 85
-**r/rust** · score=20 · comments=3 · upvote_ratio=0.82 · age=91d · [permalink](https://reddit.com/r/rust/comments/1rel4f8/i_built_a_modular_async_transactional_outbox_for/)
-
-**I built a modular async Transactional Outbox for Rust — feedback welcome!**
-
-Hi r/rust!
-
-I've been working on microservices in Rust for a while, and one pain point kept coming up: the classic dual-write problem when you need to save something to the DB and publish an event (to Kafka, NATS, RabbitMQ etc.) atomically.
-
-In other languages there are established solutions (Debezium, gruelbox/transaction-outbox etc.), but in Rust I couldn't find anything modular, async-native and easy to plug into sqlx/tokio-based services. So I decided to build my own small family of crates: **oxide-outbox**.
-
-Main ideas behind it:
-
-* Core crate (`outbox-core`) is storage-agnostic — just defines the Outbox trait and polling/publishing logic.
-* Separate impls: `outbox-postgres` (using sqlx) for the outbox table, `outbox-redis` for deduplication/idempotency (via moka cache or redis itself).
-* Fully async, tokio-based, no blocking.
-* Simple polling worker.
-* Focus on at-least-once + idempotency on consumer side.
-
-It's still early (0.2.x), downloads are low, but it already works in my pet projects.
-
-What's cooking right now: a `DlqProcessor` with two strategies (Single message / Batching):  
-\- It listens to an `mpsc::Receiver`  
-\- Tracks failure count per event in a fail-log  
-\- Once retries exceed the configured threshold → moves the event from main outbox table to a dedicated DLQ table (separate storage)  
-\- This way you can inspect/replay/analyze poisoned messages without polluting the main flow
-
-Repo: [https://github.com/Vancoola/oxide-outbox](https://github.com/Vancoola/oxide-outbox)    
-Crates: [https://crates.io/crates/outbox-core](https://crates.io/crates/outbox-core) (and outbox-postgres, outbox-redis)
-
-I'd really appreciate thoughts from folks who deal with this in Rust:  
-\- How do you handle failures/retries/DLQ in your outbox setups today?  
-\- Any must-have features for prod? (tracing/metrics, more storages, exactly-once helpers, etc.)  
-\- Design feedback welcome too!
-
-  
-Thanks for reading — open to issues, or PRs. 🦀
-
----
-
-### Post 86
-**r/rust** · score=19 · comments=4 · upvote_ratio=0.83 · age=187d · [permalink](https://reddit.com/r/rust/comments/1p3e8or/fracture_deterministic_chaos_testing_for_async/)
+### Post 70
+**r/rust** · score=19 · comments=4 · upvote_ratio=0.85 · age=187d · [permalink](https://reddit.com/r/rust/comments/1p3e8or/fracture_deterministic_chaos_testing_for_async/)
 
 **fracture - Deterministic chaos testing for async Rust and is a drop-in for Tokio**
 
@@ -3211,8 +3029,65 @@ This is inspired by FoundationDB's approach to testing: run thousands of simulat
 
 ---
 
-### Post 87
-**r/rust** · score=19 · comments=10 · upvote_ratio=0.91 · age=393d · [permalink](https://reddit.com/r/rust/comments/1kau73s/show_rrust_traceback_a_vs_code_extension_to_debug/)
+### Post 71
+**r/rust_gamedev** · score=19 · comments=7 · upvote_ratio=0.96 · age=1608d · [permalink](https://reddit.com/r/rust_gamedev/comments/rsue3p/what_websocket_crate_to_use_with_macroquad_tokio/)
+
+**What websocket crate to use with Macroquad? Tokio is incompatible**
+
+***Solved***: I ended up going with the original `tungstenite` crate. Configuring the TCP socket to be non-blocking helps the Macroquad game run smoothly.
+
+On my server, I used Tokio for websockets. I tried implementing it on my Macroquad game client as well, but I have discovered that they are [incompatible](https://github.com/not-fl3/macroquad/issues/182) because Tokio is a multi-threaded runtime, while Macroquad is single-threaded so that it can work with WASM. There are some workarounds provided at the link, but I would prefer to use another capable websockets crate if possible.
+
+There is a chart of [rust websocket crates](https://github.com/flosse/rust-web-framework-comparison#websocket-libraries), but I am not sure how to determine which ones would be compatible with macroquad.
+
+Which WebSockets crate is best to use with Macroquad?
+
+***Edit***: Just discovered `web-sys` in Rust’s `wasm-bindgen` crate. It seems like it could work well with Macroquad but I have not tried implementing it yet.
+
+---
+
+### Post 72
+**r/rust** · score=18 · comments=3 · upvote_ratio=0.81 · age=91d · [permalink](https://reddit.com/r/rust/comments/1rel4f8/i_built_a_modular_async_transactional_outbox_for/)
+
+**I built a modular async Transactional Outbox for Rust — feedback welcome!**
+
+Hi r/rust!
+
+I've been working on microservices in Rust for a while, and one pain point kept coming up: the classic dual-write problem when you need to save something to the DB and publish an event (to Kafka, NATS, RabbitMQ etc.) atomically.
+
+In other languages there are established solutions (Debezium, gruelbox/transaction-outbox etc.), but in Rust I couldn't find anything modular, async-native and easy to plug into sqlx/tokio-based services. So I decided to build my own small family of crates: **oxide-outbox**.
+
+Main ideas behind it:
+
+* Core crate (`outbox-core`) is storage-agnostic — just defines the Outbox trait and polling/publishing logic.
+* Separate impls: `outbox-postgres` (using sqlx) for the outbox table, `outbox-redis` for deduplication/idempotency (via moka cache or redis itself).
+* Fully async, tokio-based, no blocking.
+* Simple polling worker.
+* Focus on at-least-once + idempotency on consumer side.
+
+It's still early (0.2.x), downloads are low, but it already works in my pet projects.
+
+What's cooking right now: a `DlqProcessor` with two strategies (Single message / Batching):  
+\- It listens to an `mpsc::Receiver`  
+\- Tracks failure count per event in a fail-log  
+\- Once retries exceed the configured threshold → moves the event from main outbox table to a dedicated DLQ table (separate storage)  
+\- This way you can inspect/replay/analyze poisoned messages without polluting the main flow
+
+Repo: [https://github.com/Vancoola/oxide-outbox](https://github.com/Vancoola/oxide-outbox)    
+Crates: [https://crates.io/crates/outbox-core](https://crates.io/crates/outbox-core) (and outbox-postgres, outbox-redis)
+
+I'd really appreciate thoughts from folks who deal with this in Rust:  
+\- How do you handle failures/retries/DLQ in your outbox setups today?  
+\- Any must-have features for prod? (tracing/metrics, more storages, exactly-once helpers, etc.)  
+\- Design feedback welcome too!
+
+  
+Thanks for reading — open to issues, or PRs. 🦀
+
+---
+
+### Post 73
+**r/rust** · score=18 · comments=10 · upvote_ratio=0.88 · age=393d · [permalink](https://reddit.com/r/rust/comments/1kau73s/show_rrust_traceback_a_vs_code_extension_to_debug/)
 
 **Show r/rust: TraceBack - A VS Code extension to debug async Rust tracing logs (v0.5.x)**
 
@@ -3252,8 +3127,52 @@ References:
 
 ---
 
-### Post 88
-**r/rust** · score=18 · comments=11 · upvote_ratio=0.91 · age=118d · [permalink](https://reddit.com/r/rust/comments/1qq1xcz/struggling_to_reason_about_task_lifetimes_in/)
+### Post 74
+**r/rust_gamedev** · score=18 · comments=22 · upvote_ratio=1.00 · age=1482d · [permalink](https://reddit.com/r/rust_gamedev/comments/ujk2s6/choosing_a_networking_library_for_my_game/)
+
+**Choosing a networking library for my game**
+
+Hello,
+
+I am currently developing a voxel based (raytraced) game in which the client is tightly coupled with the game server, even playing single player requires spinning up internal server (similar to minecraft).
+
+For early development I just used TCP, but now I want to finally switch to UDP. I need to send unreliable packets (entity positions), big reliable packets (entity voxel data), reliable ordered packets (chat messages).
+
+So far I found and checked out these libraries:
+
+[enet](https://github.com/futile/enet-rs)  
+- Golden standard, tested and reliable  
+- Not native rust  
+- Does not seem to be popular in rust
+
+[turbulence](https://github.com/triplehex/turbulence)  
+- Readme says it is not stable, but last meaningful commit was 1 year ago  
+- Lacking documentation and examples  
+- Not very popular
+
+[laminar](https://github.com/TimonPost/laminar)  
+- Last meaningful release was 3 years ago (ignoring changes that fix typos etc.)  
+- Despite this, everywhere (book, readme) there are mentions that it is under "active development"  
+- Created for Amethyst, which is dead. I am kinda fearful that the same thing will happen to this lib.
+
+[Tachyon](https://github.com/gamemachine/tachyon-networking)  
+- New and not tested in the battle  
+- Many features that other libraries have planned, Tachyon actually has implemented  
+- Lacking documentation (except for one big readme file), examples
+
+[Quinn](https://github.com/quinn-rs/quinn)  
+- Big, under active development (daily commits), very popular because web development.  
+- Modular, ability to just use core implemetation: quinn-proto  
+- Do i really need TLS certificates and cryptography for my playing with friends game server?  
+- Stream based, I would need to implement recv/send messages on top of it (not that hard tbh)  
+- Only reliable stream and "unreliable" messages.
+
+In conclusion, the more I read the more I don't know :) Currently I am at the point of deciding to go minecraft way: Just use TCP and deal with the problems later, even though I know this is a bad idea.
+
+---
+
+### Post 75
+**r/rust** · score=17 · comments=11 · upvote_ratio=0.90 · age=118d · [permalink](https://reddit.com/r/rust/comments/1qq1xcz/struggling_to_reason_about_task_lifetimes_in/)
 
 **Struggling to reason about task lifetimes in async Rust**
 
@@ -3301,51 +3220,16 @@ I’m interested in models that survived production.
 
 ---
 
-### Post 89
-**r/rust_gamedev** · score=18 · comments=22 · upvote_ratio=1.00 · age=1482d · [permalink](https://reddit.com/r/rust_gamedev/comments/ujk2s6/choosing_a_networking_library_for_my_game/)
+### Post 76
+**r/rust** · score=17 · comments=36 · upvote_ratio=0.96 · age=2648d · [permalink](https://reddit.com/r/rust/comments/ausuld/what_is_the_current_state_of_async_io_in_rust/)
 
-**Choosing a networking library for my game**
+**What is the current state of async IO in Rust?**
 
-Hello,
-
-I am currently developing a voxel based (raytraced) game in which the client is tightly coupled with the game server, even playing single player requires spinning up internal server (similar to minecraft).
-
-For early development I just used TCP, but now I want to finally switch to UDP. I need to send unreliable packets (entity positions), big reliable packets (entity voxel data), reliable ordered packets (chat messages).
-
-So far I found and checked out these libraries:
-
-[enet](https://github.com/futile/enet-rs)  
-- Golden standard, tested and reliable  
-- Not native rust  
-- Does not seem to be popular in rust
-
-[turbulence](https://github.com/triplehex/turbulence)  
-- Readme says it is not stable, but last meaningful commit was 1 year ago  
-- Lacking documentation and examples  
-- Not very popular
-
-[laminar](https://github.com/TimonPost/laminar)  
-- Last meaningful release was 3 years ago (ignoring changes that fix typos etc.)  
-- Despite this, everywhere (book, readme) there are mentions that it is under "active development"  
-- Created for Amethyst, which is dead. I am kinda fearful that the same thing will happen to this lib.
-
-[Tachyon](https://github.com/gamemachine/tachyon-networking)  
-- New and not tested in the battle  
-- Many features that other libraries have planned, Tachyon actually has implemented  
-- Lacking documentation (except for one big readme file), examples
-
-[Quinn](https://github.com/quinn-rs/quinn)  
-- Big, under active development (daily commits), very popular because web development.  
-- Modular, ability to just use core implemetation: quinn-proto  
-- Do i really need TLS certificates and cryptography for my playing with friends game server?  
-- Stream based, I would need to implement recv/send messages on top of it (not that hard tbh)  
-- Only reliable stream and "unreliable" messages.
-
-In conclusion, the more I read the more I don't know :) Currently I am at the point of deciding to go minecraft way: Just use TCP and deal with the problems later, even though I know this is a bad idea.
+I’m asking about futures 0.3 and not 0.1
 
 ---
 
-### Post 90
+### Post 77
 **r/learnrust** · score=17 · comments=29 · upvote_ratio=0.79 · age=512d · [permalink](https://reddit.com/r/learnrust/comments/1hqs2w6/i_dont_get_the_point_of_asyncawait/)
 
 **I don't get the point of async/await**
@@ -3393,35 +3277,7 @@ Why can't i just do that by spawning threads?
 
 ---
 
-### Post 91
-**r/learnrust** · score=17 · comments=7 · upvote_ratio=0.92 · age=2003d · [permalink](https://reddit.com/r/learnrust/comments/k4pfso/are_tokio_tasks_asynchronous/)
-
-**Are tokio tasks asynchronous?**
-
-I was reading about rust and concurrency.
-
-Its written in almost every guide that an async function/block is not executed until awaited.
-
-But, reading https://tokio.rs/tokio/tutorial/spawning#tasks it feels like spawning starts execution right away.
-I feel like the .await on a task simply unwraps the result of the inside async task which was started at spawn time.
-
-What am I missing here?
-
-Thanks in advance.
-> P.
-
----
-
-### Post 92
-**r/rust** · score=16 · comments=36 · upvote_ratio=0.92 · age=2648d · [permalink](https://reddit.com/r/rust/comments/ausuld/what_is_the_current_state_of_async_io_in_rust/)
-
-**What is the current state of async IO in Rust?**
-
-I’m asking about futures 0.3 and not 0.1
-
----
-
-### Post 93
+### Post 78
 **r/learnrust** · score=16 · comments=6 · upvote_ratio=0.95 · age=1130d · [permalink](https://reddit.com/r/learnrust/comments/12wkd8o/what_is_everybody_using_as_an_inprocess_event/)
 
 **What is everybody using as an in-process event system?**
@@ -3442,7 +3298,26 @@ I'm thinking about rolling my own with a simple observer pattern implementation.
 
 ---
 
-### Post 94
+### Post 79
+**r/learnrust** · score=16 · comments=7 · upvote_ratio=0.92 · age=2003d · [permalink](https://reddit.com/r/learnrust/comments/k4pfso/are_tokio_tasks_asynchronous/)
+
+**Are tokio tasks asynchronous?**
+
+I was reading about rust and concurrency.
+
+Its written in almost every guide that an async function/block is not executed until awaited.
+
+But, reading https://tokio.rs/tokio/tutorial/spawning#tasks it feels like spawning starts execution right away.
+I feel like the .await on a task simply unwraps the result of the inside async task which was started at spawn time.
+
+What am I missing here?
+
+Thanks in advance.
+> P.
+
+---
+
+### Post 80
 **r/rust_gamedev** · score=16 · comments=16 · upvote_ratio=0.94 · age=549d · [permalink](https://reddit.com/r/rust_gamedev/comments/1gyr81e/wgpu_winit_030x_tokio/)
 
 **WGPU + Winit 0.30.x + Tokio**
@@ -3455,8 +3330,195 @@ Have a Great Day!
 
 ---
 
-### Post 95
-**r/rust** · score=14 · comments=1 · upvote_ratio=0.94 · age=87d · [permalink](https://reddit.com/r/rust/comments/1ri8r06/project_update_webrtc_v0200alpha1_asyncfriendly/)
+### Post 81
+**r/learnrust** · score=15 · comments=14 · upvote_ratio=0.94 · age=1365d · [permalink](https://reddit.com/r/learnrust/comments/x2fl7m/how_to_easily_call_an_async_function_from_a_non/)
+
+**How to easily call an async function from a non async function?**
+
+Hey so i have this small app I've been working on for a little bit. And I've got everything working besides one small tiny little thing. I need to some how call an async function to send a web-hook to discord inside inside of a non aysnc function. All I'm told by the rust compiler is that it wont do anything unless i put ".await" at the end of it. But if i do that i get another error where .await needs to be inside of an async function.
+
+Heres the code calling the async function
+
+                let send_button = ui.button("Send insult to luna");
+                let popup_id = ui.make_persistent_id("send_button_popup");
+                if send_button.clicked() {
+                    //TODO: Call the send_message function here
+                    send_message(&self.insult); //This needs to be ran as async?
+                    ui.memory().toggle_popup(popup_id);
+                }
+
+Heres the async function
+
+    use webhook::client::{WebhookClient, WebhookResult};
+    const IMAGE_URL: &'static str = "https://cdn.discordapp.com/avatars/292971545956188160/eab559efa07f0f3dd13d21ac5f26c4ce.png?size=1024";
+    pub async fn send_message(msg: &str) -> WebhookResult<()> {
+        let url = "https://canary.discord.com/api/webhooks/1014531600547074070/IAmOcsyW0QjAAsM6gKdVNrjgOxLoUZAjakURSjWjbuuC61GlJDL5cDxgobjP-kqTDosH";
+        let client = WebhookClient::new(&url);
+        let webhook_info = client.get_information().await?;
+        println!("webhook: {:?}", webhook_info);
+    
+        client.send(|message| message
+            .content(msg)
+            .username("[redacted]")
+            .avatar_url(IMAGE_URL)).await?;
+    
+        Ok(())
+    }
+
+---
+
+### Post 82
+**r/rust** · score=14 · comments=4 · upvote_ratio=0.89 · age=231d · [permalink](https://reddit.com/r/rust/comments/1o1ad7g/tokionetem_asyncread_asyncwrite_io_adapters_for/)
+
+**tokio-netem – AsyncRead, AsyncWrite I/O adapters for chaos & network emulation**
+
+🦀 Introducing [`tokio-netem`](https://github.com/brk0v/trixter/tree/main/tokio-netem) – network emulation building blocks for Async Rust.
+
+Most tests assume a perfect network. **Production… doesn’t**.
+
+Wrap any `AsyncRead`/`AsyncWrite` to simulate latency, jitter, bandwidth caps, corruption, abrupt closes, and more.
+
+Examples:
+
+ 1. To emulate latency and delay writes:
+
+```rust
+let mut stream = TcpStream::connect("localhost:8080").await?;
+let mut stream = stream.delay_writes(Duration::from_secs(1));
+```
+
+ 2. To emulate abrupt terminations:
+
+```rust
+let (tx, rx) = oneshot::channel(); 
+let stream = Shutdowner::new(stream, rx); 
+tx.send(io::Error::other("abrupt 😢").into()).unwrap();
+```
+
+ 3. To emulate data corruptions and test retry/fallback logic:
+
+```rust
+// inject data on read let (tx, rx) = mpsc::channel(1); 
+let mut stream = ReadInjector::new(stream, rx); 
+tx.send(Bytes::from_static(b"unexpected bytes")).await?;
+```
+
+… and more here:  [https://github.com/brk0v/trixter/tree/main/tokio-netem](https://github.com/brk0v/trixter/tree/main/tokio-netem)
+
+---
+
+### Post 83
+**r/rust** · score=14 · comments=7 · upvote_ratio=0.82 · age=1002d · [permalink](https://reddit.com/r/rust/comments/164k4hf/ask_rrust_building_a_typosquatting_service_that/)
+
+**Ask /r/rust: building a typosquatting service that scales using Tokio + Axum**
+
+Hey folks, hope everyone's doing well. I'm reaching out here as a last resort in hopes to get some insight. 
+
+## Context
+
+I am currently working on a small little tool called [HaveIBeenSquatted](https://haveibeensquatted.com/) which will allow folks to type in a domain and from it, receive a quick report in realtime of all permutations of that domain and their status to detect [domain typosquatting](https://www.kaspersky.com/resource-center/definitions/what-is-typosquatting). 
+
+## Technical background
+
+The internal permutation/enrichment is powered by a small library I authored a while back, [twistrs](https://github.com/haveibeensquatted/twistrs). I'm using `axum` to spawn a websocket server which accepts a client connection in order to start generating the results and feeds them back as websocket responses.
+
+### Implementation
+
+#### Websocket connection handler
+
+The internals of the websocket connection are trivial, we simply upgrade the connection and spawn the internal handler:
+
+```rust
+async fn squat_domain(
+    Path(domain): Path<String>,
+    ws: WebSocketUpgrade,
+) -> Result<impl IntoResponse, ResponseError> {
+    tracing::info!(
+        "received domain squat request for {domain}",
+        domain = domain
+    );
+
+    Ok(ws.on_upgrade(move |socket| async move {
+        squat_domain_handler(socket, domain).await;
+    }))
+}
+```
+
+#### Domain squatting handler
+
+The `squat_domain_handler` generates all possible domain permutations and starts resolving them. This happens in a `tokio::select!` with 5 match arms:
+
+```rust
+tokio::select! {
+    _ = &mut connection_closed => {
+			// Client closed connection
+    },
+    _ = interval.tick() => {
+			// Check if the task queue is completed, if so
+			// send a terminal message and return
+    }
+    e = event_rx.recv() => {
+        if tx.send(Message::Text(serde_json::to_string(&e).unwrap())).await.is_err() {
+            tracing::info!("client disconnected before we could send a response");
+            break;
+        }
+    },
+    resolved_domain = resolution_queue.join_next() => {
+        let timeout = Duration::from_secs(15);
+
+        if let Some(Ok(Some(domain))) = resolved_domain {
+            async_enrichment_queue.spawn(join_all(vec![
+                handle_dns_resolution(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
+                handle_http_banner(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
+                handle_whois(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
+            ]));
+        }
+    },
+    async_enrichment_result = async_enrichment_queue.join_next() => {
+        if let Some(Err(e)) = async_enrichment_result {
+            tracing::error!("async enrichment task failed: {}", e);
+        }
+    },
+}
+```
+
+## Challenges
+
+In _general_ this works alright when running a squat request concurrently. However when running two or more, the entire runtime starts to grind to a halt. Results are extremely intermittent and most cases, especially when throttle to 0.5/1 CPU the entire core is remains stuck at ~99%.
+
+## Question
+
+* Is there a general pattern to adopt when handling websocket connections with "high" throughput?
+* Are there any design patterns in terms of task scheduling one should consider when dealing with 100% network (I/O) bound tasks (i.e., HTTP request, DNS lookups, SMTP etc.)? 
+
+> **Note** -- I even tried applying backpressure through a bounded channel to gradually chip away at the tasks however the issues still seemed to remain. 
+
+Any help here would be greatly appreciated! More than happy to give more details to help drive the conversation.
+
+---
+
+### Post 84
+**r/rust_gamedev** · score=14 · comments=0 · upvote_ratio=0.86 · age=2411d · [permalink](https://reddit.com/r/rust_gamedev/comments/dktdvc/i_wrote_a_chat_server_compatible_with_the/)
+
+**I wrote a chat server compatible with The Maestros client**
+
+The interface/API for [The Maestros](https://github.com/druerridge/tm_chat_server) chat servers is a very small JSON over TCP affair, so this was actually the first rust project I tried to tackle back in 2016.  I managed to dig myself into a pretty deep hole at the time using OO patterns, and borrowck caught up with me pretty fast.  Anyways, I was home sick for a couple days and thought I'd try it again with more experience under my belt.  The code is far from pretty, and I still have a major hang-up trying to get I/O to be truly async, but it finally works!  
+
+
+video in-action  
+[https://www.youtube.com/watch?v=aO7acfYkaBA](https://www.youtube.com/watch?v=aO7acfYkaBA)  
+
+
+code:  
+[https://github.com/druerridge/tm\_chat\_server](https://github.com/druerridge/tm_chat_server)  
+
+
+Disclaimer: I worked on the game so I had access to the original source, making this process considerably easier :P
+
+---
+
+### Post 85
+**r/rust** · score=13 · comments=1 · upvote_ratio=0.89 · age=87d · [permalink](https://reddit.com/r/rust/comments/1ri8r06/project_update_webrtc_v0200alpha1_asyncfriendly/)
 
 **[Project Update] webrtc v0.20.0-alpha.1 – Async-Friendly WebRTC Built on Sans-I/O, Runtime Agnostic (Tokio + smol)**
 
@@ -3565,218 +3627,8 @@ Questions and feedback are very welcome!
 
 ---
 
-### Post 96
-**r/rust** · score=14 · comments=4 · upvote_ratio=0.83 · age=231d · [permalink](https://reddit.com/r/rust/comments/1o1ad7g/tokionetem_asyncread_asyncwrite_io_adapters_for/)
-
-**tokio-netem – AsyncRead, AsyncWrite I/O adapters for chaos & network emulation**
-
-🦀 Introducing [`tokio-netem`](https://github.com/brk0v/trixter/tree/main/tokio-netem) – network emulation building blocks for Async Rust.
-
-Most tests assume a perfect network. **Production… doesn’t**.
-
-Wrap any `AsyncRead`/`AsyncWrite` to simulate latency, jitter, bandwidth caps, corruption, abrupt closes, and more.
-
-Examples:
-
- 1. To emulate latency and delay writes:
-
-```rust
-let mut stream = TcpStream::connect("localhost:8080").await?;
-let mut stream = stream.delay_writes(Duration::from_secs(1));
-```
-
- 2. To emulate abrupt terminations:
-
-```rust
-let (tx, rx) = oneshot::channel(); 
-let stream = Shutdowner::new(stream, rx); 
-tx.send(io::Error::other("abrupt 😢").into()).unwrap();
-```
-
- 3. To emulate data corruptions and test retry/fallback logic:
-
-```rust
-// inject data on read let (tx, rx) = mpsc::channel(1); 
-let mut stream = ReadInjector::new(stream, rx); 
-tx.send(Bytes::from_static(b"unexpected bytes")).await?;
-```
-
-… and more here:  [https://github.com/brk0v/trixter/tree/main/tokio-netem](https://github.com/brk0v/trixter/tree/main/tokio-netem)
-
----
-
-### Post 97
-**r/rust** · score=14 · comments=7 · upvote_ratio=0.82 · age=1002d · [permalink](https://reddit.com/r/rust/comments/164k4hf/ask_rrust_building_a_typosquatting_service_that/)
-
-**Ask /r/rust: building a typosquatting service that scales using Tokio + Axum**
-
-Hey folks, hope everyone's doing well. I'm reaching out here as a last resort in hopes to get some insight. 
-
-## Context
-
-I am currently working on a small little tool called [HaveIBeenSquatted](https://haveibeensquatted.com/) which will allow folks to type in a domain and from it, receive a quick report in realtime of all permutations of that domain and their status to detect [domain typosquatting](https://www.kaspersky.com/resource-center/definitions/what-is-typosquatting). 
-
-## Technical background
-
-The internal permutation/enrichment is powered by a small library I authored a while back, [twistrs](https://github.com/haveibeensquatted/twistrs). I'm using `axum` to spawn a websocket server which accepts a client connection in order to start generating the results and feeds them back as websocket responses.
-
-### Implementation
-
-#### Websocket connection handler
-
-The internals of the websocket connection are trivial, we simply upgrade the connection and spawn the internal handler:
-
-```rust
-async fn squat_domain(
-    Path(domain): Path<String>,
-    ws: WebSocketUpgrade,
-) -> Result<impl IntoResponse, ResponseError> {
-    tracing::info!(
-        "received domain squat request for {domain}",
-        domain = domain
-    );
-
-    Ok(ws.on_upgrade(move |socket| async move {
-        squat_domain_handler(socket, domain).await;
-    }))
-}
-```
-
-#### Domain squatting handler
-
-The `squat_domain_handler` generates all possible domain permutations and starts resolving them. This happens in a `tokio::select!` with 5 match arms:
-
-```rust
-tokio::select! {
-    _ = &mut connection_closed => {
-			// Client closed connection
-    },
-    _ = interval.tick() => {
-			// Check if the task queue is completed, if so
-			// send a terminal message and return
-    }
-    e = event_rx.recv() => {
-        if tx.send(Message::Text(serde_json::to_string(&e).unwrap())).await.is_err() {
-            tracing::info!("client disconnected before we could send a response");
-            break;
-        }
-    },
-    resolved_domain = resolution_queue.join_next() => {
-        let timeout = Duration::from_secs(15);
-
-        if let Some(Ok(Some(domain))) = resolved_domain {
-            async_enrichment_queue.spawn(join_all(vec![
-                handle_dns_resolution(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
-                handle_http_banner(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
-                handle_whois(queue_size.clone(), domain.clone(), event_tx.clone()).boxed(),
-            ]));
-        }
-    },
-    async_enrichment_result = async_enrichment_queue.join_next() => {
-        if let Some(Err(e)) = async_enrichment_result {
-            tracing::error!("async enrichment task failed: {}", e);
-        }
-    },
-}
-```
-
-## Challenges
-
-In _general_ this works alright when running a squat request concurrently. However when running two or more, the entire runtime starts to grind to a halt. Results are extremely intermittent and most cases, especially when throttle to 0.5/1 CPU the entire core is remains stuck at ~99%.
-
-## Question
-
-* Is there a general pattern to adopt when handling websocket connections with "high" throughput?
-* Are there any design patterns in terms of task scheduling one should consider when dealing with 100% network (I/O) bound tasks (i.e., HTTP request, DNS lookups, SMTP etc.)? 
-
-> **Note** -- I even tried applying backpressure through a bounded channel to gradually chip away at the tasks however the issues still seemed to remain. 
-
-Any help here would be greatly appreciated! More than happy to give more details to help drive the conversation.
-
----
-
-### Post 98
-**r/learnrust** · score=14 · comments=8 · upvote_ratio=0.95 · age=1010d · [permalink](https://reddit.com/r/learnrust/comments/15xcfdr/os_thread_scheduling_vs_tokio_runtime/)
-
-**OS Thread Scheduling vs Tokio Runtime**
-
-The OS normally schedules threads based on the progress they are making.  
-For example, Rust will swap between my rust program and other machine tasks.  
-So, similarly, if I understand, if a rust program spawns, say 10 threads on a machine with 4 cores then the OS will swap those out if it 'decides' that a given thread isn't making progress and another can.  
-
-
-\[I'm not clear on how the OS determines whether a thread is making progress.\]  
-
-
-Separately, a runtime like Tokio defaults to being multi-threaded.  And, by default, spawns as many machine threads as there are cores, and then uses async features to swap tasks among those threads.  
-
-
-**My question**: why do we need a runtime like Tokio provides?  Why can't we just spawn lots of system threads and then let the OS deal with it?  Is it just an efficiency issue of talking to big-king OS less, is it about having better control over "not making progress", or is it something else (like not trusting some OSes)?  
-
-
-(Thanks, I've just begun tackling async and machine practical parallelism.)
-
----
-
-### Post 99
-**r/learnrust** · score=14 · comments=14 · upvote_ratio=0.94 · age=1365d · [permalink](https://reddit.com/r/learnrust/comments/x2fl7m/how_to_easily_call_an_async_function_from_a_non/)
-
-**How to easily call an async function from a non async function?**
-
-Hey so i have this small app I've been working on for a little bit. And I've got everything working besides one small tiny little thing. I need to some how call an async function to send a web-hook to discord inside inside of a non aysnc function. All I'm told by the rust compiler is that it wont do anything unless i put ".await" at the end of it. But if i do that i get another error where .await needs to be inside of an async function.
-
-Heres the code calling the async function
-
-                let send_button = ui.button("Send insult to luna");
-                let popup_id = ui.make_persistent_id("send_button_popup");
-                if send_button.clicked() {
-                    //TODO: Call the send_message function here
-                    send_message(&self.insult); //This needs to be ran as async?
-                    ui.memory().toggle_popup(popup_id);
-                }
-
-Heres the async function
-
-    use webhook::client::{WebhookClient, WebhookResult};
-    const IMAGE_URL: &'static str = "https://cdn.discordapp.com/avatars/292971545956188160/eab559efa07f0f3dd13d21ac5f26c4ce.png?size=1024";
-    pub async fn send_message(msg: &str) -> WebhookResult<()> {
-        let url = "https://canary.discord.com/api/webhooks/1014531600547074070/IAmOcsyW0QjAAsM6gKdVNrjgOxLoUZAjakURSjWjbuuC61GlJDL5cDxgobjP-kqTDosH";
-        let client = WebhookClient::new(&url);
-        let webhook_info = client.get_information().await?;
-        println!("webhook: {:?}", webhook_info);
-    
-        client.send(|message| message
-            .content(msg)
-            .username("[redacted]")
-            .avatar_url(IMAGE_URL)).await?;
-    
-        Ok(())
-    }
-
----
-
-### Post 100
-**r/rust_gamedev** · score=14 · comments=0 · upvote_ratio=0.89 · age=2411d · [permalink](https://reddit.com/r/rust_gamedev/comments/dktdvc/i_wrote_a_chat_server_compatible_with_the/)
-
-**I wrote a chat server compatible with The Maestros client**
-
-The interface/API for [The Maestros](https://github.com/druerridge/tm_chat_server) chat servers is a very small JSON over TCP affair, so this was actually the first rust project I tried to tackle back in 2016.  I managed to dig myself into a pretty deep hole at the time using OO patterns, and borrowck caught up with me pretty fast.  Anyways, I was home sick for a couple days and thought I'd try it again with more experience under my belt.  The code is far from pretty, and I still have a major hang-up trying to get I/O to be truly async, but it finally works!  
-
-
-video in-action  
-[https://www.youtube.com/watch?v=aO7acfYkaBA](https://www.youtube.com/watch?v=aO7acfYkaBA)  
-
-
-code:  
-[https://github.com/druerridge/tm\_chat\_server](https://github.com/druerridge/tm_chat_server)  
-
-
-Disclaimer: I worked on the game so I had access to the original source, making this process considerably easier :P
-
----
-
-### Post 101
-**r/learnrust** · score=13 · comments=3 · upvote_ratio=1.00 · age=518d · [permalink](https://reddit.com/r/learnrust/comments/1hlyb5d/val/)
+### Post 86
+**r/learnrust** · score=13 · comments=3 · upvote_ratio=0.94 · age=518d · [permalink](https://reddit.com/r/learnrust/comments/1hlyb5d/val/)
 
 **&**val**
 
@@ -3802,19 +3654,50 @@ What is the point of "&**"? Here's the link to the full code https://github.com/
 
 ---
 
-### Post 102
-**r/learnrust** · score=12 · comments=7 · upvote_ratio=0.93 · age=1888d · [permalink](https://reddit.com/r/learnrust/comments/mdq7n4/trying_to_learn_rust_trouble_with_async/)
+### Post 87
+**r/learnrust** · score=13 · comments=8 · upvote_ratio=0.94 · age=1010d · [permalink](https://reddit.com/r/learnrust/comments/15xcfdr/os_thread_scheduling_vs_tokio_runtime/)
 
-**Trying to learn Rust, trouble with async**
+**OS Thread Scheduling vs Tokio Runtime**
 
-I have no background in dev work but taught myself Python a few years ago for hobby projects and for help in my spreadsheet heavy job. I've been wanting to expand into another language so decided on Rust after being intrigued with the language. I need to create a Twitter bot to help with some tasks and thought it'd be good to try out as an easy first project, but I'm having trouble getting it to work.
+The OS normally schedules threads based on the progress they are making.  
+For example, Rust will swap between my rust program and other machine tasks.  
+So, similarly, if I understand, if a rust program spawns, say 10 threads on a machine with 4 cores then the OS will swap those out if it 'decides' that a given thread isn't making progress and another can.  
 
-[Here's what wrote up quickly to start trying](https://pastebin.com/84G42wtM). It compiles, but I noticed the `test` function doesn't seem to be called? Reading through the egg_mode docs + examples and some of Tokio's, and it implies I shouldn't need anything else to get some simple output. Both print functions output correctly, but `test` doesn't. I'm sure I'm missing something and being used to Python's obfuscation probably doesn't help. Any guidance would be very much appreciated!
+
+\[I'm not clear on how the OS determines whether a thread is making progress.\]  
+
+
+Separately, a runtime like Tokio defaults to being multi-threaded.  And, by default, spawns as many machine threads as there are cores, and then uses async features to swap tasks among those threads.  
+
+
+**My question**: why do we need a runtime like Tokio provides?  Why can't we just spawn lots of system threads and then let the OS deal with it?  Is it just an efficiency issue of talking to big-king OS less, is it about having better control over "not making progress", or is it something else (like not trusting some OSes)?  
+
+
+(Thanks, I've just begun tackling async and machine practical parallelism.)
 
 ---
 
-### Post 103
-**r/learnrust** · score=12 · comments=0 · upvote_ratio=1.00 · age=106d · [permalink](https://reddit.com/r/learnrust/comments/1r0xlc6/streamforge_a_kafkainspired_distributed_streaming/)
+### Post 88
+**r/learnrust** · score=13 · comments=21 · upvote_ratio=1.00 · age=2195d · [permalink](https://reddit.com/r/learnrust/comments/gp519u/most_efficient_crossplatform_way_to_read_10000/)
+
+**Most efficient cross-platform way to read 10000+ files, each around 30KB?**
+
+Hi,
+
+as part of a savegame analysis extension module written in Rust, I have to read and parse loads of small files (all stored on an SSD): \`14395 files with average filesize 29.8KiB\`.
+
+The big bottleneck right now is definitely the file loading. That's apparent when I run the savegane analyzer after bootup; the first time it takes 30s or so, and the second time, when Linux has cached all the text files to RAM, it goes in a split second.
+
+I'm using plain \`std::fs::read\` to read each file. I also tried to multithread the file loading; with 18 threads doing \`std::fs::read\` in parallel. Unfortunately though, multithreading doesn't seem to result in a big time difference.
+
+I was thinking if the newly stabilized async feature might help here. I've looked at tokio and async-std, and their async file reading implementations seem to be just a thread pool based wrapper around the basic synchronous stdlib file reading function. I haven't personally tried it yet, but I'm skeptic if tokio's and async-std's file reading implementation work any faster than mine, considering we're both using the same approach with a thread pool.
+
+Is there a crate for cross-platform \_truly\_ asynchronous file reading? Or is there some other approach that might help to speed up file opening?
+
+---
+
+### Post 89
+**r/learnrust** · score=12 · comments=0 · upvote_ratio=0.94 · age=106d · [permalink](https://reddit.com/r/learnrust/comments/1r0xlc6/streamforge_a_kafkainspired_distributed_streaming/)
 
 **StreamForge – A Kafka-inspired distributed streaming platform**
 
@@ -3852,8 +3735,8 @@ GitHub: [https://github.com/kran46aditya/streamForge](https://github.com/kran46a
 
 ---
 
-### Post 104
-**r/learnrust** · score=12 · comments=6 · upvote_ratio=1.00 · age=556d · [permalink](https://reddit.com/r/learnrust/comments/1gtnrbs/why_do_i_need_to_manually_shutdown_my_tokio/)
+### Post 90
+**r/learnrust** · score=12 · comments=6 · upvote_ratio=0.94 · age=556d · [permalink](https://reddit.com/r/learnrust/comments/1gtnrbs/why_do_i_need_to_manually_shutdown_my_tokio/)
 
 **Why do I need to manually shutdown my Tokio runtime to avoid getting a panic? Am I doing something wrong?**
 
@@ -3963,8 +3846,161 @@ Thanks for your answers
 
 ---
 
-### Post 105
-**r/learnrust** · score=12 · comments=2 · upvote_ratio=0.93 · age=834d · [permalink](https://reddit.com/r/learnrust/comments/1apoj5q/how_to_handle_multiple_websocket_connections_in/)
+### Post 91
+**r/learnrust** · score=11 · comments=7 · upvote_ratio=0.87 · age=1888d · [permalink](https://reddit.com/r/learnrust/comments/mdq7n4/trying_to_learn_rust_trouble_with_async/)
+
+**Trying to learn Rust, trouble with async**
+
+I have no background in dev work but taught myself Python a few years ago for hobby projects and for help in my spreadsheet heavy job. I've been wanting to expand into another language so decided on Rust after being intrigued with the language. I need to create a Twitter bot to help with some tasks and thought it'd be good to try out as an easy first project, but I'm having trouble getting it to work.
+
+[Here's what wrote up quickly to start trying](https://pastebin.com/84G42wtM). It compiles, but I noticed the `test` function doesn't seem to be called? Reading through the egg_mode docs + examples and some of Tokio's, and it implies I shouldn't need anything else to get some simple output. Both print functions output correctly, but `test` doesn't. I'm sure I'm missing something and being used to Python's obfuscation probably doesn't help. Any guidance would be very much appreciated!
+
+---
+
+### Post 92
+**r/learnrust** · score=11 · comments=0 · upvote_ratio=0.92 · age=405d · [permalink](https://reddit.com/r/learnrust/comments/1k164l2/sync_tui_and_async_api_calls_best_practices/)
+
+**Sync TUI and Async API calls best practices**
+
+Hi everyone,
+
+I’m working on refactoring a Rust game with a live terminal UI (using ratatui) and an async backend that calls an LLM API to drive some parts of the gameplay. The main challenge I’m facing is figuring out *how to structure the app properly* to handle both synchronous UI updates and asynchronous API calls without blocking the UI thread.
+
+Here’s a rough idea of my current setup:
+- I have a GameState struct that holds gameplay data and conversation history with the AI.
+- I run an event loop that captures terminal events and updates the UI.
+- When a certain event triggers an API call, I need to spawn an async task that waits for the API response.
+- Once the response is back, it needs to be injected into the GameState and re-rendered to the live UI.
+
+I’m using tokio for async and spawning a task for each API request, but I’m not sure if this is the idiomatic way to go. Right now, I just spawn a new task whenever needed, and use a channel to send the result back to the main loop. It works but feels messy and unstructured.
+
+So my main questions are:
+- What are the mental models or design patterns for mixing sync UI loops with async logic in Rust?
+- Should I have a dedicated async task manager that owns the API logic and communicates with the UI?
+- Is it fine to spawn a new task every time, or should there be a persistent task runner handling all async jobs?
+- How should I architect the communication between the sync event handler and the async operations?
+
+Any patterns, crates, or example repos you can point me to would be a huge help. I’ve seen lots of examples of async servers and async clients, but not many combining it cleanly with a live UI.
+
+Thanks 🦀 
+
+---
+
+### Post 93
+**r/learnrust** · score=11 · comments=6 · upvote_ratio=0.92 · age=1384d · [permalink](https://reddit.com/r/learnrust/comments/wn29h1/help_understanding_complex_function_declaration/)
+
+**Help understanding complex function declaration**
+
+I'm new to Rust and am still trying to wrap my head around various things. Can someone please help me understand the declaration of this function?
+
+    use tokio_util::io::StreamReader;
+    use bytes::Bytes;
+    #[get("/proxy")]
+    async fn proxify() -> rocket::response::Stream<StreamReader<impl rocket::futures::Stream<Item = Result<Bytes, std::io::Error>>, Bytes>> {
+        let url = reqwest::Url::parse("https://www.rust-lang.org/static/images/rust-logo-blk.svg").unwrap();
+        let client = reqwest::Client::new();
+        let response = client.get(url).send().await.unwrap();
+    
+    use rocket::futures::TryStreamExt; // for map_err() call below:
+        let reader = StreamReader::new(response.bytes_stream().map_err(|e| std::io::Error::new(std::io::ErrorKind::Other, e)));
+        rocket::response::Stream::chunked(reader, 4096)
+    } 
+
+The main parts that confuse me are the \`impl ...\` and the \`Item = ...\` portions of the return type. My guess is that it has something to do with making the tokio  
+ version of StreamReader work correctly as a rocket response type, but I don't really get it. 
+
+If someone could either explain it or point me to the places in Rust docs that explain what these syntax features are, I would be very grateful!
+
+---
+
+### Post 94
+**r/rust_gamedev** · score=11 · comments=5 · upvote_ratio=1.00 · age=2982d · [permalink](https://reddit.com/r/rust_gamedev/comments/87rnon/looking_for_some_advice_or_material_on_game/)
+
+**Looking for some advice or material on game engine architecture.**
+
+I realize there are multiple efforts to build a general purpose game engine in Rust, but what I'm looking into is way more specific: Essentially I want to build a client (more precisely I'm already working on it for a while now) for 3D virtual worlds.
+
+Essentially a big component of this is a networking stack handling communication and data serialization and decoding. Now I want to build the actual viewer but I struggle how to organize the data between render thread, networking stack (lots of async in there), and client handler logic. I came across the `specs` crate which looks really nice, but I feel it does not really align with my use case either and I would need quite a bit of wrapping to match it with my code (essentially most objects have some kind of ID or UUID to identify it, and there does not seem any search functionality other than the u32 ids, so I would have to account outside for the UUID to id mappings because the networking stack receives messages and then has to find the component or entity somehow).
+
+I am mostly wondering how to manage the data that is written by the networking thread so the render thread can render it. I expect lots of data and might even need disk swapping for some of it (e.g. terrain data of far away locations). I feel an ECS may not be quite right, or I am at least struggling to fit it to the problem. The other idea does not make me happy either, consisting in a hierarchy of structs where there are locks in each layer of the hierarchy and atomic `version_id` which are updated every time one of the values or a value of a (recursive) child is updated. This is mostly painful to maintain.
+
+In any case I'd be glad to hear any thoughts. I'd also be glad about pointers to material covering this, even if it is not Rust specific.
+
+---
+
+### Post 95
+**r/learnrust** · score=10 · comments=13 · upvote_ratio=0.92 · age=187d · [permalink](https://reddit.com/r/learnrust/comments/1p2uoey/rust_async_vs_os_threads/)
+
+**Rust async vs OS threads**
+
+Hi guys,
+
+I have been trying to learn `async` in Rust (tbh, first time looking at `async` in general) and I am trying to wrap my head about it. Mostly, I want to understand the differences to traditional OS threads (I understand the principle, but I think I still fail to have the right mindset).
+
+In an attempt to understand better what is happening, I tried the following example:
+
+```rust
+#[tokio::main] async fn main() -> Result<(), Box<dyn Error>> {
+    let main_thread = std::thread::current().id();
+    println!("main thread id: {:?}", main_thread);
+    tokio::spawn(async move {
+        let spawn_thread = std::thread::current().id();
+        println!("1: spawned task thread id: {:?}", spawn_thread);
+        tokio::spawn(async move {
+            let spawn_thread = std::thread::current().id();
+            println!("2: spawned task thread id: {:?}", spawn_thread);
+            for i in 1..10 {
+                println!("2: {i}");
+                tokio::time::sleep(tokio::time::Duration::from_secs(2)).await;
+            } });
+        println!("awaiting timeout in 1");
+        tokio::time::sleep(tokio::time::Duration::from_secs(2)).await;
+        for i in 1..10 {
+            println!("1: {i}"); println!("1: Waiting 20 secs");
+            std::thread::sleep(std::time::Duration::from_secs(20));
+        }
+    });
+    println!("Timeout in main");
+    std::thread::sleep(std::time::Duration::from_secs(20));
+    Ok(())
+}
+```
+
+And the output is the following:
+
+```txt
+main thread id: ThreadId(1)
+Timeout in main
+1: spawned task thread id: ThreadId(24)
+awaiting timeout in 1
+2: spawned task thread id: ThreadId(24)
+2: 1
+2: 2
+1: 1
+1: Waiting 20 secs
+2: 3
+2: 4
+2: 5
+2: 6
+2: 7
+2: 8
+2: 9
+1:
+2 1: Waiting 20 secs
+```
+
+What I was trying to achieve was understanding if the `async` tasks were running on the same thread, so that the `thread::sleep` on the second `for` loop should have blocked the entire thread, meaning the first for loop wouldn't print anything, because although it is yielding to the runtime while waiting, the entire thread should be blocked.
+
+I am clearly missing something here. Can you help me understand this better?
+
+This leaves me to my ultimate question: if I have a complicated parallelized application (using OS threads) and one of the threads could actually leverage `async` for some concurrent work (which I believe is a legit use case, please let me know if I'm wrong), how can I make sure that the `async` runtime won't be blocked by some blocking operation I do somewhere? I'm probably looking at this from a wrong perspective, I appreciate the patience!
+
+Thanks in advance!
+
+---
+
+### Post 96
+**r/learnrust** · score=10 · comments=2 · upvote_ratio=0.86 · age=834d · [permalink](https://reddit.com/r/learnrust/comments/1apoj5q/how_to_handle_multiple_websocket_connections_in/)
 
 **How to handle multiple websocket connections in parallel**
 
@@ -4197,144 +4233,8 @@ Cheers,
 
 ---
 
-### Post 106
-**r/learnrust** · score=12 · comments=21 · upvote_ratio=0.94 · age=2195d · [permalink](https://reddit.com/r/learnrust/comments/gp519u/most_efficient_crossplatform_way_to_read_10000/)
-
-**Most efficient cross-platform way to read 10000+ files, each around 30KB?**
-
-Hi,
-
-as part of a savegame analysis extension module written in Rust, I have to read and parse loads of small files (all stored on an SSD): \`14395 files with average filesize 29.8KiB\`.
-
-The big bottleneck right now is definitely the file loading. That's apparent when I run the savegane analyzer after bootup; the first time it takes 30s or so, and the second time, when Linux has cached all the text files to RAM, it goes in a split second.
-
-I'm using plain \`std::fs::read\` to read each file. I also tried to multithread the file loading; with 18 threads doing \`std::fs::read\` in parallel. Unfortunately though, multithreading doesn't seem to result in a big time difference.
-
-I was thinking if the newly stabilized async feature might help here. I've looked at tokio and async-std, and their async file reading implementations seem to be just a thread pool based wrapper around the basic synchronous stdlib file reading function. I haven't personally tried it yet, but I'm skeptic if tokio's and async-std's file reading implementation work any faster than mine, considering we're both using the same approach with a thread pool.
-
-Is there a crate for cross-platform \_truly\_ asynchronous file reading? Or is there some other approach that might help to speed up file opening?
-
----
-
-### Post 107
-**r/learnrust** · score=11 · comments=13 · upvote_ratio=1.00 · age=187d · [permalink](https://reddit.com/r/learnrust/comments/1p2uoey/rust_async_vs_os_threads/)
-
-**Rust async vs OS threads**
-
-Hi guys,
-
-I have been trying to learn `async` in Rust (tbh, first time looking at `async` in general) and I am trying to wrap my head about it. Mostly, I want to understand the differences to traditional OS threads (I understand the principle, but I think I still fail to have the right mindset).
-
-In an attempt to understand better what is happening, I tried the following example:
-
-```rust
-#[tokio::main] async fn main() -> Result<(), Box<dyn Error>> {
-    let main_thread = std::thread::current().id();
-    println!("main thread id: {:?}", main_thread);
-    tokio::spawn(async move {
-        let spawn_thread = std::thread::current().id();
-        println!("1: spawned task thread id: {:?}", spawn_thread);
-        tokio::spawn(async move {
-            let spawn_thread = std::thread::current().id();
-            println!("2: spawned task thread id: {:?}", spawn_thread);
-            for i in 1..10 {
-                println!("2: {i}");
-                tokio::time::sleep(tokio::time::Duration::from_secs(2)).await;
-            } });
-        println!("awaiting timeout in 1");
-        tokio::time::sleep(tokio::time::Duration::from_secs(2)).await;
-        for i in 1..10 {
-            println!("1: {i}"); println!("1: Waiting 20 secs");
-            std::thread::sleep(std::time::Duration::from_secs(20));
-        }
-    });
-    println!("Timeout in main");
-    std::thread::sleep(std::time::Duration::from_secs(20));
-    Ok(())
-}
-```
-
-And the output is the following:
-
-```txt
-main thread id: ThreadId(1)
-Timeout in main
-1: spawned task thread id: ThreadId(24)
-awaiting timeout in 1
-2: spawned task thread id: ThreadId(24)
-2: 1
-2: 2
-1: 1
-1: Waiting 20 secs
-2: 3
-2: 4
-2: 5
-2: 6
-2: 7
-2: 8
-2: 9
-1:
-2 1: Waiting 20 secs
-```
-
-What I was trying to achieve was understanding if the `async` tasks were running on the same thread, so that the `thread::sleep` on the second `for` loop should have blocked the entire thread, meaning the first for loop wouldn't print anything, because although it is yielding to the runtime while waiting, the entire thread should be blocked.
-
-I am clearly missing something here. Can you help me understand this better?
-
-This leaves me to my ultimate question: if I have a complicated parallelized application (using OS threads) and one of the threads could actually leverage `async` for some concurrent work (which I believe is a legit use case, please let me know if I'm wrong), how can I make sure that the `async` runtime won't be blocked by some blocking operation I do somewhere? I'm probably looking at this from a wrong perspective, I appreciate the patience!
-
-Thanks in advance!
-
----
-
-### Post 108
-**r/learnrust** · score=11 · comments=10 · upvote_ratio=1.00 · age=582d · [permalink](https://reddit.com/r/learnrust/comments/1g9j5mr/how_to_debug_memory_leak_growth_with_async/)
-
-**How to debug memory leak / growth with async?**
-
-Hello. I just wrote my first server app with Rust and async.
-
-It receives data from web sockets, hydrates it with additional data from some APIs, calculates simple image hashes, and records it in DB (Postgres).
-
-The memory usage started at around 50 MB, and less than a day later, it was already ~~120~~ ~~146~~ ~~156~~ 158 and growing.
-
-I tried adding timeouts to tokio::spawns, adding timeouts to all requests, checked possible deadlocks with Arc Mutexes, but it seems didn't help.
-
-Which steps should I take to resolve the issue? And which tools would u use?
-
-P.S. The only data the app keeps around is special access tokens (mostly 1 but can grow maybe to 5) but it's just strings. They are replaced every hour and the quantity is decreased to one) And a DB connection pool. All other data is destroyed after processing. The stream of data is uneven, so sometimes maybe many items will be received and processed at once.
-
----
-
-### Post 109
-**r/learnrust** · score=11 · comments=6 · upvote_ratio=0.92 · age=1384d · [permalink](https://reddit.com/r/learnrust/comments/wn29h1/help_understanding_complex_function_declaration/)
-
-**Help understanding complex function declaration**
-
-I'm new to Rust and am still trying to wrap my head around various things. Can someone please help me understand the declaration of this function?
-
-    use tokio_util::io::StreamReader;
-    use bytes::Bytes;
-    #[get("/proxy")]
-    async fn proxify() -> rocket::response::Stream<StreamReader<impl rocket::futures::Stream<Item = Result<Bytes, std::io::Error>>, Bytes>> {
-        let url = reqwest::Url::parse("https://www.rust-lang.org/static/images/rust-logo-blk.svg").unwrap();
-        let client = reqwest::Client::new();
-        let response = client.get(url).send().await.unwrap();
-    
-    use rocket::futures::TryStreamExt; // for map_err() call below:
-        let reader = StreamReader::new(response.bytes_stream().map_err(|e| std::io::Error::new(std::io::ErrorKind::Other, e)));
-        rocket::response::Stream::chunked(reader, 4096)
-    } 
-
-The main parts that confuse me are the \`impl ...\` and the \`Item = ...\` portions of the return type. My guess is that it has something to do with making the tokio  
- version of StreamReader work correctly as a rocket response type, but I don't really get it. 
-
-If someone could either explain it or point me to the places in Rust docs that explain what these syntax features are, I would be very grateful!
-
----
-
-### Post 110
-**r/rust** · score=10 · comments=10 · upvote_ratio=0.78 · age=665d · [permalink](https://reddit.com/r/rust/comments/1egr3fs/trying_to_understand_tokio_async/)
+### Post 97
+**r/rust** · score=9 · comments=10 · upvote_ratio=0.74 · age=665d · [permalink](https://reddit.com/r/rust/comments/1egr3fs/trying_to_understand_tokio_async/)
 
 **Trying to understand Tokio async**
 
@@ -4384,17 +4284,231 @@ What am I misunderstanding?
 
 ---
 
-### Post 111
-**r/rust** · score=10 · comments=1 · upvote_ratio=0.75 · age=686d · [permalink](https://reddit.com/r/rust/comments/1e019tc/tutorial_rust_async_in_practice_tokioselect/)
+### Post 98
+**r/rust** · score=9 · comments=2 · upvote_ratio=0.85 · age=610d · [permalink](https://reddit.com/r/rust/comments/1fo8fvk/how_to_communicate_when_running_async_tasks_off/)
 
-**[tutorial] Rust async in practice - tokio::select! & cancellation safety**
+**How to communicate when running async tasks off the main thread (Slint + Tokio)?**
 
-(no body — link/image post)
+Hi! I'm new to async Rust, currently writing a GUI app using [Slint](https://slint.dev/). The app allows the user to run actions that are usually IO-heavy (downloading or processing lots of files in parallel) and occasionally CPU-heavy: file processing may take a second or two, but most of the time it's instantaneous.
+
+Slint must "own" the main thread to work, so my idea is to start a Tokio runtime in a separate thread and communicate between it and Slint using `mpsc`. I also use [TaskTracker](https://docs.rs/tokio-util/latest/tokio_util/task/task_tracker/struct.TaskTracker.html) to ensure that all tasks finish before existing the program. My code looks roughly like this (sorry it's a bit long, but I hope it illustrates the point):
+
+    use std::{sync::{Arc, Mutex}, time::Duration};
+    use tokio_util::task::TaskTracker;
+
+    slint::include_modules!();
+
+    enum Message {
+        LoadStuff,
+        Finish,
+    }
+
+    fn main() -> Result<(), slint::PlatformError> {
+        let main_window = MainWindow::new()?;
+        let ui_handle = Arc::new(Mutex::new(main_window.as_weak()));
+
+        let (sender, receiver) = tokio::sync::mpsc::channel::<Message>(100);
+
+        let sender_for_test_button_click = sender.clone();
+        main_window.on_test_button_click(move || {
+            sender_for_test_button_click
+                .blocking_send(Message::LoadStuff)
+                .unwrap();
+        });
+        
+        ...many more such callbacks for buttons...
+
+        let tokio_thread = std::thread::spawn(move || {
+            let mut rec = receiver;
+            let runtime = tokio::runtime::Runtime::new().unwrap();
+            runtime.block_on(async {
+                let tasks = TaskTracker::new();
+
+                loop {
+                    let Some(msg) = rec.recv().await else {
+                        break;
+                    };
+
+                    match msg {
+                        Message::LoadStuff => {
+                            let local_ui_handle = Arc::clone(&ui);
+
+                            tasks.spawn(async move {
+                                local_ui_handle
+                                    .lock()
+                                    .unwrap()
+                                    .upgrade_in_event_loop(|wnd| {
+                                        wnd.set_current_text("Loading...".into());
+                                    })
+                                    .unwrap();
+
+                                tokio::time::sleep(Duration::from_secs(2)).await;
+                                
+                                local_ui_handle
+                                    .lock()
+                                    .unwrap()
+                                    .upgrade_in_event_loop(|wnd| {
+                                        wnd.set_current_text("Success!".into());
+                                    })
+                                    .unwrap();
+                            });
+                        }
+
+                        Message::Finish => break,
+                    }
+
+                    tasks.close();
+                    tasks.wait().await;
+                }
+            });
+        });
+
+        main_window.run()?;
+        sender.blocking_send(Message::Finish).unwrap();
+        tokio_thread.join().unwrap();
+
+        Ok(())
+    }
+
+My main concerns are:
+
+- It's verbose, I need to assign a clone of `sender` to a new variable to move it to every callback I define, for dozens of buttons. I also want cancellation, which may introduce more verbosity in the future.
+- Directly accessing the UI and manipulating it from a Tokio thread seems a bit hacky with a mutex and all the unwraps. Would another channel for tokio-to-main-thread communication work better?
+- There seems to be a bug with async task handling: if I press the button lots of times, the tasks seem to execute sequentially, though I would expect `TasksTracker::spawn` to run them concurrently.
+
+I would appreciate any advice on better ways to structure this! To reiterate, the main thread must "belong" to Slint, I want to run a multithreaded Tokio runtime on the remaining threads, and I want to issue actions both from the UI (start async operations) and from the async tasks (update progress, report errors, etc).
 
 ---
 
-### Post 112
-**r/rust** · score=10 · comments=3 · upvote_ratio=0.86 · age=725d · [permalink](https://reddit.com/r/rust/comments/1d61a75/how_to_prevent_infinite_logging_loop_with/)
+### Post 99
+**r/rust** · score=9 · comments=4 · upvote_ratio=0.77 · age=707d · [permalink](https://reddit.com/r/rust/comments/1djejjf/async_ffi_between_rust_and_c/)
+
+**Async FFI between Rust and C**
+
+Hello.
+
+It's hard to find actual info on the topic. I haven't even found many projects to take an inspiration from.
+
+My goal is a static rust library performing asynchronous tasks, which will be called by our C/C++ codebase through the FFI API. Consider this the first step of the transition to rust.
+
+Through trial and error I iterated to the solution below. I'm not a rustacean for long, so please provide feedback. Is there anything I can do better? Am I going in the right direction? I'd like to gradually replace other parts of our system this way.
+
+I'm completely ok with polling, but eventually the idea is to drop a global/static tokio runtime that I'll give individual tasks to. The API will return a data context that the executing code stores information in, and the rest of the API can work with it. All dynamic data needs to be released through the same API as well.
+
+As a nice and short example, I'm posting an encapsulation of the reqwest http client usable from C.
+
+    // lib.rs
+    use tokio::runtime::Runtime;
+    use reqwest::Client;
+    use std::sync::{Arc, Mutex};
+    use once_cell::sync::Lazy;
+    use std::{ffi::{CStr, CString}, ptr, os::raw::c_char};
+    
+    static RUNTIME: Lazy<Runtime> = Lazy::new(|| {
+        Runtime::new().unwrap()
+    });
+    
+    pub struct ReqwestContext {
+        complete: bool,
+        body: Option<String>,
+    }
+    
+    #[no_mangle]
+    pub extern "C" fn reqwest_send(url: *const c_char) -> *mut Arc<Mutex<ReqwestContext>> {
+        let url = unsafe { CStr::from_ptr(url).to_str().unwrap().to_string() };
+        let reqwest_context = Arc::new(Mutex::new(ReqwestContext {
+            complete: false,
+            body: None,
+        }));
+        let reqwest_context_clone = reqwest_context.clone();
+        let future = async move {
+            let client = Client::new();
+            let result = client.get(&url).send().await;
+            let body = result.unwrap().text().await.unwrap();
+    
+            let mut result = reqwest_context.lock().unwrap();
+            result.complete = true;
+            result.body = Some(body);
+        };
+    
+        RUNTIME.spawn(future);
+    
+        Box::into_raw(Box::new(reqwest_context_clone))
+    }
+    
+    #[no_mangle]
+    pub extern "C" fn reqwest_is_complete(reqwest_context: *mut Arc<Mutex<ReqwestContext>>) -> bool {
+        let reqwest_context = unsafe {
+            assert!(!reqwest_context.is_null());
+            &*reqwest_context
+        };
+        let result = reqwest_context.try_lock();
+        if result.is_ok() { result.unwrap().complete } else { false }
+    }
+    
+    #[no_mangle]
+    pub extern "C" fn reqwest_get_body(reqwest_context: *mut Arc<Mutex<ReqwestContext>>) -> *const c_char {
+        let reqwest_context = unsafe {
+            assert!(!reqwest_context.is_null());
+            &*reqwest_context
+        };
+        let result = reqwest_context.try_lock();
+        if result.is_ok() {
+            if let Some(body) = result.unwrap().body.as_ref() {
+                let c_str = CString::new(body.as_str()).unwrap();
+                return c_str.into_raw();
+            }
+        }
+        ptr::null()
+    }
+    
+    #[no_mangle]
+    pub extern "C" fn reqwest_free_body(s: *mut c_char) {
+        if s.is_null() { return }
+        unsafe {
+            drop(CString::from_raw(s))
+        };
+    }
+    
+    #[no_mangle]
+    pub extern "C" fn reqwest_free(reqwest_context: Box<Arc<Mutex<ReqwestContext>>>) {
+        drop(reqwest_context);
+    }
+
+    // main.c
+    #include <stdio.h>
+    
+    extern struct reqwest* reqwest_send(const char* url);
+    extern int reqwest_is_complete(struct reqwest* reqwest);
+    extern const char* reqwest_get_body(struct reqwest* reqwest);
+    extern void reqwest_free_body(const char* body);
+    extern void reqwest_free(struct reqwest* reqwest);
+    
+    int main() {
+        struct reqwest* a = reqwest_send("https://www.example.com");
+    
+        while (!reqwest_is_complete(a)) {
+            printf("Waiting for fetch to complete...\n");
+            sleep(1);
+        }
+    
+        const char* resulta = reqwest_get_body(a);
+        if (resulta != NULL) {
+            printf("Fetched content: %s\n", resulta);
+            reqwest_free_body(resulta);
+        } else {
+            printf("Failed to fetch content.\n");
+        }
+    
+        reqwest_free(a);
+    
+        return 0;
+    }
+
+---
+
+### Post 100
+**r/rust** · score=9 · comments=3 · upvote_ratio=0.85 · age=725d · [permalink](https://reddit.com/r/rust/comments/1d61a75/how_to_prevent_infinite_logging_loop_with/)
 
 **How to Prevent Infinite Logging Loop with Tokio-Tracing and Hyper in a Custom Subscriber in Rust?**
 
@@ -4567,298 +4681,8 @@ Please note that `hyper` is just one of those crates. My Subscriber would be u
 
 ---
 
-### Post 113
-**r/learnrust** · score=10 · comments=3 · upvote_ratio=0.92 · age=60d · [permalink](https://reddit.com/r/learnrust/comments/1s62kn7/help_wanted_httpress_a_rust_http_benchmarking/)
-
-**Help Wanted: httpress - a rust http benchmarking library**
-
-https://github.com/GabrielTecuceanu/httpress
-
-httpress is a http benchmarking library (and also cli tool), that I have been working on for the last couple of months. It started as a way for me to learn tokio (the rust async runtime), I build the cli first, but then started focusing more on the library part and I realized that maybe this could be useful.
-
-The api is pretty flexible:
-
-* you can provide custom load functions
-
-```rust
-    .rate_fn(|ctx: RateContext| {
-        let progress = (ctx.elapsed.as_secs_f64() / 10.0).min(1.0);
-        100.0 + (900.0 * progress)  // ramp from 100 to 1000 req/s
-    })
-```
-
-* generate custom requests
-
-```rust
-    .request_fn(|ctx: RequestContext| {
-        let user_id = ctx.request_number % 100;
-        RequestConfig {
-            url: format!("http://localhost:3000/user/{}", user_id),
-            method: HttpMethod::Get,
-            headers: HashMap::new(),
-            body: None,
-        }
-    })
-```
-
-* add hooks that execute before the request is sent (useful for circuit breakers, conditional execution, etc.)
-
-```rust
-    .before_request(|ctx: BeforeRequestContext| {
-        let failure_rate = ctx.failed_requests as f64 / ctx.total_requests.max(1) as f64;
-        if failure_rate > 0.5 && ctx.total_requests > 100 {
-            HookAction::Abort
-        } else {
-            HookAction::Continue
-        }
-    })
-```
-
-* and hooks that execute after the request is sent (useful for collecting custom metrics, retry logic, etc.)
-
-```rust
-    .after_request(|ctx: AfterRequestContext| {
-        if let Some(status) = ctx.status {
-            if status >= 500 {
-                return HookAction::Retry;
-            }
-        }
-        HookAction::Continue
-    })
-    .max_retries(3)
-```
-
-You could integrate this in a CI pipeline along side your other tests. 
-
-An example of this can be found here: [httpress-example](https://github.com/GabrielTecuceanu/httpress-example)
-
-# Seeking contributors
-
-I am college student balancing a few projects, and I've been looking for help.
-
-I opened a couple issues with the tag `good first issue`. Most of them can be implemented in about 30min - 1h of work. If you want you can take a look over here: [issues](https://github.com/GabrielTecuceanu/httpress/issues)
-
-I also just added a [roadmap](https://github.com/GabrielTecuceanu/httpress?tab=readme-ov-file#roadmap) section in the readme, so if you want to help you can also try implementing one of those features.
-
-Any feedback / questions are welcomed.
-
----
-
-### Post 114
-**r/learnrust** · score=10 · comments=3 · upvote_ratio=1.00 · age=333d · [permalink](https://reddit.com/r/learnrust/comments/1lmoyk1/async_function_with_trait_and_dynamic_dispatch/)
-
-**Async function with trait and dynamic dispatch.**
-
-How do i make this compile without using async\_trait crate?
-
-    ```rust
-    pub trait Module {
-        async fn initialize(&self);
-    }
-    
-    pub struct Module1 {
-        name: String,
-    }
-    
-    pub struct Module2 {
-        name: String,
-    }
-    
-    impl Module for Module1 {
-        async fn initialize(&self) {
-            print!("{}", self.name);
-        }
-    }
-    
-    impl Module for Module2 {
-        async fn initialize(&self) {
-            print!("{}", self.name);
-        }
-    }
-    
-    #[cfg(test)]
-    mod tests {
-        use super::*;
-        #[tokio::test]
-        async fn test_basics() {
-            let mut modules: Vec<Box<dyn Module>> = Vec::new();
-    
-            let mod1 = Module1 {
-                name: "name1".to_string(),
-            };
-            let mod2 = Module2 {
-                name: "name2".to_string(),
-            };
-    
-            modules.push(Box::new(mod1));
-            modules.push(Box::new(mod2));
-        }
-    }
-    ```
-    
-    
-    
-
----
-
-### Post 115
-**r/learnrust** · score=10 · comments=0 · upvote_ratio=0.92 · age=405d · [permalink](https://reddit.com/r/learnrust/comments/1k164l2/sync_tui_and_async_api_calls_best_practices/)
-
-**Sync TUI and Async API calls best practices**
-
-Hi everyone,
-
-I’m working on refactoring a Rust game with a live terminal UI (using ratatui) and an async backend that calls an LLM API to drive some parts of the gameplay. The main challenge I’m facing is figuring out *how to structure the app properly* to handle both synchronous UI updates and asynchronous API calls without blocking the UI thread.
-
-Here’s a rough idea of my current setup:
-- I have a GameState struct that holds gameplay data and conversation history with the AI.
-- I run an event loop that captures terminal events and updates the UI.
-- When a certain event triggers an API call, I need to spawn an async task that waits for the API response.
-- Once the response is back, it needs to be injected into the GameState and re-rendered to the live UI.
-
-I’m using tokio for async and spawning a task for each API request, but I’m not sure if this is the idiomatic way to go. Right now, I just spawn a new task whenever needed, and use a channel to send the result back to the main loop. It works but feels messy and unstructured.
-
-So my main questions are:
-- What are the mental models or design patterns for mixing sync UI loops with async logic in Rust?
-- Should I have a dedicated async task manager that owns the API logic and communicates with the UI?
-- Is it fine to spawn a new task every time, or should there be a persistent task runner handling all async jobs?
-- How should I architect the communication between the sync event handler and the async operations?
-
-Any patterns, crates, or example repos you can point me to would be a huge help. I’ve seen lots of examples of async servers and async clients, but not many combining it cleanly with a live UI.
-
-Thanks 🦀 
-
----
-
-### Post 116
-**r/rust** · score=9 · comments=4 · upvote_ratio=0.80 · age=707d · [permalink](https://reddit.com/r/rust/comments/1djejjf/async_ffi_between_rust_and_c/)
-
-**Async FFI between Rust and C**
-
-Hello.
-
-It's hard to find actual info on the topic. I haven't even found many projects to take an inspiration from.
-
-My goal is a static rust library performing asynchronous tasks, which will be called by our C/C++ codebase through the FFI API. Consider this the first step of the transition to rust.
-
-Through trial and error I iterated to the solution below. I'm not a rustacean for long, so please provide feedback. Is there anything I can do better? Am I going in the right direction? I'd like to gradually replace other parts of our system this way.
-
-I'm completely ok with polling, but eventually the idea is to drop a global/static tokio runtime that I'll give individual tasks to. The API will return a data context that the executing code stores information in, and the rest of the API can work with it. All dynamic data needs to be released through the same API as well.
-
-As a nice and short example, I'm posting an encapsulation of the reqwest http client usable from C.
-
-    // lib.rs
-    use tokio::runtime::Runtime;
-    use reqwest::Client;
-    use std::sync::{Arc, Mutex};
-    use once_cell::sync::Lazy;
-    use std::{ffi::{CStr, CString}, ptr, os::raw::c_char};
-    
-    static RUNTIME: Lazy<Runtime> = Lazy::new(|| {
-        Runtime::new().unwrap()
-    });
-    
-    pub struct ReqwestContext {
-        complete: bool,
-        body: Option<String>,
-    }
-    
-    #[no_mangle]
-    pub extern "C" fn reqwest_send(url: *const c_char) -> *mut Arc<Mutex<ReqwestContext>> {
-        let url = unsafe { CStr::from_ptr(url).to_str().unwrap().to_string() };
-        let reqwest_context = Arc::new(Mutex::new(ReqwestContext {
-            complete: false,
-            body: None,
-        }));
-        let reqwest_context_clone = reqwest_context.clone();
-        let future = async move {
-            let client = Client::new();
-            let result = client.get(&url).send().await;
-            let body = result.unwrap().text().await.unwrap();
-    
-            let mut result = reqwest_context.lock().unwrap();
-            result.complete = true;
-            result.body = Some(body);
-        };
-    
-        RUNTIME.spawn(future);
-    
-        Box::into_raw(Box::new(reqwest_context_clone))
-    }
-    
-    #[no_mangle]
-    pub extern "C" fn reqwest_is_complete(reqwest_context: *mut Arc<Mutex<ReqwestContext>>) -> bool {
-        let reqwest_context = unsafe {
-            assert!(!reqwest_context.is_null());
-            &*reqwest_context
-        };
-        let result = reqwest_context.try_lock();
-        if result.is_ok() { result.unwrap().complete } else { false }
-    }
-    
-    #[no_mangle]
-    pub extern "C" fn reqwest_get_body(reqwest_context: *mut Arc<Mutex<ReqwestContext>>) -> *const c_char {
-        let reqwest_context = unsafe {
-            assert!(!reqwest_context.is_null());
-            &*reqwest_context
-        };
-        let result = reqwest_context.try_lock();
-        if result.is_ok() {
-            if let Some(body) = result.unwrap().body.as_ref() {
-                let c_str = CString::new(body.as_str()).unwrap();
-                return c_str.into_raw();
-            }
-        }
-        ptr::null()
-    }
-    
-    #[no_mangle]
-    pub extern "C" fn reqwest_free_body(s: *mut c_char) {
-        if s.is_null() { return }
-        unsafe {
-            drop(CString::from_raw(s))
-        };
-    }
-    
-    #[no_mangle]
-    pub extern "C" fn reqwest_free(reqwest_context: Box<Arc<Mutex<ReqwestContext>>>) {
-        drop(reqwest_context);
-    }
-
-    // main.c
-    #include <stdio.h>
-    
-    extern struct reqwest* reqwest_send(const char* url);
-    extern int reqwest_is_complete(struct reqwest* reqwest);
-    extern const char* reqwest_get_body(struct reqwest* reqwest);
-    extern void reqwest_free_body(const char* body);
-    extern void reqwest_free(struct reqwest* reqwest);
-    
-    int main() {
-        struct reqwest* a = reqwest_send("https://www.example.com");
-    
-        while (!reqwest_is_complete(a)) {
-            printf("Waiting for fetch to complete...\n");
-            sleep(1);
-        }
-    
-        const char* resulta = reqwest_get_body(a);
-        if (resulta != NULL) {
-            printf("Fetched content: %s\n", resulta);
-            reqwest_free_body(resulta);
-        } else {
-            printf("Failed to fetch content.\n");
-        }
-    
-        reqwest_free(a);
-    
-        return 0;
-    }
-
----
-
-### Post 117
-**r/rust** · score=9 · comments=2 · upvote_ratio=0.80 · age=874d · [permalink](https://reddit.com/r/rust/comments/18yb99a/question_async_rust_selecting_inputs_vs_merging/)
+### Post 101
+**r/rust** · score=9 · comments=2 · upvote_ratio=0.84 · age=874d · [permalink](https://reddit.com/r/rust/comments/18yb99a/question_async_rust_selecting_inputs_vs_merging/)
 
 **[Question] Async Rust: Selecting Inputs vs. Merging Channels??**
 
@@ -4963,7 +4787,126 @@ I'm seeking advice on these approaches. Also, I wonder if using an 'actor' and c
 
 ---
 
-### Post 118
+### Post 102
+**r/learnrust** · score=9 · comments=6 · upvote_ratio=0.92 · age=1486d · [permalink](https://reddit.com/r/learnrust/comments/ugpvex/async_rust_and_what_to_expect/)
+
+**Async Rust and what to expect**
+
+So I'm still fairly new to Rust, I've worked on some projects but all of them were sync. 
+
+I've been hearing some opinions on async Rust and I wanted to see what the general consensus was - is it really more complicated and less ergonomic than the rest of the language, or am I just hearing a vocal minority?
+
+Rust is an extremely elegant language in my opinion so wanted to hear more about this aspect.
+
+I have played around with `tokio` and such a bit and apart from cases of `.x().await?.y().await?` which aren't a huge issue but are a bit less clean, I haven't seen anything to indicate an issue.
+
+I'm aware of async traits not being stable but there are workarounds.
+
+What do you think?
+
+Thanks!
+
+---
+
+### Post 103
+**r/learnrust** · score=9 · comments=3 · upvote_ratio=0.91 · age=60d · [permalink](https://reddit.com/r/learnrust/comments/1s62kn7/help_wanted_httpress_a_rust_http_benchmarking/)
+
+**Help Wanted: httpress - a rust http benchmarking library**
+
+https://github.com/GabrielTecuceanu/httpress
+
+httpress is a http benchmarking library (and also cli tool), that I have been working on for the last couple of months. It started as a way for me to learn tokio (the rust async runtime), I build the cli first, but then started focusing more on the library part and I realized that maybe this could be useful.
+
+The api is pretty flexible:
+
+* you can provide custom load functions
+
+```rust
+    .rate_fn(|ctx: RateContext| {
+        let progress = (ctx.elapsed.as_secs_f64() / 10.0).min(1.0);
+        100.0 + (900.0 * progress)  // ramp from 100 to 1000 req/s
+    })
+```
+
+* generate custom requests
+
+```rust
+    .request_fn(|ctx: RequestContext| {
+        let user_id = ctx.request_number % 100;
+        RequestConfig {
+            url: format!("http://localhost:3000/user/{}", user_id),
+            method: HttpMethod::Get,
+            headers: HashMap::new(),
+            body: None,
+        }
+    })
+```
+
+* add hooks that execute before the request is sent (useful for circuit breakers, conditional execution, etc.)
+
+```rust
+    .before_request(|ctx: BeforeRequestContext| {
+        let failure_rate = ctx.failed_requests as f64 / ctx.total_requests.max(1) as f64;
+        if failure_rate > 0.5 && ctx.total_requests > 100 {
+            HookAction::Abort
+        } else {
+            HookAction::Continue
+        }
+    })
+```
+
+* and hooks that execute after the request is sent (useful for collecting custom metrics, retry logic, etc.)
+
+```rust
+    .after_request(|ctx: AfterRequestContext| {
+        if let Some(status) = ctx.status {
+            if status >= 500 {
+                return HookAction::Retry;
+            }
+        }
+        HookAction::Continue
+    })
+    .max_retries(3)
+```
+
+You could integrate this in a CI pipeline along side your other tests. 
+
+An example of this can be found here: [httpress-example](https://github.com/GabrielTecuceanu/httpress-example)
+
+# Seeking contributors
+
+I am college student balancing a few projects, and I've been looking for help.
+
+I opened a couple issues with the tag `good first issue`. Most of them can be implemented in about 30min - 1h of work. If you want you can take a look over here: [issues](https://github.com/GabrielTecuceanu/httpress/issues)
+
+I also just added a [roadmap](https://github.com/GabrielTecuceanu/httpress?tab=readme-ov-file#roadmap) section in the readme, so if you want to help you can also try implementing one of those features.
+
+Any feedback / questions are welcomed.
+
+---
+
+### Post 104
+**r/learnrust** · score=9 · comments=0 · upvote_ratio=1.00 · age=406d · [permalink](https://reddit.com/r/learnrust/comments/1k0pa63/how_do_you_extract_absolute_storage_performance/)
+
+**How do you extract absolute storage performance in Rust at least with zero overhead?**
+
+This is a duplicate post from r/rust 
+
+  
+Hey fellow Rustaceans,
+
+I'm exploring methods to accurately extract performance metrics (like throughput, IOPs, etc) from storage devices at the filesystem level—with as close to native performance as possible on Windows, MacOS, Linux, Android and iOS. My goal is to avoid any added overhead from abstraction layers on multiple platforms.
+
+A few questions:
+
+* Would bypassing caching from OS (buffering) and performing direct IO give me a good representation of how my storage drive would work if stressed?
+* How should I structure the I/O routines to minimize syscall overhead while still getting precise measurements? Or is this not representing a typical load on a storage device?
+* Should I go with an async model (e.g., using Tokio) to handle concurrency, or are native threads preferable when aiming for pure performance extraction?
+* Would using Win32 apis(or specific apis) to create files and writing to them give me better metrics or a better representation?
+
+---
+
+### Post 105
 **r/learnrust** · score=9 · comments=9 · upvote_ratio=0.91 · age=790d · [permalink](https://reddit.com/r/learnrust/comments/1bq2enb/too_many_open_files/)
 
 **Too many open files**
@@ -4981,8 +4924,8 @@ I assume each socket counts as a filedescriptor and linux has a cap on how many 
 
 ---
 
-### Post 119
-**r/rust_gamedev** · score=9 · comments=18 · upvote_ratio=0.80 · age=280d · [permalink](https://reddit.com/r/rust_gamedev/comments/1mvnscp/gamedev_patterns_in_rust_and_how_i_learned_to/)
+### Post 106
+**r/rust_gamedev** · score=9 · comments=18 · upvote_ratio=0.85 · age=280d · [permalink](https://reddit.com/r/rust_gamedev/comments/1mvnscp/gamedev_patterns_in_rust_and_how_i_learned_to/)
 
 **Gamedev patterns in Rust and how I learned to love the singleton**
 
@@ -5006,7 +4949,7 @@ I am sorry if all this is a bit rambly. I appreciate all the hard work behing th
 
 ---
 
-### Post 120
+### Post 107
 **r/rust_gamedev** · score=9 · comments=5 · upvote_ratio=1.00 · age=510d · [permalink](https://reddit.com/r/rust_gamedev/comments/1hrq6di/profiler_for_game_engine/)
 
 **Profiler for game engine**
@@ -5020,192 +4963,65 @@ I know nothing about profiling, the dedicated page on rust performance book didn
 
 ---
 
-### Post 121
-**r/rust_gamedev** · score=9 · comments=5 · upvote_ratio=0.92 · age=2982d · [permalink](https://reddit.com/r/rust_gamedev/comments/87rnon/looking_for_some_advice_or_material_on_game/)
+### Post 108
+**r/learnrust** · score=8 · comments=3 · upvote_ratio=0.91 · age=333d · [permalink](https://reddit.com/r/learnrust/comments/1lmoyk1/async_function_with_trait_and_dynamic_dispatch/)
 
-**Looking for some advice or material on game engine architecture.**
+**Async function with trait and dynamic dispatch.**
 
-I realize there are multiple efforts to build a general purpose game engine in Rust, but what I'm looking into is way more specific: Essentially I want to build a client (more precisely I'm already working on it for a while now) for 3D virtual worlds.
+How do i make this compile without using async\_trait crate?
 
-Essentially a big component of this is a networking stack handling communication and data serialization and decoding. Now I want to build the actual viewer but I struggle how to organize the data between render thread, networking stack (lots of async in there), and client handler logic. I came across the `specs` crate which looks really nice, but I feel it does not really align with my use case either and I would need quite a bit of wrapping to match it with my code (essentially most objects have some kind of ID or UUID to identify it, and there does not seem any search functionality other than the u32 ids, so I would have to account outside for the UUID to id mappings because the networking stack receives messages and then has to find the component or entity somehow).
-
-I am mostly wondering how to manage the data that is written by the networking thread so the render thread can render it. I expect lots of data and might even need disk swapping for some of it (e.g. terrain data of far away locations). I feel an ECS may not be quite right, or I am at least struggling to fit it to the problem. The other idea does not make me happy either, consisting in a hierarchy of structs where there are locks in each layer of the hierarchy and atomic `version_id` which are updated every time one of the values or a value of a (recursive) child is updated. This is mostly painful to maintain.
-
-In any case I'd be glad to hear any thoughts. I'd also be glad about pointers to material covering this, even if it is not Rust specific.
-
----
-
-### Post 122
-**r/rust** · score=8 · comments=2 · upvote_ratio=0.79 · age=610d · [permalink](https://reddit.com/r/rust/comments/1fo8fvk/how_to_communicate_when_running_async_tasks_off/)
-
-**How to communicate when running async tasks off the main thread (Slint + Tokio)?**
-
-Hi! I'm new to async Rust, currently writing a GUI app using [Slint](https://slint.dev/). The app allows the user to run actions that are usually IO-heavy (downloading or processing lots of files in parallel) and occasionally CPU-heavy: file processing may take a second or two, but most of the time it's instantaneous.
-
-Slint must "own" the main thread to work, so my idea is to start a Tokio runtime in a separate thread and communicate between it and Slint using `mpsc`. I also use [TaskTracker](https://docs.rs/tokio-util/latest/tokio_util/task/task_tracker/struct.TaskTracker.html) to ensure that all tasks finish before existing the program. My code looks roughly like this (sorry it's a bit long, but I hope it illustrates the point):
-
-    use std::{sync::{Arc, Mutex}, time::Duration};
-    use tokio_util::task::TaskTracker;
-
-    slint::include_modules!();
-
-    enum Message {
-        LoadStuff,
-        Finish,
+    ```rust
+    pub trait Module {
+        async fn initialize(&self);
     }
-
-    fn main() -> Result<(), slint::PlatformError> {
-        let main_window = MainWindow::new()?;
-        let ui_handle = Arc::new(Mutex::new(main_window.as_weak()));
-
-        let (sender, receiver) = tokio::sync::mpsc::channel::<Message>(100);
-
-        let sender_for_test_button_click = sender.clone();
-        main_window.on_test_button_click(move || {
-            sender_for_test_button_click
-                .blocking_send(Message::LoadStuff)
-                .unwrap();
-        });
-        
-        ...many more such callbacks for buttons...
-
-        let tokio_thread = std::thread::spawn(move || {
-            let mut rec = receiver;
-            let runtime = tokio::runtime::Runtime::new().unwrap();
-            runtime.block_on(async {
-                let tasks = TaskTracker::new();
-
-                loop {
-                    let Some(msg) = rec.recv().await else {
-                        break;
-                    };
-
-                    match msg {
-                        Message::LoadStuff => {
-                            let local_ui_handle = Arc::clone(&ui);
-
-                            tasks.spawn(async move {
-                                local_ui_handle
-                                    .lock()
-                                    .unwrap()
-                                    .upgrade_in_event_loop(|wnd| {
-                                        wnd.set_current_text("Loading...".into());
-                                    })
-                                    .unwrap();
-
-                                tokio::time::sleep(Duration::from_secs(2)).await;
-                                
-                                local_ui_handle
-                                    .lock()
-                                    .unwrap()
-                                    .upgrade_in_event_loop(|wnd| {
-                                        wnd.set_current_text("Success!".into());
-                                    })
-                                    .unwrap();
-                            });
-                        }
-
-                        Message::Finish => break,
-                    }
-
-                    tasks.close();
-                    tasks.wait().await;
-                }
-            });
-        });
-
-        main_window.run()?;
-        sender.blocking_send(Message::Finish).unwrap();
-        tokio_thread.join().unwrap();
-
-        Ok(())
+    
+    pub struct Module1 {
+        name: String,
     }
-
-My main concerns are:
-
-- It's verbose, I need to assign a clone of `sender` to a new variable to move it to every callback I define, for dozens of buttons. I also want cancellation, which may introduce more verbosity in the future.
-- Directly accessing the UI and manipulating it from a Tokio thread seems a bit hacky with a mutex and all the unwraps. Would another channel for tokio-to-main-thread communication work better?
-- There seems to be a bug with async task handling: if I press the button lots of times, the tasks seem to execute sequentially, though I would expect `TasksTracker::spawn` to run them concurrently.
-
-I would appreciate any advice on better ways to structure this! To reiterate, the main thread must "belong" to Slint, I want to run a multithreaded Tokio runtime on the remaining threads, and I want to issue actions both from the UI (start async operations) and from the async tasks (update progress, report errors, etc).
-
----
-
-### Post 123
-**r/learnrust** · score=8 · comments=0 · upvote_ratio=0.90 · age=274d · [permalink](https://reddit.com/r/learnrust/comments/1n0pmkx/feedback_toy_api_gateway_to_learn_async_rust_and/)
-
-**Feedback: Toy API Gateway to learn async Rust and networking**
-
-I’ve been diving deeper into async Rust and networking and decided to build a toy API Gateway as a learning project. I used hyper, tokio, and rustls.
-
-Current features:
-• Basic request forwarding (path based matching)
-• TLS termination (via rustls)
-• Simple static config (yaml)
-• Middleware support (rate limiting, logging)
-
-Next steps I want to explore:
-• Better error handling
-• Observability & metrics
-• Health checks
-• Performance tuning
-
-What I’d love feedback on:
-
-Do async patterns used look idiomatic and efficient?
-
-Are there better ways I could structure the middleware system (tried awesome tower crate but I was having issues making it composable per route so modeled it like reqwest-middleware crate)?
-
-Any general suggestions on architecture or improvements.
-
-Repo: 👉 https://github.com/ajju10/portiq
-
-Thanks in advance — I’d really appreciate any feedback or suggestions.
+    
+    pub struct Module2 {
+        name: String,
+    }
+    
+    impl Module for Module1 {
+        async fn initialize(&self) {
+            print!("{}", self.name);
+        }
+    }
+    
+    impl Module for Module2 {
+        async fn initialize(&self) {
+            print!("{}", self.name);
+        }
+    }
+    
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+        #[tokio::test]
+        async fn test_basics() {
+            let mut modules: Vec<Box<dyn Module>> = Vec::new();
+    
+            let mod1 = Module1 {
+                name: "name1".to_string(),
+            };
+            let mod2 = Module2 {
+                name: "name2".to_string(),
+            };
+    
+            modules.push(Box::new(mod1));
+            modules.push(Box::new(mod2));
+        }
+    }
+    ```
+    
+    
+    
 
 ---
 
-### Post 124
-**r/learnrust** · score=8 · comments=0 · upvote_ratio=1.00 · age=434d · [permalink](https://reddit.com/r/learnrust/comments/1jf8wj9/i_rewrote_sublist3r_in_rust_to_learn_asyncawait/)
-
-**I rewrote Sublist3r in Rust to learn async/await and Tokio**
-
-Hi everyone,
-
-This is a project I made to apply the knowledge I learned about Rust async/await and Tokio. It's a minimal rewrite of Sublist3r (a subdomain enumeration tool).
-
-https://preview.redd.it/hmgc0v99wqpe1.png?width=601&format=png&auto=webp&s=ce13b7a1c9dd770141fef3292c34aec304ca06e6
-
-You can check it out here: [https://github.com/nt54hamnghi/sublist3r-rs](https://github.com/nt54hamnghi/sublist3r-rs)
-
-I'd love to hear any feedback or suggestions for improvement ([particularly on trait design](https://github.com/nt54hamnghi/sublist3r-rs/blob/b176fd737e0923ac71f0becf1f93f435a522e123/src/enumerate/mod.rs#L79))!
-
-Thanks for checking it out.
-
----
-
-### Post 125
-**r/learnrust** · score=8 · comments=6 · upvote_ratio=0.91 · age=1486d · [permalink](https://reddit.com/r/learnrust/comments/ugpvex/async_rust_and_what_to_expect/)
-
-**Async Rust and what to expect**
-
-So I'm still fairly new to Rust, I've worked on some projects but all of them were sync. 
-
-I've been hearing some opinions on async Rust and I wanted to see what the general consensus was - is it really more complicated and less ergonomic than the rest of the language, or am I just hearing a vocal minority?
-
-Rust is an extremely elegant language in my opinion so wanted to hear more about this aspect.
-
-I have played around with `tokio` and such a bit and apart from cases of `.x().await?.y().await?` which aren't a huge issue but are a bit less clean, I haven't seen anything to indicate an issue.
-
-I'm aware of async traits not being stable but there are workarounds.
-
-What do you think?
-
-Thanks!
-
----
-
-### Post 126
-**r/learnrust** · score=8 · comments=8 · upvote_ratio=0.91 · age=441d · [permalink](https://reddit.com/r/learnrust/comments/1ja1a2z/why_isnt_asyncfn_dyncompatible/)
+### Post 109
+**r/learnrust** · score=8 · comments=8 · upvote_ratio=1.00 · age=441d · [permalink](https://reddit.com/r/learnrust/comments/1ja1a2z/why_isnt_asyncfn_dyncompatible/)
 
 **Why isn't AsyncFn dyn-compatible?**
 
@@ -5244,46 +5060,27 @@ Why shouldn't I be able to mutate the\_thing? I expected to be able to do someth
 
 ---
 
-### Post 127
-**r/learnrust** · score=8 · comments=0 · upvote_ratio=1.00 · age=406d · [permalink](https://reddit.com/r/learnrust/comments/1k0pa63/how_do_you_extract_absolute_storage_performance/)
+### Post 110
+**r/learnrust** · score=8 · comments=10 · upvote_ratio=0.91 · age=582d · [permalink](https://reddit.com/r/learnrust/comments/1g9j5mr/how_to_debug_memory_leak_growth_with_async/)
 
-**How do you extract absolute storage performance in Rust at least with zero overhead?**
+**How to debug memory leak / growth with async?**
 
-This is a duplicate post from r/rust 
+Hello. I just wrote my first server app with Rust and async.
 
-  
-Hey fellow Rustaceans,
+It receives data from web sockets, hydrates it with additional data from some APIs, calculates simple image hashes, and records it in DB (Postgres).
 
-I'm exploring methods to accurately extract performance metrics (like throughput, IOPs, etc) from storage devices at the filesystem level—with as close to native performance as possible on Windows, MacOS, Linux, Android and iOS. My goal is to avoid any added overhead from abstraction layers on multiple platforms.
+The memory usage started at around 50 MB, and less than a day later, it was already ~~120~~ ~~146~~ ~~156~~ 158 and growing.
 
-A few questions:
+I tried adding timeouts to tokio::spawns, adding timeouts to all requests, checked possible deadlocks with Arc Mutexes, but it seems didn't help.
 
-* Would bypassing caching from OS (buffering) and performing direct IO give me a good representation of how my storage drive would work if stressed?
-* How should I structure the I/O routines to minimize syscall overhead while still getting precise measurements? Or is this not representing a typical load on a storage device?
-* Should I go with an async model (e.g., using Tokio) to handle concurrency, or are native threads preferable when aiming for pure performance extraction?
-* Would using Win32 apis(or specific apis) to create files and writing to them give me better metrics or a better representation?
+Which steps should I take to resolve the issue? And which tools would u use?
+
+P.S. The only data the app keeps around is special access tokens (mostly 1 but can grow maybe to 5) but it's just strings. They are replaced every hour and the quantity is decreased to one) And a DB connection pool. All other data is destroyed after processing. The stream of data is uneven, so sometimes maybe many items will be received and processed at once.
 
 ---
 
-### Post 128
-**r/rust** · score=7 · comments=5 · upvote_ratio=0.82 · age=98d · [permalink](https://reddit.com/r/rust/comments/1r7zf69/perf_issues_synchronous_code_on_async_tokio_tasks/)
-
-**perf issues: Synchronous code on async Tokio tasks**
-
-Hey fellow Rust engineers!
-
-  
-I again hit an issue where I accidentally introduced too much synchronous CPU - time consuming code in Tokio async task. I already previously wrote a Reddit war story about these problems at: [https://www.reddit.com/r/rust/comments/1o1ndvk/hidden\_performance\_killers\_in\_axum\_tokio\_diesel/](https://www.reddit.com/r/rust/comments/1o1ndvk/hidden_performance_killers_in_axum_tokio_diesel/)
-
-This time it accidentally happened after refactoring AutoExplore agent runtime routine. Okay this time it did not cause as much hassle as the first time, because I already immediately noticed similar symptoms in the Streaming view, however it made me wonder do we have some tooling available that could alert about too time consuming synchronous code on asynchronous paths? 
-
-  
-Maybe the tool could be used in debug mode only? It's difficult to draw a line when something is too expensive until symptoms appear in production.
-
----
-
-### Post 129
-**r/learnrust** · score=7 · comments=3 · upvote_ratio=0.82 · age=286d · [permalink](https://reddit.com/r/learnrust/comments/1mpr9cr/beginnerfriendly_rust_project_process_network/)
+### Post 111
+**r/learnrust** · score=7 · comments=3 · upvote_ratio=0.82 · age=287d · [permalink](https://reddit.com/r/learnrust/comments/1mpr9cr/beginnerfriendly_rust_project_process_network/)
 
 **Beginner-friendly Rust project: Process & Network Monitor with async Tokio — looking for contributors**
 
@@ -5313,7 +5110,73 @@ Thank you for your time and i hope i was not rude 😊
 
 ---
 
-### Post 130
+### Post 112
+**r/learnrust** · score=7 · comments=0 · upvote_ratio=0.82 · age=274d · [permalink](https://reddit.com/r/learnrust/comments/1n0pmkx/feedback_toy_api_gateway_to_learn_async_rust_and/)
+
+**Feedback: Toy API Gateway to learn async Rust and networking**
+
+I’ve been diving deeper into async Rust and networking and decided to build a toy API Gateway as a learning project. I used hyper, tokio, and rustls.
+
+Current features:
+• Basic request forwarding (path based matching)
+• TLS termination (via rustls)
+• Simple static config (yaml)
+• Middleware support (rate limiting, logging)
+
+Next steps I want to explore:
+• Better error handling
+• Observability & metrics
+• Health checks
+• Performance tuning
+
+What I’d love feedback on:
+
+Do async patterns used look idiomatic and efficient?
+
+Are there better ways I could structure the middleware system (tried awesome tower crate but I was having issues making it composable per route so modeled it like reqwest-middleware crate)?
+
+Any general suggestions on architecture or improvements.
+
+Repo: 👉 https://github.com/ajju10/portiq
+
+Thanks in advance — I’d really appreciate any feedback or suggestions.
+
+---
+
+### Post 113
+**r/learnrust** · score=7 · comments=0 · upvote_ratio=1.00 · age=434d · [permalink](https://reddit.com/r/learnrust/comments/1jf8wj9/i_rewrote_sublist3r_in_rust_to_learn_asyncawait/)
+
+**I rewrote Sublist3r in Rust to learn async/await and Tokio**
+
+Hi everyone,
+
+This is a project I made to apply the knowledge I learned about Rust async/await and Tokio. It's a minimal rewrite of Sublist3r (a subdomain enumeration tool).
+
+https://preview.redd.it/hmgc0v99wqpe1.png?width=601&format=png&auto=webp&s=ce13b7a1c9dd770141fef3292c34aec304ca06e6
+
+You can check it out here: [https://github.com/nt54hamnghi/sublist3r-rs](https://github.com/nt54hamnghi/sublist3r-rs)
+
+I'd love to hear any feedback or suggestions for improvement ([particularly on trait design](https://github.com/nt54hamnghi/sublist3r-rs/blob/b176fd737e0923ac71f0becf1f93f435a522e123/src/enumerate/mod.rs#L79))!
+
+Thanks for checking it out.
+
+---
+
+### Post 114
+**r/learnrust** · score=7 · comments=4 · upvote_ratio=1.00 · age=1283d · [permalink](https://reddit.com/r/learnrust/comments/z17xib/question_how_does_tokio_allow_an_async_main/)
+
+**Question: How does Tokio allow an async main?**
+
+As the title says. I've looked into its source code, but got lost fairly easily when trying to understand how it provides an async main method. To my knowledge, Tokio is a 3rd-party library, which means it has to leverage the provided bedrock of Rust like everybody else. This means the authors of Rust must have had an implementation in mind for how to resolve asynchronous actions at the top-level of the application before Tokio, and Tokio is likely abstracting just such a method.
+
+So I guess I have two questions:
+
+* How are you supposed to await an asynchronous result in Rust (natively)?
+* How does Tokio implement an async main?
+
+---
+
+### Post 115
 **r/learnrust** · score=7 · comments=9 · upvote_ratio=0.89 · age=1099d · [permalink](https://reddit.com/r/learnrust/comments/13qwvhd/threads_or_async/)
 
 **Threads or async?**
@@ -5335,7 +5198,71 @@ Any suggestions or small code examples are more than welcome.
 
 ---
 
-### Post 131
+### Post 116
+**r/learnrust** · score=7 · comments=3 · upvote_ratio=1.00 · age=1434d · [permalink](https://reddit.com/r/learnrust/comments/vj489l/is_there_a_difference_between_async_closures_and/)
+
+**Is there a difference between async closures and sync closures?**
+
+    fn sum(x: &u8, y: &mut String)  {
+     println!("x: {:?} y: {:?}", x, y);
+    }
+    
+    fn main() {
+        let numbers: [u8; 3] = [1, 2, 3];
+        let n: u8 = 255;
+        let mut y: String = "I dont have copy trait".to_string();
+     
+        sum(&n, &mut y);
+    
+        numbers.iter().for_each(move |num| {
+            sum(num, &mut y);
+        })
+    }
+    
+    //Closures cannot return references to their environment
+    //A mutable reference to a mutable reference can only use the lifetime of the outer reference (unlike with immutable references)
+    
+    //A closure is made up of two pieces:
+    //-the state of the closure: a struct containing all the variables captured by the closure
+    //-the logic of the closure: an implementation of the FnOnce, FnMut or Fn trait
+
+https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&gist=af58a68dbe07ef6103ccefbfaa401b24 
+
+The above code works, however I'm trying to replicate the code in async and I get an error.
+
+string does not have the copy trait as well as the error in the code below, I would like to understand why it gives me error instead of resorting to brute force trying to clone or copy what I do not understand.
+
+async:
+
+    pub async fn main(url: &str) {
+        let (ws_stream, _response) = connect_async(url).await.expect("Failed to connect");
+        let (mut write, read) = ws_stream.split();
+    
+        { 
+        transmit(&mut write, "first_request").await;
+        }
+    
+        read.enumerate().for_each(|(idx, message)| async move {
+            let message = message.unwrap().to_string();
+            println!("{}", message);
+            if idx == 0 {
+                let data = serde_json::from_str(&message).unwrap();
+                let request = new_request(data);
+                transmit(&mut write, &request.to_string()).await;
+            }
+        }).await;
+    }
+    
+    //errors:
+    //chrome.rs(48, 10): captured outer variable
+    //chrome.rs(57, 31): captured by this `FnMut` closure
+    //chrome.rs(57, 59): move out of `write` occurs here
+    //chrome.rs(63, 27): move occurs because `write` has type //`futures::stream::SplitSink<tokio_tungstenite::WebSocketStream<tokio_tungstenite:://MaybeTlsStream<tokio::net::TcpStream>>, tokio_tungstenite::tungstenite::Message>`, //which does not implement the `Copy` trait
+    //chrome.rs(63, 27): move occurs due to use in generator
+
+---
+
+### Post 117
 **r/learnrust** · score=7 · comments=4 · upvote_ratio=0.89 · age=1591d · [permalink](https://reddit.com/r/learnrust/comments/s67f7j/help_me_convert_sync_code_to_async/)
 
 **Help me convert sync code to async**
@@ -5477,57 +5404,85 @@ This is my first time using async rust, and it's like a completely opposite expe
 
 ---
 
-### Post 132
-**r/rust_gamedev** · score=7 · comments=0 · upvote_ratio=0.82 · age=819d · [permalink](https://reddit.com/r/rust_gamedev/comments/1b2m00t/dyon_a_scripting_language_written_in_rust_gets/)
+### Post 118
+**r/learnrust** · score=6 · comments=3 · upvote_ratio=0.87 · age=856d · [permalink](https://reddit.com/r/learnrust/comments/19d9xad/configuration_to_be_usedshared_in_a_hypertokio/)
 
-**Dyon - a scripting language written in Rust - gets support for async co-routines**
+**configuration to be used/shared in a Hyper/Tokio async server**
 
-(no body — link/image post)
+Hello all,   
+
+
+I'm looking for guidance here.  
+
+So let's start with what I have:  
+
+I wrote a reverse proxy server that uses Hyper and Tokio, and that works fine. There is a loop that calls a Hyper service with `service_fn` and I'm using `hyper::Request::Incoming` there . 
+That all works great. 
+
+
+I would like to now define a configuration file, at the moment I chose JSON file that does Host header matching for the domain and then would, ideally, also be able to match via the URI. 
+
+JSON file looks like this:
+
+```json 
+{
+  "server": {
+    "ipaddress": "0.0.0.0",
+    "port": 8080,
+    "ssl_cert": "ssl/domain.crt",
+    "ssl_key": "ssl/domain.key"
+  },
+  "route": {
+    "domain.com": [
+      {
+        "uri": "/",
+        "cluster": "default"
+      }
+    ]
+  },
+  "cluster": {
+    "default": {
+      "endpoint": "127.0.0.1",
+      "port": 8086
+    }
+  }
+}
+```
+
+
+Once the conditions are fulfilled, then match to which of the backend servers I'd send the request to. 
+
+
+I can't find a nice clean way to get this configuration file to be passed to the Hyper service to do the logic. 
+
+I was able to get it by moving off `serde_json` parsing into `Struct` by it parsing as untyped. Dealing with that looks clumsy. 
+
+So this data is read only and no modifications from any threads would be needed.
+
+Second Idea would be to process the JSON file and create in-memory cache (looked at Moka https://github.com/moka-rs/moka ) with parsed JSON to have KV structure... Basically "Host+URI" as key then it returns the `cluster` value. 
+In my mind, in theory, it should work fine. 
+
+
+But I'm probably barking at the wrong tree, and there might be better approach to what I want to achieve. 
+
+Reason why I'm doing this is to write a reverse proxy that I can use to match and examine traffic, as a side/hobby project, and learn more Rust in the process.
+
+
+Thank you in advance!
+
+Edit:
+
+Found this wonderful example that has solved another problem that I was having, and dealing with returning a custom `hyper::Response` if criteria is not mached:
+
+https://users.rust-lang.org/t/return-different-body-type-in-hyper-response/86600
+
+
+And I can deal with this in the main loop, with the logic, without passing anything to the separate method. 
+So far I'm trialing `moka` to see if it will work for the above use case.
 
 ---
 
-### Post 133
-**r/rust** · score=6 · comments=11 · upvote_ratio=0.80 · age=1141d · [permalink](https://reddit.com/r/rust/comments/12jzrcn/am_i_using_async_rust_correctly_along_with/)
-
-**Am I using async rust correctly along with blocking rust?**
-
-Hi all, 
-
-I'm learning rust, while migrating a [small search engine server](https://github.com/soasada/tantivy_search) written in golang to rust with [tantivy](https://github.com/quickwit-oss/tantivy) and axum. It's for an e-learning site to index questions and people.
-
-I'm trying to follow the "tokio way", which is not block the runtime, but I'm a little bit confused about when to use `await` and when to use `spawn_blocking`.
-
-Everything in tantivy could be a blocking operation: add/delete/commit documents to the index and searches. I'm following the [excellent actor example from Alice Ryhl's blog post](https://ryhl.io/blog/actors-with-tokio/) and her rule of thumb about blocking operations: `no more than 10 to 100 microseconds between each .await`. 
-
-For add/delete/commit documents I don't care about whether they are successfully added/deleted/committed or not, so I'm using `spawn_blocking` without `awaiting` for the spawned task. The flow is:
-
-HTTP request -> Send message to index actor -> Spawn a blocking task to do the work
-
-But for searches is different I do want the result of the `spawn_blocking` task, the flow is:
-
-HTTP request -> Spawn a blocking task to search documents by user submitted query -> await for it
-
-Now the question is, Am I blocking the runtime here? 
-
-The HTTP request handling happens in the async tokio runtime but the actual search in the index happens in a blocking task in a separate thread pool that tokio has, but then I'm awaiting for it to finish. Am I blocking the async tokio runtime? which in the end will affect to the handling of new requests to the server?
-
----
-
-### Post 134
-**r/learnrust** · score=6 · comments=4 · upvote_ratio=1.00 · age=1283d · [permalink](https://reddit.com/r/learnrust/comments/z17xib/question_how_does_tokio_allow_an_async_main/)
-
-**Question: How does Tokio allow an async main?**
-
-As the title says. I've looked into its source code, but got lost fairly easily when trying to understand how it provides an async main method. To my knowledge, Tokio is a 3rd-party library, which means it has to leverage the provided bedrock of Rust like everybody else. This means the authors of Rust must have had an implementation in mind for how to resolve asynchronous actions at the top-level of the application before Tokio, and Tokio is likely abstracting just such a method.
-
-So I guess I have two questions:
-
-* How are you supposed to await an asynchronous result in Rust (natively)?
-* How does Tokio implement an async main?
-
----
-
-### Post 135
+### Post 119
 **r/learnrust** · score=6 · comments=3 · upvote_ratio=0.88 · age=141d · [permalink](https://reddit.com/r/learnrust/comments/1q5vq7y/avoiding_string_clones_in_retry_loops_grpc_tonic/)
 
 **Avoiding String clones in retry loops (gRPC / tonic) – how do you handle moved values cleanly?**
@@ -5584,7 +5539,7 @@ help: consider cloning the value if the performance cost is acceptable
 
 ---
 
-### Post 136
+### Post 120
 **r/learnrust** · score=6 · comments=11 · upvote_ratio=0.88 · age=632d · [permalink](https://reddit.com/r/learnrust/comments/1f79dv2/can_threading_be_used_with_dioxus/)
 
 **Can threading be used with Dioxus?**
@@ -5626,144 +5581,396 @@ but I get the error below in the browser. I don't know how the browser knows abo
 
 ---
 
-### Post 137
-**r/learnrust** · score=6 · comments=11 · upvote_ratio=1.00 · age=1332d · [permalink](https://reddit.com/r/learnrust/comments/xuh9t4/please_help_me_figure_out_why_my_code_is_much/)
+### Post 121
+**r/learnrust** · score=6 · comments=3 · upvote_ratio=0.87 · age=1099d · [permalink](https://reddit.com/r/learnrust/comments/13qm8yh/strcut_initialization_with_async_fields/)
 
-**Please help me figure out why my code is much slower than its python equivalent!**
+**Strcut initialization with async fields**
 
-Hi all, I am learning rust and tried to implement one of the scripts I had in python with rust. To my surprise, the python script ran far faster. 
+Let's say that I have a statement like below:
 
-This is a simple script which hits an end point repeatedly to get all the items in a particular table until no more items are present. Here's my code:  
+```rust
+SearchResult {
+    data: my_function().await?,
+    meta: my_meta_function().await?,
+}
+```
 
-
-    use std::time::Instant;
-    
-    use anyhow::Ok;
-    use serde_json::{json, Value};
-    
-    async fn fetch_all_items() -> anyhow::Result<Vec<String>> {
-        let url = "https://<remote_host>/graphql/";
-        let query = r#"
-        query Items ($first: Int, $channel: String!, $after: String) {
-            items (first: $first, channel: $channel, after: $after) {
-                pageInfo{
-                    hasNextPage
-                    endCursor
-                }
-                edges {
-                    node {
-                        id
-                    }
-                }
-            }
-        }
-        "#;
-        let mut body = json!({
-            "query": query,
-            "variables": {
-                "first": 100,
-                "channel": "default",
-                "after": null
-            }
-        });
-        let mut items: Vec<String> = Vec::new();
-        let client = reqwest::Client::new();
-        let mut time_spent_on_serialization = 0;
-        let mut time_spent_on_network = 0;
-        loop {
-            let start = Instant::now();
-            let resp: Value = client.post(url).json(&body).send().await?.json().await?;
-            time_spent_on_network += start.elapsed().as_millis();
-            let data = &resp["data"]["items"];
-            let start = Instant::now();
-            let mut ids_: Vec<_> = data["edges"]
-                .as_array()
-                .unwrap()
-                .iter()
-                .map(|node| node["node"]["id"].as_str().unwrap())
-                .map(|id| String::from(id))
-                .collect();
-            items.append(&mut ids_);
-            time_spent_on_serialization += start.elapsed().as_micros();
-            if !data["pageInfo"]["hasNextPage"].as_bool().unwrap() {
-                break;
-            }
-            let after = data["pageInfo"]["endCursor"].to_owned();
-            body["variables"]["after"] = after;
-        }
-        println!(
-            "Time spent on serialization: {} microseconds, Time spent on network: {} milliseconds",
-            time_spent_on_serialization, time_spent_on_network
-        );
-        Ok(items)
-    }
-    
-    #[tokio::main]
-    async fn main() -> anyhow::Result<()> {
-        for run in 0..10 {
-            println!("run number: {run}");
-            let start = Instant::now();
-            let variants = fetch_all_items().await?;
-            println!(
-                "Fetched {} items, in {}",
-                items.len(),
-                start.elapsed().as_secs_f64()
-            );
-        }
-        Ok(())
-    }
-    
-
-And the response for it is  
-
-
-    run number: 0
-    Time spent on serialization: 2558 microseconds, Time spent on network: 19856 milliseconds
-    Fetched 6684 items, in 19.902121708
-    run number: 1
-    Time spent on serialization: 3449 microseconds, Time spent on network: 17326 milliseconds
-    Fetched 6684 items, in 17.371892666
-    run number: 2
-    Time spent on serialization: 1082 microseconds, Time spent on network: 17678 milliseconds
-    Fetched 6684 items, in 17.717234625
-    run number: 3
-    Time spent on serialization: 1839 microseconds, Time spent on network: 18313 milliseconds
-    Fetched 6684 items, in 18.35162175
-    run number: 4
-    Time spent on serialization: 2102 microseconds, Time spent on network: 17531 milliseconds
-    Fetched 6684 items, in 17.578113541
-    run number: 5
-    Time spent on serialization: 1219 microseconds, Time spent on network: 18039 milliseconds
-    Fetched 6684 items, in 18.077898375
-    run number: 6
-    Time spent on serialization: 796 microseconds, Time spent on network: 18427 milliseconds
-    Fetched 6684 items, in 18.466141958
-    run number: 7
-    Time spent on serialization: 1739 microseconds, Time spent on network: 18282 milliseconds
-    Fetched 6684 items, in 18.322309666
-    run number: 8
-    Time spent on serialization: 1701 microseconds, Time spent on network: 17922 milliseconds
-    Fetched 6684 items, in 17.967294708
-    run number: 9
-    Time spent on serialization: 856 microseconds, Time spent on network: 21251 milliseconds
-    Fetched 6684 items, in 21.286369916
-
-For the same equivalent code in python, the time spent on network is generally in the order of 6000 - 8000 milli seconds, and time spent on extracting data out is is in the order of 1000 micro seconds. The python code uses \`aiohttp\` client, but it also makes these requests one after other without any parallelism.
-
-So why is my python code almost double as fast as my rust code? Is Reqwest a slower library than aiohttp from python? Am I allocating too many things on heap or something like that? 
-
-I am learning rust to eventually write a high performance server that might have to talk to other servers. Is rust suitable for writing high performance, high throughput, low latency servers or should i be looking into some other language for this?
-
-TIA :)
-
-PS: i used release version for testing.
-
-EDIT: I figured it out. There's some unbehaviour behaviour going on with the server i was hitting. setting an authorization header lead to getting results faster. I have no idea how. But yay, no issue with rust.
+Will the two async functions run concurrently like `tokio::join!` to initialize struct at once or they will run one-by-one initializing each field in order?
 
 ---
 
-### Post 138
-**r/learnrust** · score=6 · comments=2 · upvote_ratio=1.00 · age=1140d · [permalink](https://reddit.com/r/learnrust/comments/12l1jgu/using_a_shared_async_db_connection_pool_in_diesel/)
+### Post 122
+**r/learnrust** · score=6 · comments=7 · upvote_ratio=0.88 · age=1633d · [permalink](https://reddit.com/r/learnrust/comments/rak7ij/are_these_api_calls_concurrent_or_do_i_need_to/)
+
+**Are these API calls concurrent or do I need to restructure my code to make use of async?**
+
+Here's [a link to my code](https://github.com/pekasus/learn-rust/blob/main/test-concurrent/src/main.rs).
+
+I'm trying to learn async/tokio by making concurrent calls to an API that fills a VecDeque with random values from a QRNG. Are these API requests async because I used `.await` at the end, or do I need to create an `async fn` and run that in the while loop?
+
+Do I need to use something else from the tokio library to make these get requests concurrent?
+
+TIA
+
+---
+
+### Post 123
+**r/rust_gamedev** · score=6 · comments=11 · upvote_ratio=1.00 · age=4085d · [permalink](https://reddit.com/r/rust_gamedev/comments/2zv84q/async_patterns_in_rust_games/)
+
+**Async patterns in Rust games**
+
+Hey all,
+
+I've been hard at work trying to get my rust [roguelike tutorial](http://jaredonline.svbtle.com/roguelike-tutorial-table-of-contents) to compile with Rust 1.0.0-nightly and am running into a lot of issues with the borrow checker (that apparently weren't caught before).
+
+A lot of it has to do with needing mutable access to the [rendering component](https://github.com/jaredonline/rust-roguelike/blob/master/src/rendering/renderers.rs#L27) (which [needs to be mutable](https://github.com/jaredonline/rust-roguelike/blob/master/src/rendering/renderers.rs#L68) in order to [render things](https://github.com/tomassedovic/tcod-rs/blob/master/src/lib.rs#L248)) in [more than one place](https://github.com/jaredonline/rust-roguelike/blob/master/src/map.rs#L40-L43).
+
+I realized that if I could safely design a way for multiple things to have mutable references to it (via Arc, Rc, Mutex and friends) then I could probably do my work in parallel.
+
+I wrote up [this quick prototype](https://gist.github.com/jaredonline/84237bb323f0d1ed2b60), but wanted some feedback on whether or not this is a good pattern before I dive in and implement it for my game. Thanks in advance!
+
+---
+
+### Post 124
+**r/rust** · score=5 · comments=5 · upvote_ratio=0.73 · age=98d · [permalink](https://reddit.com/r/rust/comments/1r7zf69/perf_issues_synchronous_code_on_async_tokio_tasks/)
+
+**perf issues: Synchronous code on async Tokio tasks**
+
+Hey fellow Rust engineers!
+
+  
+I again hit an issue where I accidentally introduced too much synchronous CPU - time consuming code in Tokio async task. I already previously wrote a Reddit war story about these problems at: [https://www.reddit.com/r/rust/comments/1o1ndvk/hidden\_performance\_killers\_in\_axum\_tokio\_diesel/](https://www.reddit.com/r/rust/comments/1o1ndvk/hidden_performance_killers_in_axum_tokio_diesel/)
+
+This time it accidentally happened after refactoring AutoExplore agent runtime routine. Okay this time it did not cause as much hassle as the first time, because I already immediately noticed similar symptoms in the Streaming view, however it made me wonder do we have some tooling available that could alert about too time consuming synchronous code on asynchronous paths? 
+
+  
+Maybe the tool could be used in debug mode only? It's difficult to draw a line when something is too expensive until symptoms appear in production.
+
+---
+
+### Post 125
+**r/rust** · score=5 · comments=11 · upvote_ratio=0.78 · age=1141d · [permalink](https://reddit.com/r/rust/comments/12jzrcn/am_i_using_async_rust_correctly_along_with/)
+
+**Am I using async rust correctly along with blocking rust?**
+
+Hi all, 
+
+I'm learning rust, while migrating a [small search engine server](https://github.com/soasada/tantivy_search) written in golang to rust with [tantivy](https://github.com/quickwit-oss/tantivy) and axum. It's for an e-learning site to index questions and people.
+
+I'm trying to follow the "tokio way", which is not block the runtime, but I'm a little bit confused about when to use `await` and when to use `spawn_blocking`.
+
+Everything in tantivy could be a blocking operation: add/delete/commit documents to the index and searches. I'm following the [excellent actor example from Alice Ryhl's blog post](https://ryhl.io/blog/actors-with-tokio/) and her rule of thumb about blocking operations: `no more than 10 to 100 microseconds between each .await`. 
+
+For add/delete/commit documents I don't care about whether they are successfully added/deleted/committed or not, so I'm using `spawn_blocking` without `awaiting` for the spawned task. The flow is:
+
+HTTP request -> Send message to index actor -> Spawn a blocking task to do the work
+
+But for searches is different I do want the result of the `spawn_blocking` task, the flow is:
+
+HTTP request -> Spawn a blocking task to search documents by user submitted query -> await for it
+
+Now the question is, Am I blocking the runtime here? 
+
+The HTTP request handling happens in the async tokio runtime but the actual search in the index happens in a blocking task in a separate thread pool that tokio has, but then I'm awaiting for it to finish. Am I blocking the async tokio runtime? which in the end will affect to the handling of new requests to the server?
+
+---
+
+### Post 126
+**r/learnrust** · score=5 · comments=2 · upvote_ratio=1.00 · age=430d · [permalink](https://reddit.com/r/learnrust/comments/1jifesl/why_does_tokiotaskjoinset_require_spawned_futures/)
+
+**Why does tokio::task::JoinSet require spawned futures to be static? Shouldn't it be sufficient for the Future to outlive the JoinSet?**
+
+Never mind, I figured it out. JoinSet allows tasks to be detached. For that to work the Futures must be static. Leaving the rest of this in case anyone else has the same question.
+
+Original post:
+
+>When the JoinSet is dropped, all tasks in the JoinSet are immediately aborted.
+
+[https://docs.rs/tokio/latest/tokio/task/struct.JoinSet.html](https://docs.rs/tokio/latest/tokio/task/struct.JoinSet.html)
+
+I think select!() doesn't have this limitation (this compiles):
+
+    async fn do_stuff_async(_my_string: &String) {
+        // async work
+    }
+    
+    async fn more_async_work(_my_string: &String) {
+        // more here
+    }
+    
+    #[tokio::main]
+    async fn main() {
+        let my_string = "My String".to_string();
+        tokio::select! {
+            _ = do_stuff_async(&my_string) => {
+                println!("do_stuff_async() completed first")
+            }
+            _ = more_async_work(&my_string) => {
+                println!("more_async_work() completed first")
+            }
+        };
+    }
+
+[https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=0ee17e6e446e47e0ba294e5de9607c56](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=0ee17e6e446e47e0ba294e5de9607c56)
+
+This does not compile:
+
+    use tokio::task::JoinSet;
+    
+    async fn do_stuff_async(_my_string: &String) {
+        // async work
+    }
+    
+    async fn more_async_work(_my_string: &String) {
+        // more here
+    }
+    
+    #[tokio::main]
+    async fn main() {
+        let my_string = "My String".to_string();
+        
+        let mut set = JoinSet::new();
+    
+        set.spawn(do_stuff_async(&my_string));
+        set.spawn(more_async_work(&my_string));
+        set.join_all();
+    }
+
+[https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=7fc7341a4101d2d1d393deca6a60662b](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=7fc7341a4101d2d1d393deca6a60662b)
+
+Is there something I'm missing?
+
+---
+
+### Post 127
+**r/learnrust** · score=5 · comments=2 · upvote_ratio=1.00 · age=503d · [permalink](https://reddit.com/r/learnrust/comments/1hxm51r/tokio_vs_rayon_for_blocking_tasks/)
+
+**tokio vs rayon for blocking tasks**
+
+After reading [this](https://www.reddit.com/r/rust/comments/1hxbg3k/does_your_project_really_need_async/) post\*, it got me thinking about a current project of mine. When I wrote the code I was new to async (though, [this](https://ibraheem.ca/posts/too-many-web-servers/) blog post helped me a lot in understanding the motivation behind it), so I wrote most of the code in async, because I used async for TCP connections (I thought, once using async, (almost) everything has to be async to be able to interface with the necessarily async code). Now that I gained a lot more experience, I realise most of the code uses async due to usage of tokio channels, which I thought had to be awaited.
+
+I am thinking about rewriting it using sync code by mostly replacing awaiting with blocking calls, but I would keep the TCP handling code async (it is fairly low traffic). The motivation is mainly simplicity rather than performance.
+
+I wonder whether it is alright to use the blocking tokio tasks for all the (to-be) synchronous code, or whether it would be better to use a threadpool from a crate like rayon (which I am already using for parallel iterators for light image processing).
+
+Additional note: I am using egui for user interface, so a lot of the code is synchronous anyway (or has to interact with synchronous code - spawn task on user interaction, do something, submit result mainly as shared state in mutex - all synchronously).
+
+The end result would be a small part of async code dealing with TCP connections, the rest would be synchronous using either threadpool from rayon or blocking tasks from tokio. Is this feasible? Without much change in performance (+-10%)? Will the code be simpler? I am not 100% decided whether I will actually implement this. I will see based on the comments and further research.
+
+So far, I have not noticed any sort of bottlenecks or synchronization issues, but I am 100% sure I am blocking the async runtime by doing mostly synchronous work.
+
+Any thoughts/remarks/insight will be greatly appreciated.
+
+\* I have read many of the comments in the post and agree that the post is somewhat questionable in its statement. Like many of the comments said, there are particular cases where async is the best way to go and other cases, where ordinary threads/threadpool may be sufficient. It just got me thinking about my own usage of async and what the alternatives would involve.
+
+---
+
+### Post 128
+**r/learnrust** · score=5 · comments=13 · upvote_ratio=0.86 · age=982d · [permalink](https://reddit.com/r/learnrust/comments/16mbue2/how_can_i_derive_serdeserialize_for_types_defined/)
+
+**How can I derive serde::Serialize for types defined outside of the crate?**
+
+Hi,
+
+I'm obviously a beginner rustafarian. I'm trying to do a simple web application but stumbled upon a case I can't wrap my head around. I'm working with axum, tokio, serde, tera for backend templating, and sqlx (with postgres).
+
+Essentially, I'm trying to \`sqlx::query\_as!(Company, "select \* from companies").fetch\_one(&pool)\`.  
+But because I'm using UUIDs (and I have sqlx feature uuid enabled) I've created a struct named \`Company\` with an id field of type sqlx::types::Uuid. The problem is that I can't serialize the id field in my Company struct, and I can't derive or implement Serialize trait myself (compiler complains about implementing traits from external packages for external types). So I don't know how to move forward here.
+
+Below is just a minimal example (as small as I could) to describe my problem
+
+```rust
+#[tokio::main]
+async fn main() {
+    let pool = sqlx::postgres::PgPoolOptions::new()
+        .max_connections(5)
+        .connect("postgres:///my_db")
+        .await
+        .unwrap();
+
+    let router = axum::Router::new()
+        .route("/", axum::routing::get(root))
+        .with_state(pool);
+
+    axum::Server::bind(&"0.0.0.0:3000".parse().unwrap())
+        .serve(router.into_make_service())
+        .await
+        .unwrap();
+}
+
+// Here lies my issue
+// the trait bound `Uuid: Serialize` is not satisfied
+#[derive(Debug, serde::Serialize)]
+struct Company {
+    id: sqlx::types::Uuid,
+    name: String,
+    slug: String,
+}
+
+// Just a small example of how I sort of use query_as.
+// Except, I have a larger struct for state (not just the pool like here)
+async fn root(
+    axum::extract::State(pool): axum::extract::State<sqlx::postgres::PgPool>,
+) -> &'static str {
+    let companies = sqlx::query_as!(Company, "select * from companies")
+        .fetch_one(&pool)
+        .await
+        .unwrap();
+
+    "Hello World!"
+}
+```
+
+How can I implement Serialize for a type that was defined outside of my current working crate?
+
+The message I get is:
+
+```
+the trait bound `Uuid: Serialize` is not satisfied
+the following other types implement trait `Serialize`:
+  bool
+  char
+  isize
+  i8
+  i16
+  i32
+  i64
+  i128
+and 141 others
+```
+
+---
+
+### Post 129
+**r/learnrust** · score=5 · comments=16 · upvote_ratio=1.00 · age=1580d · [permalink](https://reddit.com/r/learnrust/comments/sewrgn/how_do_you_return_a_future_and_let_the_client/)
+
+**How do you return a future, and let the client code call .await on it later?**
+
+EDIT
+Thanks a lot, I think the answers cleared it up. I was missing the part about how an async fn() wraps the entire body of the function into an async block, so nothing in it actually gets executed until the calling code awaits on the returned block.
+
+I started to get better at understanding futures in rust, but now I've hit a problem that I can't
+figure out. Given the code below:
+
+    use std::process::Output;
+    use std::time::Duration;
+    use tokio::process::Command;
+    use tokio::time::sleep;
+    
+    
+    #[tokio::main(flavor = "current_thread")]
+    async fn main() -> Result<(), std::io::Error> {
+        let output = Command::new("echo")
+        .args(["hi"])
+        .output()
+        .await?;
+        dbg!(output);
+        Ok(())
+    }
+
+Everything works great. However, if I try to write my own function that returns a future, I run
+into problems. Let's say I have an async fn that does some processing, and then returns a future that will eventually resolve with the output of a command. Note that I **do not want to return the output of the command**, I specifically want to return the future itself, so that the client code can decide when to start polling it.
+My first attempt was this:
+
+
+    async fn mycommand() -> Result<Output, std::io::Error> {
+        sleep(Duration::from_secs(1)).await; // do some processing, figure out what command to run
+        Command::new("echo")
+        .args(["hi"])
+        .output() // Return the future, let the client can call .await on it later
+    }
+
+This gives me an error about:
+
+       --> src/main.rs:22:5
+        |
+    22  | /     Command::new("echo")
+    23  | |     .args(["hi"])
+    24  | |     .output()
+        | |_____________^ expected enum `Result`, found opaque type
+        |
+       ::: /home//.cargo/registry/src/github.com-1ecc6299db9ec823/tokio-1.16.1/src/process/mod.rs:820:33
+        |
+    820 |       pub fn output(&mut self) -> impl Future<Output = io::Result<Output>> {
+        |                                   ---------------------------------------- the found opaque type
+        |
+        = note:     expected enum `Result<Output, std::io::Error>`
+                found opaque type `impl Future<Output = Result<Output, std::io::Error>>`
+    help: consider `await`ing on the `Future`
+        |
+    24  |     .output().await
+        |              ++++++
+
+This seems strange for two reasons. First, my assumption was that if I have an async fn, then
+the compiler will automatically desugar the return type into impl Future<...>, without me
+explicitly writing it out. Second, I don't want to call await on the future, because then that
+would start polling it, and hold up the thread. I want to return the future to the client code,
+so that eg. if it has to call this function multiple times, it can gather all the futures, and
+start polling them in parellel with join!().
+
+If I change the return type to:
+
+    async fn mycommand() -> impl Future<Output=Result<Output, std::io::Error>> {
+
+Then the code compiles, however, now the client code has to call await twice, to actually get to
+the output, since I assume I have a future wrapped inside a future:
+
+    mycommand().await.await;
+
+What would be the correct way to return a future, and letting the client code call await on it?
+
+---
+
+### Post 130
+**r/learnrust** · score=5 · comments=3 · upvote_ratio=1.00 · age=1048d · [permalink](https://reddit.com/r/learnrust/comments/14z7w7h/how_do_i_load_a_file/)
+
+**How do I load a file?**
+
+I want to load an external index.html file in `axum`.
+
+```rust
+use axum::{
+    response::{Html, IntoResponse},
+    routing::get,
+    Router,
+};
+use std::{fs, net::SocketAddr};
+
+#[tokio::main]
+async fn main() {
+    let app = Router::new().route("/", get(root));
+    let addr = SocketAddr::from(([0, 0, 0, 0], 3000));
+    axum::Server::bind(&addr)
+        .serve(app.into_make_service())
+        .await
+        .unwrap();
+}
+
+async fn root() -> impl IntoResponse {
+    match fs::read_to_string("frontend/index.html") {
+        Ok(content) => Html(content),
+        Err(e) => Html(format!("Error : {}", e)),
+    }
+}
+```
+
+If you specify `index.html` in `fs::read_to_string` code, it will read it. However, if you set a subpath like `frontend/index.html`, the file cannot be read. How do I load the file if there is a subpath?
+
+---
+
+### Post 131
+**r/learnrust** · score=5 · comments=1 · upvote_ratio=1.00 · age=1016d · [permalink](https://reddit.com/r/learnrust/comments/15rvfv4/how_to_create_basic_async_code/)
+
+**How to create basic async code**
+
+I have a 3rd party native library for communication with a camera and I would like to integrate it with with tokio. I have gone through the [async book](https://rust-lang.github.io/async-book/) as well as the [tokio tutorial](https://tokio.rs/tokio/tutorial) but I am none the wiser in creating async code. I only need to async this task: start exposure, read exposure status repeatedly until it finishes, read the image data, return the data.
+
+How would I go about implementing it?
+
+---
+
+### Post 132
+**r/learnrust** · score=5 · comments=2 · upvote_ratio=1.00 · age=1140d · [permalink](https://reddit.com/r/learnrust/comments/12l1jgu/using_a_shared_async_db_connection_pool_in_diesel/)
 
 **Using a shared async db connection pool in diesel?**
 
@@ -5860,87 +6067,8 @@ Thanks in advance!
 
 ---
 
-### Post 139
-**r/learnrust** · score=6 · comments=7 · upvote_ratio=1.00 · age=1633d · [permalink](https://reddit.com/r/learnrust/comments/rak7ij/are_these_api_calls_concurrent_or_do_i_need_to/)
-
-**Are these API calls concurrent or do I need to restructure my code to make use of async?**
-
-Here's [a link to my code](https://github.com/pekasus/learn-rust/blob/main/test-concurrent/src/main.rs).
-
-I'm trying to learn async/tokio by making concurrent calls to an API that fills a VecDeque with random values from a QRNG. Are these API requests async because I used `.await` at the end, or do I need to create an `async fn` and run that in the while loop?
-
-Do I need to use something else from the tokio library to make these get requests concurrent?
-
-TIA
-
----
-
-### Post 140
-**r/learnrust** · score=6 · comments=3 · upvote_ratio=0.81 · age=1434d · [permalink](https://reddit.com/r/learnrust/comments/vj489l/is_there_a_difference_between_async_closures_and/)
-
-**Is there a difference between async closures and sync closures?**
-
-    fn sum(x: &u8, y: &mut String)  {
-     println!("x: {:?} y: {:?}", x, y);
-    }
-    
-    fn main() {
-        let numbers: [u8; 3] = [1, 2, 3];
-        let n: u8 = 255;
-        let mut y: String = "I dont have copy trait".to_string();
-     
-        sum(&n, &mut y);
-    
-        numbers.iter().for_each(move |num| {
-            sum(num, &mut y);
-        })
-    }
-    
-    //Closures cannot return references to their environment
-    //A mutable reference to a mutable reference can only use the lifetime of the outer reference (unlike with immutable references)
-    
-    //A closure is made up of two pieces:
-    //-the state of the closure: a struct containing all the variables captured by the closure
-    //-the logic of the closure: an implementation of the FnOnce, FnMut or Fn trait
-
-https://play.rust-lang.org/?version=stable&mode=debug&edition=2021&gist=af58a68dbe07ef6103ccefbfaa401b24 
-
-The above code works, however I'm trying to replicate the code in async and I get an error.
-
-string does not have the copy trait as well as the error in the code below, I would like to understand why it gives me error instead of resorting to brute force trying to clone or copy what I do not understand.
-
-async:
-
-    pub async fn main(url: &str) {
-        let (ws_stream, _response) = connect_async(url).await.expect("Failed to connect");
-        let (mut write, read) = ws_stream.split();
-    
-        { 
-        transmit(&mut write, "first_request").await;
-        }
-    
-        read.enumerate().for_each(|(idx, message)| async move {
-            let message = message.unwrap().to_string();
-            println!("{}", message);
-            if idx == 0 {
-                let data = serde_json::from_str(&message).unwrap();
-                let request = new_request(data);
-                transmit(&mut write, &request.to_string()).await;
-            }
-        }).await;
-    }
-    
-    //errors:
-    //chrome.rs(48, 10): captured outer variable
-    //chrome.rs(57, 31): captured by this `FnMut` closure
-    //chrome.rs(57, 59): move out of `write` occurs here
-    //chrome.rs(63, 27): move occurs because `write` has type //`futures::stream::SplitSink<tokio_tungstenite::WebSocketStream<tokio_tungstenite:://MaybeTlsStream<tokio::net::TcpStream>>, tokio_tungstenite::tungstenite::Message>`, //which does not implement the `Copy` trait
-    //chrome.rs(63, 27): move occurs due to use in generator
-
----
-
-### Post 141
-**r/learnrust** · score=6 · comments=0 · upvote_ratio=1.00 · age=1257d · [permalink](https://reddit.com/r/learnrust/comments/znyiz1/tokio_tcpstream_mock_to_test_writeread_in_example/)
+### Post 133
+**r/learnrust** · score=5 · comments=0 · upvote_ratio=0.86 · age=1258d · [permalink](https://reddit.com/r/learnrust/comments/znyiz1/tokio_tcpstream_mock_to_test_writeread_in_example/)
 
 **Tokio, TcpStream mock to test write/read in example app**
 
@@ -6081,8 +6209,8 @@ What are my options? Thank you so much!
 
 ---
 
-### Post 142
-**r/learnrust** · score=6 · comments=1 · upvote_ratio=1.00 · age=1356d · [permalink](https://reddit.com/r/learnrust/comments/xa1rmq/how_do_i_implement_asynchronous_jobs_for_bat/)
+### Post 134
+**r/learnrust** · score=5 · comments=1 · upvote_ratio=1.00 · age=1356d · [permalink](https://reddit.com/r/learnrust/comments/xa1rmq/how_do_i_implement_asynchronous_jobs_for_bat/)
 
 **How do I implement asynchronous jobs for `.bat` scripts in rust?**
 
@@ -6155,8 +6283,32 @@ Whereas I would like to to print something like:
 
 ---
 
-### Post 143
-**r/rust** · score=5 · comments=4 · upvote_ratio=0.69 · age=387d · [permalink](https://reddit.com/r/rust/comments/1kfevgy/seeking_review_rusttokio_channel_with/)
+### Post 135
+**r/rust** · score=4 · comments=19 · upvote_ratio=0.61 · age=312d · [permalink](https://reddit.com/r/rust/comments/1m3wk32/how_to_fire_off_an_asynchronous_notification_in/)
+
+**How to Fire Off an Asynchronous Notification in Rust Without Blocking the Main Flow, Similar to Go's Goroutines? What's the idiomatic way in Rust to run a fire-and-forget async task like this without blocking the main flow?**
+
+I'm coming from Go, where I can easily spawn a lightweight goroutine to handle a non-critical task like sending a notification. For example, in a web server handling thousands of requests, I might have code like this in the middle of a handler:  
+*// Main flow continues normally*
+
+    go func() {err := notifyUser(userID, message)if err != nil {log.Error("Notification failed: ", err)}}()
+
+This doesn't block the main request handler, it runs asynchronously, logs any errors if it fails, and doesn't affect the primary flow regardless of success or failure. Goroutines are efficient for this because they're green threads managed by the runtime, so spawning one per request isn't a big deal even at high scale.
+
+Now, I'm trying to achieve something similar in Rust for a web server (e.g., using Axum) where this notification might be triggered in thousands of requests per minute. I don't want to spawn a full OS thread each time via std::thread::spawn, as that could be resource-intensive and lead to performance issues.
+
+Questions:
+
+* What's the idiomatic way in Rust to run a fire-and-forget async task like this without blocking the main flow?
+* Does Rust have a concept similar to green threads or lightweight coroutines for this? I've heard about async/await with runtimes like Tokio, but I'm not sure it's always the best.
+* Ideally, the solution should just log errors (using something like the log crate) and let the main flow proceed uninterrupted.
+
+Any code examples or crate recommendations would be awesome! Thanks!
+
+---
+
+### Post 136
+**r/rust** · score=4 · comments=4 · upvote_ratio=0.64 · age=387d · [permalink](https://reddit.com/r/rust/comments/1kfevgy/seeking_review_rusttokio_channel_with/)
 
 **Seeking Review: Rust/Tokio Channel with Counter-Based Watch for Reliable Polling**
 
@@ -6308,86 +6460,8 @@ Context
 
 ---
 
-### Post 144
-**r/learnrust** · score=5 · comments=3 · upvote_ratio=0.86 · age=856d · [permalink](https://reddit.com/r/learnrust/comments/19d9xad/configuration_to_be_usedshared_in_a_hypertokio/)
-
-**configuration to be used/shared in a Hyper/Tokio async server**
-
-Hello all,   
-
-
-I'm looking for guidance here.  
-
-So let's start with what I have:  
-
-I wrote a reverse proxy server that uses Hyper and Tokio, and that works fine. There is a loop that calls a Hyper service with `service_fn` and I'm using `hyper::Request::Incoming` there . 
-That all works great. 
-
-
-I would like to now define a configuration file, at the moment I chose JSON file that does Host header matching for the domain and then would, ideally, also be able to match via the URI. 
-
-JSON file looks like this:
-
-```json 
-{
-  "server": {
-    "ipaddress": "0.0.0.0",
-    "port": 8080,
-    "ssl_cert": "ssl/domain.crt",
-    "ssl_key": "ssl/domain.key"
-  },
-  "route": {
-    "domain.com": [
-      {
-        "uri": "/",
-        "cluster": "default"
-      }
-    ]
-  },
-  "cluster": {
-    "default": {
-      "endpoint": "127.0.0.1",
-      "port": 8086
-    }
-  }
-}
-```
-
-
-Once the conditions are fulfilled, then match to which of the backend servers I'd send the request to. 
-
-
-I can't find a nice clean way to get this configuration file to be passed to the Hyper service to do the logic. 
-
-I was able to get it by moving off `serde_json` parsing into `Struct` by it parsing as untyped. Dealing with that looks clumsy. 
-
-So this data is read only and no modifications from any threads would be needed.
-
-Second Idea would be to process the JSON file and create in-memory cache (looked at Moka https://github.com/moka-rs/moka ) with parsed JSON to have KV structure... Basically "Host+URI" as key then it returns the `cluster` value. 
-In my mind, in theory, it should work fine. 
-
-
-But I'm probably barking at the wrong tree, and there might be better approach to what I want to achieve. 
-
-Reason why I'm doing this is to write a reverse proxy that I can use to match and examine traffic, as a side/hobby project, and learn more Rust in the process.
-
-
-Thank you in advance!
-
-Edit:
-
-Found this wonderful example that has solved another problem that I was having, and dealing with returning a custom `hyper::Response` if criteria is not mached:
-
-https://users.rust-lang.org/t/return-different-body-type-in-hyper-response/86600
-
-
-And I can deal with this in the main loop, with the logic, without passing anything to the separate method. 
-So far I'm trialing `moka` to see if it will work for the above use case.
-
----
-
-### Post 145
-**r/learnrust** · score=5 · comments=10 · upvote_ratio=0.78 · age=231d · [permalink](https://reddit.com/r/learnrust/comments/1o1o8ml/how_can_i_improve_this_code_minimal_axum_app_with/)
+### Post 137
+**r/learnrust** · score=4 · comments=10 · upvote_ratio=0.75 · age=231d · [permalink](https://reddit.com/r/learnrust/comments/1o1o8ml/how_can_i_improve_this_code_minimal_axum_app_with/)
 
 **How can I improve this code (minimal Axum app with shared state containing Tera)?**
 
@@ -6441,291 +6515,419 @@ How can I improve the code below to make it more idiomatic Rust or enhance its q
 
 ---
 
-### Post 146
-**r/learnrust** · score=5 · comments=2 · upvote_ratio=1.00 · age=503d · [permalink](https://reddit.com/r/learnrust/comments/1hxm51r/tokio_vs_rayon_for_blocking_tasks/)
+### Post 138
+**r/learnrust** · score=4 · comments=3 · upvote_ratio=0.84 · age=441d · [permalink](https://reddit.com/r/learnrust/comments/1j9j3iw/enum_dispatch_and_e0308/)
 
-**tokio vs rayon for blocking tasks**
+**Enum Dispatch and E0308**
 
-After reading [this](https://www.reddit.com/r/rust/comments/1hxbg3k/does_your_project_really_need_async/) post\*, it got me thinking about a current project of mine. When I wrote the code I was new to async (though, [this](https://ibraheem.ca/posts/too-many-web-servers/) blog post helped me a lot in understanding the motivation behind it), so I wrote most of the code in async, because I used async for TCP connections (I thought, once using async, (almost) everything has to be async to be able to interface with the necessarily async code). Now that I gained a lot more experience, I realise most of the code uses async due to usage of tokio channels, which I thought had to be awaited.
+Hi everyone. I've noticed something interesting while implementing the enum-dispatch pattern. It works fine with async functions. The compiler understands that all dispatch branches return the same type. However, when I try to de-sugar the async functions in the trait into functions that return something implementing a Future, I'm running into `error[E0308]: `match` arms have incompatible types`.
 
-I am thinking about rewriting it using sync code by mostly replacing awaiting with blocking calls, but I would keep the TCP handling code async (it is fairly low traffic). The motivation is mainly simplicity rather than performance.
+Has anyone else encountered this? Thank you in advance.
 
-I wonder whether it is alright to use the blocking tokio tasks for all the (to-be) synchronous code, or whether it would be better to use a threadpool from a crate like rayon (which I am already using for parallel iterators for light image processing).
+With `async`/`await` keywords:
 
-Additional note: I am using egui for user interface, so a lot of the code is synchronous anyway (or has to interact with synchronous code - spawn task on user interaction, do something, submit result mainly as shared state in mutex - all synchronously).
-
-The end result would be a small part of async code dealing with TCP connections, the rest would be synchronous using either threadpool from rayon or blocking tasks from tokio. Is this feasible? Without much change in performance (+-10%)? Will the code be simpler? I am not 100% decided whether I will actually implement this. I will see based on the comments and further research.
-
-So far, I have not noticed any sort of bottlenecks or synchronization issues, but I am 100% sure I am blocking the async runtime by doing mostly synchronous work.
-
-Any thoughts/remarks/insight will be greatly appreciated.
-
-\* I have read many of the comments in the post and agree that the post is somewhat questionable in its statement. Like many of the comments said, there are particular cases where async is the best way to go and other cases, where ordinary threads/threadpool may be sufficient. It just got me thinking about my own usage of async and what the alternatives would involve.
-
----
-
-### Post 147
-**r/learnrust** · score=5 · comments=13 · upvote_ratio=0.86 · age=982d · [permalink](https://reddit.com/r/learnrust/comments/16mbue2/how_can_i_derive_serdeserialize_for_types_defined/)
-
-**How can I derive serde::Serialize for types defined outside of the crate?**
-
-Hi,
-
-I'm obviously a beginner rustafarian. I'm trying to do a simple web application but stumbled upon a case I can't wrap my head around. I'm working with axum, tokio, serde, tera for backend templating, and sqlx (with postgres).
-
-Essentially, I'm trying to \`sqlx::query\_as!(Company, "select \* from companies").fetch\_one(&pool)\`.  
-But because I'm using UUIDs (and I have sqlx feature uuid enabled) I've created a struct named \`Company\` with an id field of type sqlx::types::Uuid. The problem is that I can't serialize the id field in my Company struct, and I can't derive or implement Serialize trait myself (compiler complains about implementing traits from external packages for external types). So I don't know how to move forward here.
-
-Below is just a minimal example (as small as I could) to describe my problem
+https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=f48ab8043f57838de55d6f1b3143c039
 
 ```rust
 #[tokio::main]
 async fn main() {
-    let pool = sqlx::postgres::PgPoolOptions::new()
-        .max_connections(5)
-        .connect("postgres:///my_db")
-        .await
-        .unwrap();
-
-    let router = axum::Router::new()
-        .route("/", axum::routing::get(root))
-        .with_state(pool);
-
-    axum::Server::bind(&"0.0.0.0:3000".parse().unwrap())
-        .serve(router.into_make_service())
-        .await
-        .unwrap();
+    let s = Engine::Google(Google);
+    let r = s.search().await;
+    println!("{r}");
+    
+    let s = Engine::Bing(Bing);
+    let r = s.search().await;
+    println!("{r}");
 }
 
-// Here lies my issue
-// the trait bound `Uuid: Serialize` is not satisfied
-#[derive(Debug, serde::Serialize)]
-struct Company {
-    id: sqlx::types::Uuid,
-    name: String,
-    slug: String,
+trait Search {
+    async fn search(&self) -> String;
 }
 
-// Just a small example of how I sort of use query_as.
-// Except, I have a larger struct for state (not just the pool like here)
-async fn root(
-    axum::extract::State(pool): axum::extract::State<sqlx::postgres::PgPool>,
-) -> &'static str {
-    let companies = sqlx::query_as!(Company, "select * from companies")
-        .fetch_one(&pool)
-        .await
-        .unwrap();
+enum Engine {
+    Google(Google),
+    Bing(Bing),
+}
 
-    "Hello World!"
+impl Search for Engine {
+    async fn search(&self) -> String {
+        match self {
+            Self::Google(g) => g.search().await,
+            Self::Bing(b) => b.search().await,
+        }
+    }
+}
+
+struct Google;
+
+impl Search for Google {
+    async fn search(&self) -> String {
+        // make request...
+        "Google's results".into()
+    }
+}
+
+struct Bing;
+
+impl Search for Bing {
+    async fn search(&self) -> String {
+        // make request...
+        "Bing's results".into()
+    }
 }
 ```
 
-How can I implement Serialize for a type that was defined outside of my current working crate?
+With `impl Futute<Output = T>` syntax:
 
-The message I get is:
+https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=e77dc9dd86022dc2628d3a9e356012a9
 
+```rust
+#[tokio::main]
+async fn main() {
+    let s = Engine::Google(Google);
+    let r = s.search().await;
+    println!("{r}");
+    
+    let s = Engine::Bing(Bing);
+    let r = s.search().await;
+    println!("{r}");
+}
+
+trait Search {
+    fn search(&self) -> impl Future<Output = String>;
+}
+
+enum Engine {
+    Google(Google),
+    Bing(Bing),
+}
+
+impl Search for Engine {
+    fn search(&self) -> impl Future<Output = String> {
+        match self {
+            Self::Google(g) => g.search(),
+            Self::Bing(b) => b.search(),
+        }
+    }
+}
+
+struct Google;
+
+impl Search for Google {
+    fn search(&self) -> impl Future<Output = String> {
+        async {
+            // make request...
+            "Google's results".into()
+        }
+        
+    }
+}
+
+struct Bing;
+
+impl Search for Bing {
+    fn search(&self) -> impl Future<Output = String> {
+        async {
+            // make request...
+            "Bing's results".into()
+        }
+    }
+}
 ```
-the trait bound `Uuid: Serialize` is not satisfied
-the following other types implement trait `Serialize`:
-  bool
-  char
-  isize
-  i8
-  i16
-  i32
-  i64
-  i128
-and 141 others
+
+And this causes the below error:
+
+```rust
+   Compiling playground v0.0.1 (/playground)
+error[E0308]: `match` arms have incompatible types
+  --> src/main.rs:25:30
+   |
+23 | /         match self {
+24 | |             Self::Google(g) => g.search(),
+   | |                                ---------- this is found to be of type `impl Future<Output = String>`
+25 | |             Self::Bing(b) => b.search(),
+   | |                              ^^^^^^^^^^ expected future, found a different future
+26 | |         }
+   | |_________- `match` arms have incompatible types
+...
+33 |       fn search(&self) -> impl Future<Output = String> {
+   |                           ---------------------------- the expected future
+...
+45 |       fn search(&self) -> impl Future<Output = String> {
+   |                           ---------------------------- the found future
+   |
+   = note: distinct uses of `impl Trait` result in different opaque types
+help: consider `await`ing on both `Future`s
+   |
+24 ~             Self::Google(g) => g.search().await,
+25 ~             Self::Bing(b) => b.search().await,
+   |
+help: you could change the return type to be a boxed trait object
+   |
+22 |     fn search(&self) -> Box<dyn Future<Output = String>> {
+   |                         ~~~~~~~                        +
+help: if you change the return type to expect trait objects, box the returned expressions
+   |
+24 ~             Self::Google(g) => Box::new(g.search()),
+25 ~             Self::Bing(b) => Box::new(b.search()),
+   |
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `playground` (bin "playground") due to 1 previous error
 ```
 
 ---
 
-### Post 148
-**r/learnrust** · score=5 · comments=1 · upvote_ratio=1.00 · age=852d · [permalink](https://reddit.com/r/learnrust/comments/1abmlkf/connecting_to_a_remote_db_using_public_key_file/)
+### Post 139
+**r/learnrust** · score=4 · comments=11 · upvote_ratio=0.75 · age=1208d · [permalink](https://reddit.com/r/learnrust/comments/10ti6nj/why_does_wrapping_the_mutex_in_a_struct_work/)
 
-**Connecting to a remote db using public key file in Rust**
+**Why does wrapping the Mutex in a struct work?**
 
-Hello everyone. So I have just started experimenting with database crate like rust-postgres. Normally I have this javascript code to connect to remote postgres database when it's mapped to local port on my pc using `ssh -L` command and it works fine with this javascript code below.
+I’m a junior software engineer and my senior helped me get a ticket over the line yesterday. It involved enforcing authorization rules in a transaction processor, bootstrapping the object executing the check, and then doing a whole bunch of stuff to set up the check for each transaction. The executor’s check method needed a `&mut` because it needed to be mutated with input data each time the check is called. And so I started off wrapping the object itself in `Arc<Mutex<…>>` and passing that into the TP and its processing methods to where I wanted the checks to take place. In a casual chat with my senior I showed him where I was at with the ticket and he pointed out that the reason Rust Analyzer was screaming red all over my screen was because I needed to wrap my executor object in a struct with the executor as a field on it wrapped in `Arc<tokio::sync::Mutex<…>>`. That way I could create a wrapper execution method that gets the field `as_ref().lock().await.borrow_mut().call_wrapped_object’s_execution_method().await`. The return signature and input fields (except for the `&mut self`, which could now `&self` on the wrapper method) for the wrapper’s method could that way be identical to that of the wrapped object. And that got me over the line.
+I realize this is all pretty hard to read, but as someone for whom Rust is their first programming language (apart from 6 months of Python before I switched) and still within my first two years of programming from scratch, I just don’t get why what I just described works. I see in the `Mutex` docs that what I just tried to describe is a common pattern, but I’m looking for help really understanding the underlying theory. My senior is brilliant but not great at explaining what he knows.
 
-    import postgres from 'postgres'
+```rust
+pub struct Checker {
+    check_object: CheckerThatNeedsToBeMutableFromALibrary,
+}
+
+impl Checker {
+    async fn check(&mut self, stuff_to_check: &Stuff) -> Result<bool, AnError> {
+        Ok(logic_that_requires_a_mutable_reference_to_check_object's_methods)
+    }
+}
+
+pub struct CheckerWrapper {
+    checker: Arc<tokio::sync::Mutex<Checker>>,
+}
+
+impl CheckerWrapper {
+    async fn check(&self, stuff_to_check: &Stuff) -> Result<bool, AnError> {
+        self.checker
+            .as_ref()
+            .lock()
+            .await
+            .borrow_mut()
+            .check(stuff_to_check)
+            .await
+    }
+}
+```
+
+---
+
+### Post 140
+**r/learnrust** · score=4 · comments=11 · upvote_ratio=0.84 · age=1332d · [permalink](https://reddit.com/r/learnrust/comments/xuh9t4/please_help_me_figure_out_why_my_code_is_much/)
+
+**Please help me figure out why my code is much slower than its python equivalent!**
+
+Hi all, I am learning rust and tried to implement one of the scripts I had in python with rust. To my surprise, the python script ran far faster. 
+
+This is a simple script which hits an end point repeatedly to get all the items in a particular table until no more items are present. Here's my code:  
+
+
+    use std::time::Instant;
     
-    const sql = postgres({
-      user: 'art',
-      password: 'some-password',
-      host: 'localhost',
-      port: 22944,
-      dbname: 'ziber'
-    })
-
-I tried to connect `tokio-postgres` to the database too using the same method and this code below.
-
-    #[tokio::main]
-    async fn main() -> Result<(), tokio_postgres::Error> {
-        let (client, connection) = tokio_postgres::connect(
-            "user=art password='some-password' host=localhost port=22944 dbname=ziber",
-            tls,
-        )
-        .await
-        .unwrap();
+    use anyhow::Ok;
+    use serde_json::{json, Value};
     
-        tokio::spawn(async move {
-            if let Err(e) = connection.await {
-                eprintln!("connection error: {}", e);
+    async fn fetch_all_items() -> anyhow::Result<Vec<String>> {
+        let url = "https://<remote_host>/graphql/";
+        let query = r#"
+        query Items ($first: Int, $channel: String!, $after: String) {
+            items (first: $first, channel: $channel, after: $after) {
+                pageInfo{
+                    hasNextPage
+                    endCursor
+                }
+                edges {
+                    node {
+                        id
+                    }
+                }
+            }
+        }
+        "#;
+        let mut body = json!({
+            "query": query,
+            "variables": {
+                "first": 100,
+                "channel": "default",
+                "after": null
             }
         });
-    
-        println!("connected");
-        Ok(())
-    }
-
-This code errors out saying `no pg_hba.conf entry for host \"...\", user \"art\", database \"ziber\", no encryption`  So it looks like I needed to enable tls connection. So I tried to use `postgres-native-tls` and `postgres-openssl` but both of them failed to parse my public key file (my public key file is in `ssh` public key format). So I am at lost right now about how could I connect my program locally to the cloud database. Thank you so much for any help.
-
----
-
-### Post 149
-**r/learnrust** · score=5 · comments=16 · upvote_ratio=0.86 · age=1580d · [permalink](https://reddit.com/r/learnrust/comments/sewrgn/how_do_you_return_a_future_and_let_the_client/)
-
-**How do you return a future, and let the client code call .await on it later?**
-
-EDIT
-Thanks a lot, I think the answers cleared it up. I was missing the part about how an async fn() wraps the entire body of the function into an async block, so nothing in it actually gets executed until the calling code awaits on the returned block.
-
-I started to get better at understanding futures in rust, but now I've hit a problem that I can't
-figure out. Given the code below:
-
-    use std::process::Output;
-    use std::time::Duration;
-    use tokio::process::Command;
-    use tokio::time::sleep;
-    
-    
-    #[tokio::main(flavor = "current_thread")]
-    async fn main() -> Result<(), std::io::Error> {
-        let output = Command::new("echo")
-        .args(["hi"])
-        .output()
-        .await?;
-        dbg!(output);
-        Ok(())
-    }
-
-Everything works great. However, if I try to write my own function that returns a future, I run
-into problems. Let's say I have an async fn that does some processing, and then returns a future that will eventually resolve with the output of a command. Note that I **do not want to return the output of the command**, I specifically want to return the future itself, so that the client code can decide when to start polling it.
-My first attempt was this:
-
-
-    async fn mycommand() -> Result<Output, std::io::Error> {
-        sleep(Duration::from_secs(1)).await; // do some processing, figure out what command to run
-        Command::new("echo")
-        .args(["hi"])
-        .output() // Return the future, let the client can call .await on it later
-    }
-
-This gives me an error about:
-
-       --> src/main.rs:22:5
-        |
-    22  | /     Command::new("echo")
-    23  | |     .args(["hi"])
-    24  | |     .output()
-        | |_____________^ expected enum `Result`, found opaque type
-        |
-       ::: /home//.cargo/registry/src/github.com-1ecc6299db9ec823/tokio-1.16.1/src/process/mod.rs:820:33
-        |
-    820 |       pub fn output(&mut self) -> impl Future<Output = io::Result<Output>> {
-        |                                   ---------------------------------------- the found opaque type
-        |
-        = note:     expected enum `Result<Output, std::io::Error>`
-                found opaque type `impl Future<Output = Result<Output, std::io::Error>>`
-    help: consider `await`ing on the `Future`
-        |
-    24  |     .output().await
-        |              ++++++
-
-This seems strange for two reasons. First, my assumption was that if I have an async fn, then
-the compiler will automatically desugar the return type into impl Future<...>, without me
-explicitly writing it out. Second, I don't want to call await on the future, because then that
-would start polling it, and hold up the thread. I want to return the future to the client code,
-so that eg. if it has to call this function multiple times, it can gather all the futures, and
-start polling them in parellel with join!().
-
-If I change the return type to:
-
-    async fn mycommand() -> impl Future<Output=Result<Output, std::io::Error>> {
-
-Then the code compiles, however, now the client code has to call await twice, to actually get to
-the output, since I assume I have a future wrapped inside a future:
-
-    mycommand().await.await;
-
-What would be the correct way to return a future, and letting the client code call await on it?
-
----
-
-### Post 150
-**r/learnrust** · score=5 · comments=5 · upvote_ratio=0.86 · age=1120d · [permalink](https://reddit.com/r/learnrust/comments/136fugn/tcpsocket_read_error_with_wrk/)
-
-**TcpSocket read error (with wrk)**
-
-Im creating multithreaded async http server for learning purposes and i'm facing problem when benchmarking with [wrk](https://github.com/wg/wrk). I get socket read errors on every connection:  
-
-    x@y> wrk --connections 100 --duration 1s --threads 1 http://127.0.0.1:8000 
-    Running 1s test @ http://127.0.0.1:8000
-    1 threads and 100 connections
-    Thread Stats   Avg      Stdev     Max   +/- Stdev
-    Latency     4.05ms    1.47ms   9.25ms   65.79%
-    Req/Sec    11.21k   381.55    11.76k    70.00%
-    11204 requests in 1.01s, 307.02KB read
-    Socket errors: connect 0, read 11204, write 0, timeout 0
-    Requests/sec:  11124.70
-    Transfer/sec:    304.84KB  
-
-If i send request with curl, Insomnia, or with simple app i created with rust + tokio tcpstream to send thousands of requests concurrently to my server, i get no errors at all. My code looks something like this:  
-
-EDIT: replicated with very simple example  
-
-    fn main() {
-        let listener = TcpListener::bind("127.0.0.1:8000").unwrap();
-
-        for conn in listener.incoming() {
-            let stream = conn.unwrap();
-            handle_conn(stream);
+        let mut items: Vec<String> = Vec::new();
+        let client = reqwest::Client::new();
+        let mut time_spent_on_serialization = 0;
+        let mut time_spent_on_network = 0;
+        loop {
+            let start = Instant::now();
+            let resp: Value = client.post(url).json(&body).send().await?.json().await?;
+            time_spent_on_network += start.elapsed().as_millis();
+            let data = &resp["data"]["items"];
+            let start = Instant::now();
+            let mut ids_: Vec<_> = data["edges"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .map(|node| node["node"]["id"].as_str().unwrap())
+                .map(|id| String::from(id))
+                .collect();
+            items.append(&mut ids_);
+            time_spent_on_serialization += start.elapsed().as_micros();
+            if !data["pageInfo"]["hasNextPage"].as_bool().unwrap() {
+                break;
+            }
+            let after = data["pageInfo"]["endCursor"].to_owned();
+            body["variables"]["after"] = after;
         }
-    }  
-
-    fn handle_conn(mut stream: std::net::TcpStream) {
-        let mut buf = vec![0; 1024];
-        stream.read(&mut buf).unwrap();
-        let res = HttpResponse::ok();
-        stream.write_all(&res.to_vec()).unwrap();
-        stream.flush().unwrap();
+        println!(
+            "Time spent on serialization: {} microseconds, Time spent on network: {} milliseconds",
+            time_spent_on_serialization, time_spent_on_network
+        );
+        Ok(items)
     }
+    
+    #[tokio::main]
+    async fn main() -> anyhow::Result<()> {
+        for run in 0..10 {
+            println!("run number: {run}");
+            let start = Instant::now();
+            let variants = fetch_all_items().await?;
+            println!(
+                "Fetched {} items, in {}",
+                items.len(),
+                start.elapsed().as_secs_f64()
+            );
+        }
+        Ok(())
+    }
+    
 
-HttpResponse:   
+And the response for it is  
 
-    HTTP/1.1 200 OK\r\n
-    Content-Length: 2\r\n
-    Content-Type: text/plain\r\n
-    \r\n
-    OK
 
-There is no errors anywhere else than with wrk, also tested with rewrk (wrk alternate written in rust) and got same socket errors. Any ideas what those socket read errors mean and why those only occurs with wrk/rewrk, and how to get rid of them?
+    run number: 0
+    Time spent on serialization: 2558 microseconds, Time spent on network: 19856 milliseconds
+    Fetched 6684 items, in 19.902121708
+    run number: 1
+    Time spent on serialization: 3449 microseconds, Time spent on network: 17326 milliseconds
+    Fetched 6684 items, in 17.371892666
+    run number: 2
+    Time spent on serialization: 1082 microseconds, Time spent on network: 17678 milliseconds
+    Fetched 6684 items, in 17.717234625
+    run number: 3
+    Time spent on serialization: 1839 microseconds, Time spent on network: 18313 milliseconds
+    Fetched 6684 items, in 18.35162175
+    run number: 4
+    Time spent on serialization: 2102 microseconds, Time spent on network: 17531 milliseconds
+    Fetched 6684 items, in 17.578113541
+    run number: 5
+    Time spent on serialization: 1219 microseconds, Time spent on network: 18039 milliseconds
+    Fetched 6684 items, in 18.077898375
+    run number: 6
+    Time spent on serialization: 796 microseconds, Time spent on network: 18427 milliseconds
+    Fetched 6684 items, in 18.466141958
+    run number: 7
+    Time spent on serialization: 1739 microseconds, Time spent on network: 18282 milliseconds
+    Fetched 6684 items, in 18.322309666
+    run number: 8
+    Time spent on serialization: 1701 microseconds, Time spent on network: 17922 milliseconds
+    Fetched 6684 items, in 17.967294708
+    run number: 9
+    Time spent on serialization: 856 microseconds, Time spent on network: 21251 milliseconds
+    Fetched 6684 items, in 21.286369916
+
+For the same equivalent code in python, the time spent on network is generally in the order of 6000 - 8000 milli seconds, and time spent on extracting data out is is in the order of 1000 micro seconds. The python code uses \`aiohttp\` client, but it also makes these requests one after other without any parallelism.
+
+So why is my python code almost double as fast as my rust code? Is Reqwest a slower library than aiohttp from python? Am I allocating too many things on heap or something like that? 
+
+I am learning rust to eventually write a high performance server that might have to talk to other servers. Is rust suitable for writing high performance, high throughput, low latency servers or should i be looking into some other language for this?
+
+TIA :)
+
+PS: i used release version for testing.
+
+EDIT: I figured it out. There's some unbehaviour behaviour going on with the server i was hitting. setting an authorization header lead to getting results faster. I have no idea how. But yay, no issue with rust.
 
 ---
 
-### Post 151
-**r/learnrust** · score=5 · comments=1 · upvote_ratio=1.00 · age=1016d · [permalink](https://reddit.com/r/learnrust/comments/15rvfv4/how_to_create_basic_async_code/)
+### Post 141
+**r/learnrust** · score=4 · comments=3 · upvote_ratio=0.76 · age=1064d · [permalink](https://reddit.com/r/learnrust/comments/14ljfp2/mocking_function_from_another_crate/)
 
-**How to create basic async code**
+**Mocking function from another crate**
 
-I have a 3rd party native library for communication with a camera and I would like to integrate it with with tokio. I have gone through the [async book](https://rust-lang.github.io/async-book/) as well as the [tokio tutorial](https://tokio.rs/tokio/tutorial) but I am none the wiser in creating async code. I only need to async this task: start exposure, read exposure status repeatedly until it finishes, read the image data, return the data.
+Hello,
 
-How would I go about implementing it?
+I have created a new workspace with 2 crates: a web server and a Kafka library.
+
+My web server is waiting for an HTTP POST request, extracting the field "hostname" from the JSON payload, and writing it to Kafka using my Kafka library.
+
+Here is the main function:
+
+```rust
+async fn handler(Json(payload): Json<Host>) -> (StatusCode, Json<Host>) {
+    let host = Host {
+        hostname: payload.hostname,
+    };
+    info!("request from {}", host.hostname);
+    match produce(Topic::Servers, host.hostname.as_str(), "server1").await {
+        Ok(_) => (StatusCode::CREATED, Json(host)),
+        Err(_) => (StatusCode::INTERNAL_SERVER_ERROR, Json(host)),
+    }
+}
+```
+
+Here is my Kafka produce function signature:
+
+```rust
+pub async fn produce(topic: Topic, message: &str, key: &str) -> Result<()> {
+    // return Ok(()) if everything is fine
+    // or and error if a problem is detected (kafka unavaible)
+}
+```
+
+I want to test my handler function (and after that, the produce function). So I copied and adapted the  [axum example](https://github.com/tokio-rs/axum/blob/main/examples/testing/src/main.rs#L86-L108)):
+
+```rust
+    #[tokio::test]
+    async fn post_json_ok() {
+        let app = app();
+
+        let response = app
+            .oneshot(
+                Request::builder()
+                    .method(http::Method::POST)
+                    .uri("/")
+                    .header(http::header::CONTENT_TYPE, mime::APPLICATION_JSON.as_ref())
+                    .body(Body::from(
+                        serde_json::to_vec(&json!({"hostname": "example.com"})).unwrap(),
+                    ))
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+
+        assert_eq!(response.status(), StatusCode::CREATED);
+
+        let body = hyper::body::to_bytes(response.into_body()).await.unwrap();
+        let body: Value = serde_json::from_slice(&body).unwrap();
+        assert_eq!(body, json!({ "hostname": "example.com" }));
+    }
+```
+
+As you can guess, the test passes when the Kafka server is available and fails when it's down.
+
+My idea was to mock the produce function and force the result to Ok(()) or an error, so I can write two test functions.
+
+I found the crate [mockall](https://docs.rs/mockall/latest/mockall/) but I don't really understand how to use it to mock my function.
+
+Thanks
 
 ---
 
-### Post 152
-**r/learnrust** · score=5 · comments=2 · upvote_ratio=1.00 · age=1114d · [permalink](https://reddit.com/r/learnrust/comments/13cy9fb/how_to_make_the_code_concurrent/)
+### Post 142
+**r/learnrust** · score=4 · comments=2 · upvote_ratio=0.84 · age=1114d · [permalink](https://reddit.com/r/learnrust/comments/13cy9fb/how_to_make_the_code_concurrent/)
 
 **How to make the code concurrent?**
 
@@ -6793,8 +6995,133 @@ Of course I'm newbie in Rust :)
 
 ---
 
-### Post 153
-**r/learnrust** · score=5 · comments=5 · upvote_ratio=1.00 · age=1454d · [permalink](https://reddit.com/r/learnrust/comments/v48vvm/axum_launch_system_command_then_kill_process/)
+### Post 143
+**r/learnrust** · score=4 · comments=4 · upvote_ratio=1.00 · age=1337d · [permalink](https://reddit.com/r/learnrust/comments/xqhhxv/get_properties_from_a_api_call/)
+
+**Get properties from a API call**
+
+Hi there!
+
+I'm learning rust and i have a problem that i don't understand. 
+
+I'm building a small weather app with the openweathermap api. 
+
+This is the response from the api:
+
+    {
+      "lat": 64.3293,
+      "lon": 15.7146,
+      "timezone": "Europe/Stockholm",
+      "timezone_offset": 7200,
+      "current": {
+        "dt": 1664382575,
+        "sunrise": 1664340999,
+        "sunset": 1664383140,
+        "temp": 6.9,
+        "feels_like": 6.17,
+        "pressure": 1013,
+        "humidity": 95,
+        "dew_point": 6.16,
+        "uvi": 0,
+        "clouds": 100,
+        "visibility": 10000,
+        "wind_speed": 1.45,
+        "wind_deg": 69,
+        "wind_gust": 4.06,
+        "weather": [
+          {
+            "id": 804,
+            "main": "Clouds",
+            "description": "overcast clouds",
+            "icon": "04d"
+          }
+        ]
+      }
+    }
+
+I want to get the temp property. So i assume that a should solve it with a Hashmap to "step-in" to the \*current\* object. But i get this error:  `Error("invalid type: sequence, expected a f32")`. As you can see i'm using the Todo struct where i'm trying to use the Hashmap.
+
+This is my code:
+
+    #[derive(Debug, Deserialize, Serialize)]
+    struct Todo {
+        // #[serde(rename = "name")]
+        timezone: String,
+        current: HashMap<String, f32>,
+    }
+    
+    #[derive(Debug, Deserialize, Serialize)]
+    struct Obj {
+        temp: String,
+    }
+    
+    #[tauri::command]
+    fn get_data(city: String) -> Todo {
+        let todo = get_weather(city).expect("error while getting data");
+        todo
+    }
+    
+    #[tokio::main]
+    async fn get_weather(city: String) -> Result<Todo> {
+        const LAT: &str = "64.3293321993511";
+        const LON: &str = "15.71462431066531";
+        const API: &str = "8e4904d074949fb1ae7d158b04961660";
+        let url = format!("https://api.openweathermap.org/data/3.0/onecall?lat={}&lon={}&appid={}&units=metric", LAT, LON, API);
+    
+        let client = reqwest::Client::new()
+            .get(url)
+            .send()
+            .await?
+            .json::<Todo>()
+            .await?;
+    
+        let v: Vec<&Todo> = std::iter::once(&client).collect();
+        println!("{:#?}", v);
+        println!("{}", city);
+        Ok(client)
+    }
+    
+
+It's not the most optimized code, but i'm slowly learning it. ;)
+
+---
+
+### Post 144
+**r/learnrust** · score=4 · comments=9 · upvote_ratio=0.83 · age=1667d · [permalink](https://reddit.com/r/learnrust/comments/ql09i6/whats_the_convention_for_importing_symbols/)
+
+**What's the convention for importing symbols?**
+
+What's the preferred way to import symbol names?  Specify each symbol and renaming as necessary to avoid collisions or just import the base modules?
+
+Take the following code as an example of the first approach:
+
+    use tokio;
+    use warp;
+    use warp::Filter;
+    
+    #[tokio::main]
+    async fn main() {
+        let root = warp::path::end().map(|| format!("Hello, World!"));
+        warp::serve(root).run(([127, 0, 0, 1], 8080)).await;
+    }
+
+And the following code as an example of the second approach:
+
+    use tokio::main as launch;
+    use warp::{path, serve, Filter};
+    
+    #[launch]
+    async fn main() {
+        let root = path::end().map(|| format!("Hello, World!"));
+        serve(root).run(([127, 0, 0, 1], 8080)).await;
+    }
+
+I've been following the second convention ever since I began learning Rust 6 months ago, however I think it makes code harder to read, but on the other hand the first convention seems to be inconsistent because, as I understand it, the compiler forces me to import traits directly.  I actually prefer the first convention, but I also have a thing for consistency.
+
+---
+
+### Post 145
+**r/learnrust** · score=4 · comments=5 · upvote_ratio=1.00 · age=1454d · [permalink](https://reddit.com/r/learnrust/comments/v48vvm/axum_launch_system_command_then_kill_process/)
 
 **Axum launch system command then kill process**
 
@@ -6881,512 +7208,7 @@ Do you know how I can kill the process launch in `/rec` with `/stop` ? I think t
 
 ---
 
-### Post 154
-**r/learnrust** · score=5 · comments=6 · upvote_ratio=1.00 · age=1629d · [permalink](https://reddit.com/r/learnrust/comments/rdicuj/two_rwlockread_are_blocking_each_other/)
-
-**Two RwLock.read are blocking each other!**
-
-In my project I have a main thread, and a sub thread. The sub thread needs to create another thread. All threads need to share some data.
-
-This is somewhat my code:
-```rust
-use std::sync::{Arc, RwLock};
-
-use rocket::tokio;
-
-type Shared = Arc<RwLock<bool>>;
-
-async fn do_smth1(r: Shared) {
-    let _ = tokio::spawn(do_smth2(r.clone()));
-
-    while *r.read().unwrap() {
-        println!("1!");
-    }
-}
-
-async fn do_smth2(r: Shared) {
-    while *r.read().unwrap() {
-        println!("2!");
-    }
-}
-
-#[tokio::main]
-async fn main () {
-    let s = Shared::new(RwLock::new(true));
-
-    let _ = tokio::spawn(do_smth1(s.clone()));
-    
-    while *s.read().unwrap() {
-        println!("main!");
-    }
-}
-```
-
-I expected to get "1!", "2!" and "main!" in the console, but "2!" is never printed! Why is that like that and how can I fix this?
-
-EDIT: Thanks to u/Diggsey I managed to solve my problem by using `rocket::tokio::RwLock` instead of `std::sync::RwLock`
-
----
-
-### Post 155
-**r/rust_gamedev** · score=5 · comments=11 · upvote_ratio=1.00 · age=4085d · [permalink](https://reddit.com/r/rust_gamedev/comments/2zv84q/async_patterns_in_rust_games/)
-
-**Async patterns in Rust games**
-
-Hey all,
-
-I've been hard at work trying to get my rust [roguelike tutorial](http://jaredonline.svbtle.com/roguelike-tutorial-table-of-contents) to compile with Rust 1.0.0-nightly and am running into a lot of issues with the borrow checker (that apparently weren't caught before).
-
-A lot of it has to do with needing mutable access to the [rendering component](https://github.com/jaredonline/rust-roguelike/blob/master/src/rendering/renderers.rs#L27) (which [needs to be mutable](https://github.com/jaredonline/rust-roguelike/blob/master/src/rendering/renderers.rs#L68) in order to [render things](https://github.com/tomassedovic/tcod-rs/blob/master/src/lib.rs#L248)) in [more than one place](https://github.com/jaredonline/rust-roguelike/blob/master/src/map.rs#L40-L43).
-
-I realized that if I could safely design a way for multiple things to have mutable references to it (via Arc, Rc, Mutex and friends) then I could probably do my work in parallel.
-
-I wrote up [this quick prototype](https://gist.github.com/jaredonline/84237bb323f0d1ed2b60), but wanted some feedback on whether or not this is a good pattern before I dive in and implement it for my game. Thanks in advance!
-
----
-
-### Post 156
-**r/rust** · score=4 · comments=9 · upvote_ratio=0.66 · age=177d · [permalink](https://reddit.com/r/rust/comments/1pbgia4/benchmarks_rust_cdc_framework_deep_dive_on_async/)
-
-**Benchmarks] Rust CDC framework: Deep dive on async performance, ZSTD vs GZIP, and concurrency patterns**
-
-Just published comprehensive benchmarks for Rigatoni, a CDC framework I've been building in Rust. Some interesting findings on async I/O patterns, compression trade-offs, and concurrent S3 writes.
-
-**Context**:
-
-Rigatoni streams MongoDB change events to S3 with configurable batching, serialization (JSON/Parquet/Avro), and compression. Built on Tokio with heavy use of async/await and channels.
-
-**Benchmark Categories:**
-
-  1. Core event processing (no I/O)
-
-  2. Serialization formats and compression
-
-  3. Concurrent S3 writes scaling
-
-  4. Memory patterns and state management
-
-  5. Advanced processing (filtering, deduplication, grouping)
-
-**Key Insights:**
-
-  1. Compression Performance (1000 events to S3):
-
-  \- JSON + ZSTD: 7.58ms (baseline, fastest)
-
-  \- JSON + GZIP: 8.77ms (+16%)
-
-  \- JSON uncompressed: 11.79ms (+56%)
-
-  \- Parquet: 12.36ms (+63%)
-
-ZSTD wins decisively at scale. Overhead negligible for small batches, but significant benefit at 100+ events.
-
-  2. Concurrency Scaling (1000 events each):
-
-  \- 2 concurrent: 5.06ms (99% efficiency - near linear!)
-
-  \- 4 concurrent: 8.36ms (61% efficiency)
-
-  \- 8 concurrent: 15.16ms (33% efficiency)
-
-  Tokio task overhead manageable up to 4x, then diminishes. Likely contention on S3 client internals or LocalStack.
-
-  3. Filtering Cost:
-
-  \~2ns per event for operation type filtering. Essentially branch prediction + enum comparison overhead. Use liberally.
-
-  4. Memory/State Store:
-
-  In-memory state operations: \~450ns/op, consistent across 10-1000 ops. Arc cloning: \~750ns/event. Excellent cache locality.
-
-**Methodology:**
-
-  \- [Criterion.rs](http://Criterion.rs) with 10-100 samples per benchmark
-
-  \- LocalStack (eliminates AWS network latency variance)
-
-  \- GitHub Actions for CI/CD regression tracking
-
-  \- Statistical analysis: mean, median, stddev, outlier detection
-
-**Production Configs from Benchmarks:**
-
-  // Balanced config (most workloads)
-
-  .batch\_size(500)           // <10% overhead vs smaller batches
-
-  .batch\_timeout\_ms(50)      // Tight latency
-
-  .max\_concurrent\_writes(3)  // Before efficiency cliff
-
-**Open Questions:**
-
-  1. Parquet performance: Is 63% slowdown inherent to columnar encoding or can we optimize?
-
-  2. Concurrency plateau: Is this LocalStack-specific or real S3 pattern?
-
-  3. Memory patterns show 2.6ms for 1K events (3.3x basic batch) - allocation overhead worth profiling?
-
-**Full report with graphs, tables, and config recommendations:**
-
-  📊 [https://valeriouberti.github.io/rigatoni/performance](https://valeriouberti.github.io/rigatoni/performance)
-
-  Repo: [https://github.com/valeriouberti/rigatoni](https://github.com/valeriouberti/rigatoni)
-
-Interested in feedback on benchmark methodology, async patterns, or CDC architecture in Rust!
-
----
-
-### Post 157
-**r/rust** · score=4 · comments=0 · upvote_ratio=0.64 · age=99d · [permalink](https://reddit.com/r/rust/comments/1r71bql/the_evolution_of_async_rust_from_tokio_to/)
-
-**The Evolution of Async Rust: From Tokio to High-Level Applications**
-
-(no body — link/image post)
-
----
-
-### Post 158
-**r/learnrust** · score=4 · comments=14 · upvote_ratio=0.75 · age=657d · [permalink](https://reddit.com/r/learnrust/comments/1encqvb/how_does_offloading_to_a_thread_pool_improves/)
-
-**How Does Offloading to a Thread Pool Improves Performance?**
-
-I was reading Luca Palmieri's book, *Zero to Production in Rust* (btw, it's a great book). In the chapter "Securing Our API" under the section "Do Not Block the Async Executor," the author benchmarks the `argon2` password verification function, which takes roughly 10ms. He explains that under load, this can cause the infamous **blocking** problem. His solution is to offload it to a separate thread pool using `tokio::task::spawn_blocking`.
-
-What I don't understand is how this actually helps. Let's say a user is trying to log in. The flow would look like this:
-
-    |
-    |
-    |
-
-With the thread pool, it becomes:
-
-    |
-       |
-    |
-
-So, the user still has to wait the same amount of time for verification. The main thread still needs the result of the Argon2 verification to continue and return a response to the user, so I don’t see where the benefit is.
-
-Here is the relevant code: [zero-to-production/src/authentication/password.rs](https://github.com/LukeMathWalker/zero-to-production/blob/main/src/authentication/password.rs#L61).
-
----
-
-### Post 159
-**r/learnrust** · score=4 · comments=2 · upvote_ratio=1.00 · age=430d · [permalink](https://reddit.com/r/learnrust/comments/1jifesl/why_does_tokiotaskjoinset_require_spawned_futures/)
-
-**Why does tokio::task::JoinSet require spawned futures to be static? Shouldn't it be sufficient for the Future to outlive the JoinSet?**
-
-Never mind, I figured it out. JoinSet allows tasks to be detached. For that to work the Futures must be static. Leaving the rest of this in case anyone else has the same question.
-
-Original post:
-
->When the JoinSet is dropped, all tasks in the JoinSet are immediately aborted.
-
-[https://docs.rs/tokio/latest/tokio/task/struct.JoinSet.html](https://docs.rs/tokio/latest/tokio/task/struct.JoinSet.html)
-
-I think select!() doesn't have this limitation (this compiles):
-
-    async fn do_stuff_async(_my_string: &String) {
-        // async work
-    }
-    
-    async fn more_async_work(_my_string: &String) {
-        // more here
-    }
-    
-    #[tokio::main]
-    async fn main() {
-        let my_string = "My String".to_string();
-        tokio::select! {
-            _ = do_stuff_async(&my_string) => {
-                println!("do_stuff_async() completed first")
-            }
-            _ = more_async_work(&my_string) => {
-                println!("more_async_work() completed first")
-            }
-        };
-    }
-
-[https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=0ee17e6e446e47e0ba294e5de9607c56](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=0ee17e6e446e47e0ba294e5de9607c56)
-
-This does not compile:
-
-    use tokio::task::JoinSet;
-    
-    async fn do_stuff_async(_my_string: &String) {
-        // async work
-    }
-    
-    async fn more_async_work(_my_string: &String) {
-        // more here
-    }
-    
-    #[tokio::main]
-    async fn main() {
-        let my_string = "My String".to_string();
-        
-        let mut set = JoinSet::new();
-    
-        set.spawn(do_stuff_async(&my_string));
-        set.spawn(more_async_work(&my_string));
-        set.join_all();
-    }
-
-[https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=7fc7341a4101d2d1d393deca6a60662b](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=7fc7341a4101d2d1d393deca6a60662b)
-
-Is there something I'm missing?
-
----
-
-### Post 160
-**r/learnrust** · score=4 · comments=5 · upvote_ratio=1.00 · age=979d · [permalink](https://reddit.com/r/learnrust/comments/16oidow/need_help_test_times_out_and_i_dont_understand/)
-
-**Need help: test times out and I don't understand why (code from zero2prod)**
-
-Hello,
-
-At the beginning of the Rust book [zero2prod](https://www.zero2prod.com), the author writes a simple integration test for a health check route in a simple app that uses actix-web, that just returns 200 OK. I use the same code, that compiles fine, with no Clippy warning, but the test times out with the message "test health\_check has been running for over 60 seconds" without running the assertions at all. I tried running with \`cargo watch -x clippy -x test -x run \`, \`cargo test\`, \`cargo test --release\`, same result.  The route works just fine with \`cargo run\`. I have no idea what's happening, any help appreciated.  
-
-
-Below the various files (the code is part of the free book sample so I'm not "leaking" paid content).
-
-    ~ cargo watch -x clippy -x test -x run                                                                                                              0 [17:06:20]
-    [Running 'cargo clippy && cargo test && cargo run']
-        Finished dev [unoptimized + debuginfo] target(s) in 0.09s
-        Finished test [unoptimized + debuginfo] target(s) in 0.11s
-         Running unittests src/lib.rs (target/debug/deps/zero2prod-5e6dac393991c08a)
-    
-    running 0 tests
-    
-    test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-    
-         Running unittests src/main.rs (target/debug/deps/zero2prod-408e157a7b65e501)
-    
-    running 0 tests
-    
-    test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-    
-         Running tests/health_check.rs (target/debug/deps/health_check-88d0cde6088449b8)
-    
-    running 1 test
-    test health_check_works has been running for over 60 seconds
-    # ...hanging here for ever until I changed some code...
-
-  
-
-
-    //! tests/health_check.rs
-    
-    // `tokio::test` is the testing equivalent of `tokio::main`.
-    // It also spares you from having to specify the `#[test]` attribute.
-    //
-    // You can inspect what code gets generated using
-    // `cargo expand --test health_check` (<- name of the file)
-    #[tokio::test]
-    async fn health_check_works() {
-        // Arrange
-        spawn_app().await.expect("Failed to spawn our app.");
-    
-        // We need to bring it `reqwest`
-        // to perform HTTP requests against our application.
-        let client = reqwest::Client::new();
-    
-        // Act
-        let response = client
-            .get("http://127.0.0.1:8000/health_check")
-            .send()
-            .await
-            .expect("Failed to execute request");
-    
-        // Assert
-        assert!(response.status().is_success());
-        assert_eq!(Some(0), response.content_length());
-    }
-    
-    // Launch our app in the background somehow ~somehow~
-    async fn spawn_app() -> Result<(), std::io::Error> {
-        zero2prod::run().await
-    }
-
-&#x200B;
-
-    //! lib.rs
-    
-    use actix_web::{web, App, HttpResponse, HttpServer, Responder};
-    
-    async fn health_check() -> impl Responder {
-        HttpResponse::Ok().finish()
-    }
-    
-    pub async fn run() -> std::io::Result<()> {
-        HttpServer::new(|| App::new().route("/health_check", web::get().to(health_check)))
-            .bind("127.0.0.1:8080")?
-            .run()
-            .await
-    }
-
-&#x200B;
-
-    [package]
-    name = "zero2prod"
-    version = "0.1.0"
-    edition = "2021"
-    
-    # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
-    
-    [lib]
-    # We could use any path here, but we are following the community convention
-    # We could specify a library name using the `name` field. If unspecified,
-    # cargo will default to `package.name`, which is what we want.
-    path = "src/lib.rs"
-    
-    [[bin]]
-    name = "zero2prod"
-    path = "src/main.rs"
-    
-    [dependencies]
-    actix-web = "4"
-    tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
-    
-    [dev-dependencies]
-    reqwest = "0.11"
-    
-
-&#x200B;
-
----
-
-### Post 161
-**r/learnrust** · score=4 · comments=3 · upvote_ratio=1.00 · age=1048d · [permalink](https://reddit.com/r/learnrust/comments/14z7w7h/how_do_i_load_a_file/)
-
-**How do I load a file?**
-
-I want to load an external index.html file in `axum`.
-
-```rust
-use axum::{
-    response::{Html, IntoResponse},
-    routing::get,
-    Router,
-};
-use std::{fs, net::SocketAddr};
-
-#[tokio::main]
-async fn main() {
-    let app = Router::new().route("/", get(root));
-    let addr = SocketAddr::from(([0, 0, 0, 0], 3000));
-    axum::Server::bind(&addr)
-        .serve(app.into_make_service())
-        .await
-        .unwrap();
-}
-
-async fn root() -> impl IntoResponse {
-    match fs::read_to_string("frontend/index.html") {
-        Ok(content) => Html(content),
-        Err(e) => Html(format!("Error : {}", e)),
-    }
-}
-```
-
-If you specify `index.html` in `fs::read_to_string` code, it will read it. However, if you set a subpath like `frontend/index.html`, the file cannot be read. How do I load the file if there is a subpath?
-
----
-
-### Post 162
-**r/learnrust** · score=4 · comments=3 · upvote_ratio=0.76 · age=1064d · [permalink](https://reddit.com/r/learnrust/comments/14ljfp2/mocking_function_from_another_crate/)
-
-**Mocking function from another crate**
-
-Hello,
-
-I have created a new workspace with 2 crates: a web server and a Kafka library.
-
-My web server is waiting for an HTTP POST request, extracting the field "hostname" from the JSON payload, and writing it to Kafka using my Kafka library.
-
-Here is the main function:
-
-```rust
-async fn handler(Json(payload): Json<Host>) -> (StatusCode, Json<Host>) {
-    let host = Host {
-        hostname: payload.hostname,
-    };
-    info!("request from {}", host.hostname);
-    match produce(Topic::Servers, host.hostname.as_str(), "server1").await {
-        Ok(_) => (StatusCode::CREATED, Json(host)),
-        Err(_) => (StatusCode::INTERNAL_SERVER_ERROR, Json(host)),
-    }
-}
-```
-
-Here is my Kafka produce function signature:
-
-```rust
-pub async fn produce(topic: Topic, message: &str, key: &str) -> Result<()> {
-    // return Ok(()) if everything is fine
-    // or and error if a problem is detected (kafka unavaible)
-}
-```
-
-I want to test my handler function (and after that, the produce function). So I copied and adapted the  [axum example](https://github.com/tokio-rs/axum/blob/main/examples/testing/src/main.rs#L86-L108)):
-
-```rust
-    #[tokio::test]
-    async fn post_json_ok() {
-        let app = app();
-
-        let response = app
-            .oneshot(
-                Request::builder()
-                    .method(http::Method::POST)
-                    .uri("/")
-                    .header(http::header::CONTENT_TYPE, mime::APPLICATION_JSON.as_ref())
-                    .body(Body::from(
-                        serde_json::to_vec(&json!({"hostname": "example.com"})).unwrap(),
-                    ))
-                    .unwrap(),
-            )
-            .await
-            .unwrap();
-
-        assert_eq!(response.status(), StatusCode::CREATED);
-
-        let body = hyper::body::to_bytes(response.into_body()).await.unwrap();
-        let body: Value = serde_json::from_slice(&body).unwrap();
-        assert_eq!(body, json!({ "hostname": "example.com" }));
-    }
-```
-
-As you can guess, the test passes when the Kafka server is available and fails when it's down.
-
-My idea was to mock the produce function and force the result to Ok(()) or an error, so I can write two test functions.
-
-I found the crate [mockall](https://docs.rs/mockall/latest/mockall/) but I don't really understand how to use it to mock my function.
-
-Thanks
-
----
-
-### Post 163
-**r/learnrust** · score=4 · comments=3 · upvote_ratio=0.75 · age=1099d · [permalink](https://reddit.com/r/learnrust/comments/13qm8yh/strcut_initialization_with_async_fields/)
-
-**Strcut initialization with async fields**
-
-Let's say that I have a statement like below:
-
-```rust
-SearchResult {
-    data: my_function().await?,
-    meta: my_meta_function().await?,
-}
-```
-
-Will the two async functions run concurrently like `tokio::join!` to initialize struct at once or they will run one-by-one initializing each field in order?
-
----
-
-### Post 164
+### Post 146
 **r/learnrust** · score=3 · comments=9 · upvote_ratio=1.00 · age=1824d · [permalink](https://reddit.com/r/learnrust/comments/nntm4z/how_to_iterate_over_directories_with_tokiofs/)
 
 **How to iterate over directories with tokio::fs using async patterns**
@@ -7437,154 +7259,7 @@ This is sort of where I've gotten to trying to do this:
 
 ---
 
-### Post 165
-**r/learnrust** · score=3 · comments=2 · upvote_ratio=0.67 · age=199d · [permalink](https://reddit.com/r/learnrust/comments/1oseidb/how_night_core_worker_uses_rust_and_firecracker/)
-
-**How Night Core Worker Uses Rust and Firecracker to Run Verified WebAssembly Modules in Isolated MicroVMs**
-
-This walkthrough explains how the Firecracker backend in Night Core Worker (v39) lets Rust code securely run WebAssembly (WASM) modules inside microVMs, while verifying every module cryptographically before execution.
-
-The goal is to combine Rust’s safety guarantees with hardware-level isolation and reproducible proofs. Every WASM module that runs through the system is digitally signed (Ed25519), hashed (SHA-256), and then executed in a Firecracker microVM. All actions are recorded in HTML and JSON proof logs for full transparency.
-
-1. Architectural Overview
-
-nightcore CLI (main.rs)
-      ↓
-firecracker_adapter.rs
-      ↓
-Firecracker MicroVM (guest WASI)
-      ↓
-tenant.wasm → verified and executed
-
-Each part has a specific role:
-
-- main.rs — parses commands (run, verify, sign, etc.) and dispatches the selected backend (Wasmtime or Firecracker).
-- firecracker_adapter.rs — handles the lifecycle of each microVM:
-  1. Builds a temporary root filesystem and inserts the verified .wasm.
-  2. Launches Firecracker with a lightweight JSON config.
-  3. Executes the WASM module under WASI in the guest environment.
-  4. Collects stdout/stderr and timing data.
-  5. Destroys the microVM once execution completes.
-
-This pattern mirrors a multi-tenant orchestration model, where each tenant represents an independent workload.
-
-2. Why Firecracker?
-
-Wasmtime and WASI already provide strong sandboxing, but they share the same host kernel. Firecracker adds a hardware virtualization boundary, ensuring that if one module crashes or behaves unpredictably, it can’t affect another.
-
-The trade-off is startup cost vs. security: microVMs are slower to spin up than pure WASI instances, but they guarantee stronger isolation for untrusted workloads. This makes the design ideal for cloud, CI/CD, or multi-tenant systems where reproducibility and integrity are more valuable than speed.
-
-3. Setting Up the Environment
-
-Clone and build the project:
-
-git clone https://github.com/xnfinite/nightcore-worker.git
-cd nightcore-worker
-cargo +nightly build
-
-Install Firecracker v1.9.0+:
-
-mkdir firecracker_assets && cd firecracker_assets
-curl -LO https://github.com/firecracker-microvm/firecracker/releases/download/v1.9.0/firecracker-v1.9.0-x86_64.tgz
-tar -xzf firecracker-v1.9.0-x86_64.tgz
-cd ..
-
-Create a minimal Firecracker configuration:
-
-{
-  "boot-source": {
-    "kernel_image_path": "vmlinux.bin",
-    "boot_args": "console=ttyS0 reboot=k panic=1 pci=off"
-  },
-  "drives": [
-    {
-      "drive_id": "rootfs",
-      "path_on_host": "rootfs.ext4",
-      "is_root_device": true,
-      "is_read_only": false
-    }
-  ],
-  "machine-config": { "vcpu_count": 1, "mem_size_mib": 128 }
-}
-
-4. Signing and Verifying WASM Modules
-
-Night Core Worker treats every module as untrusted until proven valid. The signing process uses ed25519-dalek to generate digital signatures, paired with a SHA-256 integrity hash.
-
-cargo +nightly run -- sign --dir modules/tenantA-hello --key keys/maintainers/admin1.key
-
-The command creates:
-- module.sig → Ed25519 signature
-- module.sha256 → hash for integrity verification
-- pubkey.b64 → base64-encoded public key
-
-During execution, these files are automatically validated before the module runs.
-
-5. Running with the Firecracker Backend
-
-Once modules are signed, run them in microVMs:
-
-cargo +nightly run -- run --all --backend firecracker --vm-timeout 15
-
-Each tenant follows the full lifecycle:
-1. Verify Ed25519 signature and SHA-256 hash.
-2. Mount the verified module inside its own Firecracker VM.
-3. Execute under WASI guest.
-4. Capture output, signature state, and timing.
-5. Tear down the VM.
-
-Logs are written to:
-- logs/nightcore_proof.html – dashboard view of verified tenants
-- logs/orchestration_report.json – raw JSON audit report
-
-Example console output:
-
-Verifying module signature and hash...
-Verification passed.
-Launching Firecracker microVM...
-Output: Hello from Tenant A!
-Shutting down microVM...
-
-6. How Rust Makes This Possible
-
-Rust’s ownership model ensures that state, memory, and lifecycle management stay predictable. By combining serde for structured data, tokio for asynchronous process handling, and sled for embedded proof storage, the project can track every execution without external databases or unsafe threading.
-
-Core crates:
-- ed25519-dalek → signing and verification
-- sha2 → hashing
-- serde / serde_json → proof serialization
-- tokio → process spawning and async I/O
-- sled → persistent proof ledger
-
-7. Proof and Reproducibility
-
-Every proof entry contains:
-- Tenant name
-- Backend type (Wasmtime or Firecracker)
-- Signature status
-- SHA-256 match result
-- Timestamp and execution duration
-- Exit code
-
-Since all records are deterministic JSON + HTML outputs, they can be diffed across systems or audits to verify consistent results over time.
-
-8. Practical Uses
-
-- Cloud-native compute isolation – verifiable workloads in shared environments.
-- Secure plugin systems – run untrusted WASM extensions with strong isolation.
-- Compliance auditing – export verifiable logs for every execution cycle.
-
-This combination of Rust + WASM + Firecracker provides a lightweight path toward verifiable compute — not just sandboxing, but full cryptographic assurance of what ran, when, and with what outcome.
-
-Repository
-https://github.com/xnfinite/nightcore-worker
-
-MIT-licensed and open for inspection or contribution.
-
-
----
-
-### Post 166
+### Post 147
 **r/learnrust** · score=3 · comments=16 · upvote_ratio=0.81 · age=576d · [permalink](https://reddit.com/r/learnrust/comments/1ge2040/why_is_this_code_not_actually_executing_in/)
 
 **Why is this code not actually executing in parallel with Tokio?**
@@ -7829,7 +7504,146 @@ impl PgRepository {
 
 ---
 
-### Post 167
+### Post 148
+**r/learnrust** · score=3 · comments=0 · upvote_ratio=0.71 · age=324d · [permalink](https://reddit.com/r/learnrust/comments/1lu3dq6/need_explanation_of_async_fnmut_static_arc/)
+
+**Need explanation of `async`, `FnMut` + `'static` + `Arc` + calling over `&self`**
+
+Hi!
+
+I've been doing some pet project also using it in a way to polish some fundamentals. And I think I need some clarifications regarding all the combination that is stated in the title.
+
+My attempts, the thoughts and all comments are written below. It's gonna be much appreciated if you will correct me in all the cases I am wrong. I have pretty much of SDE experience but sometimes Rust makes me think I do not.
+
+**TLDR**: [Rust Playground link](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=a601efc7482b38d1196eb4a3eddbf3d7) (includes all the comments)
+
+Consider the following library func
+
+    fn library_fn<F, T>(mut f: F) -> ()
+    where
+        F: 'static + FnMut() -> T + Send,
+        T: 'static + Future<Output = ()> + Send,
+    { 
+        /* Some library code */
+    
+    }
+
+and the following application's struct and funcs
+
+    struct T {}
+    
+    impl T {
+        async fn foo(&self) {
+            println!("foo")
+        }
+        
+        #[tokio::main]
+        async fn outer(self) {
+            library_fn(
+                /* how to call self.foo() here in closure? */
+            );
+        }
+    }
+
+The question is stated above, but once again.
+
+>How to call `self.foo()` there, in closure? And why exactly that way?
+
+Variant 1.
+
+            library_fn(async || {
+                _self.foo().await
+            });
+    
+    "`_self` does not live long enough"
+
+IIUC, the `async` closure might (and probably will) be called AFTER the `library_fn` call is over, thus `_self` is dropped to that moment. Ok.
+
+Variant 2.
+
+            library_fn(async move || {
+                // _self.foo().await; // Neither this nor next works
+                _self.clone().foo().await
+            });
+    
+    "async closure does not implement FnMut because it captures state from its environment (rustc)"
+
+I am not sure I get it. `FnMut` is supposed to represent the closure that might be called many times. And if `Arc` is "ref counter that owns the data" why it just cannot be used/copied while holding the ref to the data that is moved to heap (I hope?) when `Arc` is created? What's the matter?
+
+Variant 3.
+
+            library_fn(move || {
+                let _self = _self.clone();
+                
+                async {
+                    
+                }
+            });
+
+Without `move` on top closure
+
+    "closure may outlive the current function, but it borrows `_self`, which is owned by the current function"
+
+With `move`: OK
+
+Variant 3.1.
+
+            library_fn(move || {
+                let _self = _self.clone();
+                
+                async {
+                    _self.foo().await
+                }
+            });
+    
+    async block may outlive the current function, but it borrows `_self`, which is owned by the current function,
+    Hint: to force the async block to take ownership of `_self` (and any other referenced variables), use the `move` keyword
+
+The closures are lazy. So, before it's called inside `library_fn`, where is that `_self`? It's associated with the closure context and will not be GCed earlier?
+
+And it doesn't even have the hint like "function requires argument type to outlive `'static` I assume because `_self` now belongs to the closure. So, since the closure owns it there's no borrowing, thus no `'static` requirement.
+
+Although IDK then what `'static` for `FnMut` and for returned `Future` mean. Does it prevent to pass closure by reference? Capturing the non-`'static` references?
+
+But I do need to call `foo`, that is async, so I need async context, so async block (???) it's just a future constructor with the block/scope becoming the body of it, right? Not the inner closure?
+
+And this thing also required to be `'static`. I am not sure by the way how it could be non-static, but if it's kinda of "runtime-function", aka functor and whatever, then how exactly this is `'static` Because it's defined? But every `Future` is defined somewhere? Anyway...
+
+And why would the library have these \`'static\` trait constraints at all? What would happen if they were not?
+
+Variant 4.
+
+            library_fn(move || {
+                let _self = _self.clone();
+                
+                async move {
+                    _self.foo().await
+                }
+            });
+
+This finally works. Why? How?
+
+What's happened with `'static` requirement? Is it gone because it covers only references and here we are owning the values of smart pointers? And it does not relate to the `Future` object itself?
+
+Am I correct, that here:
+
+* \_self: Transfer ownership to the closure
+* \_self: Transfer ownership to the Future's body?
+
+Why then it wasn't working with Variant 2? If the ownership could be transferred in 2 steps to the Future's body, (thru the closure) why it cannot be transferred in 1 step?
+
+What's the point then of just `async move`?
+
+
+
+Thanks for reading all of this! Any clarifications even the smaller or fragmented gonna be much appreciated! If it matters, then:
+
+    $ rustc --version
+    rustc 1.88.0 (6b00bc388 2025-06-23)
+
+---
+
+### Post 149
 **r/learnrust** · score=3 · comments=6 · upvote_ratio=0.81 · age=430d · [permalink](https://reddit.com/r/learnrust/comments/1ji9xwf/warning_this_is_held_across_an_await_point_why/)
 
 **"warning: this * is held across an await point" - Why clippy warning and not compiler error?**
@@ -7873,7 +7687,7 @@ This seems to me like the kind of situation where the borrowed reference should 
 
 ---
 
-### Post 168
+### Post 150
 **r/learnrust** · score=3 · comments=5 · upvote_ratio=1.00 · age=449d · [permalink](https://reddit.com/r/learnrust/comments/1j3qi2z/async_streaming_json_array_values/)
 
 **Async streaming JSON array values**
@@ -8016,7 +7830,7 @@ Anyway, hope that helps someone one day, or at least points you in the right dir
 
 ---
 
-### Post 169
+### Post 151
 **r/learnrust** · score=3 · comments=8 · upvote_ratio=0.81 · age=507d · [permalink](https://reddit.com/r/learnrust/comments/1huelsk/usize_not_getting_sent_correctly_via_tcp_socket/)
 
 **usize not getting sent correctly via TCP socket from tokio**
@@ -8135,170 +7949,32 @@ Also, if anybody knows how i can make sure that requests are always sent one by 
 
 ---
 
-### Post 170
-**r/learnrust** · score=3 · comments=3 · upvote_ratio=0.81 · age=441d · [permalink](https://reddit.com/r/learnrust/comments/1j9j3iw/enum_dispatch_and_e0308/)
+### Post 152
+**r/learnrust** · score=3 · comments=14 · upvote_ratio=0.67 · age=657d · [permalink](https://reddit.com/r/learnrust/comments/1encqvb/how_does_offloading_to_a_thread_pool_improves/)
 
-**Enum Dispatch and E0308**
+**How Does Offloading to a Thread Pool Improves Performance?**
 
-Hi everyone. I've noticed something interesting while implementing the enum-dispatch pattern. It works fine with async functions. The compiler understands that all dispatch branches return the same type. However, when I try to de-sugar the async functions in the trait into functions that return something implementing a Future, I'm running into `error[E0308]: `match` arms have incompatible types`.
+I was reading Luca Palmieri's book, *Zero to Production in Rust* (btw, it's a great book). In the chapter "Securing Our API" under the section "Do Not Block the Async Executor," the author benchmarks the `argon2` password verification function, which takes roughly 10ms. He explains that under load, this can cause the infamous **blocking** problem. His solution is to offload it to a separate thread pool using `tokio::task::spawn_blocking`.
 
-Has anyone else encountered this? Thank you in advance.
+What I don't understand is how this actually helps. Let's say a user is trying to log in. The flow would look like this:
 
-With `async`/`await` keywords:
+    |
+    |
+    |
 
-https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=f48ab8043f57838de55d6f1b3143c039
+With the thread pool, it becomes:
 
-```rust
-#[tokio::main]
-async fn main() {
-    let s = Engine::Google(Google);
-    let r = s.search().await;
-    println!("{r}");
-    
-    let s = Engine::Bing(Bing);
-    let r = s.search().await;
-    println!("{r}");
-}
+    |
+       |
+    |
 
-trait Search {
-    async fn search(&self) -> String;
-}
+So, the user still has to wait the same amount of time for verification. The main thread still needs the result of the Argon2 verification to continue and return a response to the user, so I don’t see where the benefit is.
 
-enum Engine {
-    Google(Google),
-    Bing(Bing),
-}
-
-impl Search for Engine {
-    async fn search(&self) -> String {
-        match self {
-            Self::Google(g) => g.search().await,
-            Self::Bing(b) => b.search().await,
-        }
-    }
-}
-
-struct Google;
-
-impl Search for Google {
-    async fn search(&self) -> String {
-        // make request...
-        "Google's results".into()
-    }
-}
-
-struct Bing;
-
-impl Search for Bing {
-    async fn search(&self) -> String {
-        // make request...
-        "Bing's results".into()
-    }
-}
-```
-
-With `impl Futute<Output = T>` syntax:
-
-https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=e77dc9dd86022dc2628d3a9e356012a9
-
-```rust
-#[tokio::main]
-async fn main() {
-    let s = Engine::Google(Google);
-    let r = s.search().await;
-    println!("{r}");
-    
-    let s = Engine::Bing(Bing);
-    let r = s.search().await;
-    println!("{r}");
-}
-
-trait Search {
-    fn search(&self) -> impl Future<Output = String>;
-}
-
-enum Engine {
-    Google(Google),
-    Bing(Bing),
-}
-
-impl Search for Engine {
-    fn search(&self) -> impl Future<Output = String> {
-        match self {
-            Self::Google(g) => g.search(),
-            Self::Bing(b) => b.search(),
-        }
-    }
-}
-
-struct Google;
-
-impl Search for Google {
-    fn search(&self) -> impl Future<Output = String> {
-        async {
-            // make request...
-            "Google's results".into()
-        }
-        
-    }
-}
-
-struct Bing;
-
-impl Search for Bing {
-    fn search(&self) -> impl Future<Output = String> {
-        async {
-            // make request...
-            "Bing's results".into()
-        }
-    }
-}
-```
-
-And this causes the below error:
-
-```rust
-   Compiling playground v0.0.1 (/playground)
-error[E0308]: `match` arms have incompatible types
-  --> src/main.rs:25:30
-   |
-23 | /         match self {
-24 | |             Self::Google(g) => g.search(),
-   | |                                ---------- this is found to be of type `impl Future<Output = String>`
-25 | |             Self::Bing(b) => b.search(),
-   | |                              ^^^^^^^^^^ expected future, found a different future
-26 | |         }
-   | |_________- `match` arms have incompatible types
-...
-33 |       fn search(&self) -> impl Future<Output = String> {
-   |                           ---------------------------- the expected future
-...
-45 |       fn search(&self) -> impl Future<Output = String> {
-   |                           ---------------------------- the found future
-   |
-   = note: distinct uses of `impl Trait` result in different opaque types
-help: consider `await`ing on both `Future`s
-   |
-24 ~             Self::Google(g) => g.search().await,
-25 ~             Self::Bing(b) => b.search().await,
-   |
-help: you could change the return type to be a boxed trait object
-   |
-22 |     fn search(&self) -> Box<dyn Future<Output = String>> {
-   |                         ~~~~~~~                        +
-help: if you change the return type to expect trait objects, box the returned expressions
-   |
-24 ~             Self::Google(g) => Box::new(g.search()),
-25 ~             Self::Bing(b) => Box::new(b.search()),
-   |
-
-For more information about this error, try `rustc --explain E0308`.
-error: could not compile `playground` (bin "playground") due to 1 previous error
-```
+Here is the relevant code: [zero-to-production/src/authentication/password.rs](https://github.com/LukeMathWalker/zero-to-production/blob/main/src/authentication/password.rs#L61).
 
 ---
 
-### Post 171
+### Post 153
 **r/learnrust** · score=3 · comments=5 · upvote_ratio=1.00 · age=751d · [permalink](https://reddit.com/r/learnrust/comments/1cm0hff/axum_tracinginstrument_sqlx_zero_to_production_in/)
 
 **Axum + tracing::Instrument + sqlx (Zero to Production in Rust 2e)**
@@ -8433,7 +8109,7 @@ Thanks u/kinoshitajona for at least clarifying that Spans don't create logs on t
 
 ---
 
-### Post 172
+### Post 154
 **r/learnrust** · score=3 · comments=3 · upvote_ratio=1.00 · age=700d · [permalink](https://reddit.com/r/learnrust/comments/1doyvbp/using_octocrab_crate/)
 
 **using octocrab crate**
@@ -8468,7 +8144,7 @@ In here, I'm basically confused on usage here and a lot of thoughts are going in
 
 ---
 
-### Post 173
+### Post 155
 **r/learnrust** · score=3 · comments=1 · upvote_ratio=0.71 · age=826d · [permalink](https://reddit.com/r/learnrust/comments/1awhkj5/what_is_the_idiomatic_way_to_rewrite_some/)
 
 **What is the idiomatic way to rewrite some standard JS lambda code in Rust?**
@@ -8627,136 +8303,218 @@ Is there a better way to rewrite this? Can I include `field1/2` in RequestBody i
 
 ---
 
-### Post 174
-**r/learnrust** · score=3 · comments=11 · upvote_ratio=0.71 · age=1208d · [permalink](https://reddit.com/r/learnrust/comments/10ti6nj/why_does_wrapping_the_mutex_in_a_struct_work/)
+### Post 156
+**r/learnrust** · score=3 · comments=5 · upvote_ratio=0.81 · age=979d · [permalink](https://reddit.com/r/learnrust/comments/16oidow/need_help_test_times_out_and_i_dont_understand/)
 
-**Why does wrapping the Mutex in a struct work?**
+**Need help: test times out and I don't understand why (code from zero2prod)**
 
-I’m a junior software engineer and my senior helped me get a ticket over the line yesterday. It involved enforcing authorization rules in a transaction processor, bootstrapping the object executing the check, and then doing a whole bunch of stuff to set up the check for each transaction. The executor’s check method needed a `&mut` because it needed to be mutated with input data each time the check is called. And so I started off wrapping the object itself in `Arc<Mutex<…>>` and passing that into the TP and its processing methods to where I wanted the checks to take place. In a casual chat with my senior I showed him where I was at with the ticket and he pointed out that the reason Rust Analyzer was screaming red all over my screen was because I needed to wrap my executor object in a struct with the executor as a field on it wrapped in `Arc<tokio::sync::Mutex<…>>`. That way I could create a wrapper execution method that gets the field `as_ref().lock().await.borrow_mut().call_wrapped_object’s_execution_method().await`. The return signature and input fields (except for the `&mut self`, which could now `&self` on the wrapper method) for the wrapper’s method could that way be identical to that of the wrapped object. And that got me over the line.
-I realize this is all pretty hard to read, but as someone for whom Rust is their first programming language (apart from 6 months of Python before I switched) and still within my first two years of programming from scratch, I just don’t get why what I just described works. I see in the `Mutex` docs that what I just tried to describe is a common pattern, but I’m looking for help really understanding the underlying theory. My senior is brilliant but not great at explaining what he knows.
+Hello,
 
-```rust
-pub struct Checker {
-    check_object: CheckerThatNeedsToBeMutableFromALibrary,
-}
+At the beginning of the Rust book [zero2prod](https://www.zero2prod.com), the author writes a simple integration test for a health check route in a simple app that uses actix-web, that just returns 200 OK. I use the same code, that compiles fine, with no Clippy warning, but the test times out with the message "test health\_check has been running for over 60 seconds" without running the assertions at all. I tried running with \`cargo watch -x clippy -x test -x run \`, \`cargo test\`, \`cargo test --release\`, same result.  The route works just fine with \`cargo run\`. I have no idea what's happening, any help appreciated.  
 
-impl Checker {
-    async fn check(&mut self, stuff_to_check: &Stuff) -> Result<bool, AnError> {
-        Ok(logic_that_requires_a_mutable_reference_to_check_object's_methods)
-    }
-}
 
-pub struct CheckerWrapper {
-    checker: Arc<tokio::sync::Mutex<Checker>>,
-}
+Below the various files (the code is part of the free book sample so I'm not "leaking" paid content).
 
-impl CheckerWrapper {
-    async fn check(&self, stuff_to_check: &Stuff) -> Result<bool, AnError> {
-        self.checker
-            .as_ref()
-            .lock()
-            .await
-            .borrow_mut()
-            .check(stuff_to_check)
-            .await
-    }
-}
-```
-
----
-
-### Post 175
-**r/learnrust** · score=3 · comments=4 · upvote_ratio=0.81 · age=1337d · [permalink](https://reddit.com/r/learnrust/comments/xqhhxv/get_properties_from_a_api_call/)
-
-**Get properties from a API call**
-
-Hi there!
-
-I'm learning rust and i have a problem that i don't understand. 
-
-I'm building a small weather app with the openweathermap api. 
-
-This is the response from the api:
-
-    {
-      "lat": 64.3293,
-      "lon": 15.7146,
-      "timezone": "Europe/Stockholm",
-      "timezone_offset": 7200,
-      "current": {
-        "dt": 1664382575,
-        "sunrise": 1664340999,
-        "sunset": 1664383140,
-        "temp": 6.9,
-        "feels_like": 6.17,
-        "pressure": 1013,
-        "humidity": 95,
-        "dew_point": 6.16,
-        "uvi": 0,
-        "clouds": 100,
-        "visibility": 10000,
-        "wind_speed": 1.45,
-        "wind_deg": 69,
-        "wind_gust": 4.06,
-        "weather": [
-          {
-            "id": 804,
-            "main": "Clouds",
-            "description": "overcast clouds",
-            "icon": "04d"
-          }
-        ]
-      }
-    }
-
-I want to get the temp property. So i assume that a should solve it with a Hashmap to "step-in" to the \*current\* object. But i get this error:  `Error("invalid type: sequence, expected a f32")`. As you can see i'm using the Todo struct where i'm trying to use the Hashmap.
-
-This is my code:
-
-    #[derive(Debug, Deserialize, Serialize)]
-    struct Todo {
-        // #[serde(rename = "name")]
-        timezone: String,
-        current: HashMap<String, f32>,
-    }
+    ~ cargo watch -x clippy -x test -x run                                                                                                              0 [17:06:20]
+    [Running 'cargo clippy && cargo test && cargo run']
+        Finished dev [unoptimized + debuginfo] target(s) in 0.09s
+        Finished test [unoptimized + debuginfo] target(s) in 0.11s
+         Running unittests src/lib.rs (target/debug/deps/zero2prod-5e6dac393991c08a)
     
-    #[derive(Debug, Deserialize, Serialize)]
-    struct Obj {
-        temp: String,
-    }
+    running 0 tests
     
-    #[tauri::command]
-    fn get_data(city: String) -> Todo {
-        let todo = get_weather(city).expect("error while getting data");
-        todo
-    }
+    test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
     
-    #[tokio::main]
-    async fn get_weather(city: String) -> Result<Todo> {
-        const LAT: &str = "64.3293321993511";
-        const LON: &str = "15.71462431066531";
-        const API: &str = "8e4904d074949fb1ae7d158b04961660";
-        let url = format!("https://api.openweathermap.org/data/3.0/onecall?lat={}&lon={}&appid={}&units=metric", LAT, LON, API);
+         Running unittests src/main.rs (target/debug/deps/zero2prod-408e157a7b65e501)
     
-        let client = reqwest::Client::new()
-            .get(url)
+    running 0 tests
+    
+    test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+    
+         Running tests/health_check.rs (target/debug/deps/health_check-88d0cde6088449b8)
+    
+    running 1 test
+    test health_check_works has been running for over 60 seconds
+    # ...hanging here for ever until I changed some code...
+
+  
+
+
+    //! tests/health_check.rs
+    
+    // `tokio::test` is the testing equivalent of `tokio::main`.
+    // It also spares you from having to specify the `#[test]` attribute.
+    //
+    // You can inspect what code gets generated using
+    // `cargo expand --test health_check` (<- name of the file)
+    #[tokio::test]
+    async fn health_check_works() {
+        // Arrange
+        spawn_app().await.expect("Failed to spawn our app.");
+    
+        // We need to bring it `reqwest`
+        // to perform HTTP requests against our application.
+        let client = reqwest::Client::new();
+    
+        // Act
+        let response = client
+            .get("http://127.0.0.1:8000/health_check")
             .send()
-            .await?
-            .json::<Todo>()
-            .await?;
+            .await
+            .expect("Failed to execute request");
     
-        let v: Vec<&Todo> = std::iter::once(&client).collect();
-        println!("{:#?}", v);
-        println!("{}", city);
-        Ok(client)
+        // Assert
+        assert!(response.status().is_success());
+        assert_eq!(Some(0), response.content_length());
     }
     
+    // Launch our app in the background somehow ~somehow~
+    async fn spawn_app() -> Result<(), std::io::Error> {
+        zero2prod::run().await
+    }
 
-It's not the most optimized code, but i'm slowly learning it. ;)
+&#x200B;
+
+    //! lib.rs
+    
+    use actix_web::{web, App, HttpResponse, HttpServer, Responder};
+    
+    async fn health_check() -> impl Responder {
+        HttpResponse::Ok().finish()
+    }
+    
+    pub async fn run() -> std::io::Result<()> {
+        HttpServer::new(|| App::new().route("/health_check", web::get().to(health_check)))
+            .bind("127.0.0.1:8080")?
+            .run()
+            .await
+    }
+
+&#x200B;
+
+    [package]
+    name = "zero2prod"
+    version = "0.1.0"
+    edition = "2021"
+    
+    # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+    
+    [lib]
+    # We could use any path here, but we are following the community convention
+    # We could specify a library name using the `name` field. If unspecified,
+    # cargo will default to `package.name`, which is what we want.
+    path = "src/lib.rs"
+    
+    [[bin]]
+    name = "zero2prod"
+    path = "src/main.rs"
+    
+    [dependencies]
+    actix-web = "4"
+    tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+    
+    [dev-dependencies]
+    reqwest = "0.11"
+    
+
+&#x200B;
 
 ---
 
-### Post 176
+### Post 157
+**r/learnrust** · score=3 · comments=1 · upvote_ratio=0.81 · age=852d · [permalink](https://reddit.com/r/learnrust/comments/1abmlkf/connecting_to_a_remote_db_using_public_key_file/)
+
+**Connecting to a remote db using public key file in Rust**
+
+Hello everyone. So I have just started experimenting with database crate like rust-postgres. Normally I have this javascript code to connect to remote postgres database when it's mapped to local port on my pc using `ssh -L` command and it works fine with this javascript code below.
+
+    import postgres from 'postgres'
+    
+    const sql = postgres({
+      user: 'art',
+      password: 'some-password',
+      host: 'localhost',
+      port: 22944,
+      dbname: 'ziber'
+    })
+
+I tried to connect `tokio-postgres` to the database too using the same method and this code below.
+
+    #[tokio::main]
+    async fn main() -> Result<(), tokio_postgres::Error> {
+        let (client, connection) = tokio_postgres::connect(
+            "user=art password='some-password' host=localhost port=22944 dbname=ziber",
+            tls,
+        )
+        .await
+        .unwrap();
+    
+        tokio::spawn(async move {
+            if let Err(e) = connection.await {
+                eprintln!("connection error: {}", e);
+            }
+        });
+    
+        println!("connected");
+        Ok(())
+    }
+
+This code errors out saying `no pg_hba.conf entry for host \"...\", user \"art\", database \"ziber\", no encryption`  So it looks like I needed to enable tls connection. So I tried to use `postgres-native-tls` and `postgres-openssl` but both of them failed to parse my public key file (my public key file is in `ssh` public key format). So I am at lost right now about how could I connect my program locally to the cloud database. Thank you so much for any help.
+
+---
+
+### Post 158
+**r/learnrust** · score=3 · comments=5 · upvote_ratio=0.72 · age=1120d · [permalink](https://reddit.com/r/learnrust/comments/136fugn/tcpsocket_read_error_with_wrk/)
+
+**TcpSocket read error (with wrk)**
+
+Im creating multithreaded async http server for learning purposes and i'm facing problem when benchmarking with [wrk](https://github.com/wg/wrk). I get socket read errors on every connection:  
+
+    x@y> wrk --connections 100 --duration 1s --threads 1 http://127.0.0.1:8000 
+    Running 1s test @ http://127.0.0.1:8000
+    1 threads and 100 connections
+    Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     4.05ms    1.47ms   9.25ms   65.79%
+    Req/Sec    11.21k   381.55    11.76k    70.00%
+    11204 requests in 1.01s, 307.02KB read
+    Socket errors: connect 0, read 11204, write 0, timeout 0
+    Requests/sec:  11124.70
+    Transfer/sec:    304.84KB  
+
+If i send request with curl, Insomnia, or with simple app i created with rust + tokio tcpstream to send thousands of requests concurrently to my server, i get no errors at all. My code looks something like this:  
+
+EDIT: replicated with very simple example  
+
+    fn main() {
+        let listener = TcpListener::bind("127.0.0.1:8000").unwrap();
+
+        for conn in listener.incoming() {
+            let stream = conn.unwrap();
+            handle_conn(stream);
+        }
+    }  
+
+    fn handle_conn(mut stream: std::net::TcpStream) {
+        let mut buf = vec![0; 1024];
+        stream.read(&mut buf).unwrap();
+        let res = HttpResponse::ok();
+        stream.write_all(&res.to_vec()).unwrap();
+        stream.flush().unwrap();
+    }
+
+HttpResponse:   
+
+    HTTP/1.1 200 OK\r\n
+    Content-Length: 2\r\n
+    Content-Type: text/plain\r\n
+    \r\n
+    OK
+
+There is no errors anywhere else than with wrk, also tested with rewrk (wrk alternate written in rust) and got same socket errors. Any ideas what those socket read errors mean and why those only occurs with wrk/rewrk, and how to get rid of them?
+
+---
+
+### Post 159
 **r/learnrust** · score=3 · comments=3 · upvote_ratio=1.00 · age=1302d · [permalink](https://reddit.com/r/learnrust/comments/ykg2yk/the_arc_clone_war/)
 
 **The Arc clone war**
@@ -8859,41 +8617,7 @@ Thank you by advance for your help.
 
 ---
 
-### Post 177
-**r/learnrust** · score=3 · comments=9 · upvote_ratio=0.80 · age=1667d · [permalink](https://reddit.com/r/learnrust/comments/ql09i6/whats_the_convention_for_importing_symbols/)
-
-**What's the convention for importing symbols?**
-
-What's the preferred way to import symbol names?  Specify each symbol and renaming as necessary to avoid collisions or just import the base modules?
-
-Take the following code as an example of the first approach:
-
-    use tokio;
-    use warp;
-    use warp::Filter;
-    
-    #[tokio::main]
-    async fn main() {
-        let root = warp::path::end().map(|| format!("Hello, World!"));
-        warp::serve(root).run(([127, 0, 0, 1], 8080)).await;
-    }
-
-And the following code as an example of the second approach:
-
-    use tokio::main as launch;
-    use warp::{path, serve, Filter};
-    
-    #[launch]
-    async fn main() {
-        let root = path::end().map(|| format!("Hello, World!"));
-        serve(root).run(([127, 0, 0, 1], 8080)).await;
-    }
-
-I've been following the second convention ever since I began learning Rust 6 months ago, however I think it makes code harder to read, but on the other hand the first convention seems to be inconsistent because, as I understand it, the compiler forces me to import traits directly.  I actually prefer the first convention, but I also have a thing for consistency.
-
----
-
-### Post 178
+### Post 160
 **r/learnrust** · score=3 · comments=5 · upvote_ratio=1.00 · age=1447d · [permalink](https://reddit.com/r/learnrust/comments/v9g1yr/simple_timer/)
 
 **Simple timer**
@@ -8941,7 +8665,54 @@ I just want to create a timer that restarts randomly, using tokio because I want
 
 ---
 
-### Post 179
+### Post 161
+**r/learnrust** · score=3 · comments=6 · upvote_ratio=0.81 · age=1629d · [permalink](https://reddit.com/r/learnrust/comments/rdicuj/two_rwlockread_are_blocking_each_other/)
+
+**Two RwLock.read are blocking each other!**
+
+In my project I have a main thread, and a sub thread. The sub thread needs to create another thread. All threads need to share some data.
+
+This is somewhat my code:
+```rust
+use std::sync::{Arc, RwLock};
+
+use rocket::tokio;
+
+type Shared = Arc<RwLock<bool>>;
+
+async fn do_smth1(r: Shared) {
+    let _ = tokio::spawn(do_smth2(r.clone()));
+
+    while *r.read().unwrap() {
+        println!("1!");
+    }
+}
+
+async fn do_smth2(r: Shared) {
+    while *r.read().unwrap() {
+        println!("2!");
+    }
+}
+
+#[tokio::main]
+async fn main () {
+    let s = Shared::new(RwLock::new(true));
+
+    let _ = tokio::spawn(do_smth1(s.clone()));
+    
+    while *s.read().unwrap() {
+        println!("main!");
+    }
+}
+```
+
+I expected to get "1!", "2!" and "main!" in the console, but "2!" is never printed! Why is that like that and how can I fix this?
+
+EDIT: Thanks to u/Diggsey I managed to solve my problem by using `rocket::tokio::RwLock` instead of `std::sync::RwLock`
+
+---
+
+### Post 162
 **r/learnrust** · score=3 · comments=9 · upvote_ratio=1.00 · age=1893d · [permalink](https://reddit.com/r/learnrust/comments/ma8fyd/how_to_make_app_finish_on_panic_with_tokio_and/)
 
 **How to make app finish on panic with tokio and warp?**
@@ -8986,31 +8757,100 @@ How can I make my application to shutdown on panic in request handler?
 
 ---
 
-### Post 180
-**r/rust** · score=2 · comments=19 · upvote_ratio=0.56 · age=312d · [permalink](https://reddit.com/r/rust/comments/1m3wk32/how_to_fire_off_an_asynchronous_notification_in/)
+### Post 163
+**r/rust** · score=2 · comments=9 · upvote_ratio=0.58 · age=177d · [permalink](https://reddit.com/r/rust/comments/1pbgia4/benchmarks_rust_cdc_framework_deep_dive_on_async/)
 
-**How to Fire Off an Asynchronous Notification in Rust Without Blocking the Main Flow, Similar to Go's Goroutines? What's the idiomatic way in Rust to run a fire-and-forget async task like this without blocking the main flow?**
+**Benchmarks] Rust CDC framework: Deep dive on async performance, ZSTD vs GZIP, and concurrency patterns**
 
-I'm coming from Go, where I can easily spawn a lightweight goroutine to handle a non-critical task like sending a notification. For example, in a web server handling thousands of requests, I might have code like this in the middle of a handler:  
-*// Main flow continues normally*
+Just published comprehensive benchmarks for Rigatoni, a CDC framework I've been building in Rust. Some interesting findings on async I/O patterns, compression trade-offs, and concurrent S3 writes.
 
-    go func() {err := notifyUser(userID, message)if err != nil {log.Error("Notification failed: ", err)}}()
+**Context**:
 
-This doesn't block the main request handler, it runs asynchronously, logs any errors if it fails, and doesn't affect the primary flow regardless of success or failure. Goroutines are efficient for this because they're green threads managed by the runtime, so spawning one per request isn't a big deal even at high scale.
+Rigatoni streams MongoDB change events to S3 with configurable batching, serialization (JSON/Parquet/Avro), and compression. Built on Tokio with heavy use of async/await and channels.
 
-Now, I'm trying to achieve something similar in Rust for a web server (e.g., using Axum) where this notification might be triggered in thousands of requests per minute. I don't want to spawn a full OS thread each time via std::thread::spawn, as that could be resource-intensive and lead to performance issues.
+**Benchmark Categories:**
 
-Questions:
+  1. Core event processing (no I/O)
 
-* What's the idiomatic way in Rust to run a fire-and-forget async task like this without blocking the main flow?
-* Does Rust have a concept similar to green threads or lightweight coroutines for this? I've heard about async/await with runtimes like Tokio, but I'm not sure it's always the best.
-* Ideally, the solution should just log errors (using something like the log crate) and let the main flow proceed uninterrupted.
+  2. Serialization formats and compression
 
-Any code examples or crate recommendations would be awesome! Thanks!
+  3. Concurrent S3 writes scaling
+
+  4. Memory patterns and state management
+
+  5. Advanced processing (filtering, deduplication, grouping)
+
+**Key Insights:**
+
+  1. Compression Performance (1000 events to S3):
+
+  \- JSON + ZSTD: 7.58ms (baseline, fastest)
+
+  \- JSON + GZIP: 8.77ms (+16%)
+
+  \- JSON uncompressed: 11.79ms (+56%)
+
+  \- Parquet: 12.36ms (+63%)
+
+ZSTD wins decisively at scale. Overhead negligible for small batches, but significant benefit at 100+ events.
+
+  2. Concurrency Scaling (1000 events each):
+
+  \- 2 concurrent: 5.06ms (99% efficiency - near linear!)
+
+  \- 4 concurrent: 8.36ms (61% efficiency)
+
+  \- 8 concurrent: 15.16ms (33% efficiency)
+
+  Tokio task overhead manageable up to 4x, then diminishes. Likely contention on S3 client internals or LocalStack.
+
+  3. Filtering Cost:
+
+  \~2ns per event for operation type filtering. Essentially branch prediction + enum comparison overhead. Use liberally.
+
+  4. Memory/State Store:
+
+  In-memory state operations: \~450ns/op, consistent across 10-1000 ops. Arc cloning: \~750ns/event. Excellent cache locality.
+
+**Methodology:**
+
+  \- [Criterion.rs](http://Criterion.rs) with 10-100 samples per benchmark
+
+  \- LocalStack (eliminates AWS network latency variance)
+
+  \- GitHub Actions for CI/CD regression tracking
+
+  \- Statistical analysis: mean, median, stddev, outlier detection
+
+**Production Configs from Benchmarks:**
+
+  // Balanced config (most workloads)
+
+  .batch\_size(500)           // <10% overhead vs smaller batches
+
+  .batch\_timeout\_ms(50)      // Tight latency
+
+  .max\_concurrent\_writes(3)  // Before efficiency cliff
+
+**Open Questions:**
+
+  1. Parquet performance: Is 63% slowdown inherent to columnar encoding or can we optimize?
+
+  2. Concurrency plateau: Is this LocalStack-specific or real S3 pattern?
+
+  3. Memory patterns show 2.6ms for 1K events (3.3x basic batch) - allocation overhead worth profiling?
+
+**Full report with graphs, tables, and config recommendations:**
+
+  📊 [https://valeriouberti.github.io/rigatoni/performance](https://valeriouberti.github.io/rigatoni/performance)
+
+  Repo: [https://github.com/valeriouberti/rigatoni](https://github.com/valeriouberti/rigatoni)
+
+Interested in feedback on benchmark methodology, async patterns, or CDC architecture in Rust!
 
 ---
 
-### Post 181
+### Post 164
 **r/rust** · score=2 · comments=5 · upvote_ratio=0.75 · age=468d · [permalink](https://reddit.com/r/rust/comments/1ioti4j/rust_newbie_struggling_with_async_write_of/)
 
 **Rust newbie struggling with async write of multipart (axum/multer)**
@@ -9079,16 +8919,26 @@ I posted this also in https://github.com/rwf2/multer/issues/67
 
 ---
 
-### Post 182
-**r/rust** · score=2 · comments=0 · upvote_ratio=0.67 · age=434d · [permalink](https://reddit.com/r/rust/comments/1jfdavr/i_rewrote_sublist3r_in_rust_to_learn_asyncawait/)
+### Post 165
+**r/rust** · score=2 · comments=10 · upvote_ratio=0.60 · age=658d · [permalink](https://reddit.com/r/rust/comments/1emnre8/rust_async_background_task_for_realtime_data_on/)
 
-**I rewrote Sublist3r in Rust to learn async/await and Tokio**
+**Rust Async & Background Task for Real-Time data on Trading System**
 
-(no body — link/image post)
+Hello,
+
+I am a Rust beginner but a programmer for 10 years (C, Java). I am trying to implement a simple trading system in Rust, for high frequency trading.
+
+Basically, I need to be able to update order book entries whenever I receive an update in the websocket's connection.
+
+However, I'm finding tokio async stuff quite daunting and confusing.
+
+What is the best way to keep listening for websocket updates on real-time data, update order book entries when that data is received while also being able to execute a trading strategy that reads the continuously order book entry data?
+
+I would really appreciate your help!
 
 ---
 
-### Post 183
+### Post 166
 **r/learnrust** · score=2 · comments=46 · upvote_ratio=0.75 · age=948d · [permalink](https://reddit.com/r/learnrust/comments/17duurw/resources_for_learning_async_rust/)
 
 **Resources for Learning Async Rust**
@@ -9099,7 +8949,7 @@ It's not my first time being introduced to Async. I have used Async in Javascrip
 
 ---
 
-### Post 184
+### Post 167
 **r/learnrust** · score=2 · comments=2 · upvote_ratio=1.00 · age=1020d · [permalink](https://reddit.com/r/learnrust/comments/15o6ule/how_to_call_an_async_function_inside_a_closure/)
 
 **How to call an async function inside a closure inside a tokio test?**
@@ -9157,7 +9007,7 @@ Thanks for your answers
 
 ---
 
-### Post 185
+### Post 168
 **r/learnrust** · score=2 · comments=5 · upvote_ratio=0.67 · age=1516d · [permalink](https://reddit.com/r/learnrust/comments/tuu3rc/how_to_read_and_write_files_with_options_async/)
 
 **How to read and write files with options async (non-blocking) in Rust?**
@@ -9196,7 +9046,7 @@ I am new to rust and am looking for how to achieve the equivalent of the [Node.j
 
 ---
 
-### Post 186
+### Post 169
 **r/learnrust** · score=2 · comments=1 · upvote_ratio=0.75 · age=55d · [permalink](https://reddit.com/r/learnrust/comments/1safa6f/tokioaxum_stacktrace/)
 
 **Tokio/Axum Stacktrace**
@@ -9205,7 +9055,7 @@ I’ve set RUST\_BACKTRACE=1, but the stacks before calling async functions are 
 
 ---
 
-### Post 187
+### Post 170
 **r/learnrust** · score=2 · comments=2 · upvote_ratio=1.00 · age=174d · [permalink](https://reddit.com/r/learnrust/comments/1pdv7kc/cant_figure_out_how_to_use_futuressinkextclose/)
 
 **Can't figure out how to use `futures::SinkExt::Close`**
@@ -9299,146 +9149,154 @@ I took a look at rust docs but wasn't really helpful tbh and I also couldn't fin
 
 ---
 
-### Post 188
-**r/learnrust** · score=2 · comments=0 · upvote_ratio=0.67 · age=324d · [permalink](https://reddit.com/r/learnrust/comments/1lu3dq6/need_explanation_of_async_fnmut_static_arc/)
+### Post 171
+**r/learnrust** · score=2 · comments=2 · upvote_ratio=0.60 · age=199d · [permalink](https://reddit.com/r/learnrust/comments/1oseidb/how_night_core_worker_uses_rust_and_firecracker/)
 
-**Need explanation of `async`, `FnMut` + `'static` + `Arc` + calling over `&self`**
+**How Night Core Worker Uses Rust and Firecracker to Run Verified WebAssembly Modules in Isolated MicroVMs**
 
-Hi!
+This walkthrough explains how the Firecracker backend in Night Core Worker (v39) lets Rust code securely run WebAssembly (WASM) modules inside microVMs, while verifying every module cryptographically before execution.
 
-I've been doing some pet project also using it in a way to polish some fundamentals. And I think I need some clarifications regarding all the combination that is stated in the title.
+The goal is to combine Rust’s safety guarantees with hardware-level isolation and reproducible proofs. Every WASM module that runs through the system is digitally signed (Ed25519), hashed (SHA-256), and then executed in a Firecracker microVM. All actions are recorded in HTML and JSON proof logs for full transparency.
 
-My attempts, the thoughts and all comments are written below. It's gonna be much appreciated if you will correct me in all the cases I am wrong. I have pretty much of SDE experience but sometimes Rust makes me think I do not.
+1. Architectural Overview
 
-**TLDR**: [Rust Playground link](https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=a601efc7482b38d1196eb4a3eddbf3d7) (includes all the comments)
+nightcore CLI (main.rs)
+      ↓
+firecracker_adapter.rs
+      ↓
+Firecracker MicroVM (guest WASI)
+      ↓
+tenant.wasm → verified and executed
 
-Consider the following library func
+Each part has a specific role:
 
-    fn library_fn<F, T>(mut f: F) -> ()
-    where
-        F: 'static + FnMut() -> T + Send,
-        T: 'static + Future<Output = ()> + Send,
-    { 
-        /* Some library code */
-    
+- main.rs — parses commands (run, verify, sign, etc.) and dispatches the selected backend (Wasmtime or Firecracker).
+- firecracker_adapter.rs — handles the lifecycle of each microVM:
+  1. Builds a temporary root filesystem and inserts the verified .wasm.
+  2. Launches Firecracker with a lightweight JSON config.
+  3. Executes the WASM module under WASI in the guest environment.
+  4. Collects stdout/stderr and timing data.
+  5. Destroys the microVM once execution completes.
+
+This pattern mirrors a multi-tenant orchestration model, where each tenant represents an independent workload.
+
+2. Why Firecracker?
+
+Wasmtime and WASI already provide strong sandboxing, but they share the same host kernel. Firecracker adds a hardware virtualization boundary, ensuring that if one module crashes or behaves unpredictably, it can’t affect another.
+
+The trade-off is startup cost vs. security: microVMs are slower to spin up than pure WASI instances, but they guarantee stronger isolation for untrusted workloads. This makes the design ideal for cloud, CI/CD, or multi-tenant systems where reproducibility and integrity are more valuable than speed.
+
+3. Setting Up the Environment
+
+Clone and build the project:
+
+git clone https://github.com/xnfinite/nightcore-worker.git
+cd nightcore-worker
+cargo +nightly build
+
+Install Firecracker v1.9.0+:
+
+mkdir firecracker_assets && cd firecracker_assets
+curl -LO https://github.com/firecracker-microvm/firecracker/releases/download/v1.9.0/firecracker-v1.9.0-x86_64.tgz
+tar -xzf firecracker-v1.9.0-x86_64.tgz
+cd ..
+
+Create a minimal Firecracker configuration:
+
+{
+  "boot-source": {
+    "kernel_image_path": "vmlinux.bin",
+    "boot_args": "console=ttyS0 reboot=k panic=1 pci=off"
+  },
+  "drives": [
+    {
+      "drive_id": "rootfs",
+      "path_on_host": "rootfs.ext4",
+      "is_root_device": true,
+      "is_read_only": false
     }
+  ],
+  "machine-config": { "vcpu_count": 1, "mem_size_mib": 128 }
+}
 
-and the following application's struct and funcs
+4. Signing and Verifying WASM Modules
 
-    struct T {}
-    
-    impl T {
-        async fn foo(&self) {
-            println!("foo")
-        }
-        
-        #[tokio::main]
-        async fn outer(self) {
-            library_fn(
-                /* how to call self.foo() here in closure? */
-            );
-        }
-    }
+Night Core Worker treats every module as untrusted until proven valid. The signing process uses ed25519-dalek to generate digital signatures, paired with a SHA-256 integrity hash.
 
-The question is stated above, but once again.
+cargo +nightly run -- sign --dir modules/tenantA-hello --key keys/maintainers/admin1.key
 
->How to call `self.foo()` there, in closure? And why exactly that way?
+The command creates:
+- module.sig → Ed25519 signature
+- module.sha256 → hash for integrity verification
+- pubkey.b64 → base64-encoded public key
 
-Variant 1.
+During execution, these files are automatically validated before the module runs.
 
-            library_fn(async || {
-                _self.foo().await
-            });
-    
-    "`_self` does not live long enough"
+5. Running with the Firecracker Backend
 
-IIUC, the `async` closure might (and probably will) be called AFTER the `library_fn` call is over, thus `_self` is dropped to that moment. Ok.
+Once modules are signed, run them in microVMs:
 
-Variant 2.
+cargo +nightly run -- run --all --backend firecracker --vm-timeout 15
 
-            library_fn(async move || {
-                // _self.foo().await; // Neither this nor next works
-                _self.clone().foo().await
-            });
-    
-    "async closure does not implement FnMut because it captures state from its environment (rustc)"
+Each tenant follows the full lifecycle:
+1. Verify Ed25519 signature and SHA-256 hash.
+2. Mount the verified module inside its own Firecracker VM.
+3. Execute under WASI guest.
+4. Capture output, signature state, and timing.
+5. Tear down the VM.
 
-I am not sure I get it. `FnMut` is supposed to represent the closure that might be called many times. And if `Arc` is "ref counter that owns the data" why it just cannot be used/copied while holding the ref to the data that is moved to heap (I hope?) when `Arc` is created? What's the matter?
+Logs are written to:
+- logs/nightcore_proof.html – dashboard view of verified tenants
+- logs/orchestration_report.json – raw JSON audit report
 
-Variant 3.
+Example console output:
 
-            library_fn(move || {
-                let _self = _self.clone();
-                
-                async {
-                    
-                }
-            });
+Verifying module signature and hash...
+Verification passed.
+Launching Firecracker microVM...
+Output: Hello from Tenant A!
+Shutting down microVM...
 
-Without `move` on top closure
+6. How Rust Makes This Possible
 
-    "closure may outlive the current function, but it borrows `_self`, which is owned by the current function"
+Rust’s ownership model ensures that state, memory, and lifecycle management stay predictable. By combining serde for structured data, tokio for asynchronous process handling, and sled for embedded proof storage, the project can track every execution without external databases or unsafe threading.
 
-With `move`: OK
+Core crates:
+- ed25519-dalek → signing and verification
+- sha2 → hashing
+- serde / serde_json → proof serialization
+- tokio → process spawning and async I/O
+- sled → persistent proof ledger
 
-Variant 3.1.
+7. Proof and Reproducibility
 
-            library_fn(move || {
-                let _self = _self.clone();
-                
-                async {
-                    _self.foo().await
-                }
-            });
-    
-    async block may outlive the current function, but it borrows `_self`, which is owned by the current function,
-    Hint: to force the async block to take ownership of `_self` (and any other referenced variables), use the `move` keyword
+Every proof entry contains:
+- Tenant name
+- Backend type (Wasmtime or Firecracker)
+- Signature status
+- SHA-256 match result
+- Timestamp and execution duration
+- Exit code
 
-The closures are lazy. So, before it's called inside `library_fn`, where is that `_self`? It's associated with the closure context and will not be GCed earlier?
+Since all records are deterministic JSON + HTML outputs, they can be diffed across systems or audits to verify consistent results over time.
 
-And it doesn't even have the hint like "function requires argument type to outlive `'static` I assume because `_self` now belongs to the closure. So, since the closure owns it there's no borrowing, thus no `'static` requirement.
+8. Practical Uses
 
-Although IDK then what `'static` for `FnMut` and for returned `Future` mean. Does it prevent to pass closure by reference? Capturing the non-`'static` references?
+- Cloud-native compute isolation – verifiable workloads in shared environments.
+- Secure plugin systems – run untrusted WASM extensions with strong isolation.
+- Compliance auditing – export verifiable logs for every execution cycle.
 
-But I do need to call `foo`, that is async, so I need async context, so async block (???) it's just a future constructor with the block/scope becoming the body of it, right? Not the inner closure?
+This combination of Rust + WASM + Firecracker provides a lightweight path toward verifiable compute — not just sandboxing, but full cryptographic assurance of what ran, when, and with what outcome.
 
-And this thing also required to be `'static`. I am not sure by the way how it could be non-static, but if it's kinda of "runtime-function", aka functor and whatever, then how exactly this is `'static` Because it's defined? But every `Future` is defined somewhere? Anyway...
+Repository
+https://github.com/xnfinite/nightcore-worker
 
-And why would the library have these \`'static\` trait constraints at all? What would happen if they were not?
+MIT-licensed and open for inspection or contribution.
 
-Variant 4.
-
-            library_fn(move || {
-                let _self = _self.clone();
-                
-                async move {
-                    _self.foo().await
-                }
-            });
-
-This finally works. Why? How?
-
-What's happened with `'static` requirement? Is it gone because it covers only references and here we are owning the values of smart pointers? And it does not relate to the `Future` object itself?
-
-Am I correct, that here:
-
-* \_self: Transfer ownership to the closure
-* \_self: Transfer ownership to the Future's body?
-
-Why then it wasn't working with Variant 2? If the ownership could be transferred in 2 steps to the Future's body, (thru the closure) why it cannot be transferred in 1 step?
-
-What's the point then of just `async move`?
-
-
-
-Thanks for reading all of this! Any clarifications even the smaller or fragmented gonna be much appreciated! If it matters, then:
-
-    $ rustc --version
-    rustc 1.88.0 (6b00bc388 2025-06-23)
 
 ---
 
-### Post 189
+### Post 172
 **r/learnrust** · score=2 · comments=11 · upvote_ratio=1.00 · age=683d · [permalink](https://reddit.com/r/learnrust/comments/1e2mrvt/changing_a_generic_type/)
 
 **Changing a Generic Type**
@@ -9526,7 +9384,7 @@ Thank you in advance!
 
 ---
 
-### Post 190
+### Post 173
 **r/learnrust** · score=2 · comments=5 · upvote_ratio=1.00 · age=626d · [permalink](https://reddit.com/r/learnrust/comments/1fbtigi/writing_to_file_async_then_reading_again/)
 
 **Writing to file (async), then reading again**
@@ -9562,7 +9420,7 @@ I guess that explains my problem.
 
 ---
 
-### Post 191
+### Post 174
 **r/learnrust** · score=2 · comments=9 · upvote_ratio=1.00 · age=771d · [permalink](https://reddit.com/r/learnrust/comments/1c5brel/having_some_trouble_with_how_tokio_schedules/)
 
 **Having some trouble with how Tokio schedules**
@@ -9724,7 +9582,7 @@ This is annoying and increases the overall latency. Am I missing something obvio
 
 ---
 
-### Post 192
+### Post 175
 **r/learnrust** · score=2 · comments=4 · upvote_ratio=1.00 · age=693d · [permalink](https://reddit.com/r/learnrust/comments/1dunv75/lifetime_problem_while_working_on_async_closures/)
 
 **Lifetime problem while working on async closures**
@@ -9765,7 +9623,7 @@ This moved problem from invoking closure to creating it: [https://play.rust-lang
 
 ---
 
-### Post 193
+### Post 176
 **r/learnrust** · score=2 · comments=5 · upvote_ratio=1.00 · age=766d · [permalink](https://reddit.com/r/learnrust/comments/1ca06ku/question_about_data_structure_and_representation/)
 
 **Question about data structure and representation of DB data**
@@ -9796,7 +9654,7 @@ I would love it if I could do something similar with Rust/SeaORM and have a sing
 
 ---
 
-### Post 194
+### Post 177
 **r/learnrust** · score=2 · comments=3 · upvote_ratio=1.00 · age=797d · [permalink](https://reddit.com/r/learnrust/comments/1bk4blw/combine_tokio_stream_to_unique_events_channel/)
 
 **Combine tokio stream to unique events channel**
@@ -9854,8 +9712,8 @@ I hope someone got a best practice for this case. Thanks y'all.
 
 ---
 
-### Post 195
-**r/learnrust** · score=2 · comments=6 · upvote_ratio=1.00 · age=916d · [permalink](https://reddit.com/r/learnrust/comments/181t75t/challenge_in_async_connection_with_mongodb/)
+### Post 178
+**r/learnrust** · score=2 · comments=6 · upvote_ratio=1.00 · age=917d · [permalink](https://reddit.com/r/learnrust/comments/181t75t/challenge_in_async_connection_with_mongodb/)
 
 **Challenge in async connection with MongoDB**
 
@@ -9914,7 +9772,7 @@ Thanks in advance!
 
 ---
 
-### Post 196
+### Post 179
 **r/learnrust** · score=2 · comments=3 · upvote_ratio=1.00 · age=831d · [permalink](https://reddit.com/r/learnrust/comments/1asd224/how_do_i_await_on_many_async_functions_that/)
 
 **How do I await on many async functions that return Results?**
@@ -9948,7 +9806,7 @@ Vec<impl std::future::Future<Output = Result<(Vec<_>, std::option::Option<HashMa
 
 ---
 
-### Post 197
+### Post 180
 **r/learnrust** · score=2 · comments=4 · upvote_ratio=1.00 · age=965d · [permalink](https://reddit.com/r/learnrust/comments/170o0dp/how_to_split_this_type_in_cleaner_sub_expressions/)
 
 **How to split this type in cleaner sub expressions?**
@@ -9967,7 +9825,7 @@ Which works great but I would like to split the return value into more readable 
 
 ---
 
-### Post 198
+### Post 181
 **r/learnrust** · score=2 · comments=5 · upvote_ratio=1.00 · age=1047d · [permalink](https://reddit.com/r/learnrust/comments/1507is0/im_trying_and_failing_to_compile_someone_elses/)
 
 **I'm trying and failing to compile someone else's project to wasm.**
@@ -10007,7 +9865,7 @@ What should I do to debug this, or is the task of compiling a random project to 
 
 ---
 
-### Post 199
+### Post 182
 **r/learnrust** · score=2 · comments=4 · upvote_ratio=0.75 · age=1088d · [permalink](https://reddit.com/r/learnrust/comments/1403y0f/how_to_handle_nested_futures/)
 
 **How to handle nested futures?**
@@ -10103,7 +9961,7 @@ Note that even Java have a solution to not have nested `Future`s, by using `Comp
 
 ---
 
-### Post 200
+### Post 183
 **r/learnrust** · score=2 · comments=2 · upvote_ratio=1.00 · age=1103d · [permalink](https://reddit.com/r/learnrust/comments/13mxx3b/reqwest_create_file_and_write_to_it/)
 
 **Reqwest, create file and write to it.**
@@ -10194,7 +10052,7 @@ Really appreciate!
 
 ---
 
-### Post 201
+### Post 184
 **r/learnrust** · score=2 · comments=2 · upvote_ratio=1.00 · age=1210d · [permalink](https://reddit.com/r/learnrust/comments/10s0o3q/passing_a_tokioiobufreader_using_generics_as_an/)
 
 **Passing a tokio::io::BufReader using Generics as an asyn_trait's method parameter**
@@ -10244,7 +10102,7 @@ The full error:
 
 ---
 
-### Post 202
+### Post 185
 **r/rust_gamedev** · score=2 · comments=21 · upvote_ratio=0.52 · age=360d · [permalink](https://reddit.com/r/rust_gamedev/comments/1l0wst9/an_open_source_rust_game_server_for_massive_scale/)
 
 **An Open Source Rust Game Server for Massive Scale!**
@@ -10284,26 +10142,39 @@ Questions? Ideas? Let's discuss in the comments!
 
 ---
 
-### Post 203
-**r/rust** · score=1 · comments=10 · upvote_ratio=0.56 · age=658d · [permalink](https://reddit.com/r/rust/comments/1emnre8/rust_async_background_task_for_realtime_data_on/)
+### Post 186
+**r/rust** · score=1 · comments=4 · upvote_ratio=0.56 · age=30d · [permalink](https://reddit.com/r/rust/comments/1sx8wcb/project_oxidemc_an_async_engine_core_in_rust_with/)
 
-**Rust Async & Background Task for Real-Time data on Trading System**
+**[Project] Oxide-MC: An async engine core in Rust with CI and multiplatform support!!**
 
-Hello,
+I’m 16 and I’ve been working on **Oxide-MC**, an async engine core for Minecraft launchers. My goal was to create something ultra-lightweight for 4GB RAM devices and Tauri integration for individual launchers, for making launchers easy.
 
-I am a Rust beginner but a programmer for 10 years (C, Java). I am trying to implement a simple trading system in Rust, for high frequency trading.
+I want to acknowledge the sub rules: while I used LLMs to help with the initial boilerplate and complex JSON structs (Mojang's manifests are huge!, quicktype.io is amazing), the logic, system orchestration, and debugging were done by me.
 
-Basically, I need to be able to update order book entries whenever I receive an update in the websocket's connection.
+**Big news:** Since my last (removed) post, a contributor (**nicolube**) joined the project via Discord! He just submitted a massive PR adding:
 
-However, I'm finding tokio async stuff quite daunting and confusing.
+* Native Linux support (tar.gz/flate2).
+* GitHub Actions for CI/CD (linting, testing).
+* Code cleanup with Clippy/Fmt.
+* Optimization of `if's`
 
-What is the best way to keep listening for websocket updates on real-time data, update order book entries when that data is received while also being able to execute a trading strategy that reads the continuously order book entry data?
+# Features:
 
-I would really appreciate your help!
+* **Async:** Built with Tokio/Reqwest.
+* **Modpack Injection:** One-click ZIP URL injection. (Love this )
+* **Portable JDK:** Automatic detection and download of Java 17/21.
+* **Low Footprint:** <40MB RAM usage.
+
+I’m looking for technical feedback on the architecture as I plan to add NeoForge support next and more support to Tauri (percentages of downloads, etc...)
+
+**Links:**
+
+* 🖥️ **GitHub:** [https://github.com/S3fflexDev/oxide-mc](https://github.com/S3fflexDev/oxide-mc)
+* 📦 **Crates.io:** [https://crates.io/crates/oxide-mc](https://crates.io/crates/oxide-mc)
 
 ---
 
-### Post 204
+### Post 187
 **r/learnrust** · score=1 · comments=4 · upvote_ratio=1.00 · age=437d · [permalink](https://reddit.com/r/learnrust/comments/1jcmmig/dealing_with_complex_derivative_types_in_structs/)
 
 **Dealing with complex derivative types in structs**
@@ -10344,7 +10215,7 @@ Here is my simplified example:
 
 ---
 
-### Post 205
+### Post 188
 **r/learnrust** · score=1 · comments=0 · upvote_ratio=1.00 · age=420d · [permalink](https://reddit.com/r/learnrust/comments/1jpncm6/network_library_wrapped_for_native_and_web/)
 
 **Network library wrapped for native and web context - is rust good fit?**
@@ -10367,7 +10238,7 @@ Our current implementation is in Cpp + custom binding generation, and pre-async-
 
 ---
 
-### Post 206
+### Post 189
 **r/learnrust** · score=1 · comments=5 · upvote_ratio=1.00 · age=754d · [permalink](https://reddit.com/r/learnrust/comments/1cjlna3/borrow_check_fail_with_borrowing_from_an_rwlock/)
 
 **Borrow check fail with borrowing from an RwLock, and giving it to an async closure**
@@ -10453,7 +10324,7 @@ What am I missing?
 
 ---
 
-### Post 207
+### Post 190
 **r/learnrust** · score=1 · comments=14 · upvote_ratio=1.00 · age=1838d · [permalink](https://reddit.com/r/learnrust/comments/nd0r6j/async_code_in_thread/)
 
 **async code in thread**
@@ -10486,7 +10357,7 @@ i'm not sure about this line, compiler allows me to run it with `move || async m
 
 ---
 
-### Post 208
+### Post 191
 **r/learnrust** · score=1 · comments=0 · upvote_ratio=1.00 · age=1165d · [permalink](https://reddit.com/r/learnrust/comments/11w8de3/reqwest_library_get_function_not_working/)
 
 **Reqwest library get function not working?**
@@ -10534,7 +10405,7 @@ How do I fix it?
 
 ---
 
-### Post 209
+### Post 192
 **r/rust_gamedev** · score=1 · comments=1 · upvote_ratio=0.67 · age=40d · [permalink](https://reddit.com/r/rust_gamedev/comments/1sochv1/published_push_based_single_threaded_reactive/)
 
 **Published push based single threaded reactive programming library**
@@ -10553,39 +10424,7 @@ Thank you!
 
 ---
 
-### Post 210
-**r/rust** · score=0 · comments=4 · upvote_ratio=0.44 · age=30d · [permalink](https://reddit.com/r/rust/comments/1sx8wcb/project_oxidemc_an_async_engine_core_in_rust_with/)
-
-**[Project] Oxide-MC: An async engine core in Rust with CI and multiplatform support!!**
-
-I’m 16 and I’ve been working on **Oxide-MC**, an async engine core for Minecraft launchers. My goal was to create something ultra-lightweight for 4GB RAM devices and Tauri integration for individual launchers, for making launchers easy.
-
-I want to acknowledge the sub rules: while I used LLMs to help with the initial boilerplate and complex JSON structs (Mojang's manifests are huge!, quicktype.io is amazing), the logic, system orchestration, and debugging were done by me.
-
-**Big news:** Since my last (removed) post, a contributor (**nicolube**) joined the project via Discord! He just submitted a massive PR adding:
-
-* Native Linux support (tar.gz/flate2).
-* GitHub Actions for CI/CD (linting, testing).
-* Code cleanup with Clippy/Fmt.
-* Optimization of `if's`
-
-# Features:
-
-* **Async:** Built with Tokio/Reqwest.
-* **Modpack Injection:** One-click ZIP URL injection. (Love this )
-* **Portable JDK:** Automatic detection and download of Java 17/21.
-* **Low Footprint:** <40MB RAM usage.
-
-I’m looking for technical feedback on the architecture as I plan to add NeoForge support next and more support to Tauri (percentages of downloads, etc...)
-
-**Links:**
-
-* 🖥️ **GitHub:** [https://github.com/S3fflexDev/oxide-mc](https://github.com/S3fflexDev/oxide-mc)
-* 📦 **Crates.io:** [https://crates.io/crates/oxide-mc](https://crates.io/crates/oxide-mc)
-
----
-
-### Post 211
+### Post 193
 **r/rust** · score=0 · comments=0 · upvote_ratio=0.50 · age=1d · [permalink](https://reddit.com/r/rust/comments/1to4fw2/built_a_multidevice_terminal_dashboard_for/)
 
 **Built a multi-device terminal dashboard for Flutter in Rust with ratatui + tokio + the Dart VM Service**
@@ -10614,8 +10453,8 @@ I know its sound like a niche project hopefully I'll find my audience that also 
 
 ---
 
-### Post 212
-**r/rust** · score=0 · comments=12 · upvote_ratio=0.35 · age=114d · [permalink](https://reddit.com/r/rust/comments/1qu6acm/async_rust_gotcha_evolving_tokioselect_code_has/)
+### Post 194
+**r/rust** · score=0 · comments=12 · upvote_ratio=0.33 · age=114d · [permalink](https://reddit.com/r/rust/comments/1qu6acm/async_rust_gotcha_evolving_tokioselect_code_has/)
 
 **Async Rust gotcha: evolving tokio::select! code has sharp edges**
 
@@ -10634,8 +10473,8 @@ Would love to hear feedback, alternative patterns, or war stories from folks bui
 
 ---
 
-### Post 213
-**r/rust** · score=0 · comments=13 · upvote_ratio=0.11 · age=139d · [permalink](https://reddit.com/r/rust/comments/1q7alms/spark_an_iot_deployment_ecosystem_written_in_rust/)
+### Post 195
+**r/rust** · score=0 · comments=13 · upvote_ratio=0.22 · age=139d · [permalink](https://reddit.com/r/rust/comments/1q7alms/spark_an_iot_deployment_ecosystem_written_in_rust/)
 
 **Spark: An IoT deployment ecosystem written in Rust (Tokio + Axum + Custom Protocol)**
 
@@ -10664,7 +10503,7 @@ https://preview.redd.it/unsscahec4cg1.png?width=1582&format=png&auto=webp&s=8b4a
 
 ---
 
-### Post 214
+### Post 196
 **r/rust** · score=0 · comments=7 · upvote_ratio=0.42 · age=366d · [permalink](https://reddit.com/r/rust/comments/1kvt2fd/reft_a_pythoninspired_wrapper_for_rust_async/)
 
 **Ref<T>: A Python-Inspired Wrapper for Rust Async Concurrency**
@@ -10844,7 +10683,7 @@ Thanks for reading, and I’m excited to get feedback from the Rust community!
 
 ---
 
-### Post 215
+### Post 197
 **r/rust** · score=0 · comments=1 · upvote_ratio=0.40 · age=448d · [permalink](https://reddit.com/r/rust/comments/1j4lyhm/learning_to_write_idiomatic_and_async_rust/)
 
 **Learning to write Idiomatic and Async Rust**
@@ -10855,7 +10694,7 @@ Also realised that Tokio is popular for async rust. other than async programming
 
 ---
 
-### Post 216
+### Post 198
 **r/rust** · score=0 · comments=9 · upvote_ratio=0.50 · age=715d · [permalink](https://reddit.com/r/rust/comments/1ddiwa3/async_api_to_processes_in_rust_without_tokio/)
 
 **Async API to processes in Rust without tokio**
@@ -10874,8 +10713,8 @@ What are possible solutions?
 
 ---
 
-### Post 217
-**r/rust** · score=0 · comments=1 · upvote_ratio=0.43 · age=543d · [permalink](https://reddit.com/r/rust/comments/1h3b5e4/modern_asyncrust_template_using_semanticrelease/)
+### Post 199
+**r/rust** · score=0 · comments=1 · upvote_ratio=0.40 · age=543d · [permalink](https://reddit.com/r/rust/comments/1h3b5e4/modern_asyncrust_template_using_semanticrelease/)
 
 **Modern async-rust template using semantic-release, Github Actions and renovate**
 
@@ -10909,7 +10748,7 @@ So far, i have the following things included and working:
 
 ---
 
-### Post 218
+### Post 200
 **r/learnrust** · score=0 · comments=8 · upvote_ratio=0.42 · age=786d · [permalink](https://reddit.com/r/learnrust/comments/1btp4iz/how_rust_asyncawait_imporve_performance/)
 
 **how rust async/await imporve performance?**
@@ -10928,8 +10767,8 @@ thanks in advance
 
 ---
 
-### Post 219
-**r/learnrust** · score=0 · comments=1 · upvote_ratio=0.20 · age=173d · [permalink](https://reddit.com/r/learnrust/comments/1pf9my8/rust_full_stack_development_with_ai/)
+### Post 201
+**r/learnrust** · score=0 · comments=1 · upvote_ratio=0.10 · age=173d · [permalink](https://reddit.com/r/learnrust/comments/1pf9my8/rust_full_stack_development_with_ai/)
 
 **Rust full stack development with AI pair-programming for beginners**
 
@@ -10978,8 +10817,8 @@ Let me know if interested to be in early bird list in DM
 
 ---
 
-### Post 220
-**r/learnrust** · score=0 · comments=3 · upvote_ratio=0.43 · age=304d · [permalink](https://reddit.com/r/learnrust/comments/1mak21i/resource_to_learn_rust/)
+### Post 202
+**r/learnrust** · score=0 · comments=3 · upvote_ratio=0.47 · age=304d · [permalink](https://reddit.com/r/learnrust/comments/1mak21i/resource_to_learn_rust/)
 
 **Resource to learn rust**
 

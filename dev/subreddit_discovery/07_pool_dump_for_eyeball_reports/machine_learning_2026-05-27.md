@@ -2,30 +2,22 @@
 
 Query: `machine learning`
 Subs queried: r/MachineLearning, r/learnmachinelearning, r/MLQuestions, r/deeplearning
-Pool size: 400 posts (after dedup)
+Pool size: 322 posts (after dedup + body filter)
+Dropped (no body): 78 posts
 Dedup ratio: 1.00
 
 ## Per-Sub Contribution
 
-| Sub | Raw | Contribution |
-|---|---|---|
-| r/MachineLearning | 100 | 100 |
-| r/learnmachinelearning | 100 | 100 |
-| r/MLQuestions | 100 | 100 |
-| r/deeplearning | 100 | 100 |
+| Sub | Raw | With body | Contribution |
+|---|---|---|---|
+| r/MachineLearning | 100 | 87 | 87 |
+| r/learnmachinelearning | 100 | 84 | 84 |
+| r/MLQuestions | 100 | 81 | 81 |
+| r/deeplearning | 100 | 70 | 70 |
 
 ## Full Pool (sorted by score desc)
 
 ### Post 1
-**r/MachineLearning** · score=4722 · comments=212 · upvote_ratio=0.98 · age=1852d · [permalink](https://reddit.com/r/MachineLearning/comments/n2f0ld/d_types_of_machine_learning_papers/)
-
-**[D] Types of Machine Learning Papers**
-
-(no body — link/image post)
-
----
-
-### Post 2
 **r/MachineLearning** · score=3921 · comments=565 · upvote_ratio=0.95 · age=2157d · [permalink](https://reddit.com/r/MachineLearning/comments/hiv3vf/d_the_machine_learning_community_has_a_toxicity/)
 
 **[D] The machine learning community has a toxicity problem**
@@ -56,25 +48,7 @@ Best intentions, Yusuf
 
 ---
 
-### Post 3
-**r/learnmachinelearning** · score=3675 · comments=94 · upvote_ratio=0.98 · age=2106d · [permalink](https://reddit.com/r/learnmachinelearning/comments/ida21c/machine_learning_augmented_reality_project_app/)
-
-**Machine Learning + Augmented Reality Project App Link and Github Code given in the comment**
-
-(no body — link/image post)
-
----
-
-### Post 4
-**r/learnmachinelearning** · score=2740 · comments=94 · upvote_ratio=0.98 · age=1868d · [permalink](https://reddit.com/r/learnmachinelearning/comments/mrhlyy/machine_learning_pipelines/)
-
-**Machine Learning Pipelines**
-
-(no body — link/image post)
-
----
-
-### Post 5
+### Post 2
 **r/MachineLearning** · score=2692 · comments=312 · upvote_ratio=0.97 · age=3362d · [permalink](https://reddit.com/r/MachineLearning/comments/5z8110/d_a_super_harsh_guide_to_machine_learning/)
 
 **[D] A Super Harsh Guide to Machine Learning**
@@ -93,17 +67,8 @@ There. Now you can probably be hired most places. If you need resume filler, so 
 
 ---
 
-### Post 6
-**r/MachineLearning** · score=2653 · comments=92 · upvote_ratio=0.97 · age=1333d · [permalink](https://reddit.com/r/MachineLearning/comments/xtxe6f/d_types_of_machine_learning_papers/)
-
-**[D] Types of Machine Learning Papers**
-
-(no body — link/image post)
-
----
-
-### Post 7
-**r/MachineLearning** · score=2625 · comments=217 · upvote_ratio=0.96 · age=1086d · [permalink](https://reddit.com/r/MachineLearning/comments/14265di/should_rmachinelearning_join_the_reddit_blackout/)
+### Post 3
+**r/MachineLearning** · score=2618 · comments=217 · upvote_ratio=0.96 · age=1086d · [permalink](https://reddit.com/r/MachineLearning/comments/14265di/should_rmachinelearning_join_the_reddit_blackout/)
 
 **Should r/MachineLearning join the reddit blackout to protest changes to their API?**
 
@@ -125,53 +90,8 @@ Also, please use up/downvotes for this submission to make yourself heard: upvote
 
 ---
 
-### Post 8
-**r/MachineLearning** · score=2415 · comments=101 · upvote_ratio=0.97 · age=1796d · [permalink](https://reddit.com/r/MachineLearning/comments/o843t5/d_types_of_machine_learning_papers/)
-
-**[D] Types of Machine Learning Papers**
-
-(no body — link/image post)
-
----
-
-### Post 9
-**r/learnmachinelearning** · score=1884 · comments=104 · upvote_ratio=0.99 · age=2178d · [permalink](https://reddit.com/r/learnmachinelearning/comments/gzk4wz/50_free_machine_learning_and_data_science_ebooks/)
-
-**50 Free Machine Learning and Data Science Ebooks by DataScienceCentral/ Link is given in the comment section**
-
-(no body — link/image post)
-
----
-
-### Post 10
-**r/MachineLearning** · score=1841 · comments=202 · upvote_ratio=0.98 · age=1481d · [permalink](https://reddit.com/r/MachineLearning/comments/uks8zr/n_ian_goodfellow_apples_director_of_machine/)
-
-**[N] Ian Goodfellow, Apple’s director of machine learning, is leaving the company due to its return to work policy. In a note to staff, he said “I believe strongly that more flexibility would have been the best policy for my team.” He was likely the company’s most cited ML expert.**
-
-(no body — link/image post)
-
----
-
-### Post 11
-**r/learnmachinelearning** · score=1493 · comments=36 · upvote_ratio=0.99 · age=1852d · [permalink](https://reddit.com/r/learnmachinelearning/comments/n2ful7/types_of_machine_learning_papers/)
-
-**Types of Machine Learning Papers**
-
-(no body — link/image post)
-
----
-
-### Post 12
-**r/MachineLearning** · score=1397 · comments=38 · upvote_ratio=0.99 · age=1473d · [permalink](https://reddit.com/r/MachineLearning/comments/uqk878/news_new_google_tech_geospatial_api_uses_computer/)
-
-**[News] New Google tech - Geospatial API uses computer vision and machine learning to turn 15 years of street view imagery into a 3d canvas for augmented reality developers**
-
-(no body — link/image post)
-
----
-
-### Post 13
-**r/MachineLearning** · score=1316 · comments=789 · upvote_ratio=0.95 · age=3583d · [permalink](https://reddit.com/r/MachineLearning/comments/4w6tsv/ama_we_are_the_google_brain_team_wed_love_to/)
+### Post 4
+**r/MachineLearning** · score=1310 · comments=789 · upvote_ratio=0.95 · age=3583d · [permalink](https://reddit.com/r/MachineLearning/comments/4w6tsv/ama_we_are_the_google_brain_team_wed_love_to/)
 
 **AMA: We are the Google Brain team. We'd love to answer your questions about machine learning.**
 
@@ -221,35 +141,8 @@ Edit3: (2:45 PM Pacific time): We're mostly done here.  Thanks for the questions
 
 ---
 
-### Post 14
-**r/MachineLearning** · score=1310 · comments=275 · upvote_ratio=0.99 · age=2931d · [permalink](https://reddit.com/r/MachineLearning/comments/8kbmyn/d_if_you_had_to_show_one_paper_to_someone_to_show/)
-
-**[D] If you had to show one paper to someone to show that machine learning is beautiful, what would you choose? (assuming they're equipped to understand it)**
-
-(no body — link/image post)
-
----
-
-### Post 15
-**r/learnmachinelearning** · score=1240 · comments=90 · upvote_ratio=0.99 · age=2108d · [permalink](https://reddit.com/r/learnmachinelearning/comments/ica2uv/best_machine_learning_books_see_comments_for_the/)
-
-**Best Machine Learning Books (See comments for the list)**
-
-(no body — link/image post)
-
----
-
-### Post 16
-**r/learnmachinelearning** · score=1227 · comments=58 · upvote_ratio=0.98 · age=2146d · [permalink](https://reddit.com/r/learnmachinelearning/comments/hp9627/machine_learning_experiment/)
-
-**Machine learning experiment**
-
-(no body — link/image post)
-
----
-
-### Post 17
-**r/learnmachinelearning** · score=1168 · comments=90 · upvote_ratio=0.94 · age=165d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pln37e/machine_learning/)
+### Post 5
+**r/learnmachinelearning** · score=1167 · comments=90 · upvote_ratio=0.94 · age=165d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pln37e/machine_learning/)
 
 **Machine learning**
 
@@ -261,8 +154,8 @@ Any suggestions?
 
 ---
 
-### Post 18
-**r/MachineLearning** · score=1130 · comments=205 · upvote_ratio=0.97 · age=1287d · [permalink](https://reddit.com/r/MachineLearning/comments/yxzaz3/d_my_phd_advisor_machine_learning_researchers_are/)
+### Post 6
+**r/MachineLearning** · score=1136 · comments=205 · upvote_ratio=0.97 · age=1287d · [permalink](https://reddit.com/r/MachineLearning/comments/yxzaz3/d_my_phd_advisor_machine_learning_researchers_are/)
 
 **[D] my PhD advisor "machine learning researchers are like children, always re-discovering things that are already known and make a big deal out of it."**
 
@@ -276,7 +169,7 @@ Do you agree/disagree?
 
 ---
 
-### Post 19
+### Post 7
 **r/MachineLearning** · score=1130 · comments=190 · upvote_ratio=0.97 · age=2375d · [permalink](https://reddit.com/r/MachineLearning/comments/e1r0ou/d_chinese_government_uses_machine_learning_not/)
 
 **[D] Chinese government uses machine learning not only for surveillance, but also for predictive policing and for deciding who to arrest in Xinjiang**
@@ -325,26 +218,8 @@ When discussing issues relating to the Chinese government, try to use the term C
 
 ---
 
-### Post 20
-**r/MachineLearning** · score=1088 · comments=51 · upvote_ratio=0.90 · age=2943d · [permalink](https://reddit.com/r/MachineLearning/comments/8hdby5/d_overview_of_machine_learning_for_newcomers/)
-
-**[D] Overview of Machine Learning for newcomers**
-
-(no body — link/image post)
-
----
-
-### Post 21
-**r/learnmachinelearning** · score=1058 · comments=46 · upvote_ratio=0.97 · age=1797d · [permalink](https://reddit.com/r/learnmachinelearning/comments/o7uha6/types_of_machine_learning_papers/)
-
-**Types of Machine Learning Papers**
-
-(no body — link/image post)
-
----
-
-### Post 22
-**r/learnmachinelearning** · score=1005 · comments=112 · upvote_ratio=0.99 · age=588d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1g4x299/how_i_started_learning_machine_learning/)
+### Post 8
+**r/learnmachinelearning** · score=1008 · comments=112 · upvote_ratio=0.99 · age=588d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1g4x299/how_i_started_learning_machine_learning/)
 
 **How I Started Learning Machine Learning**
 
@@ -436,8 +311,8 @@ Thank you for reading.
 
 ---
 
-### Post 23
-**r/MachineLearning** · score=959 · comments=108 · upvote_ratio=0.94 · age=1834d · [permalink](https://reddit.com/r/MachineLearning/comments/ngn6at/n_pornhub_uses_machine_learning_to_recolour_20/)
+### Post 9
+**r/MachineLearning** · score=958 · comments=108 · upvote_ratio=0.94 · age=1834d · [permalink](https://reddit.com/r/MachineLearning/comments/ngn6at/n_pornhub_uses_machine_learning_to_recolour_20/)
 
 **[N] Pornhub uses machine learning to re-colour 20 historic erotic films (1890 to 1940, even some by Thomas Eddison)**
 
@@ -447,26 +322,8 @@ Safe for work (non-Porhub) link -> https://itwire.com/business-it-news/data/porn
 
 ---
 
-### Post 24
-**r/learnmachinelearning** · score=952 · comments=75 · upvote_ratio=0.99 · age=1485d · [permalink](https://reddit.com/r/learnmachinelearning/comments/uhbm08/andrew_ngs_machine_learning_course_is_relaunching/)
-
-**Andrew Ng’s Machine Learning course is relaunching in Python in June 2022**
-
-(no body — link/image post)
-
----
-
-### Post 25
-**r/learnmachinelearning** · score=863 · comments=100 · upvote_ratio=0.99 · age=2112d · [permalink](https://reddit.com/r/learnmachinelearning/comments/i9jvvn/amazons_machine_learning_university_is_making_its/)
-
-**Amazon's Machine Learning University is making its online courses available to the public**
-
-(no body — link/image post)
-
----
-
-### Post 26
-**r/MachineLearning** · score=850 · comments=112 · upvote_ratio=0.98 · age=1545d · [permalink](https://reddit.com/r/MachineLearning/comments/t6lcyz/hey_all_im_sebastian_raschka_author_of_machine/)
+### Post 10
+**r/MachineLearning** · score=852 · comments=112 · upvote_ratio=0.98 · age=1545d · [permalink](https://reddit.com/r/MachineLearning/comments/t6lcyz/hey_all_im_sebastian_raschka_author_of_machine/)
 
 **Hey all, I'm Sebastian Raschka, author of Machine Learning with Pytorch and Scikit-Learn. Please feel free to ask me anything!**
 
@@ -481,26 +338,8 @@ EDIT:
 
 ---
 
-### Post 27
-**r/MachineLearning** · score=839 · comments=152 · upvote_ratio=0.95 · age=1775d · [permalink](https://reddit.com/r/MachineLearning/comments/om7kq3/n_stop_calling_everything_ai_machinelearning/)
-
-**[N] Stop Calling Everything AI, Machine-Learning Pioneer Says**
-
-(no body — link/image post)
-
----
-
-### Post 28
-**r/learnmachinelearning** · score=832 · comments=76 · upvote_ratio=0.94 · age=1990d · [permalink](https://reddit.com/r/learnmachinelearning/comments/kd6xwb/people_write_poetry_when_they_feel_creative_im/)
-
-**People write poetry when they feel creative. I'm writing a book titled "Implementation of Machine and Deep Learning Algorithms in Python with Mathematical Context". Minimal library use, 100% pythonic implementations for machine learning and state-of-art implementations using TF for deep. free+donate**
-
-(no body — link/image post)
-
----
-
-### Post 29
-**r/MachineLearning** · score=826 · comments=126 · upvote_ratio=0.96 · age=2017d · [permalink](https://reddit.com/r/MachineLearning/comments/jvq4jw/d_why_machine_learning_is_more_boring_than_you/)
+### Post 11
+**r/MachineLearning** · score=823 · comments=126 · upvote_ratio=0.96 · age=2017d · [permalink](https://reddit.com/r/MachineLearning/comments/jvq4jw/d_why_machine_learning_is_more_boring_than_you/)
 
 **[D] Why machine learning is more boring than you may think**
 
@@ -540,8 +379,8 @@ Developing side projects, gamifying the debug process, talking to people in the 
 
 ---
 
-### Post 30
-**r/MachineLearning** · score=778 · comments=64 · upvote_ratio=0.92 · age=3589d · [permalink](https://reddit.com/r/MachineLearning/comments/4v58b2/google_brain_will_be_doing_an_ama_in/)
+### Post 12
+**r/MachineLearning** · score=781 · comments=64 · upvote_ratio=0.92 · age=3589d · [permalink](https://reddit.com/r/MachineLearning/comments/4v58b2/google_brain_will_be_doing_an_ama_in/)
 
 **Google Brain will be doing an AMA in /r/MachineLearning on August 11**
 
@@ -551,17 +390,8 @@ A thread will be created before the official AMA time for those who won't be abl
 
 ---
 
-### Post 31
-**r/MachineLearning** · score=771 · comments=134 · upvote_ratio=0.93 · age=3694d · [permalink](https://reddit.com/r/MachineLearning/comments/4f07rp/google_has_started_a_new_video_series_teaching/)
-
-**Google has started a new video series teaching machine learning and I can actually understand it.**
-
-(no body — link/image post)
-
----
-
-### Post 32
-**r/learnmachinelearning** · score=765 · comments=89 · upvote_ratio=0.98 · age=2062d · [permalink](https://reddit.com/r/learnmachinelearning/comments/j4avq5/i_created_a_complete_overview_of_machine_learning/)
+### Post 13
+**r/learnmachinelearning** · score=760 · comments=89 · upvote_ratio=0.98 · age=2062d · [permalink](https://reddit.com/r/learnmachinelearning/comments/j4avq5/i_created_a_complete_overview_of_machine_learning/)
 
 **I created a complete overview of machine learning concepts seen in 27 data science and machine learning interviews**
 
@@ -573,8 +403,8 @@ I hope you find it helpful! [ML Primer](https://www.confetti.ai/assets/ml-primer
 
 ---
 
-### Post 33
-**r/MachineLearning** · score=734 · comments=74 · upvote_ratio=0.97 · age=2062d · [permalink](https://reddit.com/r/MachineLearning/comments/j4avac/p_i_created_a_complete_overview_of_machine/)
+### Post 14
+**r/MachineLearning** · score=739 · comments=74 · upvote_ratio=0.97 · age=2062d · [permalink](https://reddit.com/r/MachineLearning/comments/j4avac/p_i_created_a_complete_overview_of_machine/)
 
 **[P] I created a complete overview of machine learning concepts seen in 27 data science and machine learning interviews**
 
@@ -586,8 +416,8 @@ I hope you find it helpful! [ML Primer](https://www.confetti.ai/assets/ml-primer
 
 ---
 
-### Post 34
-**r/MachineLearning** · score=721 · comments=108 · upvote_ratio=0.96 · age=1471d · [permalink](https://reddit.com/r/MachineLearning/comments/us2a9j/n_apple_executive_who_left_over_returntooffice/)
+### Post 15
+**r/MachineLearning** · score=723 · comments=108 · upvote_ratio=0.96 · age=1471d · [permalink](https://reddit.com/r/MachineLearning/comments/us2a9j/n_apple_executive_who_left_over_returntooffice/)
 
 **[N] Apple Executive Who Left Over Return-to-Office Policy Joins Google AI Unit: Ian Goodfellow, a former director of machine learning at Apple, is joining DeepMind.**
 
@@ -601,8 +431,8 @@ https://www.bloomberg.com/news/articles/2022-05-17/ian-goodfellow-former-apple-d
 
 ---
 
-### Post 35
-**r/MachineLearning** · score=679 · comments=171 · upvote_ratio=0.97 · age=1912d · [permalink](https://reddit.com/r/MachineLearning/comments/lvwt3l/d_some_interesting_observations_about_machine/)
+### Post 16
+**r/MachineLearning** · score=675 · comments=171 · upvote_ratio=0.97 · age=1912d · [permalink](https://reddit.com/r/MachineLearning/comments/lvwt3l/d_some_interesting_observations_about_machine/)
 
 **[D] Some interesting observations about machine learning publication practices from an outsider**
 
@@ -627,30 +457,8 @@ Just my two cents coming from outside of ML. My observation does not apply to al
 
 ---
 
-### Post 36
-**r/MachineLearning** · score=674 · comments=111 · upvote_ratio=0.98 · age=1972d · [permalink](https://reddit.com/r/MachineLearning/comments/kod9ze/p_probabilistic_machine_learning_an_introduction/)
-
-**[P] Probabilistic Machine Learning: An Introduction, Kevin Murphy's 2021 e-textbook is out**
-
-Here is the link to the draft of his new textbook, Probabilistic Machine Learning: An Introduction.
-
-https://probml.github.io/pml-book/book1.html
-
-Enjoy!
-
----
-
-### Post 37
-**r/learnmachinelearning** · score=667 · comments=68 · upvote_ratio=0.93 · age=1390d · [permalink](https://reddit.com/r/learnmachinelearning/comments/whi3rt/mathematics_for_machine_learning/)
-
-**Mathematics for Machine Learning**
-
-(no body — link/image post)
-
----
-
-### Post 38
-**r/MachineLearning** · score=666 · comments=192 · upvote_ratio=0.94 · age=2196d · [permalink](https://reddit.com/r/MachineLearning/comments/gonna8/discussion_machine_learning_is_not_just_about/)
+### Post 17
+**r/MachineLearning** · score=672 · comments=192 · upvote_ratio=0.94 · age=2196d · [permalink](https://reddit.com/r/MachineLearning/comments/gonna8/discussion_machine_learning_is_not_just_about/)
 
 **[Discussion] Machine Learning is not just about Deep Learning**
 
@@ -686,7 +494,20 @@ ML is a revolutionary knowledge, we can all agree on that, and therefore it is e
 
 ---
 
-### Post 39
+### Post 18
+**r/MachineLearning** · score=671 · comments=111 · upvote_ratio=0.98 · age=1972d · [permalink](https://reddit.com/r/MachineLearning/comments/kod9ze/p_probabilistic_machine_learning_an_introduction/)
+
+**[P] Probabilistic Machine Learning: An Introduction, Kevin Murphy's 2021 e-textbook is out**
+
+Here is the link to the draft of his new textbook, Probabilistic Machine Learning: An Introduction.
+
+https://probml.github.io/pml-book/book1.html
+
+Enjoy!
+
+---
+
+### Post 19
 **r/learnmachinelearning** · score=653 · comments=95 · upvote_ratio=0.90 · age=95d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1raqecl/tensorflow_is_becoming_the_cobol_of_machine/)
 
 **TensorFlow is becoming the COBOL of Machine Learning, and we need to talk about it.**
@@ -711,8 +532,8 @@ If your organization is heavily invested in Google Cloud and TensorFlow-based pi
 
 ---
 
-### Post 40
-**r/MLQuestions** · score=621 · comments=117 · upvote_ratio=1.00 · age=1500d · [permalink](https://reddit.com/r/MLQuestions/comments/u6l4bn/how_to_learn_machine_learning_my_roadmap/)
+### Post 20
+**r/MLQuestions** · score=626 · comments=117 · upvote_ratio=1.00 · age=1500d · [permalink](https://reddit.com/r/MLQuestions/comments/u6l4bn/how_to_learn_machine_learning_my_roadmap/)
 
 **How to learn Machine Learning? My Roadmap**
 
@@ -738,8 +559,8 @@ Please give comments on it and or advice on better/more efficient ways to learn.
 
 ---
 
-### Post 41
-**r/MachineLearning** · score=606 · comments=67 · upvote_ratio=0.98 · age=2071d · [permalink](https://reddit.com/r/MachineLearning/comments/iyxij1/p_mathematics_for_machine_learning_sharing_my/)
+### Post 21
+**r/MachineLearning** · score=609 · comments=67 · upvote_ratio=0.98 · age=2071d · [permalink](https://reddit.com/r/MachineLearning/comments/iyxij1/p_mathematics_for_machine_learning_sharing_my/)
 
 **[P] Mathematics for Machine Learning - Sharing my solutions**
 
@@ -751,7 +572,7 @@ Sharing my exercise solutions in case anyone else finds helpful (I really wish I
 
 ---
 
-### Post 42
+### Post 22
 **r/learnmachinelearning** · score=604 · comments=40 · upvote_ratio=0.99 · age=346d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1lchmib/i_made_to_a_websitebook_to_visualize_machine/)
 
 **I made to a website/book to visualize machine learning algorithms!**
@@ -769,8 +590,8 @@ Feel free to contribute by making a pull request to https://github.com/gavinkhun
 
 ---
 
-### Post 43
-**r/MachineLearning** · score=603 · comments=120 · upvote_ratio=0.98 · age=2605d · [permalink](https://reddit.com/r/MachineLearning/comments/bb9umg/d_my_machine_learning_research_job_interview/)
+### Post 23
+**r/MachineLearning** · score=599 · comments=120 · upvote_ratio=0.98 · age=2605d · [permalink](https://reddit.com/r/MachineLearning/comments/bb9umg/d_my_machine_learning_research_job_interview/)
 
 **[D] My Machine Learning Research Job Interview Experience**
 
@@ -784,8 +605,8 @@ Enjoy
 
 ---
 
-### Post 44
-**r/learnmachinelearning** · score=584 · comments=303 · upvote_ratio=0.97 · age=730d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1d1u2aq/i_started_my_ml_journey_in_2015_and_changed_from/)
+### Post 24
+**r/learnmachinelearning** · score=582 · comments=303 · upvote_ratio=0.97 · age=730d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1d1u2aq/i_started_my_ml_journey_in_2015_and_changed_from/)
 
 **I started my ML journey in 2015 and changed from software developer to staff machine learning engineer at FAANG. Eager to share career tips from my journey. AMA**
 
@@ -804,8 +625,8 @@ Thanks!
 
 ---
 
-### Post 45
-**r/learnmachinelearning** · score=574 · comments=206 · upvote_ratio=0.98 · age=302d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mcize2/machine_learning_i_columbia_university_100_course/)
+### Post 25
+**r/learnmachinelearning** · score=571 · comments=206 · upvote_ratio=0.98 · age=302d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mcize2/machine_learning_i_columbia_university_100_course/)
 
 **Machine Learning - I @ Columbia University - 100% course fee waived for enrollment until Aug 7th, 2025 - Legit Certificate from Columbia University upon completion.**
 
@@ -830,7 +651,7 @@ Share this learning opportunity, Make use of it. Cheers!
 
 ---
 
-### Post 46
+### Post 26
 **r/learnmachinelearning** · score=571 · comments=15 · upvote_ratio=0.99 · age=143d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q3phdm/my_machine_learning_notes_15_years_of_continuous/)
 
 **My Machine learning notes: 15 years of continuous writing and 8.8k GitHub stars!**
@@ -841,44 +662,8 @@ Check it out here: [https://github.com/roboticcam/machine-learning-notes](https:
 
 ---
 
-### Post 47
-**r/learnmachinelearning** · score=557 · comments=59 · upvote_ratio=0.95 · age=650d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1esqe39/rate_my_machine_learning_project/)
-
-**Rate my Machine Learning Project **
-
-(no body — link/image post)
-
----
-
-### Post 48
-**r/MachineLearning** · score=551 · comments=41 · upvote_ratio=0.98 · age=1480d · [permalink](https://reddit.com/r/MachineLearning/comments/ul49ej/p_ive_been_trying_to_understand_the_limits_of/)
-
-**[P] I’ve been trying to understand the limits of some of the available machine learning models out there. Built an app that lets you try a mix of CLIP from Open AI + Apple’s version of MobileNet, and more directly on your phone's camera roll.**
-
-(no body — link/image post)
-
----
-
-### Post 49
-**r/deeplearning** · score=550 · comments=40 · upvote_ratio=0.96 · age=2086d · [permalink](https://reddit.com/r/deeplearning/comments/ipfe2l/holy_crap_some_guy_shouted_machine_learning_is/)
-
-**Holy crap! Some guy shouted “Machine learning is just statistics!” and then this happened**
-
-(no body — link/image post)
-
----
-
-### Post 50
-**r/MachineLearning** · score=548 · comments=150 · upvote_ratio=0.98 · age=2532d · [permalink](https://reddit.com/r/MachineLearning/comments/c3e9qu/d_those_who_hireinterview_for_machine_learning/)
-
-**[D] Those who hire/interview for machine learning positions, what can self taught people include in their projects that would convince you they would be able to fit in and keep up with those with a more standard background ?**
-
-(no body — link/image post)
-
----
-
-### Post 51
-**r/learnmachinelearning** · score=548 · comments=72 · upvote_ratio=0.97 · age=147d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q04gdy/handson_machine_learning_with_scikitlearn_and/)
+### Post 27
+**r/learnmachinelearning** · score=544 · comments=72 · upvote_ratio=0.97 · age=148d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q04gdy/handson_machine_learning_with_scikitlearn_and/)
 
 **Hands-On Machine Learning with Scikit-Learn and PyTorch**
 
@@ -886,8 +671,8 @@ Where can I find the pdf version of this book for free?
 
 ---
 
-### Post 52
-**r/learnmachinelearning** · score=527 · comments=50 · upvote_ratio=0.97 · age=687d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1dyz9o0/mit_machine_learning_phd_graduate_building_neural/)
+### Post 28
+**r/learnmachinelearning** · score=523 · comments=50 · upvote_ratio=0.97 · age=687d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1dyz9o0/mit_machine_learning_phd_graduate_building_neural/)
 
 **MIT Machine Learning PhD graduate | Building neural networks from scratch | No Tensorflow or PyTorch**
 
@@ -909,8 +694,8 @@ https://i.redd.it/4qg54z3g2hbd1.gif
 
 ---
 
-### Post 53
-**r/MachineLearning** · score=521 · comments=65 · upvote_ratio=0.95 · age=1726d · [permalink](https://reddit.com/r/MachineLearning/comments/phvgzb/r_how_machine_learning_will_revolutionise_physics/)
+### Post 29
+**r/MachineLearning** · score=522 · comments=65 · upvote_ratio=0.95 · age=1726d · [permalink](https://reddit.com/r/MachineLearning/comments/phvgzb/r_how_machine_learning_will_revolutionise_physics/)
 
 **[R] How machine learning will revolutionise physics simulations in games?**
 
@@ -992,8 +777,8 @@ This field is still in its infancy, but certainly we will be observing new ML-ba
 
 ---
 
-### Post 54
-**r/MachineLearning** · score=512 · comments=108 · upvote_ratio=0.95 · age=1393d · [permalink](https://reddit.com/r/MachineLearning/comments/wfh1zy/d_the_machine_learning_community_is_totally/)
+### Post 30
+**r/MachineLearning** · score=511 · comments=108 · upvote_ratio=0.95 · age=1393d · [permalink](https://reddit.com/r/MachineLearning/comments/wfh1zy/d_the_machine_learning_community_is_totally/)
 
 **[D] The Machine Learning Community is totally biased to positive results.**
 
@@ -1001,17 +786,8 @@ Nearly all papers published do only include positive results but rarely conclude
 
 ---
 
-### Post 55
-**r/learnmachinelearning** · score=467 · comments=8 · upvote_ratio=0.97 · age=124d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qko719/just_started_machine_learning/)
-
-**Just started Machine Learning**
-
-(no body — link/image post)
-
----
-
-### Post 56
-**r/MachineLearning** · score=455 · comments=120 · upvote_ratio=0.92 · age=2258d · [permalink](https://reddit.com/r/MachineLearning/comments/fmg41r/d_rant_what_annoys_me_the_most_in_a_time_of/)
+### Post 31
+**r/MachineLearning** · score=459 · comments=120 · upvote_ratio=0.92 · age=2258d · [permalink](https://reddit.com/r/MachineLearning/comments/fmg41r/d_rant_what_annoys_me_the_most_in_a_time_of/)
 
 **[D] (Rant) What annoys me the most in a time of Machine Learning hype and the current pandemic.**
 
@@ -1028,8 +804,8 @@ That is really frustrating at times in a discussion. Sometimes one reads "Go is 
 
 ---
 
-### Post 57
-**r/MachineLearning** · score=439 · comments=88 · upvote_ratio=0.85 · age=1564d · [permalink](https://reddit.com/r/MachineLearning/comments/srbvnc/p_c_machine_learning_library_built_from_scratch/)
+### Post 32
+**r/MachineLearning** · score=443 · comments=88 · upvote_ratio=0.85 · age=1564d · [permalink](https://reddit.com/r/MachineLearning/comments/srbvnc/p_c_machine_learning_library_built_from_scratch/)
 
 **[P] C++ Machine Learning Library Built From Scratch by a 16-Year-Old High Schooler**
 
@@ -1061,8 +837,19 @@ In addition, C++ does not have support for various key libraries of Python's ML 
 
 ---
 
-### Post 58
-**r/MachineLearning** · score=435 · comments=46 · upvote_ratio=0.99 · age=339d · [permalink](https://reddit.com/r/MachineLearning/comments/1lhtkr4/p_i_made_a_website_to_visualize_machine_learning/)
+### Post 33
+**r/MachineLearning** · score=441 · comments=128 · upvote_ratio=0.97 · age=1553d · [permalink](https://reddit.com/r/MachineLearning/comments/t04ekm/d_whats_hot_for_machine_learning_research_in_2022/)
+
+**[D] What's hot for Machine Learning Research in 2022?**
+
+Which of the sub-fields/approaches, application areas are expected to gain much attention (pun unintended) this year in the academia?
+
+PS: Please don't shy away from suggesting anything that you think or know could be the trending research topic in ML, it is quite likely that what you know can be relatively unknown to many of us here :)
+
+---
+
+### Post 34
+**r/MachineLearning** · score=440 · comments=46 · upvote_ratio=0.99 · age=339d · [permalink](https://reddit.com/r/MachineLearning/comments/1lhtkr4/p_i_made_a_website_to_visualize_machine_learning/)
 
 **[P] I made a website to visualize machine learning algorithms + derive math from scratch**
 
@@ -1079,19 +866,8 @@ I would love to create a community. Please leave any questions below; I will hap
 
 ---
 
-### Post 59
-**r/MachineLearning** · score=434 · comments=128 · upvote_ratio=0.97 · age=1553d · [permalink](https://reddit.com/r/MachineLearning/comments/t04ekm/d_whats_hot_for_machine_learning_research_in_2022/)
-
-**[D] What's hot for Machine Learning Research in 2022?**
-
-Which of the sub-fields/approaches, application areas are expected to gain much attention (pun unintended) this year in the academia?
-
-PS: Please don't shy away from suggesting anything that you think or know could be the trending research topic in ML, it is quite likely that what you know can be relatively unknown to many of us here :)
-
----
-
-### Post 60
-**r/learnmachinelearning** · score=431 · comments=49 · upvote_ratio=0.98 · age=521d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1hjt0m2/tip_avoid_ibm_data_science_machine_learning_on/)
+### Post 35
+**r/learnmachinelearning** · score=432 · comments=49 · upvote_ratio=0.98 · age=521d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1hjt0m2/tip_avoid_ibm_data_science_machine_learning_on/)
 
 **Tip: Avoid IBM Data Science & Machine Learning on Coursera**
 
@@ -1111,8 +887,8 @@ I say this as someone with a BS in Chemistry, half an MS in CS, fairly proficien
 
 ---
 
-### Post 61
-**r/learnmachinelearning** · score=425 · comments=28 · upvote_ratio=0.97 · age=103d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r3xi5c/designing_machine_learning_systems_book_summary/)
+### Post 36
+**r/learnmachinelearning** · score=423 · comments=28 · upvote_ratio=0.97 · age=103d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r3xi5c/designing_machine_learning_systems_book_summary/)
 
 **'Designing Machine Learning Systems' Book Summary**
 
@@ -1120,8 +896,8 @@ Summary and book link : https://www.decodeai.in/designing-machine-learning-syste
 
 ---
 
-### Post 62
-**r/learnmachinelearning** · score=417 · comments=42 · upvote_ratio=0.93 · age=133d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qclstb/tensorflow_isnt_dead_its_just_becoming_the_cobol/)
+### Post 37
+**r/learnmachinelearning** · score=421 · comments=42 · upvote_ratio=0.93 · age=133d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qclstb/tensorflow_isnt_dead_its_just_becoming_the_cobol/)
 
 **TensorFlow isn't dead. It’s just becoming the COBOL of Machine Learning.**
 
@@ -1140,26 +916,8 @@ Am I wrong? Is anyone actually starting a greenfield GenAI project in raw Tensor
 
 ---
 
-### Post 63
-**r/MachineLearning** · score=387 · comments=67 · upvote_ratio=0.98 · age=2020d · [permalink](https://reddit.com/r/MachineLearning/comments/ju2em0/d_beyond_cuda_gpu_accelerated_python_for_machine/)
-
-**[D] Beyond CUDA: GPU Accelerated Python for Machine Learning on Cross-Vendor Graphics Cards Made Simple**
-
-(no body — link/image post)
-
----
-
-### Post 64
-**r/MachineLearning** · score=382 · comments=161 · upvote_ratio=0.95 · age=1884d · [permalink](https://reddit.com/r/MachineLearning/comments/mgf9tf/d_if_the_number_of_machine_learning_phd_graduate/)
-
-**[D] If the number of machine learning PhD graduate is increasing rapidly, wouldn't it get exponentially harder to be hired at machine learning related jobs without PhD?**
-
-It seems everyone wants to do machine learning these days and those who did PhD in machine learning is increasing rapidly. Wouldn't it get harder and harder to be employed in machine learning related jobs without PhD?
-
----
-
-### Post 65
-**r/learnmachinelearning** · score=382 · comments=150 · upvote_ratio=0.90 · age=641d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1f03vqa/why_is_python_the_most_widely_used_language_for/)
+### Post 38
+**r/learnmachinelearning** · score=384 · comments=150 · upvote_ratio=0.90 · age=641d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1f03vqa/why_is_python_the_most_widely_used_language_for/)
 
 **Why is Python the most widely used language for machine learning if it's so slow?**
 
@@ -1167,8 +925,8 @@ Considering that training machine learning models takes a lot of time and a lot 
 
 ---
 
-### Post 66
-**r/learnmachinelearning** · score=378 · comments=67 · upvote_ratio=0.92 · age=62d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1s43k3i/friend_recently_wrote_three_books_on_machine/)
+### Post 39
+**r/learnmachinelearning** · score=383 · comments=67 · upvote_ratio=0.92 · age=62d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1s43k3i/friend_recently_wrote_three_books_on_machine/)
 
 **Friend recently "wrote" three books on machine learning. I fear he is the future.**
 
@@ -1190,7 +948,16 @@ I fear that he might be the future. Since the field does contain a huge amount o
 
 ---
 
-### Post 67
+### Post 40
+**r/MachineLearning** · score=381 · comments=161 · upvote_ratio=0.95 · age=1884d · [permalink](https://reddit.com/r/MachineLearning/comments/mgf9tf/d_if_the_number_of_machine_learning_phd_graduate/)
+
+**[D] If the number of machine learning PhD graduate is increasing rapidly, wouldn't it get exponentially harder to be hired at machine learning related jobs without PhD?**
+
+It seems everyone wants to do machine learning these days and those who did PhD in machine learning is increasing rapidly. Wouldn't it get harder and harder to be employed in machine learning related jobs without PhD?
+
+---
+
+### Post 41
 **r/MachineLearning** · score=374 · comments=123 · upvote_ratio=0.95 · age=347d · [permalink](https://reddit.com/r/MachineLearning/comments/1lbct3w/d_machine_learning_like_many_other_popular_field/)
 
 **[D] Machine Learning, like many other popular field, has so many pseudo science people on social media**
@@ -1207,21 +974,8 @@ Edit: more examples: https://www.reddit.com/r/GoogleGeminiAI/s/VgavS8nUHJ
 
 ---
 
-### Post 68
-**r/MachineLearning** · score=374 · comments=85 · upvote_ratio=0.93 · age=2151d · [permalink](https://reddit.com/r/MachineLearning/comments/hmc9t4/d_160k_students_will_only_graduate_if_a_machine/)
-
-**[D] 160k+ students will only graduate if a machine learning model allows them to (FATML)**
-
-This is a somewhat absurd situation - due to coronavirus disruptions, high schools across the world will decide which students graduate and which ones do not using a model. This has some obvious implications on the ethical and fairness components of ML. I jump into this further on a slightly more technical level:
-
-[http://positivelysemidefinite.com/2020/06/160k-students.html](http://positivelysemidefinite.com/2020/06/160k-students.html)
-
-This is an absurd situation and I do not know how to escalate this further OR how to take this forward. Any feedback on the article would be appreciated. Any feedback on the next steps would be appreciated as well.
-
----
-
-### Post 69
-**r/MachineLearning** · score=374 · comments=77 · upvote_ratio=0.98 · age=2092d · [permalink](https://reddit.com/r/MachineLearning/comments/ilvkyi/d_nvidias_rtx_3000_series_and_direct_storage_for/)
+### Post 42
+**r/MachineLearning** · score=370 · comments=77 · upvote_ratio=0.98 · age=2092d · [permalink](https://reddit.com/r/MachineLearning/comments/ilvkyi/d_nvidias_rtx_3000_series_and_direct_storage_for/)
 
 **[D] Nvidia's RTX 3000 series and direct storage for Machine Learning**
 
@@ -1239,8 +993,21 @@ https://cdn.wccftech.com/wp-content/uploads/2020/09/geforce-rtx-30-series-rtx-io
 
 ---
 
-### Post 70
-**r/MachineLearning** · score=357 · comments=20 · upvote_ratio=0.97 · age=365d · [permalink](https://reddit.com/r/MachineLearning/comments/1kwxxv2/r_bloat_in_machine_learning_shared_libs_is_70/)
+### Post 43
+**r/MachineLearning** · score=369 · comments=85 · upvote_ratio=0.93 · age=2151d · [permalink](https://reddit.com/r/MachineLearning/comments/hmc9t4/d_160k_students_will_only_graduate_if_a_machine/)
+
+**[D] 160k+ students will only graduate if a machine learning model allows them to (FATML)**
+
+This is a somewhat absurd situation - due to coronavirus disruptions, high schools across the world will decide which students graduate and which ones do not using a model. This has some obvious implications on the ethical and fairness components of ML. I jump into this further on a slightly more technical level:
+
+[http://positivelysemidefinite.com/2020/06/160k-students.html](http://positivelysemidefinite.com/2020/06/160k-students.html)
+
+This is an absurd situation and I do not know how to escalate this further OR how to take this forward. Any feedback on the article would be appreciated. Any feedback on the next steps would be appreciated as well.
+
+---
+
+### Post 44
+**r/MachineLearning** · score=359 · comments=20 · upvote_ratio=0.97 · age=365d · [permalink](https://reddit.com/r/MachineLearning/comments/1kwxxv2/r_bloat_in_machine_learning_shared_libs_is_70/)
 
 **[R]  Bloat in machine learning shared libs is >70%**
 
@@ -1252,7 +1019,7 @@ Link to paper: [https://mlsys.org/virtual/2025/poster/3238](https://mlsys.org/vi
 
 ---
 
-### Post 71
+### Post 45
 **r/learnmachinelearning** · score=354 · comments=66 · upvote_ratio=0.98 · age=328d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1lqqe5b/1_month_of_studying_machine_learning/)
 
 **1 Month of Studying Machine Learning**
@@ -1276,8 +1043,8 @@ Open to any feedback or advice – thanks.
 
 ---
 
-### Post 72
-**r/MachineLearning** · score=350 · comments=94 · upvote_ratio=0.82 · age=2490d · [permalink](https://reddit.com/r/MachineLearning/comments/cl75du/anyone_can_learn_machine_learning_with_this_blog/)
+### Post 46
+**r/MachineLearning** · score=348 · comments=94 · upvote_ratio=0.82 · age=2490d · [permalink](https://reddit.com/r/MachineLearning/comments/cl75du/anyone_can_learn_machine_learning_with_this_blog/)
 
 **Anyone can learn Machine Learning with this blog, regardless of their educational background**
 
@@ -1295,8 +1062,8 @@ David Code (yes, that really is my last name--what are the odds, right? :-)
 
 ---
 
-### Post 73
-**r/MachineLearning** · score=341 · comments=116 · upvote_ratio=0.94 · age=1875d · [permalink](https://reddit.com/r/MachineLearning/comments/mmuyph/d_waymo_now_has_a_machine_learning_phd_as_its/)
+### Post 47
+**r/MachineLearning** · score=342 · comments=116 · upvote_ratio=0.94 · age=1875d · [permalink](https://reddit.com/r/MachineLearning/comments/mmuyph/d_waymo_now_has_a_machine_learning_phd_as_its/)
 
 **[D] Waymo now has a machine learning PhD as its co-CEO**
 
@@ -1314,8 +1081,49 @@ Read the full analysis here:
 
 ---
 
-### Post 74
-**r/learnmachinelearning** · score=340 · comments=54 · upvote_ratio=0.99 · age=456d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ixx095/help_me_crowdsource_a_machine_learning_roadmap/)
+### Post 48
+**r/learnmachinelearning** · score=342 · comments=271 · upvote_ratio=0.98 · age=2038d · [permalink](https://reddit.com/r/learnmachinelearning/comments/jiw1jd/code_marathon_for_writing_machine_learning_and/)
+
+**Code marathon for writing machine learning and deep learning code until Christmas**
+
+\-----MAJOR UPDATE GUYS-----After receiving so many messages and comments, putting the link again. Once you join the server you will have to do this, you will also read this in the welcome channel when you join:
+
+1. It will be really helpful if you can put a one liner here about yourself.
+2. What kind of projects you want to work on. Where you want to spend much of your time (for example I will be doing NLP).
+3. Post that you can message privately to people who have similar intertests or whom you want to make a group with.
+4. We will proceed with groups of 5-8 people.
+5. Once you have decided to make a group, please let the moderators know.We will create separate channel for you.
+6. After people are divided into groups you can either follow and standard blueprint that I am creating that I am interested in, you can create your own discussing it with your group, take from another group etc.We will try to keep weekly live streams where one person from a group will coding something live for others to learn and ask doubts.Inter and Intra group collaboration processes to be decided yet.Link: [https://discord.gg/EsrDePp](https://discord.gg/EsrDePp)
+
+&#x200B;
+
+\-----Original Post------Hi all, I am doing a code marathon for polishing my ML and DL skills. If you are a beginner and are done with some basic courses, this might be helpful for you. Some things you can expect from the marathon:
+
+* EDA on different datasets.
+* Preprocessing data for better performing models.
+* Experiments with plotting libraries and different mathematical graphs.
+* Simple statistics and probability experiments.
+* Traditional ML models from famous libraries like Scikit, Xgboost.
+* Experiments with Kaggle competitions.
+* Functions like backprop written using Numpy.
+* Deep neural nets trained on GCP/AWS.
+* E2E machine learning pipeline using Kubeflow on GCP/AWS.
+* and a lot more.
+
+Let me know if you want to tag along. I will create a discord server.
+
+Edit: Thanks guys for the response, I will share the discord details here. Planning to start this by 1st  Nov until Christmas. Also, I am looking for people to help with this, get in DMs if you have ideas.
+
+Edit2: Thanks guys for the overwhelming response. I was not expecting these many people being interested. I will create a discord server at night and have simple channels made for discussions and intros. I will work on a methodology on how to do this properly and better meanwhile, all suggestions are welcome. Will start coding on 1st of November. Really excited for this.
+
+Edit3: Hi guys, created this Discord channel: \[removed\] Feel free to join, there is nothing much there yet. Just introductions and collecting idea on how to do this better, frankly wasn't expecting these many responses. Feel think a little bit more about how to do this before we actually start coding form 1st Nov. Until then join the disco, Introduce yourselves. Happy learning!
+
+Edit4: Hi guys, We had a lot of people joining in so disabled the link for now. Will come up with some concrete processes first and then add more people soon. Thanks for all the response.
+
+---
+
+### Post 49
+**r/learnmachinelearning** · score=335 · comments=54 · upvote_ratio=0.99 · age=456d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ixx095/help_me_crowdsource_a_machine_learning_roadmap/)
 
 **HELP ME CROWD-SOURCE A MACHINE LEARNING ROADMAP - 2025**
 
@@ -1415,49 +1223,8 @@ Also all feedback is welcome.
 
 ---
 
-### Post 75
-**r/learnmachinelearning** · score=337 · comments=271 · upvote_ratio=0.98 · age=2038d · [permalink](https://reddit.com/r/learnmachinelearning/comments/jiw1jd/code_marathon_for_writing_machine_learning_and/)
-
-**Code marathon for writing machine learning and deep learning code until Christmas**
-
-\-----MAJOR UPDATE GUYS-----After receiving so many messages and comments, putting the link again. Once you join the server you will have to do this, you will also read this in the welcome channel when you join:
-
-1. It will be really helpful if you can put a one liner here about yourself.
-2. What kind of projects you want to work on. Where you want to spend much of your time (for example I will be doing NLP).
-3. Post that you can message privately to people who have similar intertests or whom you want to make a group with.
-4. We will proceed with groups of 5-8 people.
-5. Once you have decided to make a group, please let the moderators know.We will create separate channel for you.
-6. After people are divided into groups you can either follow and standard blueprint that I am creating that I am interested in, you can create your own discussing it with your group, take from another group etc.We will try to keep weekly live streams where one person from a group will coding something live for others to learn and ask doubts.Inter and Intra group collaboration processes to be decided yet.Link: [https://discord.gg/EsrDePp](https://discord.gg/EsrDePp)
-
-&#x200B;
-
-\-----Original Post------Hi all, I am doing a code marathon for polishing my ML and DL skills. If you are a beginner and are done with some basic courses, this might be helpful for you. Some things you can expect from the marathon:
-
-* EDA on different datasets.
-* Preprocessing data for better performing models.
-* Experiments with plotting libraries and different mathematical graphs.
-* Simple statistics and probability experiments.
-* Traditional ML models from famous libraries like Scikit, Xgboost.
-* Experiments with Kaggle competitions.
-* Functions like backprop written using Numpy.
-* Deep neural nets trained on GCP/AWS.
-* E2E machine learning pipeline using Kubeflow on GCP/AWS.
-* and a lot more.
-
-Let me know if you want to tag along. I will create a discord server.
-
-Edit: Thanks guys for the response, I will share the discord details here. Planning to start this by 1st  Nov until Christmas. Also, I am looking for people to help with this, get in DMs if you have ideas.
-
-Edit2: Thanks guys for the overwhelming response. I was not expecting these many people being interested. I will create a discord server at night and have simple channels made for discussions and intros. I will work on a methodology on how to do this properly and better meanwhile, all suggestions are welcome. Will start coding on 1st of November. Really excited for this.
-
-Edit3: Hi guys, created this Discord channel: \[removed\] Feel free to join, there is nothing much there yet. Just introductions and collecting idea on how to do this better, frankly wasn't expecting these many responses. Feel think a little bit more about how to do this before we actually start coding form 1st Nov. Until then join the disco, Introduce yourselves. Happy learning!
-
-Edit4: Hi guys, We had a lot of people joining in so disabled the link for now. Will come up with some concrete processes first and then add more people soon. Thanks for all the response.
-
----
-
-### Post 76
-**r/MachineLearning** · score=321 · comments=68 · upvote_ratio=0.92 · age=1417d · [permalink](https://reddit.com/r/MachineLearning/comments/vw8jtp/d_why_are_corgi_dogs_so_popular_in_machine/)
+### Post 50
+**r/MachineLearning** · score=319 · comments=68 · upvote_ratio=0.92 · age=1417d · [permalink](https://reddit.com/r/MachineLearning/comments/vw8jtp/d_why_are_corgi_dogs_so_popular_in_machine/)
 
 **[D] Why are Corgi dogs so popular in machine learning (especially in the image generation community)?**
 
@@ -1467,7 +1234,7 @@ https://preview.redd.it/b6vkxyb3xua91.png?width=1225&format=png&auto=webp&s=15d5
 
 ---
 
-### Post 77
+### Post 51
 **r/MachineLearning** · score=315 · comments=103 · upvote_ratio=0.89 · age=1978d · [permalink](https://reddit.com/r/MachineLearning/comments/kkwnn9/d_research_focused_machine_learning_subreddit/)
 
 **[D] Research Focused Machine Learning Sub-Reddit**
@@ -1480,8 +1247,8 @@ What are peoples thoughts here?
 
 ---
 
-### Post 78
-**r/MachineLearning** · score=314 · comments=105 · upvote_ratio=0.97 · age=2108d · [permalink](https://reddit.com/r/MachineLearning/comments/icdg66/d_prevalence_of_fakescam_conferences_in_machine/)
+### Post 52
+**r/MachineLearning** · score=315 · comments=105 · upvote_ratio=0.97 · age=2108d · [permalink](https://reddit.com/r/MachineLearning/comments/icdg66/d_prevalence_of_fakescam_conferences_in_machine/)
 
 **[D] Prevalence of fake/scam conferences in machine learning and related areas and their target audience**
 
@@ -1493,8 +1260,8 @@ I found a nice link which gives detailed information on how fake conferences ope
 
 ---
 
-### Post 79
-**r/MachineLearning** · score=311 · comments=155 · upvote_ratio=0.91 · age=1877d · [permalink](https://reddit.com/r/MachineLearning/comments/ml6u5u/p_how_i_built_a_25k_machine_learning_rig/)
+### Post 53
+**r/MachineLearning** · score=313 · comments=155 · upvote_ratio=0.91 · age=1877d · [permalink](https://reddit.com/r/MachineLearning/comments/ml6u5u/p_how_i_built_a_25k_machine_learning_rig/)
 
 **[P] How I built a €25K Machine Learning Rig**
 
@@ -1524,8 +1291,8 @@ Here's the build:
 
 ---
 
-### Post 80
-**r/MachineLearning** · score=302 · comments=95 · upvote_ratio=0.94 · age=1695d · [permalink](https://reddit.com/r/MachineLearning/comments/q277u6/d_feeling_overwhelmed_because_applying_machine/)
+### Post 54
+**r/MachineLearning** · score=301 · comments=95 · upvote_ratio=0.94 · age=1695d · [permalink](https://reddit.com/r/MachineLearning/comments/q277u6/d_feeling_overwhelmed_because_applying_machine/)
 
 **[D] Feeling overwhelmed because applying machine learning to real life problems is not trivial**
 
@@ -1539,8 +1306,8 @@ Have a nice day.
 
 ---
 
-### Post 81
-**r/learnmachinelearning** · score=299 · comments=137 · upvote_ratio=0.96 · age=598d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1fxqko8/the_ultimate_beginner_guide_to_machine_learning/)
+### Post 55
+**r/learnmachinelearning** · score=300 · comments=137 · upvote_ratio=0.96 · age=598d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1fxqko8/the_ultimate_beginner_guide_to_machine_learning/)
 
 **The Ultimate Beginner Guide to Machine Learning**
 
@@ -1555,24 +1322,8 @@ Update 01-03-2026: Added resources for Deployment and Testing
 
 ---
 
-### Post 82
-**r/MachineLearning** · score=294 · comments=268 · upvote_ratio=0.97 · age=1547d · [permalink](https://reddit.com/r/MachineLearning/comments/t55lbw/d_whats_your_favorite_unpopularforgotten_machine/)
-
-**[D] What's your favorite unpopular/forgotten Machine Learning method?**
-
-It seems there's a lot of attention (ha ha) on developing the most promising methods/models in Machine Learning, but there are a lot of less popular methods that fly under the radar or die out. I want to learn more about the nooks-and-crannies of ML techniques, so in this spirit I have a few questions for discussion!
-
-* What's your favorite **unpopular Machine Learning method**?
-* Are there any methods that you think **died out before they reached their full potential**?
-* Are there any **uncommon methods** you know of that are *really* good at a **very niche task**?
-* More generally, do you think there is a **lack of creativity in ML** right now with respect to big-picture thinking? I.e. everyone is too focused on improving current models to publish something (publish or perish) at the cost of unfound paradigm shifts?
-
-I don't really know where this discussion could go, just wanted to see what everyone had to say :)
-
----
-
-### Post 83
-**r/learnmachinelearning** · score=290 · comments=71 · upvote_ratio=0.92 · age=333d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ln29t4/handson_machine_learning_with_scikitlearn_keras/)
+### Post 56
+**r/learnmachinelearning** · score=297 · comments=71 · upvote_ratio=0.92 · age=333d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ln29t4/handson_machine_learning_with_scikitlearn_keras/)
 
 **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow**
 
@@ -1588,8 +1339,24 @@ If you’re someone who learns best by doing, and wants to understand not only *
 
 ---
 
-### Post 84
-**r/MachineLearning** · score=289 · comments=188 · upvote_ratio=0.83 · age=2348d · [permalink](https://reddit.com/r/MachineLearning/comments/eeebni/d_reproducibility_is_the_wrong_objective_for/)
+### Post 57
+**r/MachineLearning** · score=295 · comments=268 · upvote_ratio=0.97 · age=1547d · [permalink](https://reddit.com/r/MachineLearning/comments/t55lbw/d_whats_your_favorite_unpopularforgotten_machine/)
+
+**[D] What's your favorite unpopular/forgotten Machine Learning method?**
+
+It seems there's a lot of attention (ha ha) on developing the most promising methods/models in Machine Learning, but there are a lot of less popular methods that fly under the radar or die out. I want to learn more about the nooks-and-crannies of ML techniques, so in this spirit I have a few questions for discussion!
+
+* What's your favorite **unpopular Machine Learning method**?
+* Are there any methods that you think **died out before they reached their full potential**?
+* Are there any **uncommon methods** you know of that are *really* good at a **very niche task**?
+* More generally, do you think there is a **lack of creativity in ML** right now with respect to big-picture thinking? I.e. everyone is too focused on improving current models to publish something (publish or perish) at the cost of unfound paradigm shifts?
+
+I don't really know where this discussion could go, just wanted to see what everyone had to say :)
+
+---
+
+### Post 58
+**r/MachineLearning** · score=290 · comments=188 · upvote_ratio=0.83 · age=2348d · [permalink](https://reddit.com/r/MachineLearning/comments/eeebni/d_reproducibility_is_the_wrong_objective_for/)
 
 **[D] "Reproducibility is the wrong objective for Machine Learning. Reproducibility is key for science, but ML is not a science."**
 
@@ -1611,8 +1378,19 @@ I thought I would start a discussion on the merits of reproducibility and reflec
 
 ---
 
-### Post 85
-**r/learnmachinelearning** · score=289 · comments=54 · upvote_ratio=0.90 · age=49d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sfwun4/day_1_machine_learning/)
+### Post 59
+**r/learnmachinelearning** · score=287 · comments=38 · upvote_ratio=0.99 · age=144d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q2myl6/hands_on_machine_learning_with_scikitlearn_and/)
+
+**Hands on machine learning with scikit-learn and pytorch**
+
+Hi,
+
+So I wanted to start learning ML and wanted to know if this book is worth it, any other suggestions and resources would be helpful
+
+---
+
+### Post 60
+**r/learnmachinelearning** · score=286 · comments=54 · upvote_ratio=0.90 · age=49d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sfwun4/day_1_machine_learning/)
 
 **Day 1 Machine Learning :**
 
@@ -1632,19 +1410,8 @@ I learnt :
 
 ---
 
-### Post 86
-**r/learnmachinelearning** · score=286 · comments=38 · upvote_ratio=0.99 · age=144d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q2myl6/hands_on_machine_learning_with_scikitlearn_and/)
-
-**Hands on machine learning with scikit-learn and pytorch**
-
-Hi,
-
-So I wanted to start learning ML and wanted to know if this book is worth it, any other suggestions and resources would be helpful
-
----
-
-### Post 87
-**r/MachineLearning** · score=281 · comments=95 · upvote_ratio=0.87 · age=1424d · [permalink](https://reddit.com/r/MachineLearning/comments/vqg3mn/d_do_you_think_there_is_too_much_development_in/)
+### Post 61
+**r/MachineLearning** · score=279 · comments=95 · upvote_ratio=0.87 · age=1424d · [permalink](https://reddit.com/r/MachineLearning/comments/vqg3mn/d_do_you_think_there_is_too_much_development_in/)
 
 **[D] Do you think there is too much development in Machine Learning?**
 
@@ -1654,27 +1421,8 @@ What do you think about this?
 
 ---
 
-### Post 88
-**r/MachineLearning** · score=272 · comments=130 · upvote_ratio=0.82 · age=2518d · [permalink](https://reddit.com/r/MachineLearning/comments/c9n1u2/d_is_machine_learnings_killer_app_totalitarian/)
-
-**[D] Is machine learning's killer app totalitarian surveillance and oppression?**
-
-listening to the planet money episode on the plight of the Uighur people:
-
-[https://twitter.com/planetmoney/status/1147240518411309056](https://twitter.com/planetmoney/status/1147240518411309056)
-
-&#x200B;
-
-In the Uighur region every home is bugged, every apartment building filled with cameras, every citizen's face recorded from every angle in every expression, all DNA recorded, every interaction recorded and NLP used to extract risk for being a dissident.  These databases then restrict ability to do anything or go anywhere, and will put you in a concentration camp if your score is too bad.
-
-&#x200B;
-
-Maybe google have done some cool things with ML, but my impression is that globally this is 90% being used for utter totalitarian evil.
-
----
-
-### Post 89
-**r/learnmachinelearning** · score=271 · comments=22 · upvote_ratio=0.97 · age=150d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pxsyyc/a_machine_learning_library_from_scratch_in_python/)
+### Post 62
+**r/learnmachinelearning** · score=274 · comments=22 · upvote_ratio=0.97 · age=150d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pxsyyc/a_machine_learning_library_from_scratch_in_python/)
 
 **A Machine Learning library from scratch in Python (no NumPy, no dependencies) - SmolML**
 
@@ -1707,8 +1455,27 @@ Please let me know what you think! :)
 
 ---
 
-### Post 90
-**r/MachineLearning** · score=270 · comments=202 · upvote_ratio=0.98 · age=1686d · [permalink](https://reddit.com/r/MachineLearning/comments/q86kqn/d_what_are_some_ideas_that_are_hyped_up_in/)
+### Post 63
+**r/MachineLearning** · score=273 · comments=130 · upvote_ratio=0.82 · age=2518d · [permalink](https://reddit.com/r/MachineLearning/comments/c9n1u2/d_is_machine_learnings_killer_app_totalitarian/)
+
+**[D] Is machine learning's killer app totalitarian surveillance and oppression?**
+
+listening to the planet money episode on the plight of the Uighur people:
+
+[https://twitter.com/planetmoney/status/1147240518411309056](https://twitter.com/planetmoney/status/1147240518411309056)
+
+&#x200B;
+
+In the Uighur region every home is bugged, every apartment building filled with cameras, every citizen's face recorded from every angle in every expression, all DNA recorded, every interaction recorded and NLP used to extract risk for being a dissident.  These databases then restrict ability to do anything or go anywhere, and will put you in a concentration camp if your score is too bad.
+
+&#x200B;
+
+Maybe google have done some cool things with ML, but my impression is that globally this is 90% being used for utter totalitarian evil.
+
+---
+
+### Post 64
+**r/MachineLearning** · score=267 · comments=202 · upvote_ratio=0.98 · age=1686d · [permalink](https://reddit.com/r/MachineLearning/comments/q86kqn/d_what_are_some_ideas_that_are_hyped_up_in/)
 
 **[D] What are some ideas that are hyped up in machine learning research but don't actually get used in industry (and vice versa)?**
 
@@ -1716,7 +1483,7 @@ I was attending a talk by someone who was studying differential privacy and at s
 
 ---
 
-### Post 91
+### Post 65
 **r/MachineLearning** · score=265 · comments=84 · upvote_ratio=0.95 · age=555d · [permalink](https://reddit.com/r/MachineLearning/comments/1gujfj2/d_whats_the_most_surprising_or_counterintuitive/)
 
 **[D] What’s the most surprising or counterintuitive insight you’ve learned about machine learning recently?**
@@ -1725,8 +1492,8 @@ ML often challenges assumptions. What’s something you learned that flipped you
 
 ---
 
-### Post 92
-**r/learnmachinelearning** · score=265 · comments=67 · upvote_ratio=0.98 · age=102d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r4gbed/statistical_learning_or_machine_learning_first/)
+### Post 66
+**r/learnmachinelearning** · score=264 · comments=67 · upvote_ratio=0.98 · age=102d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r4gbed/statistical_learning_or_machine_learning_first/)
 
 **Statistical Learning Or Machine Learning first?**
 
@@ -1734,8 +1501,8 @@ ML often challenges assumptions. What’s something you learned that flipped you
 
 ---
 
-### Post 93
-**r/learnmachinelearning** · score=260 · comments=20 · upvote_ratio=0.99 · age=130d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qf6l1j/im_working_on_an_animated_series_to_visualize_the/)
+### Post 67
+**r/learnmachinelearning** · score=264 · comments=20 · upvote_ratio=0.99 · age=130d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qf6l1j/im_working_on_an_animated_series_to_visualize_the/)
 
 **I’m working on an animated series to visualize the math behind Machine Learning (Manim)**
 
@@ -1761,8 +1528,8 @@ I am currently scripting the next few episodes (covering Vectors and Dot Product
 
 ---
 
-### Post 94
-**r/MachineLearning** · score=259 · comments=134 · upvote_ratio=0.94 · age=2712d · [permalink](https://reddit.com/r/MachineLearning/comments/a8xjh0/d_im_tired_of_reading_resultsoriented_papers_what/)
+### Post 68
+**r/MachineLearning** · score=261 · comments=134 · upvote_ratio=0.94 · age=2712d · [permalink](https://reddit.com/r/MachineLearning/comments/a8xjh0/d_im_tired_of_reading_resultsoriented_papers_what/)
 
 **[D] I'm tired of reading results-oriented papers. What are good papers or sources of papers more focused on the emerging theory of machine learning?**
 
@@ -1772,8 +1539,8 @@ Any advice on specific papers or sources of papers that would meet these needs?
 
 ---
 
-### Post 95
-**r/MachineLearning** · score=259 · comments=67 · upvote_ratio=0.95 · age=1212d · [permalink](https://reddit.com/r/MachineLearning/comments/10pu9eh/d_have_researchers_given_up_on_traditional/)
+### Post 69
+**r/MachineLearning** · score=254 · comments=67 · upvote_ratio=0.95 · age=1212d · [permalink](https://reddit.com/r/MachineLearning/comments/10pu9eh/d_have_researchers_given_up_on_traditional/)
 
 **[D] Have researchers given up on traditional machine learning methods?**
 
@@ -1787,8 +1554,8 @@ I think “have given up" was poorly phrased. What I really meant to say was, ar
 
 ---
 
-### Post 96
-**r/learnmachinelearning** · score=252 · comments=134 · upvote_ratio=0.95 · age=334d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1llocs2/58_years_old_and_struggling_with_machine_learning/)
+### Post 70
+**r/learnmachinelearning** · score=250 · comments=134 · upvote_ratio=0.95 · age=334d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1llocs2/58_years_old_and_struggling_with_machine_learning/)
 
 **58 years old and struggling with Machine Learning and AI; Feeling overwhelmed, what should I do?**
 
@@ -1806,8 +1573,8 @@ Thanks in advance, I appreciate any help!
 
 ---
 
-### Post 97
-**r/MachineLearning** · score=251 · comments=149 · upvote_ratio=0.95 · age=2809d · [permalink](https://reddit.com/r/MachineLearning/comments/9gln57/r_i_recently_learned_via_davidduvenauds_interview/)
+### Post 71
+**r/MachineLearning** · score=249 · comments=149 · upvote_ratio=0.95 · age=2809d · [permalink](https://reddit.com/r/MachineLearning/comments/9gln57/r_i_recently_learned_via_davidduvenauds_interview/)
 
 **[R] "I recently learned via @DavidDuvenaud's interview on @TlkngMchns that the de facto bar for admission into machine learning grad school at @UofT is a paper at a top conference like NIPS or ICML."**
 
@@ -1817,8 +1584,8 @@ Just something to consider when applying to grad school these days. UofT isn't t
 
 ---
 
-### Post 98
-**r/MachineLearning** · score=245 · comments=68 · upvote_ratio=0.93 · age=374d · [permalink](https://reddit.com/r/MachineLearning/comments/1kph8k7/d_has_a_research_field_ever_been_as_saturated_or/)
+### Post 72
+**r/MachineLearning** · score=244 · comments=68 · upvote_ratio=0.93 · age=374d · [permalink](https://reddit.com/r/MachineLearning/comments/1kph8k7/d_has_a_research_field_ever_been_as_saturated_or/)
 
 **[D] Has a research field ever been as saturated or competitive as Machine Learning in 2025?**
 
@@ -1834,7 +1601,7 @@ Saturated might be the wrong word, but machine learning as a research field is c
 
 ---
 
-### Post 99
+### Post 73
 **r/learnmachinelearning** · score=244 · comments=181 · upvote_ratio=0.97 · age=1090d · [permalink](https://reddit.com/r/learnmachinelearning/comments/13y4rzn/are_there_any_books_i_should_read_to_learn/)
 
 **Are there any books I should read to learn machine learning from scratch?**
@@ -1843,8 +1610,17 @@ I saw a 6 years old post about how to learn machine learning on r/MachineLearnin
 
 ---
 
-### Post 100
-**r/MachineLearning** · score=239 · comments=94 · upvote_ratio=0.92 · age=1711d · [permalink](https://reddit.com/r/MachineLearning/comments/pre6dw/d_why_is_facebook_putting_so_much_into_machine/)
+### Post 74
+**r/MachineLearning** · score=240 · comments=66 · upvote_ratio=0.94 · age=755d · [permalink](https://reddit.com/r/MachineLearning/comments/1cidsz7/d_why_do_juniors_undergraduates_or_first_to/)
+
+**[D] Why do juniors (undergraduates or first- to second-year PhD students) have so many papers at major machine learning conferences like ICML, ICLR, NeurIPS, etc.?**
+
+Hello everyone, today the ICML results are out, congratulations to all those who have papers accepted here. I'm not an academic myself, but sometimes I read papers at these conferences for work, and it's really interesting. I just have a question: why do juniors have so many papers at these conferences? I thought this was something you would have to learn throughout your 5 years of PhD and almost only achieve in the final years of your PhD. Furthermore, I've heard that to get into top PhD programs in the US, you need to have some papers beforehand. So, if a junior can publish papers early like that, why do they have to spend 5 long years pursuing a PhD?
+
+---
+
+### Post 75
+**r/MachineLearning** · score=240 · comments=94 · upvote_ratio=0.92 · age=1711d · [permalink](https://reddit.com/r/MachineLearning/comments/pre6dw/d_why_is_facebook_putting_so_much_into_machine/)
 
 **[D] Why is Facebook putting so much into Machine Learning relative to its business needs?**
 
@@ -1854,17 +1630,8 @@ What incentive is there for FB to put this much into ML, when most of their prof
 
 ---
 
-### Post 101
-**r/MachineLearning** · score=238 · comments=66 · upvote_ratio=0.94 · age=755d · [permalink](https://reddit.com/r/MachineLearning/comments/1cidsz7/d_why_do_juniors_undergraduates_or_first_to/)
-
-**[D] Why do juniors (undergraduates or first- to second-year PhD students) have so many papers at major machine learning conferences like ICML, ICLR, NeurIPS, etc.?**
-
-Hello everyone, today the ICML results are out, congratulations to all those who have papers accepted here. I'm not an academic myself, but sometimes I read papers at these conferences for work, and it's really interesting. I just have a question: why do juniors have so many papers at these conferences? I thought this was something you would have to learn throughout your 5 years of PhD and almost only achieve in the final years of your PhD. Furthermore, I've heard that to get into top PhD programs in the US, you need to have some papers beforehand. So, if a junior can publish papers early like that, why do they have to spend 5 long years pursuing a PhD?
-
----
-
-### Post 102
-**r/MachineLearning** · score=235 · comments=132 · upvote_ratio=0.98 · age=1368d · [permalink](https://reddit.com/r/MachineLearning/comments/x05d1e/d_what_are_some_dead_ideas_in_machine_learning_or/)
+### Post 76
+**r/MachineLearning** · score=236 · comments=132 · upvote_ratio=0.98 · age=1368d · [permalink](https://reddit.com/r/MachineLearning/comments/x05d1e/d_what_are_some_dead_ideas_in_machine_learning_or/)
 
 **[D] What are some dead ideas in machine learning or machine learning textbooks?**
 
@@ -1874,8 +1641,8 @@ Can someone in this field point out some algorithms/ideas that are basically dea
 
 ---
 
-### Post 103
-**r/MachineLearning** · score=232 · comments=70 · upvote_ratio=0.92 · age=1371d · [permalink](https://reddit.com/r/MachineLearning/comments/wx7rw5/dnmudge_learned_that_twitter_had_never_acquired/)
+### Post 77
+**r/MachineLearning** · score=231 · comments=70 · upvote_ratio=0.92 · age=1371d · [permalink](https://reddit.com/r/MachineLearning/comments/wx7rw5/dnmudge_learned_that_twitter_had_never_acquired/)
 
 **[D][N]"Mudge learned that Twitter had never acquired proper legal rights to training material used to build Twitter's key Machine Learning models. The Machine Learning models at issue were some of the core models running the company's most basic products, like which Tweets to show each user."**
 
@@ -1903,8 +1670,8 @@ https://www.washingtonpost.com/technology/interactive/2022/twitter-whistleblower
 
 ---
 
-### Post 104
-**r/learnmachinelearning** · score=223 · comments=46 · upvote_ratio=0.93 · age=67d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rzjnds/day_1_machine_learning/)
+### Post 78
+**r/learnmachinelearning** · score=226 · comments=46 · upvote_ratio=0.93 · age=67d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rzjnds/day_1_machine_learning/)
 
 **Day 1 Machine Learning**
 
@@ -1920,8 +1687,8 @@ I will be posting daily here from today .
 
 ---
 
-### Post 105
-**r/learnmachinelearning** · score=223 · comments=69 · upvote_ratio=0.98 · age=356d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1l3sw6u/mathheavy_machine_learning_book_with_exercises/)
+### Post 79
+**r/learnmachinelearning** · score=221 · comments=69 · upvote_ratio=0.98 · age=356d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1l3sw6u/mathheavy_machine_learning_book_with_exercises/)
 
 **Math-heavy Machine Learning book with exercises**
 
@@ -1932,17 +1699,8 @@ Any recommendations would be much appreciated, and I want to wish everyone a gre
 
 ---
 
-### Post 106
-**r/deeplearning** · score=222 · comments=13 · upvote_ratio=0.98 · age=1682d · [permalink](https://reddit.com/r/deeplearning/comments/qasw2b/how_to_confuse_machine_learning/)
-
-**How to confuse machine learning**
-
-(no body — link/image post)
-
----
-
-### Post 107
-**r/learnmachinelearning** · score=217 · comments=28 · upvote_ratio=0.98 · age=275d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mzkkwt/2_months_of_studying_machine_learning/)
+### Post 80
+**r/learnmachinelearning** · score=220 · comments=28 · upvote_ratio=0.98 · age=275d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mzkkwt/2_months_of_studying_machine_learning/)
 
 **2 Months of Studying Machine Learning**
 
@@ -1967,7 +1725,22 @@ Thanks For reading, See ya Next month
 
 ---
 
-### Post 108
+### Post 81
+**r/MachineLearning** · score=217 · comments=107 · upvote_ratio=0.84 · age=1630d · [permalink](https://reddit.com/r/MachineLearning/comments/rcttt3/d_the_carbon_footprint_of_machine_learning/)
+
+**[D] The Carbon Footprint of Machine Learning**
+
+**The energy costs of AI have risen 300,000-fold between 2012 and 2018 and the focus on large language models like GPT-3 will make this worse** Reducing the carbon footprint has become a critical need for the AI community - are huge models the best way forward?
+
+Blog Link: [https://kv-emptypages.blogspot.com/2021/11/the-carbon-footprint-of-machine-learning.html](https://kv-emptypages.blogspot.com/2021/11/the-carbon-footprint-of-machine-learning.html)
+
+&#x200B;
+
+[The outlook for ML training costs - Source: Ark Investments LLC](https://preview.redd.it/v00jb73yll481.png?width=1660&format=png&auto=webp&s=c6880a49aa3453c0ae8f8a0d9b76b826299493aa)
+
+---
+
+### Post 82
 **r/MachineLearning** · score=216 · comments=106 · upvote_ratio=0.91 · age=1524d · [permalink](https://reddit.com/r/MachineLearning/comments/tnmx1h/d_should_expert_opinion_be_a_bigger_part_of_the/)
 
 **[D] Should expert opinion be a bigger part of the Machine Learning world?**
@@ -1989,8 +1762,8 @@ I know that ultimately a lot of these questions can simply boil down to statisti
 
 ---
 
-### Post 109
-**r/MachineLearning** · score=213 · comments=149 · upvote_ratio=0.76 · age=2793d · [permalink](https://reddit.com/r/MachineLearning/comments/9l7j46/d_why_do_machine_learning_papers_have_such/)
+### Post 83
+**r/MachineLearning** · score=215 · comments=149 · upvote_ratio=0.76 · age=2793d · [permalink](https://reddit.com/r/MachineLearning/comments/9l7j46/d_why_do_machine_learning_papers_have_such/)
 
 **[D] Why do machine learning papers have such terrible math (or is it just me)?**
 
@@ -2017,8 +1790,8 @@ I seriously could not continue anymore with this paper. My advisor warned me som
 
 ---
 
-### Post 110
-**r/MachineLearning** · score=212 · comments=155 · upvote_ratio=0.93 · age=663d · [permalink](https://reddit.com/r/MachineLearning/comments/1eifnvj/d_what_is_the_hardest_thing_as_a_machine_learning/)
+### Post 84
+**r/MachineLearning** · score=214 · comments=155 · upvote_ratio=0.93 · age=663d · [permalink](https://reddit.com/r/MachineLearning/comments/1eifnvj/d_what_is_the_hardest_thing_as_a_machine_learning/)
 
 **[D] what is the hardest thing as a machine learning engineer**
 
@@ -2026,22 +1799,7 @@ I have just begun my journey into machine learning. For practice, I obtain data 
 
 ---
 
-### Post 111
-**r/MachineLearning** · score=212 · comments=107 · upvote_ratio=0.84 · age=1630d · [permalink](https://reddit.com/r/MachineLearning/comments/rcttt3/d_the_carbon_footprint_of_machine_learning/)
-
-**[D] The Carbon Footprint of Machine Learning**
-
-**The energy costs of AI have risen 300,000-fold between 2012 and 2018 and the focus on large language models like GPT-3 will make this worse** Reducing the carbon footprint has become a critical need for the AI community - are huge models the best way forward?
-
-Blog Link: [https://kv-emptypages.blogspot.com/2021/11/the-carbon-footprint-of-machine-learning.html](https://kv-emptypages.blogspot.com/2021/11/the-carbon-footprint-of-machine-learning.html)
-
-&#x200B;
-
-[The outlook for ML training costs - Source: Ark Investments LLC](https://preview.redd.it/v00jb73yll481.png?width=1660&format=png&auto=webp&s=c6880a49aa3453c0ae8f8a0d9b76b826299493aa)
-
----
-
-### Post 112
+### Post 85
 **r/learnmachinelearning** · score=211 · comments=61 · upvote_ratio=0.94 · age=319d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1lyjqf8/my_machine_is_not_learning/)
 
 **My machine is not learning,**
@@ -2050,8 +1808,8 @@ Best practice to optimize data and measure accuracy, inputs appreciated
 
 ---
 
-### Post 113
-**r/MachineLearning** · score=206 · comments=12 · upvote_ratio=0.97 · age=143d · [permalink](https://reddit.com/r/MachineLearning/comments/1q3rxa3/d_my_machine_learning_research_notes_15_years_of/)
+### Post 86
+**r/MachineLearning** · score=203 · comments=12 · upvote_ratio=0.97 · age=143d · [permalink](https://reddit.com/r/MachineLearning/comments/1q3rxa3/d_my_machine_learning_research_notes_15_years_of/)
 
 **[D] My Machine learning research notes: 15 years of continuous writing and 8.8k GitHub stars!**
 
@@ -2061,94 +1819,8 @@ Check it out here: [https://github.com/roboticcam/machine-learning-notes](https:
 
 ---
 
-### Post 114
-**r/learnmachinelearning** · score=203 · comments=50 · upvote_ratio=0.82 · age=273d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1n1cxy3/machine_learning_is_not_a_getrichquick_scheme/)
-
-**Machine Learning Is Not a Get-Rich-Quick Scheme (Sorry to Disappoint)**
-
-**You Want to Learn Machine Learning? Good Luck, and Also Why?**
-
-Every few weeks, someone tells me they’re going to "get into machine learning" usually in the same tone someone might use to say they're getting into CrossFit or zumba dance. It’s trendy. It’s lucrative. Every now and then, someone posts a screenshot of a six-figure salary offer for an ML engineer, and suddenly everyone wants to be Matt Deitke.([link](https://www.nytimes.com/2025/07/31/technology/ai-researchers-nba-stars.html))
-
-And I get it. On paper, it sounds wonderful. You too can become a machine learning expert in *just* 60 days, with this roadmap, that Coursera playlist, and some caffeine-induced optimism. The tech equivalent of an infomercial: “In just two months, you can absorb decades of research, theory, practice, and sheer statistical trauma. No prior experience needed!”
-
-But let’s pause for a moment. Do you really think you can condense what took others entire PhDs, thousands of hours, and minor existential breakdowns... into your next quarterly goal?
-
-If you're in it for a quick paycheck, allow me to burst that bubble with all the gentleness of a brick.
-
-The truth is less glamorous. This field is crowded. Cutthroat, even. And if you’re self-taught without a formal background, your odds shrink faster than your motivation on week three of learning linear algebra. Add to that the fact that the field mutates faster than a chameleon changing colors, new models, new frameworks, new buzzwords. It’s exhausting just trying to keep up.
-
-Still here? Still eager? Okay, I have two questions for you. They're not multiple choice.
-
-1. **Why do you want to learn machine learning?**
-2. **How badly do you want it?**
-
-If your answers make you wince or reach for ChatGPT to draft them for you then no, you don’t want it badly enough. Because here’s what happens when your *why* and *how* are strong: you get obsessed. Not in a “I’m going to make an app” way, but in a “I haven’t spoken to another human in 48 hours because I’m debugging backpropagation” way.
-
-At that point, motivation doesn’t matter. Teachers don’t matter. Books? Optional. You’ll figure it out. The work becomes compulsive. And if your *why* is flimsy? You’ll burn out faster than your GPU on a rogue infinite loop.
-
-# The Path You Take Depends on What You Want
-
-There are two kinds of learners:
-
-* **Type A** wants to build a career in ML. You’ll need patience. Maybe even therapy. It’s a long, often lonely road. There’s no defined ETA, just that gut-level certainty that this is what you want to do.
-* **Type B** has a problem to solve. Great! You don’t need to become the next Andrew Ng. Just learn what’s relevant, skip the math-heavy rabbit holes, and get to your solution.
-
-Let me give you an analogy.
-
-If you just need to get from point A to point B, call a taxi. If you want to *drive* the car, you don’t have to become a mechanic just learn to steer. But if you want to *build* the car from scratch, you’ll need to understand the engine, the wiring, the weird sound it makes when you brake, everything.
-
-Machine learning is the same.
-
-* Need a quick solution? Hire someone.
-* Want to build stuff with ML without diving too deep into the math? Learn the frameworks.
-* Want total mastery? Be prepared to study everything from the ground up.
-
-# Top-Down vs. Bottom-Up
-
-A math background helps, sure. But it’s not essential.
-
-You can start with tools scikit-learn, TensorFlow, PyTorch. Get your hands dirty. Build an intuition. Then dive into the math to patch the gaps and reinforce your understanding.
-
-Others go the other way: math first, models later. Linear algebra, calculus, probability then ML.
-
-Neither approach is *wrong*. Try both. See which one doesn’t make you cry.
-
-Apply the **Pareto Principle**: Find the core 20% of concepts that power 80% of ML. Learn those first. The rest will come, like it or not.
-
-# How to Learn (and Remember) Anything
-
-Now, one of the best videos I’ve watched on learning (and I watch a lot of these when procrastinating) is by Justin Sung: *How to Remember Everything You Read*.
-
-He introduces two stages:
-
-* **Consumption** – where you take in new information.
-* **Digestion** – where you actually understand and retain it.
-
-Most people never digest. They just hoard knowledge like squirrels on Adderall, assuming that the more they consume, the smarter they’ll be. But it’s not about how much goes in. It’s about how much *sticks*.
-
-Justin breaks it down with a helpful acronym: **PACER**.
-
-* **P – Procedural**: Learning by doing. You don’t learn to ride a bike by reading about it.
-* **A – Analogous**: Relating new knowledge to what you already know. E.g., electricity is like water in pipes.
-* **C – Conceptual**: Understanding the *why* and *how*. These are your mental models.
-* **E – Evidence**: The proof that something is real. Why believe smoking causes cancer? Because…data.
-* **R – Reference**: Things you just need to look up occasionally. Like a phone number.
-
-If you can label the kind of knowledge you're dealing with, you’ll know what to *do* with it. Most people try to remember everything the same way. That’s like trying to eat soup with a fork.
-
-# Final Thoughts (Before You Buy Yet Another Udemy Course)
-
-Machine learning isn’t for everyone and that’s fine. But if you want it badly enough, and for the right reasons, then start small, stay curious, and don’t let the hype get to your head.
-
-You don’t need to be a genius. But you do need to be obsessed.
-
-And maybe keep a helmet nearby for when the learning curve punches you in the face.
-
----
-
-### Post 115
-**r/learnmachinelearning** · score=202 · comments=57 · upvote_ratio=0.86 · age=46d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sinh6s/day_4_of_machine_learning/)
+### Post 87
+**r/learnmachinelearning** · score=203 · comments=57 · upvote_ratio=0.86 · age=46d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sinh6s/day_4_of_machine_learning/)
 
 **Day 4 of Machine Learning :**
 
@@ -2166,7 +1838,7 @@ I think I should spend more time understanding the concepts.
 
 ---
 
-### Post 116
+### Post 88
 **r/MachineLearning** · score=200 · comments=16 · upvote_ratio=0.97 · age=151d · [permalink](https://reddit.com/r/MachineLearning/comments/1px1agd/d_rmachinelearning_a_year_in_review/)
 
 **[D] r/MachineLearning - a year in review**
@@ -2351,8 +2023,8 @@ The field remained unsettled on whether [Vision Transformers have won in Compute
 
 ---
 
-### Post 117
-**r/MachineLearning** · score=198 · comments=56 · upvote_ratio=0.95 · age=555d · [permalink](https://reddit.com/r/MachineLearning/comments/1gujge8/d_whats_a_machine_learning_paper_or_research/)
+### Post 89
+**r/MachineLearning** · score=196 · comments=56 · upvote_ratio=0.95 · age=555d · [permalink](https://reddit.com/r/MachineLearning/comments/1gujge8/d_whats_a_machine_learning_paper_or_research/)
 
 **[D] What’s a machine learning paper or research breakthrough from the last year that everyone should know about?**
 
@@ -2360,8 +2032,94 @@ Share a paper or idea that really stood out to you and why it matters to the fie
 
 ---
 
-### Post 118
-**r/learnmachinelearning** · score=191 · comments=79 · upvote_ratio=0.90 · age=425d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1jlvycq/machine_learning_engineer_with_phd_resume_review/)
+### Post 90
+**r/learnmachinelearning** · score=196 · comments=50 · upvote_ratio=0.82 · age=273d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1n1cxy3/machine_learning_is_not_a_getrichquick_scheme/)
+
+**Machine Learning Is Not a Get-Rich-Quick Scheme (Sorry to Disappoint)**
+
+**You Want to Learn Machine Learning? Good Luck, and Also Why?**
+
+Every few weeks, someone tells me they’re going to "get into machine learning" usually in the same tone someone might use to say they're getting into CrossFit or zumba dance. It’s trendy. It’s lucrative. Every now and then, someone posts a screenshot of a six-figure salary offer for an ML engineer, and suddenly everyone wants to be Matt Deitke.([link](https://www.nytimes.com/2025/07/31/technology/ai-researchers-nba-stars.html))
+
+And I get it. On paper, it sounds wonderful. You too can become a machine learning expert in *just* 60 days, with this roadmap, that Coursera playlist, and some caffeine-induced optimism. The tech equivalent of an infomercial: “In just two months, you can absorb decades of research, theory, practice, and sheer statistical trauma. No prior experience needed!”
+
+But let’s pause for a moment. Do you really think you can condense what took others entire PhDs, thousands of hours, and minor existential breakdowns... into your next quarterly goal?
+
+If you're in it for a quick paycheck, allow me to burst that bubble with all the gentleness of a brick.
+
+The truth is less glamorous. This field is crowded. Cutthroat, even. And if you’re self-taught without a formal background, your odds shrink faster than your motivation on week three of learning linear algebra. Add to that the fact that the field mutates faster than a chameleon changing colors, new models, new frameworks, new buzzwords. It’s exhausting just trying to keep up.
+
+Still here? Still eager? Okay, I have two questions for you. They're not multiple choice.
+
+1. **Why do you want to learn machine learning?**
+2. **How badly do you want it?**
+
+If your answers make you wince or reach for ChatGPT to draft them for you then no, you don’t want it badly enough. Because here’s what happens when your *why* and *how* are strong: you get obsessed. Not in a “I’m going to make an app” way, but in a “I haven’t spoken to another human in 48 hours because I’m debugging backpropagation” way.
+
+At that point, motivation doesn’t matter. Teachers don’t matter. Books? Optional. You’ll figure it out. The work becomes compulsive. And if your *why* is flimsy? You’ll burn out faster than your GPU on a rogue infinite loop.
+
+# The Path You Take Depends on What You Want
+
+There are two kinds of learners:
+
+* **Type A** wants to build a career in ML. You’ll need patience. Maybe even therapy. It’s a long, often lonely road. There’s no defined ETA, just that gut-level certainty that this is what you want to do.
+* **Type B** has a problem to solve. Great! You don’t need to become the next Andrew Ng. Just learn what’s relevant, skip the math-heavy rabbit holes, and get to your solution.
+
+Let me give you an analogy.
+
+If you just need to get from point A to point B, call a taxi. If you want to *drive* the car, you don’t have to become a mechanic just learn to steer. But if you want to *build* the car from scratch, you’ll need to understand the engine, the wiring, the weird sound it makes when you brake, everything.
+
+Machine learning is the same.
+
+* Need a quick solution? Hire someone.
+* Want to build stuff with ML without diving too deep into the math? Learn the frameworks.
+* Want total mastery? Be prepared to study everything from the ground up.
+
+# Top-Down vs. Bottom-Up
+
+A math background helps, sure. But it’s not essential.
+
+You can start with tools scikit-learn, TensorFlow, PyTorch. Get your hands dirty. Build an intuition. Then dive into the math to patch the gaps and reinforce your understanding.
+
+Others go the other way: math first, models later. Linear algebra, calculus, probability then ML.
+
+Neither approach is *wrong*. Try both. See which one doesn’t make you cry.
+
+Apply the **Pareto Principle**: Find the core 20% of concepts that power 80% of ML. Learn those first. The rest will come, like it or not.
+
+# How to Learn (and Remember) Anything
+
+Now, one of the best videos I’ve watched on learning (and I watch a lot of these when procrastinating) is by Justin Sung: *How to Remember Everything You Read*.
+
+He introduces two stages:
+
+* **Consumption** – where you take in new information.
+* **Digestion** – where you actually understand and retain it.
+
+Most people never digest. They just hoard knowledge like squirrels on Adderall, assuming that the more they consume, the smarter they’ll be. But it’s not about how much goes in. It’s about how much *sticks*.
+
+Justin breaks it down with a helpful acronym: **PACER**.
+
+* **P – Procedural**: Learning by doing. You don’t learn to ride a bike by reading about it.
+* **A – Analogous**: Relating new knowledge to what you already know. E.g., electricity is like water in pipes.
+* **C – Conceptual**: Understanding the *why* and *how*. These are your mental models.
+* **E – Evidence**: The proof that something is real. Why believe smoking causes cancer? Because…data.
+* **R – Reference**: Things you just need to look up occasionally. Like a phone number.
+
+If you can label the kind of knowledge you're dealing with, you’ll know what to *do* with it. Most people try to remember everything the same way. That’s like trying to eat soup with a fork.
+
+# Final Thoughts (Before You Buy Yet Another Udemy Course)
+
+Machine learning isn’t for everyone and that’s fine. But if you want it badly enough, and for the right reasons, then start small, stay curious, and don’t let the hype get to your head.
+
+You don’t need to be a genius. But you do need to be obsessed.
+
+And maybe keep a helmet nearby for when the learning curve punches you in the face.
+
+---
+
+### Post 91
+**r/learnmachinelearning** · score=192 · comments=79 · upvote_ratio=0.90 · age=425d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1jlvycq/machine_learning_engineer_with_phd_resume_review/)
 
 **Machine Learning Engineer with PhD Resume Review**
 
@@ -2375,8 +2133,8 @@ Thanks in advance for your time and help!
 
 ---
 
-### Post 119
-**r/MachineLearning** · score=179 · comments=152 · upvote_ratio=0.95 · age=2769d · [permalink](https://reddit.com/r/MachineLearning/comments/9rtc7q/d_what_developments_do_you_expect_to_see_in/)
+### Post 92
+**r/MachineLearning** · score=181 · comments=152 · upvote_ratio=0.95 · age=2769d · [permalink](https://reddit.com/r/MachineLearning/comments/9rtc7q/d_what_developments_do_you_expect_to_see_in/)
 
 **[D] What developments do you expect to see in machine learning in the upcoming 5 years?**
 
@@ -2384,8 +2142,17 @@ I expect to see a easier access to massively parallelized hardware for training 
 
 ---
 
-### Post 120
-**r/MachineLearning** · score=174 · comments=65 · upvote_ratio=0.82 · age=66d · [permalink](https://reddit.com/r/MachineLearning/comments/1s0hcit/d_has_industry_effectively_killed_off_academic/)
+### Post 93
+**r/MachineLearning** · score=174 · comments=102 · upvote_ratio=0.81 · age=1256d · [permalink](https://reddit.com/r/MachineLearning/comments/zpbsat/d_will_there_be_a_replacement_for_machine/)
+
+**[D] Will there be a replacement for Machine Learning Twitter?**
+
+It seems like a lot of prominent ML researchers are pretty active on Twitter, and that it's a decent place to hear about new research and promote your own stuff. But, the inmates appear to have taken over the asylum over there. Will there be, for example, an ML Mastodon instance?
+
+---
+
+### Post 94
+**r/MachineLearning** · score=172 · comments=65 · upvote_ratio=0.82 · age=66d · [permalink](https://reddit.com/r/MachineLearning/comments/1s0hcit/d_has_industry_effectively_killed_off_academic/)
 
 **[D] Has industry effectively killed off academic machine learning research in 2026?**
 
@@ -2406,17 +2173,28 @@ I think ML academics are in a real tight spot at the moment. Thoughts?
 
 ---
 
-### Post 121
-**r/MachineLearning** · score=170 · comments=102 · upvote_ratio=0.81 · age=1256d · [permalink](https://reddit.com/r/MachineLearning/comments/zpbsat/d_will_there_be_a_replacement_for_machine/)
+### Post 95
+**r/MachineLearning** · score=163 · comments=64 · upvote_ratio=0.98 · age=37d · [permalink](https://reddit.com/r/MachineLearning/comments/1sqi69n/d_it_seems_that_every_day_there_are_around_100/)
 
-**[D] Will there be a replacement for Machine Learning Twitter?**
+**[D] It seems that EVERY DAY there are around 100 - 200 new machine learning papers uploaded on Arxiv.**
 
-It seems like a lot of prominent ML researchers are pretty active on Twitter, and that it's a decent place to hear about new research and promote your own stuff. But, the inmates appear to have taken over the asylum over there. Will there be, for example, an ML Mastodon instance?
+Only counting those categorized as cs.LG. I'm sure there are multiple other subcategories with even more ML papers uploaded such as cs.AI, and math.OC
+
+How are you keeping up with the research in this field?
 
 ---
 
-### Post 122
-**r/MachineLearning** · score=162 · comments=87 · upvote_ratio=0.86 · age=517d · [permalink](https://reddit.com/r/MachineLearning/comments/1hmitcz/d_everyone_is_so_into_llms_but_can_the/)
+### Post 96
+**r/MachineLearning** · score=160 · comments=65 · upvote_ratio=0.96 · age=523d · [permalink](https://reddit.com/r/MachineLearning/comments/1hj0p0y/d_whats_hot_for_machine_learning_research_in_2025/)
+
+**[D] What’s hot for Machine Learning research in 2025?**
+
+Which of the sub-fields/approaches within ML or related to ML, application areas are expected to gain much attention (pun unintended) in 2025?
+
+---
+
+### Post 97
+**r/MachineLearning** · score=159 · comments=87 · upvote_ratio=0.86 · age=517d · [permalink](https://reddit.com/r/MachineLearning/comments/1hmitcz/d_everyone_is_so_into_llms_but_can_the/)
 
 **[D] Everyone is so into LLMs but can the transformer architecture be used to improve more ‘traditional’ fields of machine learning **
 
@@ -2427,28 +2205,8 @@ i’ll look more into it but wanted to maybe get some thoughts on it
 
 ---
 
-### Post 123
-**r/MachineLearning** · score=161 · comments=64 · upvote_ratio=0.98 · age=37d · [permalink](https://reddit.com/r/MachineLearning/comments/1sqi69n/d_it_seems_that_every_day_there_are_around_100/)
-
-**[D] It seems that EVERY DAY there are around 100 - 200 new machine learning papers uploaded on Arxiv.**
-
-Only counting those categorized as cs.LG. I'm sure there are multiple other subcategories with even more ML papers uploaded such as cs.AI, and math.OC
-
-How are you keeping up with the research in this field?
-
----
-
-### Post 124
-**r/MachineLearning** · score=158 · comments=65 · upvote_ratio=0.96 · age=523d · [permalink](https://reddit.com/r/MachineLearning/comments/1hj0p0y/d_whats_hot_for_machine_learning_research_in_2025/)
-
-**[D] What’s hot for Machine Learning research in 2025?**
-
-Which of the sub-fields/approaches within ML or related to ML, application areas are expected to gain much attention (pun unintended) in 2025?
-
----
-
-### Post 125
-**r/MachineLearning** · score=146 · comments=56 · upvote_ratio=0.83 · age=106d · [permalink](https://reddit.com/r/MachineLearning/comments/1r12nb0/d_am_i_wrong_to_think_that_contemporary_most/)
+### Post 98
+**r/MachineLearning** · score=144 · comments=56 · upvote_ratio=0.83 · age=106d · [permalink](https://reddit.com/r/MachineLearning/comments/1r12nb0/d_am_i_wrong_to_think_that_contemporary_most/)
 
 **[D] Am I wrong to think that contemporary most machine learning reseach is just noise?**
 
@@ -2472,7 +2230,18 @@ I will still do machine learning, but I do not think I will pursue it in college
 
 ---
 
-### Post 126
+### Post 99
+**r/MachineLearning** · score=143 · comments=43 · upvote_ratio=0.92 · age=640d · [permalink](https://reddit.com/r/MachineLearning/comments/1f0wj6s/r_whats_really_going_on_in_machine_learning_some/)
+
+**[R] What’s Really Going On in Machine Learning? Some Minimal Models (Stephen Wolfram)**
+
+A recent blog post by Stephen Wolfram with some interesting views about discrete neural nets, looking at the training from the perspective of automata:
+
+https://writings.stephenwolfram.com/2024/08/whats-really-going-on-in-machine-learning-some-minimal-models/
+
+---
+
+### Post 100
 **r/learnmachinelearning** · score=143 · comments=85 · upvote_ratio=0.96 · age=282d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mtjv2v/best_resources_to_learn_machine_learning_deeply/)
 
 **Best resources to learn Machine Learning deeply in 2–3 months?**
@@ -2499,35 +2268,8 @@ Thanks a lot 🙏
 
 ---
 
-### Post 127
-**r/MachineLearning** · score=141 · comments=43 · upvote_ratio=0.92 · age=640d · [permalink](https://reddit.com/r/MachineLearning/comments/1f0wj6s/r_whats_really_going_on_in_machine_learning_some/)
-
-**[R] What’s Really Going On in Machine Learning? Some Minimal Models (Stephen Wolfram)**
-
-A recent blog post by Stephen Wolfram with some interesting views about discrete neural nets, looking at the training from the perspective of automata:
-
-https://writings.stephenwolfram.com/2024/08/whats-really-going-on-in-machine-learning-some-minimal-models/
-
----
-
-### Post 128
-**r/MachineLearning** · score=140 · comments=89 · upvote_ratio=0.91 · age=708d · [permalink](https://reddit.com/r/MachineLearning/comments/1dj8pg6/p_d_hi_im_a_senior_machine_learning_engineer/)
-
-**[P] [D] Hi I'm a senior machine learning engineer, looking for for buddies to build cool stuff with!**
-
-Hi, I'm a senior machine learning engineer, looking for buddies to build cool stuff with! I'm looking to explore and experiment with fellow passionate engineers. We can do Kaggle projects, LeetCode, or just interview brainstorming. Reach out if anyone would like to ideate and see what cool things we can create together.
-
-**UPDATE: Thank you for the overwhelming response! I've received over 100 responses, and I appreciate your interest and willingness to contribute.**
-
-**To ensure that I can effectively manage all the responses and filter potential serious candidates, I'll be creating a Google Form soon.**
-Form: https://forms.gle/k3jzCfNJy3rgz4ec6
-
-**Please bear with me as I work on setting this up. In the meantime, if you have any ideas or suggestions, please share them.**
-
----
-
-### Post 129
-**r/learnmachinelearning** · score=140 · comments=79 · upvote_ratio=0.90 · age=554d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1gvceaj/failed_first_coding_machine_learning_interview/)
+### Post 101
+**r/learnmachinelearning** · score=141 · comments=79 · upvote_ratio=0.90 · age=554d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1gvceaj/failed_first_coding_machine_learning_interview/)
 
 **Failed first coding machine learning interview.**
 
@@ -2543,44 +2285,8 @@ Also, a separate question, I'm in my 30's but I was wondering if it would be wor
 
 ---
 
-### Post 130
-**r/MachineLearning** · score=133 · comments=54 · upvote_ratio=0.90 · age=495d · [permalink](https://reddit.com/r/MachineLearning/comments/1i3qxy4/d_am_i_actually_a_machine_learning_engineer/)
-
-**[D] Am I actually a machine learning engineer?**
-
-For the past few years I've had a job with the official title "machine learning engineer", but as I hunt for other jobs online, I wonder if that's actually accurate. Based on the experience requirements and responsibilities listed, it doesn't seem to match up with what I do.
-
-I have a master's with a focus in ML (though that was pre LLM-boom, so things have changed a lot) but struggled to find work in my area pertaining to that out of college. Post-COVID when everyone went remote I got my current job. In it, I work on a team building and deploying software that utilize machine learning to accomplish tasks. However, I'm never the one actually building the learning models (there's a researcher on our team who does that); just creating the systems around them. I'm actually pretty happy in my "machine learning adjacent" role, but should I be searching for different job titles to find something similar?
-
-EDIT: a bunch of people keep replying thinking I'm looking for validation about my title. I don't care about that. I only care about knowing what job titles I should be searching for when looking for something similar.
-
----
-
-### Post 131
-**r/learnmachinelearning** · score=132 · comments=7 · upvote_ratio=0.98 · age=37d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sr39sq/machine_learning_maths_for_begineers/)
-
-**Machine Learning maths for begineers**
-
-I have written more than 60 blogs for free which covers all the mathematics you need to understand **Machine learning.**
-
-  
-To make it more intuitive, I have added interactive simulations for every concept.  
-You can find all the topics such as - 
-
-**> Linear Algebra (Matmul, eigenvalues, eigenvectors)**  
-**> Probability (Bayes theorm, random variables)**  
-**> Statistics (CLT, population vs sample, p-value, MLE)**  
-**> Graph Theory (GNNs, Backprop)**  
-**> Optimization (SGD, Adam, Regularization)**
-
-  
-  
-Link - [TensorTonic](https://www.tensortonic.com/ml-math)
-
----
-
-### Post 132
-**r/MachineLearning** · score=131 · comments=111 · upvote_ratio=0.84 · age=828d · [permalink](https://reddit.com/r/MachineLearning/comments/1av5gwy/d_will_mathematicians_have_the_upper_hand_in/)
+### Post 102
+**r/MachineLearning** · score=133 · comments=111 · upvote_ratio=0.84 · age=828d · [permalink](https://reddit.com/r/MachineLearning/comments/1av5gwy/d_will_mathematicians_have_the_upper_hand_in/)
 
 **[D] Will mathematicians have the upper hand in machine learning research going forward?**
 
@@ -2588,58 +2294,24 @@ It seems that in various corners I've seen similar sentiments about doing resear
 
 ---
 
-### Post 133
-**r/learnmachinelearning** · score=130 · comments=80 · upvote_ratio=0.91 · age=14d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tbqnyd/i_want_the_best_basic_machine_learning_book/)
+### Post 103
+**r/MachineLearning** · score=133 · comments=89 · upvote_ratio=0.91 · age=708d · [permalink](https://reddit.com/r/MachineLearning/comments/1dj8pg6/p_d_hi_im_a_senior_machine_learning_engineer/)
 
-**I want the best basic Machine Learning book**
+**[P] [D] Hi I'm a senior machine learning engineer, looking for for buddies to build cool stuff with!**
 
-can anyone suggest me a book
+Hi, I'm a senior machine learning engineer, looking for buddies to build cool stuff with! I'm looking to explore and experiment with fellow passionate engineers. We can do Kaggle projects, LeetCode, or just interview brainstorming. Reach out if anyone would like to ideate and see what cool things we can create together.
 
----
+**UPDATE: Thank you for the overwhelming response! I've received over 100 responses, and I appreciate your interest and willingness to contribute.**
 
-### Post 134
-**r/learnmachinelearning** · score=130 · comments=23 · upvote_ratio=0.95 · age=135d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qamb60/best_way_to_learn_machine_learning_in_23_months/)
+**To ensure that I can effectively manage all the responses and filter potential serious candidates, I'll be creating a Google Form soon.**
+Form: https://forms.gle/k3jzCfNJy3rgz4ec6
 
-**Best way to learn Machine Learning in 2–3 months (strong math background, looking for practical advice)**
-
-I’m planning to learn **machine learning in 2–3 months** and would appreciate practical advice. I have a **strong math background** (linear algebra, calculus, probability) and an engineering/technical background, so I’m comfortable with programming.
-
-My goal is **hands-on, applied ML**: understanding core concepts, using Python libraries (NumPy, pandas, scikit-learn, possibly PyTorch/TensorFlow), and building a few meaningful beginner projects.
-
-I’d love advice on:
-
-* The **best learning strategy** for a short timeline
-* **Recommended resources** (courses, books, YouTube, GitHub)
-* A **simple roadmap**: what to focus on first vs what can wait
-* **Project ideas** and common **mistakes to avoid**
+**Please bear with me as I work on setting this up. In the meantime, if you have any ideas or suggestions, please share them.**
 
 ---
 
-### Post 135
-**r/learnmachinelearning** · score=129 · comments=23 · upvote_ratio=0.95 · age=40d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1so8dnr/how_do_i_catch_up_with_machine_learning_and_deep/)
-
-**How do i catch up with machine learning and deep learning math for university studies?**
-
-I am currently attending classes in Detection, Pattern recognition, and Deep learning, and I am having quite the rough time understanding what im supposed to understand from it. The professor didn't really do well at explaining things intuitively, with most of his lectures are rapid fire explanations of theory chunks without a clear purpose of the what and why. More importantly, the math behind it feels alien to me for the lack of numbers. It feels like im making word spaghetti than actually counting something.
-
-So, i want to know what i need to actually learn in my spare time to help me grasp at "these straws". Can i learn concepts as the professor give us or do i need to learn from the ground up? Is it even possible to catch up with signal processing maths? My professor told me it's called "Advanced Mathematics", but even if it's been 5 years since i've graduated my bachelors, i don't remember encountering maths like this before.
-
----
-
-### Post 136
-**r/learnmachinelearning** · score=127 · comments=36 · upvote_ratio=0.94 · age=154d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pv2ciq/is_implementing_machine_learning_algorithms_from/)
-
-**Is Implementing Machine Learning Algorithms from Scratch Still Worth It for Beginners?**
-
-I’m just starting to learn machine learning, and I have a question about the best way to build a solid foundation.
-Is it essential to implement the most commonly used machine learning algorithms from scratch in code? I understand that these implementations are almost never used in real-world projects, and that libraries like scikit-learn are the standard. My motivation would be purely to gain a deeper understanding of how the algorithms actually work.
-Or is doing this a waste of time, and it’s enough to focus on understanding the algorithms mathematically and conceptually, without coding them from scratch?
-If implementing them is considered important or beneficial, is it acceptable to use AI tools to help with writing the code, as long as I fully understand what the code is doing?
-
----
-
-### Post 137
-**r/deeplearning** · score=127 · comments=22 · upvote_ratio=0.94 · age=74d · [permalink](https://reddit.com/r/deeplearning/comments/1rttf7j/i_built_a_visual_draganddrop_machine_learning/)
+### Post 104
+**r/deeplearning** · score=130 · comments=22 · upvote_ratio=0.94 · age=74d · [permalink](https://reddit.com/r/deeplearning/comments/1rttf7j/i_built_a_visual_draganddrop_machine_learning/)
 
 **I built a visual drag-and-drop machine learning trainer (no code required). Free & open source.**
 
@@ -2684,8 +2356,94 @@ This is v1.0 so there will be rough edges, if you find one, drop it in the comme
 
 ---
 
-### Post 138
-**r/learnmachinelearning** · score=126 · comments=138 · upvote_ratio=0.97 · age=483d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1id5kwq/does_anyone_want_to_form_a_group_to_do_machine/)
+### Post 105
+**r/MachineLearning** · score=129 · comments=54 · upvote_ratio=0.90 · age=495d · [permalink](https://reddit.com/r/MachineLearning/comments/1i3qxy4/d_am_i_actually_a_machine_learning_engineer/)
+
+**[D] Am I actually a machine learning engineer?**
+
+For the past few years I've had a job with the official title "machine learning engineer", but as I hunt for other jobs online, I wonder if that's actually accurate. Based on the experience requirements and responsibilities listed, it doesn't seem to match up with what I do.
+
+I have a master's with a focus in ML (though that was pre LLM-boom, so things have changed a lot) but struggled to find work in my area pertaining to that out of college. Post-COVID when everyone went remote I got my current job. In it, I work on a team building and deploying software that utilize machine learning to accomplish tasks. However, I'm never the one actually building the learning models (there's a researcher on our team who does that); just creating the systems around them. I'm actually pretty happy in my "machine learning adjacent" role, but should I be searching for different job titles to find something similar?
+
+EDIT: a bunch of people keep replying thinking I'm looking for validation about my title. I don't care about that. I only care about knowing what job titles I should be searching for when looking for something similar.
+
+---
+
+### Post 106
+**r/learnmachinelearning** · score=129 · comments=80 · upvote_ratio=0.91 · age=14d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tbqnyd/i_want_the_best_basic_machine_learning_book/)
+
+**I want the best basic Machine Learning book**
+
+can anyone suggest me a book
+
+---
+
+### Post 107
+**r/learnmachinelearning** · score=129 · comments=23 · upvote_ratio=0.95 · age=136d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qamb60/best_way_to_learn_machine_learning_in_23_months/)
+
+**Best way to learn Machine Learning in 2–3 months (strong math background, looking for practical advice)**
+
+I’m planning to learn **machine learning in 2–3 months** and would appreciate practical advice. I have a **strong math background** (linear algebra, calculus, probability) and an engineering/technical background, so I’m comfortable with programming.
+
+My goal is **hands-on, applied ML**: understanding core concepts, using Python libraries (NumPy, pandas, scikit-learn, possibly PyTorch/TensorFlow), and building a few meaningful beginner projects.
+
+I’d love advice on:
+
+* The **best learning strategy** for a short timeline
+* **Recommended resources** (courses, books, YouTube, GitHub)
+* A **simple roadmap**: what to focus on first vs what can wait
+* **Project ideas** and common **mistakes to avoid**
+
+---
+
+### Post 108
+**r/learnmachinelearning** · score=127 · comments=23 · upvote_ratio=0.95 · age=40d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1so8dnr/how_do_i_catch_up_with_machine_learning_and_deep/)
+
+**How do i catch up with machine learning and deep learning math for university studies?**
+
+I am currently attending classes in Detection, Pattern recognition, and Deep learning, and I am having quite the rough time understanding what im supposed to understand from it. The professor didn't really do well at explaining things intuitively, with most of his lectures are rapid fire explanations of theory chunks without a clear purpose of the what and why. More importantly, the math behind it feels alien to me for the lack of numbers. It feels like im making word spaghetti than actually counting something.
+
+So, i want to know what i need to actually learn in my spare time to help me grasp at "these straws". Can i learn concepts as the professor give us or do i need to learn from the ground up? Is it even possible to catch up with signal processing maths? My professor told me it's called "Advanced Mathematics", but even if it's been 5 years since i've graduated my bachelors, i don't remember encountering maths like this before.
+
+---
+
+### Post 109
+**r/learnmachinelearning** · score=127 · comments=36 · upvote_ratio=0.94 · age=154d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1pv2ciq/is_implementing_machine_learning_algorithms_from/)
+
+**Is Implementing Machine Learning Algorithms from Scratch Still Worth It for Beginners?**
+
+I’m just starting to learn machine learning, and I have a question about the best way to build a solid foundation.
+Is it essential to implement the most commonly used machine learning algorithms from scratch in code? I understand that these implementations are almost never used in real-world projects, and that libraries like scikit-learn are the standard. My motivation would be purely to gain a deeper understanding of how the algorithms actually work.
+Or is doing this a waste of time, and it’s enough to focus on understanding the algorithms mathematically and conceptually, without coding them from scratch?
+If implementing them is considered important or beneficial, is it acceptable to use AI tools to help with writing the code, as long as I fully understand what the code is doing?
+
+---
+
+### Post 110
+**r/learnmachinelearning** · score=127 · comments=7 · upvote_ratio=0.98 · age=37d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sr39sq/machine_learning_maths_for_begineers/)
+
+**Machine Learning maths for begineers**
+
+I have written more than 60 blogs for free which covers all the mathematics you need to understand **Machine learning.**
+
+  
+To make it more intuitive, I have added interactive simulations for every concept.  
+You can find all the topics such as - 
+
+**> Linear Algebra (Matmul, eigenvalues, eigenvectors)**  
+**> Probability (Bayes theorm, random variables)**  
+**> Statistics (CLT, population vs sample, p-value, MLE)**  
+**> Graph Theory (GNNs, Backprop)**  
+**> Optimization (SGD, Adam, Regularization)**
+
+  
+  
+Link - [TensorTonic](https://www.tensortonic.com/ml-math)
+
+---
+
+### Post 111
+**r/learnmachinelearning** · score=124 · comments=138 · upvote_ratio=0.97 · age=483d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1id5kwq/does_anyone_want_to_form_a_group_to_do_machine/)
 
 **Does anyone want to form a group to do Machine learning Kaggle competitions?**
 
@@ -2696,8 +2454,8 @@ Our discord server:  [https://discord.gg/dH8TwBj3](https://discord.gg/dH8TwBj3)
 
 ---
 
-### Post 139
-**r/MLQuestions** · score=121 · comments=88 · upvote_ratio=0.96 · age=480d · [permalink](https://reddit.com/r/MLQuestions/comments/1if4p3t/anyone_want_to_learn_machine_learning_in_a_group/)
+### Post 112
+**r/MLQuestions** · score=117 · comments=88 · upvote_ratio=0.96 · age=480d · [permalink](https://reddit.com/r/MLQuestions/comments/1if4p3t/anyone_want_to_learn_machine_learning_in_a_group/)
 
 **Anyone want to learn Machine learning in a group deeply?**
 
@@ -2708,43 +2466,8 @@ Edit - Here is the link - [https://discord.gg/H5R38UWzxZ](https://discord.gg/H5R
 
 ---
 
-### Post 140
-**r/learnmachinelearning** · score=118 · comments=57 · upvote_ratio=0.91 · age=85d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rjlz4s/is_machine_learning_deep_learning_still_a_good/)
-
-**Is Machine Learning / Deep Learning still a good career choice in 2026 with AI taking over jobs?**
-
-Hey everyone,
-
-I’m 19 years old and currently in college. I’ve been seriously thinking about pursuing Machine Learning and Deep Learning as a career path.
-
-But with AI advancing so fast in 2026 and automating so many things, I’m honestly confused and a bit worried.
-
-If AI can already write code, build models, analyze data, and even automate parts of ML workflows, will there still be strong demand for ML engineers in the next 5–10 years? Or will most of these roles shrink because AI tools make them easier and require fewer people?
-
-I don’t want to spend the next 2–3 years grinding hard on ML/DL only to realize the job market is oversaturated or heavily automated.
-
-For those already in the field:
-
-* Is ML still a safe and growing career?
-* What skills are actually in demand right now?
-* Should I focus more on fundamentals (math, statistics, system design) or on tools and frameworks?
-* Would you recommend ML to a 19-year-old starting today?
-
-I’d really appreciate honest and realistic advice. I’m trying to choose a path carefully instead of jumping blindly.
-
----
-
-### Post 141
-**r/MachineLearning** · score=114 · comments=153 · upvote_ratio=0.94 · age=1274d · [permalink](https://reddit.com/r/MachineLearning/comments/z8k1lb/does_anyone_uses_intel_arc_a770_gpu_for_machine/)
-
-**Does anyone uses Intel Arc A770 GPU for machine learning? [D]**
-
- Intel Arc A770 seems to have an impressive spec for dirt cheap price for machine learning. Is anyone using this GPU for machine learning?
-
----
-
-### Post 142
-**r/MachineLearning** · score=114 · comments=9 · upvote_ratio=0.97 · age=143d · [permalink](https://reddit.com/r/MachineLearning/comments/1q3uvuj/d_i_took_bernard_widrows_machine_learning_neural/)
+### Post 113
+**r/MachineLearning** · score=116 · comments=9 · upvote_ratio=0.97 · age=143d · [permalink](https://reddit.com/r/MachineLearning/comments/1q3uvuj/d_i_took_bernard_widrows_machine_learning_neural/)
 
 **[D] I took Bernard Widrow’s machine learning & neural networks classes in the early 2000s. Some recollections**
 
@@ -2771,8 +2494,61 @@ which I just wrote on the new year date. Prof. Widrow had a huge influence on me
 
 ---
 
-### Post 143
-**r/learnmachinelearning** · score=105 · comments=24 · upvote_ratio=0.97 · age=77d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rqmn87/project_roadmap_for_learning_machine_learning/)
+### Post 114
+**r/MachineLearning** · score=115 · comments=153 · upvote_ratio=0.94 · age=1274d · [permalink](https://reddit.com/r/MachineLearning/comments/z8k1lb/does_anyone_uses_intel_arc_a770_gpu_for_machine/)
+
+**Does anyone uses Intel Arc A770 GPU for machine learning? [D]**
+
+ Intel Arc A770 seems to have an impressive spec for dirt cheap price for machine learning. Is anyone using this GPU for machine learning?
+
+---
+
+### Post 115
+**r/learnmachinelearning** · score=115 · comments=57 · upvote_ratio=0.91 · age=85d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rjlz4s/is_machine_learning_deep_learning_still_a_good/)
+
+**Is Machine Learning / Deep Learning still a good career choice in 2026 with AI taking over jobs?**
+
+Hey everyone,
+
+I’m 19 years old and currently in college. I’ve been seriously thinking about pursuing Machine Learning and Deep Learning as a career path.
+
+But with AI advancing so fast in 2026 and automating so many things, I’m honestly confused and a bit worried.
+
+If AI can already write code, build models, analyze data, and even automate parts of ML workflows, will there still be strong demand for ML engineers in the next 5–10 years? Or will most of these roles shrink because AI tools make them easier and require fewer people?
+
+I don’t want to spend the next 2–3 years grinding hard on ML/DL only to realize the job market is oversaturated or heavily automated.
+
+For those already in the field:
+
+* Is ML still a safe and growing career?
+* What skills are actually in demand right now?
+* Should I focus more on fundamentals (math, statistics, system design) or on tools and frameworks?
+* Would you recommend ML to a 19-year-old starting today?
+
+I’d really appreciate honest and realistic advice. I’m trying to choose a path carefully instead of jumping blindly.
+
+---
+
+### Post 116
+**r/MachineLearning** · score=105 · comments=26 · upvote_ratio=0.93 · age=328d · [permalink](https://reddit.com/r/MachineLearning/comments/1lqxnie/d_position_machine_learning_conferences_should/)
+
+**[D] Position: Machine Learning Conferences Should Establish a "Refutations and Critiques" Track**
+
+We recently released a preprint calling for ML conferences to establish a "Refutations and Critiques" track. I'd be curious to hear people's thoughts on this, specifically (1) whether this R&C track could improve ML research and (2) what would be necessary to "do it right".
+
+---
+
+### Post 117
+**r/learnmachinelearning** · score=102 · comments=76 · upvote_ratio=0.93 · age=466d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ipwa7i/how_much_math_do_you_really_need_for_machine/)
+
+**How Much Math Do You Really Need for Machine Learning?**
+
+I'm diving into Machine Learning and wondering—how much math do I really need to master? Can I focus on building projects and pick up math as needed, or should I study it deeply first? Would love to hear from experienced ML practitioners!
+
+---
+
+### Post 118
+**r/learnmachinelearning** · score=99 · comments=24 · upvote_ratio=0.97 · age=77d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rqmn87/project_roadmap_for_learning_machine_learning/)
 
 **Project roadmap for learning Machine Learning (from scratch → advanced)**
 
@@ -2822,44 +2598,8 @@ Thanks.
 
 ---
 
-### Post 144
-**r/learnmachinelearning** · score=104 · comments=86 · upvote_ratio=0.91 · age=499d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1i0efbp/serious_im_really_struggling_with_no_interviews/)
-
-**[SERIOUS] I'm really struggling with no interviews, looking for advice/improvements. A recent double master's aiming for Machine Learning/Data Science roles. Thanks :)**
-
-(no body — link/image post)
-
----
-
-### Post 145
-**r/learnmachinelearning** · score=104 · comments=76 · upvote_ratio=0.93 · age=466d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ipwa7i/how_much_math_do_you_really_need_for_machine/)
-
-**How Much Math Do You Really Need for Machine Learning?**
-
-I'm diving into Machine Learning and wondering—how much math do I really need to master? Can I focus on building projects and pick up math as needed, or should I study it deeply first? Would love to hear from experienced ML practitioners!
-
----
-
-### Post 146
-**r/MachineLearning** · score=102 · comments=26 · upvote_ratio=0.93 · age=328d · [permalink](https://reddit.com/r/MachineLearning/comments/1lqxnie/d_position_machine_learning_conferences_should/)
-
-**[D] Position: Machine Learning Conferences Should Establish a "Refutations and Critiques" Track**
-
-We recently released a preprint calling for ML conferences to establish a "Refutations and Critiques" track. I'd be curious to hear people's thoughts on this, specifically (1) whether this R&C track could improve ML research and (2) what would be necessary to "do it right".
-
----
-
-### Post 147
-**r/learnmachinelearning** · score=98 · comments=109 · upvote_ratio=0.76 · age=664d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ehdaab/is_2025_too_late_to_start_for_phd_in_machine/)
-
-**Is 2025 too late to start for Phd in Machine learning field?**
-
-I'm planning to apply for a PhD next year as im interested in research and already had published some good papers too. However, I'm concerned that by the time I graduate, the job market for AI may be oversaturated due to the current hype and increasing number of applicants. What are your thoughts on this?
-
----
-
-### Post 148
-**r/MachineLearning** · score=97 · comments=36 · upvote_ratio=0.90 · age=114d · [permalink](https://reddit.com/r/MachineLearning/comments/1quehcc/d_where_is_modern_geometry_actually_useful_in/)
+### Post 119
+**r/MachineLearning** · score=95 · comments=36 · upvote_ratio=0.90 · age=114d · [permalink](https://reddit.com/r/MachineLearning/comments/1quehcc/d_where_is_modern_geometry_actually_useful_in/)
 
 **[D] Where is modern geometry actually useful in machine learning? (data, architectures, optimization)**
 
@@ -2889,8 +2629,8 @@ Pointers and critical perspectives are very welcome.
 
 ---
 
-### Post 149
-**r/MachineLearning** · score=95 · comments=59 · upvote_ratio=0.85 · age=243d · [permalink](https://reddit.com/r/MachineLearning/comments/1nqtiad/p_give_me_your_one_line_of_advice_of_machine/)
+### Post 120
+**r/MachineLearning** · score=94 · comments=59 · upvote_ratio=0.85 · age=243d · [permalink](https://reddit.com/r/MachineLearning/comments/1nqtiad/p_give_me_your_one_line_of_advice_of_machine/)
 
 **[P] Give me your one line of advice of machine learning code, that you have learned over years of hands on experience.**
 
@@ -2898,8 +2638,8 @@ Mine is "always balance the dataset using SMOTE, that will drastically increase 
 
 ---
 
-### Post 150
-**r/MachineLearning** · score=93 · comments=58 · upvote_ratio=0.86 · age=690d · [permalink](https://reddit.com/r/MachineLearning/comments/1dwhx5f/d_all_the_folks_working_on_machine_learning_for/)
+### Post 121
+**r/MachineLearning** · score=93 · comments=58 · upvote_ratio=0.86 · age=691d · [permalink](https://reddit.com/r/MachineLearning/comments/1dwhx5f/d_all_the_folks_working_on_machine_learning_for/)
 
 **[D] All the folks working on machine learning for months or years - What's been your biggest 💡moment in career over years now?**
 
@@ -2909,8 +2649,8 @@ For eg for me back then in 2015, the biggest fundamental insight has been that 9
 
 ---
 
-### Post 151
-**r/learnmachinelearning** · score=93 · comments=33 · upvote_ratio=0.92 · age=104d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r2l52q/will_machine_learning_suffer_the_same_fate_as/)
+### Post 122
+**r/learnmachinelearning** · score=92 · comments=33 · upvote_ratio=0.92 · age=105d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r2l52q/will_machine_learning_suffer_the_same_fate_as/)
 
 **Will machine learning suffer the same fate as software engineering?**
 
@@ -2930,8 +2670,31 @@ Would love to hear from people already in ML or robotics. Is it still worth it? 
 
 ---
 
-### Post 152
-**r/learnmachinelearning** · score=89 · comments=53 · upvote_ratio=0.96 · age=189d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1p0yctu/whats_one_thing_beginners_learn_too_late_in/)
+### Post 123
+**r/learnmachinelearning** · score=92 · comments=13 · upvote_ratio=0.94 · age=50d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sf3cv5/the_lifecycle_of_learning_machine_learning/)
+
+**The lifecycle of learning Machine Learning.**
+
+Month 1: "I'm going to build an AGI from scratch that perfectly predicts the stock market!" Month 3: "Okay, maybe I'll just train a CNN that can accurately classify cats and dogs."  
+Month 6: "Please God, I just want my Pandas dataframe to merge without throwing a shape error."
+
+Anyone else severely humbled by how much of this job is just data janitor work?
+
+If you're just starting out and want a structured path (without the chaos), this course is actually a great foundation: [Introduction to AI and Machine Learning on Google Cloud](https://www.netcomlearning.com/course/introduction-to-ai-and-machine-learning-on-google-cloud)
+
+---
+
+### Post 124
+**r/learnmachinelearning** · score=92 · comments=109 · upvote_ratio=0.76 · age=664d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ehdaab/is_2025_too_late_to_start_for_phd_in_machine/)
+
+**Is 2025 too late to start for Phd in Machine learning field?**
+
+I'm planning to apply for a PhD next year as im interested in research and already had published some good papers too. However, I'm concerned that by the time I graduate, the job market for AI may be oversaturated due to the current hype and increasing number of applicants. What are your thoughts on this?
+
+---
+
+### Post 125
+**r/learnmachinelearning** · score=91 · comments=53 · upvote_ratio=0.96 · age=190d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1p0yctu/whats_one_thing_beginners_learn_too_late_in/)
 
 **What’s one thing beginners learn too late in machine learning?**
 
@@ -2959,40 +2722,8 @@ Understanding your data deeply is 10x more important than knowing every ML algor
 
 ---
 
-### Post 153
-**r/learnmachinelearning** · score=89 · comments=13 · upvote_ratio=0.94 · age=50d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sf3cv5/the_lifecycle_of_learning_machine_learning/)
-
-**The lifecycle of learning Machine Learning.**
-
-Month 1: "I'm going to build an AGI from scratch that perfectly predicts the stock market!" Month 3: "Okay, maybe I'll just train a CNN that can accurately classify cats and dogs."  
-Month 6: "Please God, I just want my Pandas dataframe to merge without throwing a shape error."
-
-Anyone else severely humbled by how much of this job is just data janitor work?
-
-If you're just starting out and want a structured path (without the chaos), this course is actually a great foundation: [Introduction to AI and Machine Learning on Google Cloud](https://www.netcomlearning.com/course/introduction-to-ai-and-machine-learning-on-google-cloud)
-
----
-
-### Post 154
-**r/learnmachinelearning** · score=88 · comments=114 · upvote_ratio=0.86 · age=207d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1om2q5n/can_i_become_a_self_taught_machine_learning/)
-
-**Can I become a self taught machine learning researcher?**
-
-Hello everyone I am interested in machine learning research . And I want to be a self taught machine learning researcher and my interests at the moment are ( machine learning in mathematics and machine learning in social science ) so I am wondering is if what I am seeking to do even possible and if so , is there any roadmap or plan I can simply follow or any guidance because after researching for around a week I feel that I am lost and do not know how to really start . (My math background Highschool math I finished high school a few months ago and now I am studying computer engineering and for programming familiar with python ) Thank you everyone
-
----
-
-### Post 155
-**r/MachineLearning** · score=85 · comments=36 · upvote_ratio=0.86 · age=159d · [permalink](https://reddit.com/r/MachineLearning/comments/1pqnrop/d_current_trend_in_machine_learning/)
-
-**[D] Current trend in Machine Learning**
-
-Is it just me or there's a trend of creating benchmarks in Machine Learning lately? The amount of benchmarks being created is getting out of hand, which instead those effort could have better been put into more important topics.
-
----
-
-### Post 156
-**r/MachineLearning** · score=84 · comments=59 · upvote_ratio=0.68 · age=241d · [permalink](https://reddit.com/r/MachineLearning/comments/1nsvdqk/d_machine_learning_research_no_longer_feels/)
+### Post 126
+**r/MachineLearning** · score=87 · comments=59 · upvote_ratio=0.69 · age=241d · [permalink](https://reddit.com/r/MachineLearning/comments/1nsvdqk/d_machine_learning_research_no_longer_feels/)
 
 **[D] Machine learning research no longer feels possible for any ordinary individual. It is amazing that this field hasn't collapsed yet.**
 
@@ -3014,19 +2745,17 @@ Maybe let's just forget the real world and dive into theory instead. But to do t
 
 ---
 
-### Post 157
-**r/MLQuestions** · score=83 · comments=38 · upvote_ratio=0.90 · age=186d · [permalink](https://reddit.com/r/MLQuestions/comments/1p48k08/how_hard_is_getting_an_entry_level_job_in_machine/)
+### Post 127
+**r/learnmachinelearning** · score=86 · comments=114 · upvote_ratio=0.86 · age=207d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1om2q5n/can_i_become_a_self_taught_machine_learning/)
 
-**How hard is getting an entry level job in Machine Learning/AI Engineering?**
+**Can I become a self taught machine learning researcher?**
 
-Is it like any other tech job? or does it require high-degree/yoe from other tech jobs?
-
-And would it become alot easier if i had impressive 2-3 projects involving Computer vision, RL, PPO, and other classical ML.
+Hello everyone I am interested in machine learning research . And I want to be a self taught machine learning researcher and my interests at the moment are ( machine learning in mathematics and machine learning in social science ) so I am wondering is if what I am seeking to do even possible and if so , is there any roadmap or plan I can simply follow or any guidance because after researching for around a week I feel that I am lost and do not know how to really start . (My math background Highschool math I finished high school a few months ago and now I am studying computer engineering and for programming familiar with python ) Thank you everyone
 
 ---
 
-### Post 158
-**r/MLQuestions** · score=80 · comments=24 · upvote_ratio=0.98 · age=504d · [permalink](https://reddit.com/r/MLQuestions/comments/1hwynby/why_did_it_take_until_2013_for_machine_learning/)
+### Post 128
+**r/MLQuestions** · score=84 · comments=24 · upvote_ratio=0.99 · age=504d · [permalink](https://reddit.com/r/MLQuestions/comments/1hwynby/why_did_it_take_until_2013_for_machine_learning/)
 
 **Why did it take until 2013 for machine learning to be ran on GPU's**
 
@@ -3040,8 +2769,42 @@ https://www.newyorker.com/magazine/2023/12/04/how-jensen-huangs-nvidia-is-poweri
 
 ---
 
-### Post 159
-**r/learnmachinelearning** · score=77 · comments=25 · upvote_ratio=0.77 · age=32d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sv67oh/why_xgboost_is_the_best_of_machine_learning/)
+### Post 129
+**r/MachineLearning** · score=83 · comments=36 · upvote_ratio=0.86 · age=159d · [permalink](https://reddit.com/r/MachineLearning/comments/1pqnrop/d_current_trend_in_machine_learning/)
+
+**[D] Current trend in Machine Learning**
+
+Is it just me or there's a trend of creating benchmarks in Machine Learning lately? The amount of benchmarks being created is getting out of hand, which instead those effort could have better been put into more important topics.
+
+---
+
+### Post 130
+**r/MLQuestions** · score=83 · comments=38 · upvote_ratio=0.90 · age=186d · [permalink](https://reddit.com/r/MLQuestions/comments/1p48k08/how_hard_is_getting_an_entry_level_job_in_machine/)
+
+**How hard is getting an entry level job in Machine Learning/AI Engineering?**
+
+Is it like any other tech job? or does it require high-degree/yoe from other tech jobs?
+
+And would it become alot easier if i had impressive 2-3 projects involving Computer vision, RL, PPO, and other classical ML.
+
+---
+
+### Post 131
+**r/MachineLearning** · score=77 · comments=51 · upvote_ratio=0.87 · age=455d · [permalink](https://reddit.com/r/MachineLearning/comments/1iykqh1/can_machine_learning_truly_generalizeor_are_we/)
+
+**Can Machine Learning Truly ‘Generalize’—Or Are We Just Getting Better at Synthetic Specialization?[D]**
+
+
+We talk about generalization in ML as if it’s the ultimate goal—models learning patterns that transfer across domains. But is ‘true generalization’ actually happening, or are we just refining task-specific extrapolation?
+
+A model trained on vast, diverse data isn’t necessarily generalizing—it’s just getting better at pattern synthesis within predefined constraints. Even transformers, which seem to ‘generalize’ well, are still bound by the fundamental structure of training data.
+
+So is the real frontier of ML about achieving true generalization—or accepting that intelligence is inherently context-dependent? And if so, is the future of ML about breaking past dataset limitations, or simply optimizing synthetic intelligence for better specialization?
+
+---
+
+### Post 132
+**r/learnmachinelearning** · score=75 · comments=25 · upvote_ratio=0.77 · age=32d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sv67oh/why_xgboost_is_the_best_of_machine_learning/)
 
 **Why XGBoost is the best of machine learning**
 
@@ -3061,8 +2824,8 @@ Even in an era dominated by deep learning, XGBoost stays relevant because struct
 
 ---
 
-### Post 160
-**r/MachineLearning** · score=74 · comments=72 · upvote_ratio=0.85 · age=792d · [permalink](https://reddit.com/r/MachineLearning/comments/1bosj2t/d_is_synthetic_data_a_reliable_option_for/)
+### Post 133
+**r/MachineLearning** · score=73 · comments=72 · upvote_ratio=0.85 · age=792d · [permalink](https://reddit.com/r/MachineLearning/comments/1bosj2t/d_is_synthetic_data_a_reliable_option_for/)
 
 **[D] Is Synthetic Data a Reliable Option for Training Machine Learning Models?**
 
@@ -3072,22 +2835,8 @@ Very informative blog regarding Using Synthetic Data in Machine Learning, source
 
 ---
 
-### Post 161
-**r/MachineLearning** · score=73 · comments=51 · upvote_ratio=0.87 · age=455d · [permalink](https://reddit.com/r/MachineLearning/comments/1iykqh1/can_machine_learning_truly_generalizeor_are_we/)
-
-**Can Machine Learning Truly ‘Generalize’—Or Are We Just Getting Better at Synthetic Specialization?[D]**
-
-
-We talk about generalization in ML as if it’s the ultimate goal—models learning patterns that transfer across domains. But is ‘true generalization’ actually happening, or are we just refining task-specific extrapolation?
-
-A model trained on vast, diverse data isn’t necessarily generalizing—it’s just getting better at pattern synthesis within predefined constraints. Even transformers, which seem to ‘generalize’ well, are still bound by the fundamental structure of training data.
-
-So is the real frontier of ML about achieving true generalization—or accepting that intelligence is inherently context-dependent? And if so, is the future of ML about breaking past dataset limitations, or simply optimizing synthetic intelligence for better specialization?
-
----
-
-### Post 162
-**r/learnmachinelearning** · score=70 · comments=42 · upvote_ratio=0.93 · age=211d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1oiqsax/i_switched_to_machine_learning_and_i_am_lost/)
+### Post 134
+**r/learnmachinelearning** · score=67 · comments=42 · upvote_ratio=0.92 · age=211d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1oiqsax/i_switched_to_machine_learning_and_i_am_lost/)
 
 **I switched to Machine Learning and I am LOST**
 
@@ -3105,8 +2854,8 @@ So, how should I start my journey?
 
 ---
 
-### Post 163
-**r/MachineLearning** · score=65 · comments=70 · upvote_ratio=0.87 · age=704d · [permalink](https://reddit.com/r/MachineLearning/comments/1dmak2a/d_what_are_open_unsolved_interesting_problems_in/)
+### Post 135
+**r/MachineLearning** · score=63 · comments=70 · upvote_ratio=0.86 · age=704d · [permalink](https://reddit.com/r/MachineLearning/comments/1dmak2a/d_what_are_open_unsolved_interesting_problems_in/)
 
 **[D] What are open unsolved interesting problems in machine learning?**
 
@@ -3114,8 +2863,8 @@ I am curious what is the next big leap forward in machine learning. What are som
 
 ---
 
-### Post 164
-**r/MachineLearning** · score=62 · comments=23 · upvote_ratio=0.88 · age=7d · [permalink](https://reddit.com/r/MachineLearning/comments/1tif576/machine_learning_on_spherical_manifold_r/)
+### Post 136
+**r/MachineLearning** · score=60 · comments=23 · upvote_ratio=0.88 · age=7d · [permalink](https://reddit.com/r/MachineLearning/comments/1tif576/machine_learning_on_spherical_manifold_r/)
 
 **Machine Learning on Spherical Manifold [R]**
 
@@ -3125,27 +2874,42 @@ Is there a list of some open problems on the topic of GDL, or maybe some of you 
 
 ---
 
-### Post 165
-**r/MachineLearning** · score=60 · comments=116 · upvote_ratio=0.71 · age=923d · [permalink](https://reddit.com/r/MachineLearning/comments/17wkniy/will_machine_learning_be_known_as_bad_for_the/)
+### Post 137
+**r/MLQuestions** · score=60 · comments=37 · upvote_ratio=0.97 · age=281d · [permalink](https://reddit.com/r/MLQuestions/comments/1muotsd/beginners_machine_learning/)
 
-**Will machine learning be known as bad for the environment? [D]**
+**Beginner's Machine Learning**
 
-In my masters degree I always ran many computations as did all my peers 
-
-The reality is that more of us are than not are using huge HPC clusters / cloud computing for many hours on each project
-
-The industry is just GPUs going BRRR
-
-I’m wondering if this has potential implications for ML in society as AI/ML becomes more mainstream
-
-I could see this narrative being easily played in legacy media 
-
-Ps - yeah while there are researchers trying to make things more efficient, the general trend is that we are using more GPU hours per year in order to continue innovation at the forefront of artificial inference
+I tried to make a simple code of model that predicts a possible price of laptop (https://www.kaggle.com/datasets/owm4096/laptop-prices/data) and then to evaluate accuracy of model's predictions, but I was confused that my accuracy did not increase after adding more columns of data (I began with 2 columns 'Ram' and 'Inches', and then I added more columns, but accuracy remained at 60 percent). I don't know all types of models of machine learning, but I want to somehow raise accuracy of predictions
 
 ---
 
-### Post 166
-**r/learnmachinelearning** · score=60 · comments=274 · upvote_ratio=0.95 · age=914d · [permalink](https://reddit.com/r/learnmachinelearning/comments/183iigc/review_on_mit_great_learnings_data_science_and/)
+### Post 138
+**r/learnmachinelearning** · score=59 · comments=80 · upvote_ratio=0.88 · age=122d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qmkvz2/looking_for_people_to_learn_machine_learning/)
+
+**Looking for people to learn Machine Learning together**
+
+Hey everyone,
+
+I’m starting my Machine Learning journey and was wondering if anyone here would like to learn together as a small group.
+
+The idea is to:
+
+Study ML concepts step by step
+
+Share resources (courses, videos, notes)
+
+Help each other with doubts and projects
+
+Stay consistent and motivated
+
+I’m a student, so I’m still learning and not an expert — beginners and intermediates are both welcome.
+
+If this sounds interesting, comment or DM me and we can maybe create a Discord/WhatsApp group.
+
+---
+
+### Post 139
+**r/learnmachinelearning** · score=59 · comments=274 · upvote_ratio=0.95 · age=914d · [permalink](https://reddit.com/r/learnmachinelearning/comments/183iigc/review_on_mit_great_learnings_data_science_and/)
 
 **Review on MIT Great Learning's "Data Science and Machine Learning: Making Data-Driven Decisions" program**
 
@@ -3171,41 +2935,7 @@ Overall great return of investment if you ask me.
 
 ---
 
-### Post 167
-**r/MLQuestions** · score=60 · comments=37 · upvote_ratio=0.97 · age=281d · [permalink](https://reddit.com/r/MLQuestions/comments/1muotsd/beginners_machine_learning/)
-
-**Beginner's Machine Learning**
-
-I tried to make a simple code of model that predicts a possible price of laptop (https://www.kaggle.com/datasets/owm4096/laptop-prices/data) and then to evaluate accuracy of model's predictions, but I was confused that my accuracy did not increase after adding more columns of data (I began with 2 columns 'Ram' and 'Inches', and then I added more columns, but accuracy remained at 60 percent). I don't know all types of models of machine learning, but I want to somehow raise accuracy of predictions
-
----
-
-### Post 168
-**r/learnmachinelearning** · score=59 · comments=80 · upvote_ratio=0.88 · age=122d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qmkvz2/looking_for_people_to_learn_machine_learning/)
-
-**Looking for people to learn Machine Learning together**
-
-Hey everyone,
-
-I’m starting my Machine Learning journey and was wondering if anyone here would like to learn together as a small group.
-
-The idea is to:
-
-Study ML concepts step by step
-
-Share resources (courses, videos, notes)
-
-Help each other with doubts and projects
-
-Stay consistent and motivated
-
-I’m a student, so I’m still learning and not an expert — beginners and intermediates are both welcome.
-
-If this sounds interesting, comment or DM me and we can maybe create a Discord/WhatsApp group.
-
----
-
-### Post 169
+### Post 140
 **r/learnmachinelearning** · score=58 · comments=52 · upvote_ratio=0.80 · age=72d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rvjr9s/can_i_pursue_machine_learning_even_if_im_not/)
 
 **Can I pursue machine learning even if I’m not strong in maths?**
@@ -3221,8 +2951,27 @@ Any honest advice or guidance would help a lot. Thanks!
 
 ---
 
-### Post 170
-**r/deeplearning** · score=58 · comments=23 · upvote_ratio=0.98 · age=1067d · [permalink](https://reddit.com/r/deeplearning/comments/14iz1e5/best_book_on_mathematics_for_machine_learning/)
+### Post 141
+**r/MachineLearning** · score=57 · comments=116 · upvote_ratio=0.71 · age=923d · [permalink](https://reddit.com/r/MachineLearning/comments/17wkniy/will_machine_learning_be_known_as_bad_for_the/)
+
+**Will machine learning be known as bad for the environment? [D]**
+
+In my masters degree I always ran many computations as did all my peers 
+
+The reality is that more of us are than not are using huge HPC clusters / cloud computing for many hours on each project
+
+The industry is just GPUs going BRRR
+
+I’m wondering if this has potential implications for ML in society as AI/ML becomes more mainstream
+
+I could see this narrative being easily played in legacy media 
+
+Ps - yeah while there are researchers trying to make things more efficient, the general trend is that we are using more GPU hours per year in order to continue innovation at the forefront of artificial inference
+
+---
+
+### Post 142
+**r/deeplearning** · score=57 · comments=23 · upvote_ratio=0.98 · age=1067d · [permalink](https://reddit.com/r/deeplearning/comments/14iz1e5/best_book_on_mathematics_for_machine_learning/)
 
 **Best Book on Mathematics for Machine Learning?**
 
@@ -3237,8 +2986,31 @@ Thanks in advance!
 
 ---
 
-### Post 171
-**r/deeplearning** · score=54 · comments=5 · upvote_ratio=0.94 · age=37d · [permalink](https://reddit.com/r/deeplearning/comments/1sr3lec/machine_learning_math_for_beginners/)
+### Post 143
+**r/learnmachinelearning** · score=55 · comments=36 · upvote_ratio=0.95 · age=64d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1s29c7p/best_machine_learning_course_for_beginners_to/)
+
+**Best Machine learning course for Beginners to advanced, any recommendations?**
+
+Hey everyone, i have been exploring ML courses that cover basics and advanced topics. I came across a few  free and paid courses on simplilearn, google cloud, coursera, and udemy. However i’m feeling a little confused about which one to choose. I attended a few webinars and read a few blogs. I want one that covers concepts like Machine Learning fundamentals, supervised and unsupervised learning, model evaluation and tuning, neural networks and deep learning basics and MLOps basics  
+  
+I am open to both free and paid couses. If its paid i would want one which also has real-world projects and expert coaching to and i, any suggestions?  
+  
+Thanks in advance
+
+---
+
+### Post 144
+**r/learnmachinelearning** · score=53 · comments=113 · upvote_ratio=0.88 · age=179d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1p9ubrv/handson_machine_learning_with_scikitlearn_and/)
+
+**Hands-On Machine Learning With Scikit-learn and PyTorch**
+
+Where I can find a pdf version of this book:
+Hands-On Machine Learning With Scikit-learn and PyTorch
+
+---
+
+### Post 145
+**r/deeplearning** · score=51 · comments=5 · upvote_ratio=0.93 · age=37d · [permalink](https://reddit.com/r/deeplearning/comments/1sr3lec/machine_learning_math_for_beginners/)
 
 **Machine Learning math for beginners**
 
@@ -3257,40 +3029,8 @@ Link - [TensorTonic](https://www.tensortonic.com/ml-math)
 
 ---
 
-### Post 172
-**r/learnmachinelearning** · score=53 · comments=113 · upvote_ratio=0.89 · age=179d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1p9ubrv/handson_machine_learning_with_scikitlearn_and/)
-
-**Hands-On Machine Learning With Scikit-learn and PyTorch**
-
-Where I can find a pdf version of this book:
-Hands-On Machine Learning With Scikit-learn and PyTorch
-
----
-
-### Post 173
-**r/learnmachinelearning** · score=53 · comments=36 · upvote_ratio=0.94 · age=64d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1s29c7p/best_machine_learning_course_for_beginners_to/)
-
-**Best Machine learning course for Beginners to advanced, any recommendations?**
-
-Hey everyone, i have been exploring ML courses that cover basics and advanced topics. I came across a few  free and paid courses on simplilearn, google cloud, coursera, and udemy. However i’m feeling a little confused about which one to choose. I attended a few webinars and read a few blogs. I want one that covers concepts like Machine Learning fundamentals, supervised and unsupervised learning, model evaluation and tuning, neural networks and deep learning basics and MLOps basics  
-  
-I am open to both free and paid couses. If its paid i would want one which also has real-world projects and expert coaching to and i, any suggestions?  
-  
-Thanks in advance
-
----
-
-### Post 174
-**r/learnmachinelearning** · score=52 · comments=56 · upvote_ratio=0.98 · age=135d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qao4vr/machine_learning_peer_group/)
-
-**Machine learning peer group**
-
-We have created a ml peer group to build projects together learn new stuff solving doubts etc if anyone is interested dm me and upvote this
-
----
-
-### Post 175
-**r/MachineLearning** · score=51 · comments=63 · upvote_ratio=0.87 · age=505d · [permalink](https://reddit.com/r/MachineLearning/comments/1hvqdvt/d_what_is_the_most_fascinating_aspect_of_machine/)
+### Post 146
+**r/MachineLearning** · score=50 · comments=63 · upvote_ratio=0.86 · age=505d · [permalink](https://reddit.com/r/MachineLearning/comments/1hvqdvt/d_what_is_the_most_fascinating_aspect_of_machine/)
 
 **[D] What is the most fascinating aspect of machine learning for you?
 **
@@ -3299,8 +3039,8 @@ Title. You can interpret this question as subjectively as you would like.
 
 ---
 
-### Post 176
-**r/learnmachinelearning** · score=51 · comments=109 · upvote_ratio=0.99 · age=302d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mc3nsz/looking_for_machine_learning_newbies_as_buddies/)
+### Post 147
+**r/learnmachinelearning** · score=50 · comments=109 · upvote_ratio=1.00 · age=302d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1mc3nsz/looking_for_machine_learning_newbies_as_buddies/)
 
 **Looking for Machine Learning newbies as buddies**
 
@@ -3322,17 +3062,17 @@ If you’re also starting ML soon and want focused learning buddies, drop a comm
 
 ---
 
-### Post 177
-**r/learnmachinelearning** · score=50 · comments=21 · upvote_ratio=0.95 · age=79d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rouowl/underrated_niches_where_machine_learning_can_be/)
+### Post 148
+**r/learnmachinelearning** · score=50 · comments=56 · upvote_ratio=0.96 · age=135d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qao4vr/machine_learning_peer_group/)
 
-**Underrated niches where Machine Learning can be applied**
+**Machine learning peer group**
 
-I'm looking for high-demand, low-competition niches where I can build projects, since it's easier to stand out and find job opportunities.
+We have created a ml peer group to build projects together learn new stuff solving doubts etc if anyone is interested dm me and upvote this
 
 ---
 
-### Post 178
-**r/MLQuestions** · score=50 · comments=20 · upvote_ratio=0.98 · age=382d · [permalink](https://reddit.com/r/MLQuestions/comments/1kj2dyw/i_know_machine_learning_deep_learning_but_now_im/)
+### Post 149
+**r/MLQuestions** · score=50 · comments=20 · upvote_ratio=0.96 · age=383d · [permalink](https://reddit.com/r/MLQuestions/comments/1kj2dyw/i_know_machine_learning_deep_learning_but_now_im/)
 
 **I know Machine Learning & Deep Learning — but now I'm totally lost about deployment, cloud, and MLOps. Where should I start?**
 
@@ -3366,18 +3106,30 @@ Thanks in advance.
 
 ---
 
-### Post 179
-**r/learnmachinelearning** · score=49 · comments=42 · upvote_ratio=0.73 · age=18d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t7ybs2/sad_state_of_machine_learning_in_india/)
+### Post 150
+**r/learnmachinelearning** · score=49 · comments=21 · upvote_ratio=0.94 · age=79d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rouowl/underrated_niches_where_machine_learning_can_be/)
 
-**Sad state of machine learning in India**
+**Underrated niches where Machine Learning can be applied**
 
-I see many people around me using taking titanic dataset or the iris one and applying any ml algorithm via scikit learn(and that too via the autocomplete from colab) and labelling themselves as ml engineer completely ignoring the fundamental mathematics behind it.  
-Fearing ml will be the new html,css ,js..
+I'm looking for high-demand, low-competition niches where I can build projects, since it's easier to stand out and find job opportunities.
 
 ---
 
-### Post 180
-**r/MLQuestions** · score=49 · comments=26 · upvote_ratio=0.87 · age=188d · [permalink](https://reddit.com/r/MLQuestions/comments/1p1v14k/machine_learning_vs_deep_learning/)
+### Post 151
+**r/MLQuestions** · score=49 · comments=94 · upvote_ratio=0.83 · age=507d · [permalink](https://reddit.com/r/MLQuestions/comments/1hu41gl/can_i_succeed_in_machine_learning_without_strong/)
+
+**Can I Succeed in Machine Learning Without Strong Math Skills?**
+
+I (18m) know this gets asked a lot, but I’m just getting started in Machine Learning (though I’ve been practicing Python for 3 years) and want to build a career in it. What aspects of math do I need to focus on to make this a successful path?
+
+To be honest, I’m pretty weak at math, even the basics, but I’m ready to put in the effort to improve. Playing devil’s advocate here: Is it even possible to have a career in Machine Learning without being strong at math?
+
+If not, I’d really appreciate any advice or resources that could help me get better in this area.
+
+---
+
+### Post 152
+**r/MLQuestions** · score=49 · comments=26 · upvote_ratio=0.87 · age=189d · [permalink](https://reddit.com/r/MLQuestions/comments/1p1v14k/machine_learning_vs_deep_learning/)
 
 **Machine Learning vs Deep Learning ?**
 
@@ -3395,7 +3147,17 @@ Thanks!
 
 ---
 
-### Post 181
+### Post 153
+**r/learnmachinelearning** · score=48 · comments=42 · upvote_ratio=0.73 · age=18d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t7ybs2/sad_state_of_machine_learning_in_india/)
+
+**Sad state of machine learning in India**
+
+I see many people around me using taking titanic dataset or the iris one and applying any ml algorithm via scikit learn(and that too via the autocomplete from colab) and labelling themselves as ml engineer completely ignoring the fundamental mathematics behind it.  
+Fearing ml will be the new html,css ,js..
+
+---
+
+### Post 154
 **r/deeplearning** · score=48 · comments=17 · upvote_ratio=0.98 · age=736d · [permalink](https://reddit.com/r/deeplearning/comments/1cx8ilz/machine_learning_books_that_emphasize_math/)
 
 **Machine Learning Books that emphasize MATH?**
@@ -3404,34 +3166,8 @@ Hi all! So far, the best machine learning book that I've come across is ISLP (In
 
 ---
 
-### Post 182
-**r/MLQuestions** · score=47 · comments=94 · upvote_ratio=0.82 · age=507d · [permalink](https://reddit.com/r/MLQuestions/comments/1hu41gl/can_i_succeed_in_machine_learning_without_strong/)
-
-**Can I Succeed in Machine Learning Without Strong Math Skills?**
-
-I (18m) know this gets asked a lot, but I’m just getting started in Machine Learning (though I’ve been practicing Python for 3 years) and want to build a career in it. What aspects of math do I need to focus on to make this a successful path?
-
-To be honest, I’m pretty weak at math, even the basics, but I’m ready to put in the effort to improve. Playing devil’s advocate here: Is it even possible to have a career in Machine Learning without being strong at math?
-
-If not, I’d really appreciate any advice or resources that could help me get better in this area.
-
----
-
-### Post 183
-**r/deeplearning** · score=46 · comments=34 · upvote_ratio=0.94 · age=51d · [permalink](https://reddit.com/r/deeplearning/comments/1sejd87/if_you_could_only_choose_one_machine_learningdeep/)
-
-**If you could only choose ONE machine learning/deep learning book in 2026, what would it be?**
-
-Hello, I’m a master’s student in Data Science and AI with a solid foundation in machine learning and deep learning. I’m planning to pursue a PhD in this field.
-
-A friend offered to get me one book, and I want to make the most of that opportunity by choosing something truly valuable. I’m not looking for a beginner-friendly introduction, but rather a book that can serve as a long-term reference throughout my PhD and beyond.
-
-In your opinion, what is the one machine learning or deep learning book that stands out as a must-have reference?
-
----
-
-### Post 184
-**r/learnmachinelearning** · score=45 · comments=22 · upvote_ratio=0.93 · age=85d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rk7epu/which_machine_learning_courses_would_you/)
+### Post 155
+**r/learnmachinelearning** · score=46 · comments=22 · upvote_ratio=0.93 · age=85d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rk7epu/which_machine_learning_courses_would_you/)
 
 **Which machine learning courses would you recommend for someone starting from scratch?**
 
@@ -3445,17 +3181,8 @@ I’d like to know what worked for you, so I don’t end up wasting time on cour
 
 ---
 
-### Post 185
-**r/learnmachinelearning** · score=43 · comments=19 · upvote_ratio=0.94 · age=49d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sfnwea/what_are_some_really_interesting_machine_learning/)
-
-**What are some really interesting machine learning projects for beginners?**
-
-(no body — link/image post)
-
----
-
-### Post 186
-**r/MLQuestions** · score=39 · comments=37 · upvote_ratio=0.82 · age=364d · [permalink](https://reddit.com/r/MLQuestions/comments/1kxatm6/how_much_knowledge_of_math_is_really_required_to/)
+### Post 156
+**r/MLQuestions** · score=45 · comments=37 · upvote_ratio=0.84 · age=364d · [permalink](https://reddit.com/r/MLQuestions/comments/1kxatm6/how_much_knowledge_of_math_is_really_required_to/)
 
 **how much knowledge of math is really required to create machine learning projects?**
 
@@ -3463,8 +3190,21 @@ from what i know to even create simple stuff it will require a good knowledge of
 
 ---
 
-### Post 187
-**r/deeplearning** · score=38 · comments=9 · upvote_ratio=0.78 · age=749d · [permalink](https://reddit.com/r/deeplearning/comments/1cn5iwg/how_netflix_uses_machine_learning_to_decide_what/)
+### Post 157
+**r/deeplearning** · score=44 · comments=34 · upvote_ratio=0.94 · age=51d · [permalink](https://reddit.com/r/deeplearning/comments/1sejd87/if_you_could_only_choose_one_machine_learningdeep/)
+
+**If you could only choose ONE machine learning/deep learning book in 2026, what would it be?**
+
+Hello, I’m a master’s student in Data Science and AI with a solid foundation in machine learning and deep learning. I’m planning to pursue a PhD in this field.
+
+A friend offered to get me one book, and I want to make the most of that opportunity by choosing something truly valuable. I’m not looking for a beginner-friendly introduction, but rather a book that can serve as a long-term reference throughout my PhD and beyond.
+
+In your opinion, what is the one machine learning or deep learning book that stands out as a must-have reference?
+
+---
+
+### Post 158
+**r/deeplearning** · score=39 · comments=9 · upvote_ratio=0.79 · age=749d · [permalink](https://reddit.com/r/deeplearning/comments/1cn5iwg/how_netflix_uses_machine_learning_to_decide_what/)
 
 **How Netflix Uses Machine Learning To Decide What Content To Create Next For Its 260M Users: A 5-minute visual guide. 🎬**
 
@@ -3476,8 +3216,23 @@ https://preview.redd.it/8x3aoqc2n7zc1.png?width=1363&format=png&auto=webp&s=e9d1
 
 ---
 
-### Post 188
-**r/deeplearning** · score=37 · comments=13 · upvote_ratio=0.96 · age=382d · [permalink](https://reddit.com/r/deeplearning/comments/1kj2cu6/i_know_machine_learning_deep_learning_but_now_im/)
+### Post 159
+**r/learnmachinelearning** · score=36 · comments=47 · upvote_ratio=0.91 · age=13d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1td59ev/which_platform_to_learn_machine_learning/)
+
+**Which platform to learn Machine Learning**
+
+I want to learn Numpy, Pandas, Matplotlib in order to be ready to understand Machine Learning. 
+
+But I wonder which platform to use. Should I use YouTube, Coursera, Udemy or others?
+
+For context, I wanna study robotics and automation so I need to understand a bit of AI to do so.
+
+Thank you so much.
+
+---
+
+### Post 160
+**r/deeplearning** · score=36 · comments=13 · upvote_ratio=0.95 · age=383d · [permalink](https://reddit.com/r/deeplearning/comments/1kj2cu6/i_know_machine_learning_deep_learning_but_now_im/)
 
 **I know Machine Learning & Deep Learning — but now I'm totally lost about deployment, cloud, and MLOps. Where should I start?**
 
@@ -3511,23 +3266,8 @@ Thanks in advance.
 
 ---
 
-### Post 189
-**r/learnmachinelearning** · score=36 · comments=47 · upvote_ratio=0.91 · age=13d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1td59ev/which_platform_to_learn_machine_learning/)
-
-**Which platform to learn Machine Learning**
-
-I want to learn Numpy, Pandas, Matplotlib in order to be ready to understand Machine Learning. 
-
-But I wonder which platform to use. Should I use YouTube, Coursera, Udemy or others?
-
-For context, I wanna study robotics and automation so I need to understand a bit of AI to do so.
-
-Thank you so much.
-
----
-
-### Post 190
-**r/MLQuestions** · score=33 · comments=19 · upvote_ratio=0.89 · age=155d · [permalink](https://reddit.com/r/MLQuestions/comments/1ptxlph/what_machine_learning_trends_do_you_think_will/)
+### Post 161
+**r/MLQuestions** · score=34 · comments=19 · upvote_ratio=0.90 · age=155d · [permalink](https://reddit.com/r/MLQuestions/comments/1ptxlph/what_machine_learning_trends_do_you_think_will/)
 
 **What Machine Learning trends do you think will actually matter in 2026?**
 
@@ -3543,8 +3283,21 @@ Curious what people here think *will actually matter in practice* vs. what’s m
 
 ---
 
-### Post 191
-**r/learnmachinelearning** · score=30 · comments=36 · upvote_ratio=0.73 · age=109d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qy7yqf/need_a_realistic_3month_roadmap_to_become/)
+### Post 162
+**r/MLQuestions** · score=31 · comments=20 · upvote_ratio=0.88 · age=4d · [permalink](https://reddit.com/r/MLQuestions/comments/1tlr9f7/at_what_point_did_machine_learning_finally_click/)
+
+**At what point did machine learning finally “click” for you?**
+
+For me it weirdly wasn’t the math first. It was when I actually trained something mediocre myself and saw how messy the whole process is in practice.
+
+Tuning stuff, bad data, overfitting, preprocessing issues, models randomly performing worse after “improvements” etc made the concepts feel way more real.
+
+Curious what moment/topic/project made ML finally make sense for other people here.
+
+---
+
+### Post 163
+**r/learnmachinelearning** · score=30 · comments=36 · upvote_ratio=0.72 · age=109d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1qy7yqf/need_a_realistic_3month_roadmap_to_become/)
 
 **Need a realistic 3-month roadmap to become internship-ready for a Machine Learning Intern role**
 
@@ -3576,21 +3329,18 @@ Blunt advice is welcome.
 
 ---
 
-### Post 192
-**r/MLQuestions** · score=29 · comments=20 · upvote_ratio=0.87 · age=4d · [permalink](https://reddit.com/r/MLQuestions/comments/1tlr9f7/at_what_point_did_machine_learning_finally_click/)
+### Post 164
+**r/learnmachinelearning** · score=27 · comments=72 · upvote_ratio=0.86 · age=145d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q1syve/looking_for_23_serious_study_partners_to_become/)
 
-**At what point did machine learning finally “click” for you?**
+**Looking for 2–3 Serious Study Partners to Become Machine Learning Engineers**
 
-For me it weirdly wasn’t the math first. It was when I actually trained something mediocre myself and saw how messy the whole process is in practice.
+I’m looking for 2–3 highly committed people who are genuinely serious about becoming Machine Learning Engineers. The idea is to keep this small and focused not a big community. We’ll follow a structured study plan, work on real projects together, keep each other accountable, and progress consistently. This is for people with clear goals, not casual learners. If you’re disciplined, willing to put in real effort, and want to grow alongside a small group of equally driven people, this might be a good fit.
 
-Tuning stuff, bad data, overfitting, preprocessing issues, models randomly performing worse after “improvements” etc made the concepts feel way more real.
-
-Curious what moment/topic/project made ML finally make sense for other people here.
 
 ---
 
-### Post 193
-**r/learnmachinelearning** · score=28 · comments=28 · upvote_ratio=0.91 · age=12d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tdtxcx/whats_a_machine_learning_lesson_you_only/)
+### Post 165
+**r/learnmachinelearning** · score=27 · comments=28 · upvote_ratio=0.89 · age=12d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tdtxcx/whats_a_machine_learning_lesson_you_only/)
 
 **What’s a machine learning lesson you only understood after working with real - world noisy data?**
 
@@ -3602,38 +3352,8 @@ Curious what lessons other people learned only after working with messy real-wor
 
 ---
 
-### Post 194
-**r/learnmachinelearning** · score=27 · comments=72 · upvote_ratio=0.86 · age=145d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1q1syve/looking_for_23_serious_study_partners_to_become/)
-
-**Looking for 2–3 Serious Study Partners to Become Machine Learning Engineers**
-
-I’m looking for 2–3 highly committed people who are genuinely serious about becoming Machine Learning Engineers. The idea is to keep this small and focused not a big community. We’ll follow a structured study plan, work on real projects together, keep each other accountable, and progress consistently. This is for people with clear goals, not casual learners. If you’re disciplined, willing to put in real effort, and want to grow alongside a small group of equally driven people, this might be a good fit.
-
-
----
-
-### Post 195
-**r/MachineLearning** · score=26 · comments=13 · upvote_ratio=0.94 · age=128d · [permalink](https://reddit.com/r/MachineLearning/comments/1qh1hyw/r_help_with_tmlr_transactions_in_machine_learning/)
-
-**[R] Help with TMLR (Transactions in Machine Learning Research) Journal submission**
-
-I recently submitted to TMLR (about 10 days ago now) and  I got the first review as well (almost 2 days ago) when should I submit the revised version of the paper ? Before the second review comes in or after all the reviews come in ? This is my first paper which I'm writing on my own which is why I'm asking these questions.
-
-Appreciate you taking the time to answer, thanks!
-
----
-
-### Post 196
-**r/learnmachinelearning** · score=25 · comments=14 · upvote_ratio=0.90 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tmn827/book_recommendation_to_learn_mathematical_machine/)
-
-**Book recommendation to learn mathematical machine learning (and deep learning) from scratch to details?**
-
-So I have done an foundation of ML course during my PhD coursework. I was taught in detail the concepts of regression, kernel regression, svm, kernelisation. However I need to understand all these concepts with more mathematical rigour in a way which is rigorous as well as understandable. Hence I request you to recommend me a book which explains all concepts of mathematical machine learning from the beginning. I want to reach from a beginner level to advanced. And I want to learn deep learning in the same manner. I have read through courses of campus x on deep learning. Once again I want to learn everything with mathematical notations. Especially since my PhD is about time series classification I want to learn the mathematical rigour of RNN, LSTM, GRU, Transformers etc. Your assistance would be extremely helpful. I wanna learn everything from the basics, with proper mathematics. 
-
----
-
-### Post 197
-**r/deeplearning** · score=25 · comments=19 · upvote_ratio=0.91 · age=453d · [permalink](https://reddit.com/r/deeplearning/comments/1j0l7hn/is_nvidia_still_the_goto_graphics_card_for/)
+### Post 166
+**r/deeplearning** · score=26 · comments=19 · upvote_ratio=0.93 · age=453d · [permalink](https://reddit.com/r/deeplearning/comments/1j0l7hn/is_nvidia_still_the_goto_graphics_card_for/)
 
 **Is NVIDIA still the go-to graphics card for machine learning or is AMD viable as well?**
 
@@ -3643,8 +3363,37 @@ In other words, **I was wondering whether there is any good reason to pick an AM
 
 ---
 
-### Post 198
-**r/deeplearning** · score=23 · comments=79 · upvote_ratio=0.71 · age=589d · [permalink](https://reddit.com/r/deeplearning/comments/1g4qzsc/super_highend_machine_learning_pc_build/)
+### Post 167
+**r/learnmachinelearning** · score=25 · comments=14 · upvote_ratio=0.90 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tmn827/book_recommendation_to_learn_mathematical_machine/)
+
+**Book recommendation to learn mathematical machine learning (and deep learning) from scratch to details?**
+
+So I have done an foundation of ML course during my PhD coursework. I was taught in detail the concepts of regression, kernel regression, svm, kernelisation. However I need to understand all these concepts with more mathematical rigour in a way which is rigorous as well as understandable. Hence I request you to recommend me a book which explains all concepts of mathematical machine learning from the beginning. I want to reach from a beginner level to advanced. And I want to learn deep learning in the same manner. I have read through courses of campus x on deep learning. Once again I want to learn everything with mathematical notations. Especially since my PhD is about time series classification I want to learn the mathematical rigour of RNN, LSTM, GRU, Transformers etc. Your assistance would be extremely helpful. I wanna learn everything from the basics, with proper mathematics. 
+
+---
+
+### Post 168
+**r/MachineLearning** · score=24 · comments=13 · upvote_ratio=0.92 · age=128d · [permalink](https://reddit.com/r/MachineLearning/comments/1qh1hyw/r_help_with_tmlr_transactions_in_machine_learning/)
+
+**[R] Help with TMLR (Transactions in Machine Learning Research) Journal submission**
+
+I recently submitted to TMLR (about 10 days ago now) and  I got the first review as well (almost 2 days ago) when should I submit the revised version of the paper ? Before the second review comes in or after all the reviews come in ? This is my first paper which I'm writing on my own which is why I'm asking these questions.
+
+Appreciate you taking the time to answer, thanks!
+
+---
+
+### Post 169
+**r/MLQuestions** · score=24 · comments=24 · upvote_ratio=0.84 · age=166d · [permalink](https://reddit.com/r/MLQuestions/comments/1pl1qv6/is_a_cs_degree_still_the_best_path_into_machine/)
+
+**Is a CS degree still the best path into machine learning or are math/EE majors just as good or even better?**
+
+I'm starting college soon with the goal of becoming an ML engineer (not necessarily a researcher). I was initially going to just go with the default CS degree but I recently heard about a lot of people going into other majors like stats, math, or EE to end up in ML engineering. I remember watching an interview with the CEO of perplexity where he said that he thought him majoring in EE actually gave him an advantage cause he had more understanding of certain fundamental principles like signal processing. Do you guys think that CS is still the best major or that these other majors have certain benefits that are worth it?
+
+---
+
+### Post 170
+**r/deeplearning** · score=24 · comments=79 · upvote_ratio=0.74 · age=589d · [permalink](https://reddit.com/r/deeplearning/comments/1g4qzsc/super_highend_machine_learning_pc_build/)
 
 **Super High-End Machine Learning PC build.**
 
@@ -3661,38 +3410,8 @@ Edit: Many suggest getting the highest-priced pre-built PC if budget is not an i
 
 ---
 
-### Post 199
-**r/deeplearning** · score=23 · comments=21 · upvote_ratio=0.81 · age=519d · [permalink](https://reddit.com/r/deeplearning/comments/1hlmtan/what_is_considered_an_impressive_project_on/)
-
-**What is considered an impressive project on resume for an entry level machine learning engineer job? **
-
-Would something like building the llama 3.1 architecture using PyTorch be noteworthy? 
-
-Or building a GPU kernel using c++? 
-
-Or maybe coming up with a brand new architecture that outperforms the transformer on a specific benchmark?
-
-Or a profitable startup that is making 10k+ beyond costs a year? 
-
-I know some projects might get the accusation of “just following a tutorial”, but at some level if someone is able to keep it with said tutorial wouldn’t it be impressive in an of itself? Or do I need to come up with something that is not anywhere online? 
-
-I just want a general idea of the level of accomplishment and achievement needed to start looking impressive to recruiters. I see resumes with LLMs being built from ground up being called unimpressive. How much is expected? Thanks.
-
-
-
----
-
-### Post 200
-**r/learnmachinelearning** · score=22 · comments=26 · upvote_ratio=0.84 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tmatbx/difference_between_ai_researcher_and_machine/)
-
-**Difference between Ai researcher and Machine learning Engineer**
-
-Can someone explain the difference between the two fields in a simple way, and which one requires less programming and more mathematics? And do I need to be very intelligent to excel in this field, or is it all based on effort and intelligence is not essential?
-
----
-
-### Post 201
-**r/MLQuestions** · score=22 · comments=15 · upvote_ratio=0.96 · age=50d · [permalink](https://reddit.com/r/MLQuestions/comments/1sernnc/what_are_some_machine_learning_ideas_that_are_not/)
+### Post 171
+**r/MLQuestions** · score=23 · comments=15 · upvote_ratio=0.96 · age=50d · [permalink](https://reddit.com/r/MLQuestions/comments/1sernnc/what_are_some_machine_learning_ideas_that_are_not/)
 
 **What are some machine learning ideas that are not discussed but need to be discussed?**
 
@@ -3704,17 +3423,8 @@ What do you all think? more companies, less ideas, and even lesser research in t
 
 ---
 
-### Post 202
-**r/MLQuestions** · score=22 · comments=24 · upvote_ratio=0.83 · age=166d · [permalink](https://reddit.com/r/MLQuestions/comments/1pl1qv6/is_a_cs_degree_still_the_best_path_into_machine/)
-
-**Is a CS degree still the best path into machine learning or are math/EE majors just as good or even better?**
-
-I'm starting college soon with the goal of becoming an ML engineer (not necessarily a researcher). I was initially going to just go with the default CS degree but I recently heard about a lot of people going into other majors like stats, math, or EE to end up in ML engineering. I remember watching an interview with the CEO of perplexity where he said that he thought him majoring in EE actually gave him an advantage cause he had more understanding of certain fundamental principles like signal processing. Do you guys think that CS is still the best major or that these other majors have certain benefits that are worth it?
-
----
-
-### Post 203
-**r/MLQuestions** · score=22 · comments=13 · upvote_ratio=0.96 · age=361d · [permalink](https://reddit.com/r/MLQuestions/comments/1kzyhgl/how_to_get_a_machine_learning_internship/)
+### Post 172
+**r/MLQuestions** · score=23 · comments=13 · upvote_ratio=0.96 · age=361d · [permalink](https://reddit.com/r/MLQuestions/comments/1kzyhgl/how_to_get_a_machine_learning_internship/)
 
 **How to get a machine learning internship?**
 
@@ -3734,7 +3444,37 @@ I would also appreciate any other advice about building a career in Machine Lear
 
 ---
 
-### Post 204
+### Post 173
+**r/learnmachinelearning** · score=22 · comments=26 · upvote_ratio=0.84 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tmatbx/difference_between_ai_researcher_and_machine/)
+
+**Difference between Ai researcher and Machine learning Engineer**
+
+Can someone explain the difference between the two fields in a simple way, and which one requires less programming and more mathematics? And do I need to be very intelligent to excel in this field, or is it all based on effort and intelligence is not essential?
+
+---
+
+### Post 174
+**r/deeplearning** · score=22 · comments=21 · upvote_ratio=0.79 · age=519d · [permalink](https://reddit.com/r/deeplearning/comments/1hlmtan/what_is_considered_an_impressive_project_on/)
+
+**What is considered an impressive project on resume for an entry level machine learning engineer job? **
+
+Would something like building the llama 3.1 architecture using PyTorch be noteworthy? 
+
+Or building a GPU kernel using c++? 
+
+Or maybe coming up with a brand new architecture that outperforms the transformer on a specific benchmark?
+
+Or a profitable startup that is making 10k+ beyond costs a year? 
+
+I know some projects might get the accusation of “just following a tutorial”, but at some level if someone is able to keep it with said tutorial wouldn’t it be impressive in an of itself? Or do I need to come up with something that is not anywhere online? 
+
+I just want a general idea of the level of accomplishment and achievement needed to start looking impressive to recruiters. I see resumes with LLMs being built from ground up being called unimpressive. How much is expected? Thanks.
+
+
+
+---
+
+### Post 175
 **r/learnmachinelearning** · score=20 · comments=68 · upvote_ratio=0.86 · age=89d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rgpqiu/study_partner_in_machine_learning/)
 
 **study partner in Machine Learning**
@@ -3744,17 +3484,8 @@ Hello Everyone
 
 ---
 
-### Post 205
-**r/learnmachinelearning** · score=20 · comments=47 · upvote_ratio=0.80 · age=196d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ov6a80/join_me_lets_start_machine_learning_from_scratch/)
-
-**Join me let's start machine learning from scratch**
-
-Hey Everyone so ,  Im a beginner I m going to get back on track again ! Learning things from scratch with python machine learning , concepts core ... And after that building projects , and also share experience and talk about  intresting technical stuff , so if you are interested to join me ... Let's Collab and join Dm m ....
-
----
-
-### Post 206
-**r/learnmachinelearning** · score=19 · comments=33 · upvote_ratio=0.86 · age=21d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t5xh1x/help_me_learn_machine_learning/)
+### Post 176
+**r/learnmachinelearning** · score=20 · comments=33 · upvote_ratio=0.86 · age=21d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t5xh1x/help_me_learn_machine_learning/)
 
 **Help me learn Machine Learning**
 
@@ -3778,7 +3509,16 @@ Somebody please help me with a roadmap for ML, and project ideas.
 
 ---
 
-### Post 207
+### Post 177
+**r/learnmachinelearning** · score=20 · comments=47 · upvote_ratio=0.81 · age=196d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1ov6a80/join_me_lets_start_machine_learning_from_scratch/)
+
+**Join me let's start machine learning from scratch**
+
+Hey Everyone so ,  Im a beginner I m going to get back on track again ! Learning things from scratch with python machine learning , concepts core ... And after that building projects , and also share experience and talk about  intresting technical stuff , so if you are interested to join me ... Let's Collab and join Dm m ....
+
+---
+
+### Post 178
 **r/learnmachinelearning** · score=17 · comments=49 · upvote_ratio=0.77 · age=15d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tb2cjz/spent_4_months_learning_ai_and_machine_learning/)
 
 **Spent 4 months learning AI and Machine Learning then stopped when I saw the job market was I wrong to give up**
@@ -3787,7 +3527,7 @@ Late last year around October I got serious about learning AI and Machine Learni
 
 ---
 
-### Post 208
+### Post 179
 **r/MLQuestions** · score=17 · comments=3 · upvote_ratio=0.87 · age=158d · [permalink](https://reddit.com/r/MLQuestions/comments/1prfgto/what_are_the_subtle_differences_between_data/)
 
 **What are the subtle differences between Data Science and Machine Learning?**
@@ -3796,7 +3536,7 @@ Same as title.
 
 ---
 
-### Post 209
+### Post 180
 **r/learnmachinelearning** · score=16 · comments=129 · upvote_ratio=1.00 · age=201d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1oqn0wv/pgp_post_graduate_program_in_artificial/)
 
 **PGP (Post Graduate Program) in Artificial Intelligence (AI) and Machine Learning (ML) from UT Austin and Great Learning**
@@ -3881,8 +3621,50 @@ ETA: Per the first link above, engage with Great Learning with a great deal of s
 
 ---
 
-### Post 210
-**r/MLQuestions** · score=16 · comments=37 · upvote_ratio=0.81 · age=111d · [permalink](https://reddit.com/r/MLQuestions/comments/1qwv0bl/anyone_else_feel_lost_learning_machine_learning/)
+### Post 181
+**r/MLQuestions** · score=16 · comments=31 · upvote_ratio=0.94 · age=584d · [permalink](https://reddit.com/r/MLQuestions/comments/1g7u8fj/after_making_dozens_of_project_and_publishing_2/)
+
+**after making dozens of project and publishing 2 papers and 3 internship in machine learning, i want to fulfill my childhood dream of sharing my knowledge with community through youtube, can you suggest me what you might want to watch? **
+
+i was suggested that it is the right place for this question so posting here, After gaining my own perspective on ml and working with industry leaders i felt that now i am ready to make in-depth YouTube video telling the overall new story of same old classical ml and then take journey from there to learning by doing projects and comparing different approach,  overall resulting in the community of  learners. teaching is my passion and giving back to the community is what i have always learned from, in this while doing my research on what are the competitions and how can i thrive as a helping\_buddy i feel i might require a lot of video editing skill or may be knowledge of memes as they are quite popular in teaching videos. can you as a reader having read this much tell me what content you usually watch for ml
+
+---
+
+### Post 182
+**r/MLQuestions** · score=15 · comments=16 · upvote_ratio=0.80 · age=175d · [permalink](https://reddit.com/r/MLQuestions/comments/1pdeix5/how_to_choose_best_machine_learning_model/)
+
+**How to choose best machine learning model?**
+
+When model building, how do you choose the best model? Let's say you build 3 models: A, B and C. How do you know which one is best?
+
+I guess people will say based on the metrics, e.g. if it's a regression model and we decide on MAE as the metric, then we pick the model with the lowest MAE. However, isn't that data leakage? In the end we'll train several models and we'll pick the one that happens to perform best with that particular test set, but that may not translate to new data.
+
+Take an extreme case, you train millions of models. By statistics, one will fit best to the test set because of luck, not necessarily because it's the best model.
+
+---
+
+### Post 183
+**r/deeplearning** · score=15 · comments=11 · upvote_ratio=0.89 · age=26d · [permalink](https://reddit.com/r/deeplearning/comments/1t11v1c/am_i_too_unexpert_in_machine_learning_to_start_in/)
+
+**Am I too un-expert in machine learning to start in deep learning**
+
+Ok so, I know the theoretical mathematical bases to the neural networks and I started learning about deep learning but I made a mistake. I'm not sure if I've done a leap too big, I didn't expertize myself in machine learning before getting into deep learning. Tbf, until now I've only studied the mathematical and logical aspects of DL and NNs without writing too much code (just getting started in tensorflow). Have I fucked up too much or are deep learning and machine learning not intrinsically connected?
+
+---
+
+### Post 184
+**r/learnmachinelearning** · score=14 · comments=28 · upvote_ratio=0.80 · age=82d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rmeccd/freshers_as_a_machine_learning_engineer/)
+
+**Freshers as a machine learning engineer**
+
+How to get a job as fresher in machine learning, as i have saw many job post but they ask for 4 - 5 yrs of experience.
+
+Can anyone help how to get a job as a fresher?
+
+---
+
+### Post 185
+**r/MLQuestions** · score=14 · comments=37 · upvote_ratio=0.77 · age=111d · [permalink](https://reddit.com/r/MLQuestions/comments/1qwv0bl/anyone_else_feel_lost_learning_machine_learning/)
 
 **Anyone else feel lost learning Machine Learning or is it just me?**
 
@@ -3911,36 +3693,7 @@ Curious to hear other people’s experiences.
 
 ---
 
-### Post 211
-**r/MLQuestions** · score=15 · comments=31 · upvote_ratio=0.94 · age=584d · [permalink](https://reddit.com/r/MLQuestions/comments/1g7u8fj/after_making_dozens_of_project_and_publishing_2/)
-
-**after making dozens of project and publishing 2 papers and 3 internship in machine learning, i want to fulfill my childhood dream of sharing my knowledge with community through youtube, can you suggest me what you might want to watch? **
-
-i was suggested that it is the right place for this question so posting here, After gaining my own perspective on ml and working with industry leaders i felt that now i am ready to make in-depth YouTube video telling the overall new story of same old classical ml and then take journey from there to learning by doing projects and comparing different approach,  overall resulting in the community of  learners. teaching is my passion and giving back to the community is what i have always learned from, in this while doing my research on what are the competitions and how can i thrive as a helping\_buddy i feel i might require a lot of video editing skill or may be knowledge of memes as they are quite popular in teaching videos. can you as a reader having read this much tell me what content you usually watch for ml
-
----
-
-### Post 212
-**r/MachineLearning** · score=14 · comments=8 · upvote_ratio=0.77 · age=88d · [permalink](https://reddit.com/r/MachineLearning/comments/1rhcam3/d_industry_expectations_in_machine_learning/)
-
-**[D] Industry expectations in Machine Learning Engineers in 2026**
-
-(no body — link/image post)
-
----
-
-### Post 213
-**r/learnmachinelearning** · score=14 · comments=28 · upvote_ratio=0.82 · age=82d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1rmeccd/freshers_as_a_machine_learning_engineer/)
-
-**Freshers as a machine learning engineer**
-
-How to get a job as fresher in machine learning, as i have saw many job post but they ask for 4 - 5 yrs of experience.
-
-Can anyone help how to get a job as a fresher?
-
----
-
-### Post 214
+### Post 186
 **r/MLQuestions** · score=14 · comments=40 · upvote_ratio=0.82 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r2l884/will_machine_learning_end_up_the_same_as_software/)
 
 **Will Machine Learning End Up The Same As Software Engineering?**
@@ -3961,30 +3714,8 @@ Would love to hear from people already in ML or robotics. Is it still worth it? 
 
 ---
 
-### Post 215
-**r/MLQuestions** · score=14 · comments=16 · upvote_ratio=0.77 · age=175d · [permalink](https://reddit.com/r/MLQuestions/comments/1pdeix5/how_to_choose_best_machine_learning_model/)
-
-**How to choose best machine learning model?**
-
-When model building, how do you choose the best model? Let's say you build 3 models: A, B and C. How do you know which one is best?
-
-I guess people will say based on the metrics, e.g. if it's a regression model and we decide on MAE as the metric, then we pick the model with the lowest MAE. However, isn't that data leakage? In the end we'll train several models and we'll pick the one that happens to perform best with that particular test set, but that may not translate to new data.
-
-Take an extreme case, you train millions of models. By statistics, one will fit best to the test set because of luck, not necessarily because it's the best model.
-
----
-
-### Post 216
-**r/deeplearning** · score=14 · comments=11 · upvote_ratio=0.86 · age=26d · [permalink](https://reddit.com/r/deeplearning/comments/1t11v1c/am_i_too_unexpert_in_machine_learning_to_start_in/)
-
-**Am I too un-expert in machine learning to start in deep learning**
-
-Ok so, I know the theoretical mathematical bases to the neural networks and I started learning about deep learning but I made a mistake. I'm not sure if I've done a leap too big, I didn't expertize myself in machine learning before getting into deep learning. Tbf, until now I've only studied the mathematical and logical aspects of DL and NNs without writing too much code (just getting started in tensorflow). Have I fucked up too much or are deep learning and machine learning not intrinsically connected?
-
----
-
-### Post 217
-**r/deeplearning** · score=14 · comments=17 · upvote_ratio=0.79 · age=640d · [permalink](https://reddit.com/r/deeplearning/comments/1f0rf3c/feeling_lost_about_my_machine_learning_career/)
+### Post 187
+**r/deeplearning** · score=14 · comments=17 · upvote_ratio=0.77 · age=640d · [permalink](https://reddit.com/r/deeplearning/comments/1f0rf3c/feeling_lost_about_my_machine_learning_career/)
 
 **Feeling Lost About My Machine Learning Career Path—Need Advice**
 
@@ -4006,8 +3737,8 @@ Can anyone offer advice or guidance on how to navigate this situation? How can I
 
 ---
 
-### Post 218
-**r/MLQuestions** · score=13 · comments=21 · upvote_ratio=1.00 · age=96d · [permalink](https://reddit.com/r/MLQuestions/comments/1r9sunm/next_steps_in_learning_machine_learning_projects/)
+### Post 188
+**r/MLQuestions** · score=13 · comments=21 · upvote_ratio=0.94 · age=96d · [permalink](https://reddit.com/r/MLQuestions/comments/1r9sunm/next_steps_in_learning_machine_learning_projects/)
 
 **Next steps in learning Machine Learning: Projects, more courses?**
 
@@ -4024,7 +3755,20 @@ Other than projects, I am looking to take further couses from DeepLearning.AI. T
 
 ---
 
-### Post 219
+### Post 189
+**r/learnmachinelearning** · score=12 · comments=31 · upvote_ratio=0.83 · age=19d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t7cgfk/is_switching_to_linux_actually_better_for_machine/)
+
+**Is switching to Linux actually better for Machine Learning?**
+
+Hey all, I’ve finally hit my limit with Windows. I’m currently building out an AI pipeline that takes text and generates emotionally resonant audio using various multi-agent frameworks, and my environment is just drowning in dependency hell. I’ve been benchmarking a few different TTS models like Parler-TTS and Qwen3-TTS, but I am spending more time fighting the operating system than actually evaluating the audio generation and story quality.
+
+The latest disaster is vLLM (on Orpheus  tts). I’ve tried every pip install trick in the book, and the system still throws "module not found" errors or completely chokes on the binary compatibility. 
+
+I am ready to wipe my drive and switch to Linux, but I need something that handles Python, Go, and FastAPI environments smoothly without needing constant babysitting. Since we are in mid-2026, I am wondering if everyone is just jumping straight onto the new Ubuntu 26.04 LTS release, or if there is a better daily driver for a stable AI dev stack. 
+
+---
+
+### Post 190
 **r/learnmachinelearning** · score=12 · comments=18 · upvote_ratio=0.88 · age=5d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tkqlkp/new_to_machine_learning/)
 
 **New to Machine learning**
@@ -4033,45 +3777,57 @@ I want a guidance for machine learning, deep learning, and LLM ... I'm new in th
 
 ---
 
-### Post 220
-**r/MLQuestions** · score=12 · comments=15 · upvote_ratio=1.00 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r3c6dn/beginner_question_should_i_focus_on_python/)
+### Post 191
+**r/deeplearning** · score=12 · comments=7 · upvote_ratio=1.00 · age=26d · [permalink](https://reddit.com/r/deeplearning/comments/1t10uhz/machine_learning_on_eeg_brain_signals_why_models/)
 
-**Beginner question: Should I focus on Python projects or math fundamentals first for machine learning?**
+**Machine Learning on EEG Brain Signals: Why Models Fail to Generalise**
 
-I’m just starting out in machine learning and feeling a bit overwhelmed.
+If you want to contribute, feel free to fork the repo and open a PR.  
+You can also DM me or share your GitHub username when you submit changes.
 
-Should I focus more on learning Python and building small projects, or spend more time understanding the math behind ML (linear algebra, probability, calculus)?
+I built an ML project on EEG (brain signals) for motor imagery classification.
 
-What worked best for you when you started?
+Initial results looked good — but the evaluation was flawed (subject leakage, weak baselines, unfair comparisons).
 
----
+So I rebuilt it:  
+• Subject-aware evaluation (no leakage)  
+• PCA for fair feature comparison  
+• Statistical testing  
+• Cross-dataset evaluation (PhysioNet ↔ BCI2a)
 
-### Post 221
-**r/learnmachinelearning** · score=11 · comments=43 · upvote_ratio=1.00 · age=52d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sd5dln/need_a_buddy_or_a_group_for_learning_machine/)
+Result:  
+Models work within a dataset, but **fail to generalise across datasets**.  
+The original FFT > band power > time-domain claim does not hold.
 
-**Need a buddy or a Group for learning Machine Learning together**
+This repo is now a reproducible baseline highlighting that issue.
 
-If you want to learn AI and ML then DM me because I want a person or group who want to learn things in depth and wanted to build a strong understanding in AI related stuff.
-
-Thanks you all for showing such a huge interest. What you all think , should I go with a community on reddit or a group on other platform. 
-
----
-
-### Post 222
-**r/MLQuestions** · score=11 · comments=6 · upvote_ratio=0.87 · age=126d · [permalink](https://reddit.com/r/MLQuestions/comments/1qjcb5r/information_theory_in_machine_learning/)
-
-**Information theory in Machine Learning**
-
-I recently published some beginner-friendly, interactive blogs on information theory concepts used in ML like Shannon entropy, KL divergence, mutual information, cross-entropy loss, GAN training, and perplexity.
-
-What do you think are the most confusing information theory topics for ML beginners, and did I miss any important ones that would be worth covering?
-
-For context, the posts are on my site (tensortonic dot com), but I’m mainly looking for topic gaps and feedback from people who’ve learned this stuff.
+Research Paper + Repo link: [https://doi.org/10.5281/zenodo.19956764](https://doi.org/10.5281/zenodo.19956764)
 
 ---
 
-### Post 223
-**r/deeplearning** · score=11 · comments=49 · upvote_ratio=0.88 · age=1235d · [permalink](https://reddit.com/r/deeplearning/comments/106zlpz/building_a_4x_3090_machine_learning_machine_would/)
+### Post 192
+**r/MLQuestions** · score=11 · comments=12 · upvote_ratio=0.83 · age=49d · [permalink](https://reddit.com/r/MLQuestions/comments/1sg8xf6/confused_on_where_to_start_machine_learning_and/)
+
+**Confused on where to start Machine Learning and where to learn from and get hands-on experience**
+
+Hey everyone, I’m currently trying to get into Machine Learning, but honestly I feel a little confused about where to actually start and how to learn it the right way.
+
+I’m interested in ML, AI, and eventually getting into more advanced stuff like deep learning and real-world projects, but right now I want to build a strong foundation first. I know there are so many courses, YouTube channels, roadmaps, and certifications out there, and it’s hard to tell what’s actually worth following versus what just sounds good.
+
+A few things I’d really like advice on:
+
+* What are the best free or paid resources you’d recommend?
+* How do I start getting hands-on experience instead of just watching tutorials?
+* What kinds of beginner projects helped you learn the most?
+
+A little about me: I already have some interest/background in Python, AI, and tech, and I want to learn ML in a way that can actually help me build projects, get internships, and become really good over time, not just learn theory and forget it.
+
+I’d really appreciate any advice, roadmaps, course recommendations, project ideas, or things you wish you knew when you first started.
+
+---
+
+### Post 193
+**r/deeplearning** · score=11 · comments=49 · upvote_ratio=0.93 · age=1235d · [permalink](https://reddit.com/r/deeplearning/comments/106zlpz/building_a_4x_3090_machine_learning_machine_would/)
 
 **Building a 4x 3090 machine learning machine. Would love some feedback on my build.**
 
@@ -4108,20 +3864,35 @@ Somethings I learned: Check the bifurcation/division of lanes on the PCIe ports 
 
 ---
 
-### Post 224
-**r/learnmachinelearning** · score=10 · comments=31 · upvote_ratio=0.78 · age=19d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t7cgfk/is_switching_to_linux_actually_better_for_machine/)
+### Post 194
+**r/MachineLearning** · score=10 · comments=8 · upvote_ratio=0.78 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tjdspx/columbia_machine_learning_summer_school_mlss_2026/)
 
-**Is switching to Linux actually better for Machine Learning?**
+**Columbia Machine Learning Summer School (MLSS) 2026 [D]**
 
-Hey all, I’ve finally hit my limit with Windows. I’m currently building out an AI pipeline that takes text and generates emotionally resonant audio using various multi-agent frameworks, and my environment is just drowning in dependency hell. I’ve been benchmarking a few different TTS models like Parler-TTS and Qwen3-TTS, but I am spending more time fighting the operating system than actually evaluating the audio generation and story quality.
+I got into this CFE MLSS 2026 and would like to connect with people who also got into it or have been in previous cohorts!
 
-The latest disaster is vLLM (on Orpheus  tts). I’ve tried every pip install trick in the book, and the system still throws "module not found" errors or completely chokes on the binary compatibility. 
 
-I am ready to wipe my drive and switch to Linux, but I need something that handles Python, Go, and FastAPI environments smoothly without needing constant babysitting. Since we are in mid-2026, I am wondering if everyone is just jumping straight onto the new Ubuntu 26.04 LTS release, or if there is a better daily driver for a stable AI dev stack. 
+
+I am organizing a group chat for people who got into the program :DD
+
+
+
+[https://cfe.columbia.edu/content/mlss](https://cfe.columbia.edu/content/mlss2)
 
 ---
 
-### Post 225
+### Post 195
+**r/learnmachinelearning** · score=10 · comments=43 · upvote_ratio=1.00 · age=52d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sd5dln/need_a_buddy_or_a_group_for_learning_machine/)
+
+**Need a buddy or a Group for learning Machine Learning together**
+
+If you want to learn AI and ML then DM me because I want a person or group who want to learn things in depth and wanted to build a strong understanding in AI related stuff.
+
+Thanks you all for showing such a huge interest. What you all think , should I go with a community on reddit or a group on other platform. 
+
+---
+
+### Post 196
 **r/learnmachinelearning** · score=10 · comments=27 · upvote_ratio=0.73 · age=49d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1sflofi/considering_ai_machine_learning_as_a_career_is_it/)
 
 **Considering AI & Machine Learning as a Career – Is It Still Worth It?**
@@ -4145,115 +3916,8 @@ Thank You.
 
 ---
 
-### Post 226
-**r/MLQuestions** · score=10 · comments=12 · upvote_ratio=0.82 · age=49d · [permalink](https://reddit.com/r/MLQuestions/comments/1sg8xf6/confused_on_where_to_start_machine_learning_and/)
-
-**Confused on where to start Machine Learning and where to learn from and get hands-on experience**
-
-Hey everyone, I’m currently trying to get into Machine Learning, but honestly I feel a little confused about where to actually start and how to learn it the right way.
-
-I’m interested in ML, AI, and eventually getting into more advanced stuff like deep learning and real-world projects, but right now I want to build a strong foundation first. I know there are so many courses, YouTube channels, roadmaps, and certifications out there, and it’s hard to tell what’s actually worth following versus what just sounds good.
-
-A few things I’d really like advice on:
-
-* What are the best free or paid resources you’d recommend?
-* How do I start getting hands-on experience instead of just watching tutorials?
-* What kinds of beginner projects helped you learn the most?
-
-A little about me: I already have some interest/background in Python, AI, and tech, and I want to learn ML in a way that can actually help me build projects, get internships, and become really good over time, not just learn theory and forget it.
-
-I’d really appreciate any advice, roadmaps, course recommendations, project ideas, or things you wish you knew when you first started.
-
----
-
-### Post 227
-**r/MLQuestions** · score=10 · comments=5 · upvote_ratio=1.00 · age=147d · [permalink](https://reddit.com/r/MLQuestions/comments/1q07dok/im_new_to_machine_learning_and_have_great_passion/)
-
-**I'm new to machine learning and have great passion in it. I need help, where can I get good study resources for a self teaching at home?**
-
-Currently I'm learning from home and I lack adequate resources. I was learning from freecode camp but it was quite intense for a beginner. Where can I get adequate and free resources to learn machine learning and the roadmap of it
-
----
-
-### Post 228
-**r/MLQuestions** · score=10 · comments=18 · upvote_ratio=0.92 · age=403d · [permalink](https://reddit.com/r/MLQuestions/comments/1k2pnr0/what_degree_is_best_for_becoming_a_machine/)
-
-**What degree is best for becoming a machine learning engineer?**
-
-Is CompE good? Or should I do something else? Also what do I need in addition to a degree? 
-
-Thanks in advance everyone!
-
----
-
-### Post 229
-**r/deeplearning** · score=10 · comments=7 · upvote_ratio=0.92 · age=26d · [permalink](https://reddit.com/r/deeplearning/comments/1t10uhz/machine_learning_on_eeg_brain_signals_why_models/)
-
-**Machine Learning on EEG Brain Signals: Why Models Fail to Generalise**
-
-If you want to contribute, feel free to fork the repo and open a PR.  
-You can also DM me or share your GitHub username when you submit changes.
-
-I built an ML project on EEG (brain signals) for motor imagery classification.
-
-Initial results looked good — but the evaluation was flawed (subject leakage, weak baselines, unfair comparisons).
-
-So I rebuilt it:  
-• Subject-aware evaluation (no leakage)  
-• PCA for fair feature comparison  
-• Statistical testing  
-• Cross-dataset evaluation (PhysioNet ↔ BCI2a)
-
-Result:  
-Models work within a dataset, but **fail to generalise across datasets**.  
-The original FFT > band power > time-domain claim does not hold.
-
-This repo is now a reproducible baseline highlighting that issue.
-
-Research Paper + Repo link: [https://doi.org/10.5281/zenodo.19956764](https://doi.org/10.5281/zenodo.19956764)
-
----
-
-### Post 230
-**r/deeplearning** · score=10 · comments=19 · upvote_ratio=0.92 · age=202d · [permalink](https://reddit.com/r/deeplearning/comments/1opv8cx/looking_for_a_machine_learning_deep_learning/)
-
-**Looking for a Machine Learning / Deep Learning Practice Partner or Group 🤝**
-
-Hey everyone 👋
-
-I’m looking for someone (or even a small group) who’s seriously interested in **Machine Learning, Deep Learning, and AI Agents** — to learn and practice together daily.
-
-My idea is simple:
-✅ Practice multiple ML/DL algorithms daily with live implementation.
-✅ If more people join, we can make a small study group or do regular meetups.
-✅ Join **Kaggle competitions** as a team and grow our skills together.
-✅ Explore and understand how big models work — like **GPT architecture, DeepSeek, Gemini, Perplexity, Comet Browser, Gibliart, Nano Banana, VEO2, VEO3**, etc.
-✅ Discuss the **algorithms, datasets, fine-tuning methods, RAG concepts, MCP**, and all the latest things happening in AI agents.
-✅ Learn **3D model creation in AI, prompt engineering, NLP, and Computer Vision**.
-✅ Read **AI research papers** together and try to implement small projects with AI agents.
-
-Main goal: **consistency + exploration + real projects** 🚀
-
-If you’re interested, **DM me** and we can start learning together. Let’s build our AI journey step by step 💪
-
-All the interested one you can join the discord server : https://discord.gg/SVc3cYNrY
-
----
-
-### Post 231
-**r/MachineLearning** · score=9 · comments=5 · upvote_ratio=0.81 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tjqc55/lisbon_machine_learning_school_lxmls_2026_d/)
-
-**Lisbon Machine Learning School (LxMLS 2026) [D]**
-
-Hi did anyone apply it, or attended it previously?   
-How was the experience?
-
-I got the acceptance but no scholarship, is it worth going self sponsored?
-
----
-
-### Post 232
-**r/MLQuestions** · score=9 · comments=14 · upvote_ratio=1.00 · age=67d · [permalink](https://reddit.com/r/MLQuestions/comments/1rzl2m9/built_and_deployed_a_machine_learning_system_for/)
+### Post 197
+**r/MLQuestions** · score=10 · comments=14 · upvote_ratio=1.00 · age=67d · [permalink](https://reddit.com/r/MLQuestions/comments/1rzl2m9/built_and_deployed_a_machine_learning_system_for/)
 
 **Built and deployed a machine learning system for sports game probability prediction (side project)**
 
@@ -4293,8 +3957,21 @@ I’m also very curious how others handle probability calibration in real-world 
 
 ---
 
-### Post 233
-**r/MLQuestions** · score=9 · comments=7 · upvote_ratio=1.00 · age=100d · [permalink](https://reddit.com/r/MLQuestions/comments/1r6t159/how_to_start_applying_linear_algebra_to_machine/)
+### Post 198
+**r/MLQuestions** · score=10 · comments=15 · upvote_ratio=0.92 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r3c6dn/beginner_question_should_i_focus_on_python/)
+
+**Beginner question: Should I focus on Python projects or math fundamentals first for machine learning?**
+
+I’m just starting out in machine learning and feeling a bit overwhelmed.
+
+Should I focus more on learning Python and building small projects, or spend more time understanding the math behind ML (linear algebra, probability, calculus)?
+
+What worked best for you when you started?
+
+---
+
+### Post 199
+**r/MLQuestions** · score=10 · comments=7 · upvote_ratio=1.00 · age=100d · [permalink](https://reddit.com/r/MLQuestions/comments/1r6t159/how_to_start_applying_linear_algebra_to_machine/)
 
 **How to start applying linear algebra to machine learning as a beginner**
 
@@ -4306,23 +3983,74 @@ For someone just getting started, what are some good ways to begin applying line
 
 ---
 
-### Post 234
-**r/MLQuestions** · score=9 · comments=16 · upvote_ratio=0.67 · age=338d · [permalink](https://reddit.com/r/MLQuestions/comments/1lihx06/a_machine_learningpowered_web_app_to_predict_war/)
+### Post 200
+**r/MLQuestions** · score=10 · comments=6 · upvote_ratio=0.82 · age=126d · [permalink](https://reddit.com/r/MLQuestions/comments/1qjcb5r/information_theory_in_machine_learning/)
 
-**A Machine Learning-Powered Web App to Predict War Possible Outcomes Between Countries**
+**Information theory in Machine Learning**
 
-I’ve built and deployed [**WarPredictor.com**](http://WarPredictor.com) — a machine learning-powered web app that predicts the likely winner in a hypothetical war between any two countries, based on historical and current military data.
+I recently published some beginner-friendly, interactive blogs on information theory concepts used in ML like Shannon entropy, KL divergence, mutual information, cross-entropy loss, GAN training, and perplexity.
 
-What it does:
+What do you think are the most confusing information theory topics for ML beginners, and did I miss any important ones that would be worth covering?
 
-* Predicts the winner between any two countries using ML (Logistic Regression + Random Forest)
-* Compares different defense and geopolitical features (GDP, nukes, troops, alliances, tech, etc.)
-* Visualizes past conflict events (like Balakot strike, Crimea bridge, Iran-Israel wars)
-* Generates Recently news headlines
+For context, the posts are on my site (tensortonic dot com), but I’m mainly looking for topic gaps and feedback from people who’ve learned this stuff.
 
 ---
 
-### Post 235
+### Post 201
+**r/MLQuestions** · score=10 · comments=18 · upvote_ratio=0.92 · age=403d · [permalink](https://reddit.com/r/MLQuestions/comments/1k2pnr0/what_degree_is_best_for_becoming_a_machine/)
+
+**What degree is best for becoming a machine learning engineer?**
+
+Is CompE good? Or should I do something else? Also what do I need in addition to a degree? 
+
+Thanks in advance everyone!
+
+---
+
+### Post 202
+**r/MachineLearning** · score=9 · comments=9 · upvote_ratio=0.80 · age=63d · [permalink](https://reddit.com/r/MachineLearning/comments/1s36bxr/r_adversarial_machine_learning/)
+
+**[R] Adversarial Machine Learning**
+
+Adversarial Machine Learning
+
+Hy guys, i'm new in this field since my background is math (Bachelor and Master). I've started to work on security machine learning and the usage of Deep models to detect threats and malicious actions. I've started a PhD in Cybersecurity working in emerging risks in Artificial intelligence (that means all the field of adversarial machine learning.. training time-attacks and test-time evasion). I want to start a new line of research about this using mathematical tools as differential geometry and dynamical system(other suggestions?
+
+1) Wich are the open challenges in this field? 
+
+2) There are recently work on the use of mathematical tools as dynamical system to solve some problem about adversarial machine learning?
+
+3) Some suggestion about reseources, papers or others(also idea!!!) to start a modern research line in this field?
+
+---
+
+### Post 203
+**r/deeplearning** · score=9 · comments=19 · upvote_ratio=0.85 · age=202d · [permalink](https://reddit.com/r/deeplearning/comments/1opv8cx/looking_for_a_machine_learning_deep_learning/)
+
+**Looking for a Machine Learning / Deep Learning Practice Partner or Group 🤝**
+
+Hey everyone 👋
+
+I’m looking for someone (or even a small group) who’s seriously interested in **Machine Learning, Deep Learning, and AI Agents** — to learn and practice together daily.
+
+My idea is simple:
+✅ Practice multiple ML/DL algorithms daily with live implementation.
+✅ If more people join, we can make a small study group or do regular meetups.
+✅ Join **Kaggle competitions** as a team and grow our skills together.
+✅ Explore and understand how big models work — like **GPT architecture, DeepSeek, Gemini, Perplexity, Comet Browser, Gibliart, Nano Banana, VEO2, VEO3**, etc.
+✅ Discuss the **algorithms, datasets, fine-tuning methods, RAG concepts, MCP**, and all the latest things happening in AI agents.
+✅ Learn **3D model creation in AI, prompt engineering, NLP, and Computer Vision**.
+✅ Read **AI research papers** together and try to implement small projects with AI agents.
+
+Main goal: **consistency + exploration + real projects** 🚀
+
+If you’re interested, **DM me** and we can start learning together. Let’s build our AI journey step by step 💪
+
+All the interested one you can join the discord server : https://discord.gg/SVc3cYNrY
+
+---
+
+### Post 204
 **r/deeplearning** · score=9 · comments=4 · upvote_ratio=0.85 · age=461d · [permalink](https://reddit.com/r/deeplearning/comments/1iuanv3/are_there_any_theoretical_machine_learning_papers/)
 
 **Are there any theoretical machine learning papers that have significantly helped practitioners?**
@@ -4345,59 +4073,28 @@ nihaomundo123
 
 ---
 
-### Post 236
-**r/deeplearning** · score=9 · comments=9 · upvote_ratio=0.91 · age=696d · [permalink](https://reddit.com/r/deeplearning/comments/1dsfggp/visual_representation_of_a_machine_learning_agent/)
+### Post 205
+**r/MachineLearning** · score=8 · comments=5 · upvote_ratio=0.79 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tjqc55/lisbon_machine_learning_school_lxmls_2026_d/)
 
-**Visual representation of a Machine Learning Agent solving Dynamic grids**
+**Lisbon Machine Learning School (LxMLS 2026) [D]**
 
-(no body — link/image post)
+Hi did anyone apply it, or attended it previously?   
+How was the experience?
 
----
-
-### Post 237
-**r/MachineLearning** · score=8 · comments=8 · upvote_ratio=0.71 · age=6d · [permalink](https://reddit.com/r/MachineLearning/comments/1tjdspx/columbia_machine_learning_summer_school_mlss_2026/)
-
-**Columbia Machine Learning Summer School (MLSS) 2026 [D]**
-
-I got into this CFE MLSS 2026 and would like to connect with people who also got into it or have been in previous cohorts!
-
-
-
-I am organizing a group chat for people who got into the program :DD
-
-
-
-[https://cfe.columbia.edu/content/mlss](https://cfe.columbia.edu/content/mlss2)
+I got the acceptance but no scholarship, is it worth going self sponsored?
 
 ---
 
-### Post 238
-**r/MachineLearning** · score=8 · comments=9 · upvote_ratio=0.79 · age=63d · [permalink](https://reddit.com/r/MachineLearning/comments/1s36bxr/r_adversarial_machine_learning/)
+### Post 206
+**r/MLQuestions** · score=8 · comments=14 · upvote_ratio=0.78 · age=99d · [permalink](https://reddit.com/r/MLQuestions/comments/1r74rsy/machine_learning_interview_in_2_weeks_need/)
 
-**[R] Adversarial Machine Learning**
+**Machine learning interview in 2 weeks, need suggestions**
 
-Adversarial Machine Learning
-
-Hy guys, i'm new in this field since my background is math (Bachelor and Master). I've started to work on security machine learning and the usage of Deep models to detect threats and malicious actions. I've started a PhD in Cybersecurity working in emerging risks in Artificial intelligence (that means all the field of adversarial machine learning.. training time-attacks and test-time evasion). I want to start a new line of research about this using mathematical tools as differential geometry and dynamical system(other suggestions?
-
-1) Wich are the open challenges in this field? 
-
-2) There are recently work on the use of mathematical tools as dynamical system to solve some problem about adversarial machine learning?
-
-3) Some suggestion about reseources, papers or others(also idea!!!) to start a modern research line in this field?
+I am ex-Microsoft, preparing for FAANG Senior ML interview. What should I focus on? Should I focus more on DSA or on implementing ML models from scratch?
 
 ---
 
-### Post 239
-**r/learnmachinelearning** · score=8 · comments=47 · upvote_ratio=0.68 · age=96d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r9qjcu/applied_aimachine_learning_course_by_srikanth/)
-
-**Applied AI/Machine learning course by Srikanth Varma**
-
-I have all 10 modules of this course, with all the notes and assignments. If anyone need this course DM me.
-
----
-
-### Post 240
+### Post 207
 **r/MLQuestions** · score=8 · comments=8 · upvote_ratio=1.00 · age=225d · [permalink](https://reddit.com/r/MLQuestions/comments/1o6n04p/need_guidance_best_math_resources_for_learning/)
 
 **Need guidance: best math resources for learning Machine Learning deeply**
@@ -4412,16 +4109,45 @@ I’m looking for something that helps me truly understand the concepts, not jus
 
 ---
 
-### Post 241
-**r/deeplearning** · score=8 · comments=0 · upvote_ratio=0.80 · age=1d · [permalink](https://reddit.com/r/deeplearning/comments/1topnr0/i_started_a_youtube_series_about_the_smallest/)
+### Post 208
+**r/MLQuestions** · score=8 · comments=16 · upvote_ratio=0.65 · age=338d · [permalink](https://reddit.com/r/MLQuestions/comments/1lihx06/a_machine_learningpowered_web_app_to_predict_war/)
 
-**I started a youtube series about "the smallest machine that can learn"**
+**A Machine Learning-Powered Web App to Predict War Possible Outcomes Between Countries**
 
-(no body — link/image post)
+I’ve built and deployed [**WarPredictor.com**](http://WarPredictor.com) — a machine learning-powered web app that predicts the likely winner in a hypothetical war between any two countries, based on historical and current military data.
+
+What it does:
+
+* Predicts the winner between any two countries using ML (Logistic Regression + Random Forest)
+* Compares different defense and geopolitical features (GDP, nukes, troops, alliances, tech, etc.)
+* Visualizes past conflict events (like Balakot strike, Crimea bridge, Iran-Israel wars)
+* Generates Recently news headlines
 
 ---
 
-### Post 242
+### Post 209
+**r/deeplearning** · score=8 · comments=2 · upvote_ratio=0.90 · age=206d · [permalink](https://reddit.com/r/deeplearning/comments/1omsh7w/law_of_entropic_regression_machine_metalearning/)
+
+**Law of Entropic Regression: Machine Meta-Learning Framework with Open Paper & Demo**
+
+Hey everyone,
+
+I recently introduced the **Law of Entropic Regression**, a framework explaining why deterministic learning systems face intrinsic convergence limits due to the asymmetric growth of error-space entropy.
+
+To overcome this limitation, I define the **Machine Unlearning operator** and combine it with conventional learning in a **Machine Meta-Learning framework**, achieving true asymptotic convergence. The simulation runs for 50 iterations, showing how the system evolves over time.
+
+**Paper and Jupyter Notebook demo** (2D "moons" dataset, 50 iterations) are available on OSF: [https://doi.org/10.17605/OSF.IO/UXTJ9](https://doi.org/10.17605/OSF.IO/UXTJ9)
+
+**Simulation results:**  
+Final correct ratio: 99.30%  
+Final error ratio : 0.70%  
+Final entropy : 0.0602 bits
+
+This demonstrates that structured unlearning combined with learning can drive global error toward zero while keeping entropy bounded. Feedback and discussion on applications or extensions are welcome.
+
+---
+
+### Post 210
 **r/deeplearning** · score=8 · comments=7 · upvote_ratio=0.83 · age=316d · [permalink](https://reddit.com/r/deeplearning/comments/1m0q22t/so_i_have_learnt_machine_learning_at_a_good_level/)
 
 **So I have learnt machine learning at a good level. now i want to get into deep learning. please read below.**
@@ -4430,7 +4156,7 @@ I have seen immense praise regarding Andrej Kaparthy's neural networks zero to H
 
 ---
 
-### Post 243
+### Post 211
 **r/deeplearning** · score=8 · comments=8 · upvote_ratio=0.72 · age=526d · [permalink](https://reddit.com/r/deeplearning/comments/1hg9qqx/do_i_need_to_master_machine_learning_before/)
 
 **Do I need to master machine learning before diving into deep learning?**
@@ -4445,7 +4171,16 @@ Thank you!
 
 ---
 
-### Post 244
+### Post 212
+**r/learnmachinelearning** · score=7 · comments=47 · upvote_ratio=0.67 · age=96d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1r9qjcu/applied_aimachine_learning_course_by_srikanth/)
+
+**Applied AI/Machine learning course by Srikanth Varma**
+
+I have all 10 modules of this course, with all the notes and assignments. If anyone need this course DM me.
+
+---
+
+### Post 213
 **r/learnmachinelearning** · score=7 · comments=17 · upvote_ratio=0.82 · age=21d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t5iaz3/how_do_beginners_actually_learn_machine_learning/)
 
 **How do beginners actually learn Machine Learning and start building real projects?**
@@ -4485,53 +4220,16 @@ I’d love to hear what helped you go from “beginner who copies code” to som
 
 ---
 
-### Post 245
-**r/MLQuestions** · score=7 · comments=18 · upvote_ratio=0.77 · age=94d · [permalink](https://reddit.com/r/MLQuestions/comments/1rbn1r8/how_do_i_get_into_learning_machine_learning/)
+### Post 214
+**r/MLQuestions** · score=7 · comments=5 · upvote_ratio=0.83 · age=147d · [permalink](https://reddit.com/r/MLQuestions/comments/1q07dok/im_new_to_machine_learning_and_have_great_passion/)
 
-**How do I get into learning machine learning**
+**I'm new to machine learning and have great passion in it. I need help, where can I get good study resources for a self teaching at home?**
 
-Hello,
-
-I am an high school senior who is about to graduate, and I want to get into learning machine learning.
-
-I don’t know python yet, but I do know Java because I took the AP CSA course at my school. I have math knowledge at Calc II level and physics mechanics level knowledge.
-
-With this  knowledge base, and considering my goal is to be able to extract data, use data, organize it and use it to build models that can predict outcomes by the end of the year or in 6-months. What should I do? Where do I start? how much time should I spent everyday? Any resources or courses I have to take?
+Currently I'm learning from home and I lack adequate resources. I was learning from freecode camp but it was quite intense for a beginner. Where can I get adequate and free resources to learn machine learning and the roadmap of it
 
 ---
 
-### Post 246
-**r/MLQuestions** · score=7 · comments=14 · upvote_ratio=0.77 · age=99d · [permalink](https://reddit.com/r/MLQuestions/comments/1r74rsy/machine_learning_interview_in_2_weeks_need/)
-
-**Machine learning interview in 2 weeks, need suggestions**
-
-I am ex-Microsoft, preparing for FAANG Senior ML interview. What should I focus on? Should I focus more on DSA or on implementing ML models from scratch?
-
----
-
-### Post 247
-**r/deeplearning** · score=7 · comments=2 · upvote_ratio=0.82 · age=206d · [permalink](https://reddit.com/r/deeplearning/comments/1omsh7w/law_of_entropic_regression_machine_metalearning/)
-
-**Law of Entropic Regression: Machine Meta-Learning Framework with Open Paper & Demo**
-
-Hey everyone,
-
-I recently introduced the **Law of Entropic Regression**, a framework explaining why deterministic learning systems face intrinsic convergence limits due to the asymmetric growth of error-space entropy.
-
-To overcome this limitation, I define the **Machine Unlearning operator** and combine it with conventional learning in a **Machine Meta-Learning framework**, achieving true asymptotic convergence. The simulation runs for 50 iterations, showing how the system evolves over time.
-
-**Paper and Jupyter Notebook demo** (2D "moons" dataset, 50 iterations) are available on OSF: [https://doi.org/10.17605/OSF.IO/UXTJ9](https://doi.org/10.17605/OSF.IO/UXTJ9)
-
-**Simulation results:**  
-Final correct ratio: 99.30%  
-Final error ratio : 0.70%  
-Final entropy : 0.0602 bits
-
-This demonstrates that structured unlearning combined with learning can drive global error toward zero while keeping entropy bounded. Feedback and discussion on applications or extensions are welcome.
-
----
-
-### Post 248
+### Post 215
 **r/deeplearning** · score=7 · comments=21 · upvote_ratio=0.90 · age=1090d · [permalink](https://reddit.com/r/deeplearning/comments/13y8jud/cuda_and_machine_learning/)
 
 **CUDA and Machine Learning**
@@ -4548,7 +4246,7 @@ Budget upto 1000 USD is OK. Aim is to learn and run the models which are being r
 
 ---
 
-### Post 249
+### Post 216
 **r/MLQuestions** · score=6 · comments=16 · upvote_ratio=1.00 · age=70d · [permalink](https://reddit.com/r/MLQuestions/comments/1rxmezi/machine_learning_partner/)
 
 **Machine Learning partner**
@@ -4558,7 +4256,22 @@ Looking for someone interested to partner to make it more fun haha.
 
 ---
 
-### Post 250
+### Post 217
+**r/MLQuestions** · score=6 · comments=18 · upvote_ratio=0.75 · age=94d · [permalink](https://reddit.com/r/MLQuestions/comments/1rbn1r8/how_do_i_get_into_learning_machine_learning/)
+
+**How do I get into learning machine learning**
+
+Hello,
+
+I am an high school senior who is about to graduate, and I want to get into learning machine learning.
+
+I don’t know python yet, but I do know Java because I took the AP CSA course at my school. I have math knowledge at Calc II level and physics mechanics level knowledge.
+
+With this  knowledge base, and considering my goal is to be able to extract data, use data, organize it and use it to build models that can predict outcomes by the end of the year or in 6-months. What should I do? Where do I start? how much time should I spent everyday? Any resources or courses I have to take?
+
+---
+
+### Post 218
 **r/MLQuestions** · score=6 · comments=8 · upvote_ratio=0.88 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r2mihk/useful_machine_learning_models_for_personal_use/)
 
 **Useful machine learning models for personal use**
@@ -4571,8 +4284,8 @@ I know a machine learning is typically used in business, but I’m like actually
 
 ---
 
-### Post 251
-**r/MLQuestions** · score=6 · comments=0 · upvote_ratio=1.00 · age=122d · [permalink](https://reddit.com/r/MLQuestions/comments/1qmd502/landing_remote_machine_learningcomputer_vision_job/)
+### Post 219
+**r/MLQuestions** · score=6 · comments=0 · upvote_ratio=0.88 · age=122d · [permalink](https://reddit.com/r/MLQuestions/comments/1qmd502/landing_remote_machine_learningcomputer_vision_job/)
 
 **Landing remote machine learning/computer vision job**
 
@@ -4580,244 +4293,8 @@ Hi everyone, I've been trying to a find remote job in computer vision/machine le
 
 ---
 
-### Post 252
-**r/deeplearning** · score=6 · comments=0 · upvote_ratio=1.00 · age=199d · [permalink](https://reddit.com/r/deeplearning/comments/1osc5q8/google_ai_introduce_nested_learning_a_new_machine/)
-
-**Google AI Introduce Nested Learning: A New Machine Learning Approach for Continual Learning that Views Models as Nested Optimization Problems to Enhance Long Context Processing**
-
-(no body — link/image post)
-
----
-
-### Post 253
-**r/deeplearning** · score=6 · comments=10 · upvote_ratio=0.88 · age=822d · [permalink](https://reddit.com/r/deeplearning/comments/1azmcmd/best_storage_for_machine_learning/)
-
-**Best Storage For Machine Learning?**
-
-I'm new to MLOPS and I want to store machine learning data on cloud like: AWS, gcp, etc. But I'm from Nepal and in Nepal it is hard to get dollar card easily. I have a virtual card but it's not international. I'm only able to use it in Nepal. That's why I'm looking for free cloud storage where I can store my database. It's for learning purpose that why if I get only 1GB then it will be enough. Also can I use firebase?
-
----
-
-### Post 254
-**r/MLQuestions** · score=5 · comments=14 · upvote_ratio=1.00 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r34mhd/suggestions_and_experiences_on_machine_learning/)
-
-**Suggestions and Experiences on Machine Learning journey**
-
-Hey everyone!  
-I am currently in my 4th semester in college, and have started learning data analysis. I am doing the [Data Analysis course by IBM](https://coursera.org/share/fcfcc2b24bdc08e43117de448729bc25) on Coursera. I am completely new on the path to leaning Data analysis and ML and need suggestions and your experiences about what to do/ not to do.
-
-**My goal**: To learn Machine Learning up to the point I can implement a proper model on a cleansed dataset and add that to my portfolio.
-
-I am sorry if this post seems vague, or is incorrect/ irrelevant in any manner. This is my first post on reddit, and as of this subreddit, I am a complete beginner over all of this (as mentioned above).
-
-I would like to take valuable suggestions, feedbacks and experiences from everyone as to what sort of a 'roadmap' I should take to achieve my goal. Any courses, resources, tips are extremely welcome.
-
----
-
-### Post 255
-**r/MLQuestions** · score=5 · comments=24 · upvote_ratio=0.73 · age=247d · [permalink](https://reddit.com/r/MLQuestions/comments/1nnkf6w/machine_learning_roadmap/)
-
-**Machine Learning Roadmap**
-
-
-
-Hello i am a second year cse(AI specialized) student and have good knowledge about python, pandas and numpy and i am quite confused about from where to start learning ML.
-
----
-
-### Post 256
-**r/MLQuestions** · score=5 · comments=5 · upvote_ratio=0.86 · age=112d · [permalink](https://reddit.com/r/MLQuestions/comments/1qvzw4q/bit_off_more_than_i_can_chew_with_a_machine/)
-
-**Bit off more than I can chew with a machine learning project, any advice would be helpful!**
-
-I’m a high school student working on a computational biology project to fine-tune the ESM2-650M model for a specific protein. I’m very new to machine learning and honestly not confident that I’m approaching this correctly.
-
-I understand the high-level goal of fine-tuning, but I’m confused about the *actual steps* for a model like ESM2 (data requirements, training setup, and what is possible).
-
-I was originally interested in wet-lab work, but since I don’t have access to lab facilities, I pivoted to a computational project.
-
-If anyone has advice, beginner-friendly resources, or suggestions, I’d really appreciate it.
-
----
-
-### Post 257
-**r/MLQuestions** · score=5 · comments=18 · upvote_ratio=0.86 · age=236d · [permalink](https://reddit.com/r/MLQuestions/comments/1nwt70w/windows_or_mac_for_starting_out_in_machine/)
-
-**Windows or Mac for starting out in machine learning**
-
-I have no experience in machine learning; however, I am interested in machine learning and quantum computing, and my current Windows laptop needs to be replaced. I was thinking of making the switch to a MacBook Pro, but I wanted to see what are potential drawbacks, if any, of said switch are, and just what the general consensus on using each OS is.
-
----
-
-### Post 258
-**r/MLQuestions** · score=5 · comments=1 · upvote_ratio=1.00 · age=163d · [permalink](https://reddit.com/r/MLQuestions/comments/1pn4b5w/how_is_stanford_cs229_machine_learning_course_in/)
-
-**How is Stanford CS229 Machine learning course in Youtube**
-
-(no body — link/image post)
-
----
-
-### Post 259
-**r/deeplearning** · score=5 · comments=0 · upvote_ratio=1.00 · age=103d · [permalink](https://reddit.com/r/deeplearning/comments/1r49a39/designing_machine_learning_systems_book_summary/)
-
-**'Designing Machine Learning Systems' Book Summary**
-
-(no body — link/image post)
-
----
-
-### Post 260
-**r/deeplearning** · score=5 · comments=3 · upvote_ratio=0.86 · age=273d · [permalink](https://reddit.com/r/deeplearning/comments/1n1e7y5/survey_on_computational_power_needs_for_machine/)
-
-**Survey on computational power needs for Machine Learning/AI**
-
-Hi everyone!
-
-As part of my internship, I am conducting research to understand the computational power needs of professionals who work with machine learning and AI. The goal is to learn how different practitioners approach their requirements for GPU and computational resources, and whether they prefer cloud platforms (with inbuilt ML tools) or value flexible, agile access to raw computational power.
-
-If you work with machine learning (in industry, research, or as a student), I’d greatly appreciate your participation in the following survey. Your insights will help inform future solutions for ML infrastructure.
-
-The survey will take about two to three minutes. Here´s the link: [https://survey.sogolytics.com/r/vTe8Sr](https://survey.sogolytics.com/r/vTe8Sr)
-
-Thank you for your time! Your feedback is invaluable for understanding and improving ML infrastructure for professionals.
-
-
-
----
-
-### Post 261
-**r/deeplearning** · score=5 · comments=0 · upvote_ratio=1.00 · age=479d · [permalink](https://reddit.com/r/deeplearning/comments/1ig7kfi/looking_to_collaborate_on_a_deep_learningmachine/)
-
-**Looking to Collaborate on a Deep Learning/Machine Learning Project**
-
-Hi everyone,
-
-I’m looking to collaborate with someone working on a **Deep Learning or Machine Learning project** to apply my knowledge and gain hands-on experience. I have experience in **ML, Deep Learning, Computer Vision, and Web Scraping**, and I’ve worked with **TensorFlow, PyTorch, Scikit-Learn, OpenCV, and Power BI**.
-
-I’m open to any type of project, whether it's research-based or practical applications. If you’re working on something and could use an extra hand, feel free to reach out!
-
-Looking forward to learning and building something great together.
-
-Thanks!
-
----
-
-### Post 262
-**r/MachineLearning** · score=4 · comments=3 · upvote_ratio=1.00 · age=1d · [permalink](https://reddit.com/r/MachineLearning/comments/1touia2/d_is_ieee_workshop_on_machine_learning_for_signal/)
-
-**[D] Is IEEE Workshop on Machine Learning for Signal Processing Reputable? [D]**
-
-I randomly came across this conference/workshop: IEEE Workshop on Machine Learning for Signal Processing. Is this a reputable conference and is it worthwhile to submit here vs. a workshop at an A\* like ICML, NeurIPS, etc.?(I know these deadlines have passed, I have a paper currently under review.)
-
-I know IEEE varies considerably in quality. I'm an undergrad at a smaller liberal arts school so I unfortunately have limited advising on good quality places to submit, and I don't think this current research project is quite top conference-level.
-
-
-
----
-
-### Post 263
-**r/learnmachinelearning** · score=4 · comments=20 · upvote_ratio=0.75 · age=8d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1thg4ac/i_want_to_learn_machine_learning/)
-
-**I want to learn Machine learning**
-
-I am a Salesforce developer with 3 years of experience. Now I want to transition to the machine learning side. How can I begin ? From where should I start ? What are the best possible resources to become an ML engineer? 
-
----
-
-### Post 264
-**r/MLQuestions** · score=4 · comments=4 · upvote_ratio=0.70 · age=4d · [permalink](https://reddit.com/r/MLQuestions/comments/1tlmrb8/maths_for_machine_learning/)
-
-**Maths for Machine Learning**
-
-Hey everyone, actually I'm a 15 years old school student and I'm interested in Machine Learning and Robotics. I have just started it 1 months ago and I have made a solid command on python like I have made enough projects. Now I want to learn DSA and Maths. I choose to go for maths first but I don't know where and how to start like none around even have a little bit knowledge knowledge it. If anyone who has done this before please suggest some channels from where I can learn DSA and math. It will be little bit helpful for me. 🙏 Please help. 
-
----
-
-### Post 265
-**r/MLQuestions** · score=4 · comments=11 · upvote_ratio=1.00 · age=137d · [permalink](https://reddit.com/r/MLQuestions/comments/1q9eqvr/what_do_you_wish_you_had_understood_earlier_when/)
-
-**What do you wish you had understood earlier when learning machine learning?**
-
-Looking back, what concept or mindset would have saved you the most time when learning machine learning
-
----
-
-### Post 266
-**r/MLQuestions** · score=4 · comments=4 · upvote_ratio=0.83 · age=103d · [permalink](https://reddit.com/r/MLQuestions/comments/1r3x8ru/how_to_achieve_practical_experience_on_machine/)
-
-**How to achieve practical experience on Machine Learning journey in the most efficient manner?**
-
-Het guys,
-
-I am currently doing a course on data analysis offered by IBM on Coursera. But theory will only take you so far. I would like to get valuable tips on how to get practical experience on my ML journey is the most suitable and efficient manner possible. 
-
-Tips like maintaining 2-3 good jupyter notebooks on github, showcasing your EDA skills(that is as far as I know :3 )
-
-Any kind of experience, tips, do's and don'ts are much welcome and appreciated. I am sure a lot of people feel as lost as me, so this thread might benefit many. Sorry if this is vague, relatively new to reddit posting. Peace
-
----
-
-### Post 267
-**r/MLQuestions** · score=4 · comments=1 · upvote_ratio=1.00 · age=163d · [permalink](https://reddit.com/r/MLQuestions/comments/1pn4l3m/can_machine_learning_help_docs_decide_who_needs/)
-
-**Can Machine Learning help docs decide who needs pancreatic cancer follow-up?**
-
-Hey everyone, just wanted to share something cool we worked on recently.
-
-Since Pancreatic Cancer (PDAC) is usually caught too late, we developed an ML model to fight back using non-invasive lab data. Our system analyzes specific biomarkers already found in routine tests (like urinary proteins and plasma CA19-9) to build a detailed risk score. The AI acts as a smart, objective co-pilot, giving doctors the confidence to prioritize patients who need immediate follow-up. It's about turning standard data into life-saving predictions.
-
-Read the full methodology here:[ ](https://www.neuraldesigner.com/learning/examples/pancreatic-cancer/)[www.neuraldesigner.com/learning/examples/pancreatic-cancer/](http://www.neuraldesigner.com/learning/examples/pancreatic-cancer/)
-
-* **Do you think patients would be open to getting an AI risk score based on routine lab work?**
-* **Could this focus on non-invasive biomarkers revolutionize cancer screening efficiency?**
-
-
-
----
-
-### Post 268
-**r/MLQuestions** · score=4 · comments=9 · upvote_ratio=1.00 · age=280d · [permalink](https://reddit.com/r/MLQuestions/comments/1mv8p7t/seeking_realworld_machine_learningdeep_learning/)
-
-**Seeking Real-World Machine Learning/Deep Learning Projects for Portfolio – Open to Collaboration**
-
-Hello everyone!
-
-I’ve recently completed my learning journey in machine learning and deep learning, and now I’m looking to put that knowledge to use by working on some real-world projects. My goal is to build a solid portfolio that will help me land a job in the field.
-
-I’m open to collaborating with others and would love to work on projects that involve practical applications of ML/DL in various domains. If anyone has project ideas or needs a collaborator, feel free to reach out! I'm particularly interested in projects involving:
-
-\- Natural Language Processing (NLP)
-
-\- Computer Vision
-
-\- Recommender Systems
-
-\- Anomaly Detection
-
-\- Data Science and Predictive Analytics
-
-If you have a project in mind or just want to discuss ideas, let me know!
-
-Thanks!
-
----
-
-### Post 269
-**r/MLQuestions** · score=4 · comments=10 · upvote_ratio=0.70 · age=290d · [permalink](https://reddit.com/r/MLQuestions/comments/1mmbu26/is_it_really_important_to_understand_the/)
-
-**Is it really important to understand the mathematics behind machine learning?**
-
-I’m a Junior in high school, and I’m a bit confused about my learning path. I started by learning linear algebra before ever touching calculus. Then I jumped straight into machine learning—trying different models, working on NLP and ANN, collecting my own datasets, validating data, and making predictions based on the features I had.
-
-Recently, I realized that people often recommend learning calculus and probability before diving into ML, so I went back to math. Right now, I’m at the integral calculus stage, reviewing all the material from scratch.
-
-Here’s my dilemma: is this learning path actually correct? On one hand, I feel like going back to math is useful (my perspective definitely changed after studying linear algebra). On the other hand, I feel like it’s slowing me down. For someone like me—still in 11th grade—who mainly just needs to collect, clean, and improve data, then build predictive models for hackathons or competitions, is it worth spending so much time going deep into math right now?
-
----
-
-### Post 270
-**r/deeplearning** · score=4 · comments=0 · upvote_ratio=0.76 · age=118d · [permalink](https://reddit.com/r/deeplearning/comments/1qq89be/can_machine_learning_predict_obesity_risk_before/)
+### Post 220
+**r/deeplearning** · score=6 · comments=0 · upvote_ratio=0.80 · age=118d · [permalink](https://reddit.com/r/deeplearning/comments/1qq89be/can_machine_learning_predict_obesity_risk_before/)
 
 **Can Machine Learning predict obesity risk before it becomes a chronic issue?**
 
@@ -4838,8 +4315,86 @@ We would love to hear your feedback on the approach!
 
 ---
 
-### Post 271
-**r/deeplearning** · score=4 · comments=8 · upvote_ratio=0.84 · age=583d · [permalink](https://reddit.com/r/deeplearning/comments/1g919mq/deep_learning_machine_recommendations/)
+### Post 221
+**r/deeplearning** · score=6 · comments=3 · upvote_ratio=0.87 · age=273d · [permalink](https://reddit.com/r/deeplearning/comments/1n1e7y5/survey_on_computational_power_needs_for_machine/)
+
+**Survey on computational power needs for Machine Learning/AI**
+
+Hi everyone!
+
+As part of my internship, I am conducting research to understand the computational power needs of professionals who work with machine learning and AI. The goal is to learn how different practitioners approach their requirements for GPU and computational resources, and whether they prefer cloud platforms (with inbuilt ML tools) or value flexible, agile access to raw computational power.
+
+If you work with machine learning (in industry, research, or as a student), I’d greatly appreciate your participation in the following survey. Your insights will help inform future solutions for ML infrastructure.
+
+The survey will take about two to three minutes. Here´s the link: [https://survey.sogolytics.com/r/vTe8Sr](https://survey.sogolytics.com/r/vTe8Sr)
+
+Thank you for your time! Your feedback is invaluable for understanding and improving ML infrastructure for professionals.
+
+
+
+---
+
+### Post 222
+**r/deeplearning** · score=6 · comments=10 · upvote_ratio=0.88 · age=822d · [permalink](https://reddit.com/r/deeplearning/comments/1azmcmd/best_storage_for_machine_learning/)
+
+**Best Storage For Machine Learning?**
+
+I'm new to MLOPS and I want to store machine learning data on cloud like: AWS, gcp, etc. But I'm from Nepal and in Nepal it is hard to get dollar card easily. I have a virtual card but it's not international. I'm only able to use it in Nepal. That's why I'm looking for free cloud storage where I can store my database. It's for learning purpose that why if I get only 1GB then it will be enough. Also can I use firebase?
+
+---
+
+### Post 223
+**r/learnmachinelearning** · score=5 · comments=20 · upvote_ratio=0.78 · age=8d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1thg4ac/i_want_to_learn_machine_learning/)
+
+**I want to learn Machine learning**
+
+I am a Salesforce developer with 3 years of experience. Now I want to transition to the machine learning side. How can I begin ? From where should I start ? What are the best possible resources to become an ML engineer? 
+
+---
+
+### Post 224
+**r/MLQuestions** · score=5 · comments=5 · upvote_ratio=0.86 · age=112d · [permalink](https://reddit.com/r/MLQuestions/comments/1qvzw4q/bit_off_more_than_i_can_chew_with_a_machine/)
+
+**Bit off more than I can chew with a machine learning project, any advice would be helpful!**
+
+I’m a high school student working on a computational biology project to fine-tune the ESM2-650M model for a specific protein. I’m very new to machine learning and honestly not confident that I’m approaching this correctly.
+
+I understand the high-level goal of fine-tuning, but I’m confused about the *actual steps* for a model like ESM2 (data requirements, training setup, and what is possible).
+
+I was originally interested in wet-lab work, but since I don’t have access to lab facilities, I pivoted to a computational project.
+
+If anyone has advice, beginner-friendly resources, or suggestions, I’d really appreciate it.
+
+---
+
+### Post 225
+**r/MLQuestions** · score=5 · comments=18 · upvote_ratio=0.86 · age=236d · [permalink](https://reddit.com/r/MLQuestions/comments/1nwt70w/windows_or_mac_for_starting_out_in_machine/)
+
+**Windows or Mac for starting out in machine learning**
+
+I have no experience in machine learning; however, I am interested in machine learning and quantum computing, and my current Windows laptop needs to be replaced. I was thinking of making the switch to a MacBook Pro, but I wanted to see what are potential drawbacks, if any, of said switch are, and just what the general consensus on using each OS is.
+
+---
+
+### Post 226
+**r/MLQuestions** · score=5 · comments=4 · upvote_ratio=1.00 · age=211d · [permalink](https://reddit.com/r/MLQuestions/comments/1oiup4c/looking_for_cool_project_ideas_for_an_intro_to/)
+
+**Looking for cool project ideas for an intro to Machine Learning course**
+
+Hey everyone,
+
+I'm currently taking an **introductory Machine Learning course** that covers **unsupervised learning, supervised learning, and neural networks**. I’d like to develop a **cool, meaningful project** that goes beyond the typical “predict housing prices” or “classify digits” examples.
+
+Do you have any **recommendations for creative or insightful projects** that could integrate these three areas (or at least two of them)? Ideally something that helps build solid intuition about model design, evaluation, and interpretability.
+
+Also, if you’ve taught or taken a similar course, I’d love to hear about projects that really helped you or your students understand the essence of ML.
+
+Thanks in advance!
+
+---
+
+### Post 227
+**r/deeplearning** · score=5 · comments=8 · upvote_ratio=0.86 · age=583d · [permalink](https://reddit.com/r/deeplearning/comments/1g919mq/deep_learning_machine_recommendations/)
 
 **deep learning machine recommendations**
 
@@ -4873,8 +4428,8 @@ Thanks in advance!
 
 ---
 
-### Post 272
-**r/learnmachinelearning** · score=3 · comments=15 · upvote_ratio=0.62 · age=12d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1te8pzs/how_do_i_start_to_learn_machine_learning/)
+### Post 228
+**r/learnmachinelearning** · score=4 · comments=15 · upvote_ratio=0.67 · age=12d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1te8pzs/how_do_i_start_to_learn_machine_learning/)
 
 **how do i start to learn machine learning**
 
@@ -4882,8 +4437,33 @@ should i learn the math first or just implement, what resource should i use, whe
 
 ---
 
-### Post 273
-**r/MLQuestions** · score=3 · comments=2 · upvote_ratio=0.71 · age=36d · [permalink](https://reddit.com/r/MLQuestions/comments/1srnslk/ideas_for_machine_learning_prediction_batter/)
+### Post 229
+**r/MLQuestions** · score=4 · comments=4 · upvote_ratio=0.70 · age=4d · [permalink](https://reddit.com/r/MLQuestions/comments/1tlmrb8/maths_for_machine_learning/)
+
+**Maths for Machine Learning**
+
+Hey everyone, actually I'm a 15 years old school student and I'm interested in Machine Learning and Robotics. I have just started it 1 months ago and I have made a solid command on python like I have made enough projects. Now I want to learn DSA and Maths. I choose to go for maths first but I don't know where and how to start like none around even have a little bit knowledge knowledge it. If anyone who has done this before please suggest some channels from where I can learn DSA and math. It will be little bit helpful for me. 🙏 Please help. 
+
+---
+
+### Post 230
+**r/MLQuestions** · score=4 · comments=14 · upvote_ratio=0.84 · age=104d · [permalink](https://reddit.com/r/MLQuestions/comments/1r34mhd/suggestions_and_experiences_on_machine_learning/)
+
+**Suggestions and Experiences on Machine Learning journey**
+
+Hey everyone!  
+I am currently in my 4th semester in college, and have started learning data analysis. I am doing the [Data Analysis course by IBM](https://coursera.org/share/fcfcc2b24bdc08e43117de448729bc25) on Coursera. I am completely new on the path to leaning Data analysis and ML and need suggestions and your experiences about what to do/ not to do.
+
+**My goal**: To learn Machine Learning up to the point I can implement a proper model on a cleansed dataset and add that to my portfolio.
+
+I am sorry if this post seems vague, or is incorrect/ irrelevant in any manner. This is my first post on reddit, and as of this subreddit, I am a complete beginner over all of this (as mentioned above).
+
+I would like to take valuable suggestions, feedbacks and experiences from everyone as to what sort of a 'roadmap' I should take to achieve my goal. Any courses, resources, tips are extremely welcome.
+
+---
+
+### Post 231
+**r/MLQuestions** · score=4 · comments=2 · upvote_ratio=0.75 · age=36d · [permalink](https://reddit.com/r/MLQuestions/comments/1srnslk/ideas_for_machine_learning_prediction_batter/)
 
 **Ideas for machine learning prediction batter reliability**
 
@@ -4893,8 +4473,8 @@ Im new into this so any1 whos done ml on this area pls let me know
 
 ---
 
-### Post 274
-**r/MLQuestions** · score=3 · comments=7 · upvote_ratio=0.72 · age=77d · [permalink](https://reddit.com/r/MLQuestions/comments/1rrb2b9/question_on_how_to_learn_machine_learning/)
+### Post 232
+**r/MLQuestions** · score=4 · comments=7 · upvote_ratio=0.83 · age=77d · [permalink](https://reddit.com/r/MLQuestions/comments/1rrb2b9/question_on_how_to_learn_machine_learning/)
 
 **Question on how to learn machine learning**
 
@@ -4904,7 +4484,90 @@ I bought Mathematics for Machine Learning (Deisenroth) to fill in any gaps and s
 
 ---
 
-### Post 275
+### Post 233
+**r/MLQuestions** · score=4 · comments=24 · upvote_ratio=0.75 · age=247d · [permalink](https://reddit.com/r/MLQuestions/comments/1nnkf6w/machine_learning_roadmap/)
+
+**Machine Learning Roadmap**
+
+
+
+Hello i am a second year cse(AI specialized) student and have good knowledge about python, pandas and numpy and i am quite confused about from where to start learning ML.
+
+---
+
+### Post 234
+**r/MLQuestions** · score=4 · comments=11 · upvote_ratio=1.00 · age=137d · [permalink](https://reddit.com/r/MLQuestions/comments/1q9eqvr/what_do_you_wish_you_had_understood_earlier_when/)
+
+**What do you wish you had understood earlier when learning machine learning?**
+
+Looking back, what concept or mindset would have saved you the most time when learning machine learning
+
+---
+
+### Post 235
+**r/MLQuestions** · score=4 · comments=1 · upvote_ratio=0.84 · age=163d · [permalink](https://reddit.com/r/MLQuestions/comments/1pn4l3m/can_machine_learning_help_docs_decide_who_needs/)
+
+**Can Machine Learning help docs decide who needs pancreatic cancer follow-up?**
+
+Hey everyone, just wanted to share something cool we worked on recently.
+
+Since Pancreatic Cancer (PDAC) is usually caught too late, we developed an ML model to fight back using non-invasive lab data. Our system analyzes specific biomarkers already found in routine tests (like urinary proteins and plasma CA19-9) to build a detailed risk score. The AI acts as a smart, objective co-pilot, giving doctors the confidence to prioritize patients who need immediate follow-up. It's about turning standard data into life-saving predictions.
+
+Read the full methodology here:[ ](https://www.neuraldesigner.com/learning/examples/pancreatic-cancer/)[www.neuraldesigner.com/learning/examples/pancreatic-cancer/](http://www.neuraldesigner.com/learning/examples/pancreatic-cancer/)
+
+* **Do you think patients would be open to getting an AI risk score based on routine lab work?**
+* **Could this focus on non-invasive biomarkers revolutionize cancer screening efficiency?**
+
+
+
+---
+
+### Post 236
+**r/deeplearning** · score=4 · comments=0 · upvote_ratio=0.84 · age=479d · [permalink](https://reddit.com/r/deeplearning/comments/1ig7kfi/looking_to_collaborate_on_a_deep_learningmachine/)
+
+**Looking to Collaborate on a Deep Learning/Machine Learning Project**
+
+Hi everyone,
+
+I’m looking to collaborate with someone working on a **Deep Learning or Machine Learning project** to apply my knowledge and gain hands-on experience. I have experience in **ML, Deep Learning, Computer Vision, and Web Scraping**, and I’ve worked with **TensorFlow, PyTorch, Scikit-Learn, OpenCV, and Power BI**.
+
+I’m open to any type of project, whether it's research-based or practical applications. If you’re working on something and could use an extra hand, feel free to reach out!
+
+Looking forward to learning and building something great together.
+
+Thanks!
+
+---
+
+### Post 237
+**r/MachineLearning** · score=3 · comments=3 · upvote_ratio=0.72 · age=1d · [permalink](https://reddit.com/r/MachineLearning/comments/1touia2/d_is_ieee_workshop_on_machine_learning_for_signal/)
+
+**[D] Is IEEE Workshop on Machine Learning for Signal Processing Reputable? [D]**
+
+I randomly came across this conference/workshop: IEEE Workshop on Machine Learning for Signal Processing. Is this a reputable conference and is it worthwhile to submit here vs. a workshop at an A\* like ICML, NeurIPS, etc.?(I know these deadlines have passed, I have a paper currently under review.)
+
+I know IEEE varies considerably in quality. I'm an undergrad at a smaller liberal arts school so I unfortunately have limited advising on good quality places to submit, and I don't think this current research project is quite top conference-level.
+
+
+
+---
+
+### Post 238
+**r/MLQuestions** · score=3 · comments=8 · upvote_ratio=0.71 · age=44d · [permalink](https://reddit.com/r/MLQuestions/comments/1ska2yx/learning_machine_learning_as_a_begineer/)
+
+**Learning machine learning as a begineer**
+
+I'm a medical student but I wanted to be an engineer, I had to chose medical because i was weak in maths. I genuinely always wanted to learn coding and play around with electrical components and make my own projects. It was like a dream, but now that I study medical, I want to start coding and machine learning just as a hobby, im very willing to.
+
+ofc I'm not going to make my living off of it, I just want so that I can make some basic-medium level projects easily.
+
+Can anybody suggest me some resources which are easy to comprehend to start from absolute beginning?
+
+Also, in how many months/years will I start to understand basic functions and make simple projects on my own without any major help?
+
+---
+
+### Post 239
 **r/MLQuestions** · score=3 · comments=2 · upvote_ratio=1.00 · age=44d · [permalink](https://reddit.com/r/MLQuestions/comments/1skw62m/trouble_with_machine_learning_and_snakes/)
 
 **Trouble with Machine Learning and Snakes**
@@ -4918,7 +4581,22 @@ Github(IDK if I set this up right):
 
 ---
 
-### Post 276
+### Post 240
+**r/MLQuestions** · score=3 · comments=4 · upvote_ratio=0.72 · age=103d · [permalink](https://reddit.com/r/MLQuestions/comments/1r3x8ru/how_to_achieve_practical_experience_on_machine/)
+
+**How to achieve practical experience on Machine Learning journey in the most efficient manner?**
+
+Het guys,
+
+I am currently doing a course on data analysis offered by IBM on Coursera. But theory will only take you so far. I would like to get valuable tips on how to get practical experience on my ML journey is the most suitable and efficient manner possible. 
+
+Tips like maintaining 2-3 good jupyter notebooks on github, showcasing your EDA skills(that is as far as I know :3 )
+
+Any kind of experience, tips, do's and don'ts are much welcome and appreciated. I am sure a lot of people feel as lost as me, so this thread might benefit many. Sorry if this is vague, relatively new to reddit posting. Peace
+
+---
+
+### Post 241
 **r/MLQuestions** · score=3 · comments=15 · upvote_ratio=1.00 · age=248d · [permalink](https://reddit.com/r/MLQuestions/comments/1nmrjq3/help_me_with_python_for_machine_learning/)
 
 **Help me with python for machine learning**
@@ -4933,24 +4611,34 @@ If anybody can provide me free resources or tell me which topics or parts of pyt
 
 ---
 
-### Post 277
-**r/MLQuestions** · score=3 · comments=4 · upvote_ratio=0.81 · age=211d · [permalink](https://reddit.com/r/MLQuestions/comments/1oiup4c/looking_for_cool_project_ideas_for_an_intro_to/)
+### Post 242
+**r/MLQuestions** · score=3 · comments=9 · upvote_ratio=0.81 · age=280d · [permalink](https://reddit.com/r/MLQuestions/comments/1mv8p7t/seeking_realworld_machine_learningdeep_learning/)
 
-**Looking for cool project ideas for an intro to Machine Learning course**
+**Seeking Real-World Machine Learning/Deep Learning Projects for Portfolio – Open to Collaboration**
 
-Hey everyone,
+Hello everyone!
 
-I'm currently taking an **introductory Machine Learning course** that covers **unsupervised learning, supervised learning, and neural networks**. I’d like to develop a **cool, meaningful project** that goes beyond the typical “predict housing prices” or “classify digits” examples.
+I’ve recently completed my learning journey in machine learning and deep learning, and now I’m looking to put that knowledge to use by working on some real-world projects. My goal is to build a solid portfolio that will help me land a job in the field.
 
-Do you have any **recommendations for creative or insightful projects** that could integrate these three areas (or at least two of them)? Ideally something that helps build solid intuition about model design, evaluation, and interpretability.
+I’m open to collaborating with others and would love to work on projects that involve practical applications of ML/DL in various domains. If anyone has project ideas or needs a collaborator, feel free to reach out! I'm particularly interested in projects involving:
 
-Also, if you’ve taught or taken a similar course, I’d love to hear about projects that really helped you or your students understand the essence of ML.
+\- Natural Language Processing (NLP)
 
-Thanks in advance!
+\- Computer Vision
+
+\- Recommender Systems
+
+\- Anomaly Detection
+
+\- Data Science and Predictive Analytics
+
+If you have a project in mind or just want to discuss ideas, let me know!
+
+Thanks!
 
 ---
 
-### Post 278
+### Post 243
 **r/MLQuestions** · score=3 · comments=6 · upvote_ratio=0.71 · age=238d · [permalink](https://reddit.com/r/MLQuestions/comments/1nvk7de/should_i_learn_excel_or_fast_api_if_i_know/)
 
 **should i learn excel or fast api, if i know python,sql and machine learning?**
@@ -4959,7 +4647,20 @@ by know i mean usign them in multiple projects and being comfortable with them, 
 
 ---
 
-### Post 279
+### Post 244
+**r/MLQuestions** · score=3 · comments=10 · upvote_ratio=0.67 · age=290d · [permalink](https://reddit.com/r/MLQuestions/comments/1mmbu26/is_it_really_important_to_understand_the/)
+
+**Is it really important to understand the mathematics behind machine learning?**
+
+I’m a Junior in high school, and I’m a bit confused about my learning path. I started by learning linear algebra before ever touching calculus. Then I jumped straight into machine learning—trying different models, working on NLP and ANN, collecting my own datasets, validating data, and making predictions based on the features I had.
+
+Recently, I realized that people often recommend learning calculus and probability before diving into ML, so I went back to math. Right now, I’m at the integral calculus stage, reviewing all the material from scratch.
+
+Here’s my dilemma: is this learning path actually correct? On one hand, I feel like going back to math is useful (my perspective definitely changed after studying linear algebra). On the other hand, I feel like it’s slowing me down. For someone like me—still in 11th grade—who mainly just needs to collect, clean, and improve data, then build predictive models for hackathons or competitions, is it worth spending so much time going deep into math right now?
+
+---
+
+### Post 245
 **r/MLQuestions** · score=3 · comments=6 · upvote_ratio=1.00 · age=272d · [permalink](https://reddit.com/r/MLQuestions/comments/1n241kt/switching_to_a_career_in_machine_learning/)
 
 **Switching to a career in machine learning**
@@ -4974,7 +4675,7 @@ Do you have any suggestions for how he can improve his learning style or overall
 
 ---
 
-### Post 280
+### Post 246
 **r/deeplearning** · score=3 · comments=20 · upvote_ratio=0.64 · age=124d · [permalink](https://reddit.com/r/deeplearning/comments/1qkl8fd/what_to_do_after_machine_learning_and_deep/)
 
 **What to do after Machine learning and Deep learning**
@@ -4985,7 +4686,7 @@ I am also feeling confused about whether I should move into Agentic AI or start 
 
 ---
 
-### Post 281
+### Post 247
 **r/deeplearning** · score=3 · comments=1 · upvote_ratio=0.67 · age=32d · [permalink](https://reddit.com/r/deeplearning/comments/1svgdvh/machine_learning_eeg_research_continues_version_20/)
 
 **Machine Learning EEG research continues Version 2.0**
@@ -5010,16 +4711,16 @@ you can download from ⬇️
 
 ---
 
-### Post 282
-**r/deeplearning** · score=3 · comments=0 · upvote_ratio=0.81 · age=272d · [permalink](https://reddit.com/r/deeplearning/comments/1n28wsr/next_step_in_machine_learning_and_deep_learning/)
+### Post 248
+**r/deeplearning** · score=3 · comments=6 · upvote_ratio=0.67 · age=765d · [permalink](https://reddit.com/r/deeplearning/comments/1caguao/pc_building_suggestion_for_machine_learning/)
 
-**Next step in Machine learning and deep learning journey after the Coursera course**
+**PC building suggestion for machine learning**
 
-(no body — link/image post)
+Hello everyone. Plz suggest me a pc build in price range 600$-700$. I will use that for machine learning and deep learning research. 
 
 ---
 
-### Post 283
+### Post 249
 **r/deeplearning** · score=3 · comments=17 · upvote_ratio=0.67 · age=1113d · [permalink](https://reddit.com/r/deeplearning/comments/13dscsj/what_motivated_you_to_pursue_deep_learningmachine/)
 
 **What motivated you to pursue deep learning/machine learning/ AI?**
@@ -5028,16 +4729,7 @@ I don't know whether I can post questions like these here, but I'm curious too k
 
 ---
 
-### Post 284
-**r/learnmachinelearning** · score=2 · comments=18 · upvote_ratio=0.60 · age=26d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1t0yxsk/need_a_machine_learning_community/)
-
-**Need a Machine learning community**
-
-(no body — link/image post)
-
----
-
-### Post 285
+### Post 250
 **r/MLQuestions** · score=2 · comments=8 · upvote_ratio=0.75 · age=5d · [permalink](https://reddit.com/r/MLQuestions/comments/1tkvbzj/statistical_tests_for_comparing_machine_learning/)
 
 **Statistical Tests for Comparing Machine Learning Model Performance from Multiple Runs**
@@ -5064,7 +4756,7 @@ Crossposting: [https://www.reddit.com/r/AskStatistics/comments/1tkv9xs/statistic
 
 ---
 
-### Post 286
+### Post 251
 **r/MLQuestions** · score=2 · comments=9 · upvote_ratio=0.75 · age=37d · [permalink](https://reddit.com/r/MLQuestions/comments/1sr1svv/d_doubt_regarding_the_level_of_mathematics/)
 
 **[D] Doubt regarding the level of mathematics required for starting research in machine learning**
@@ -5141,7 +4833,7 @@ Thanks in advance!
 
 ---
 
-### Post 287
+### Post 252
 **r/MLQuestions** · score=2 · comments=4 · upvote_ratio=0.75 · age=9d · [permalink](https://reddit.com/r/MLQuestions/comments/1tgvowk/d_what_should_i_master_to_become_an_ai_machine/)
 
 **[D] What should I master to become an AI / Machine Learning Engineer?**
@@ -5160,31 +4852,7 @@ Thanks in advance!
 
 ---
 
-### Post 288
-**r/MLQuestions** · score=2 · comments=8 · upvote_ratio=0.67 · age=44d · [permalink](https://reddit.com/r/MLQuestions/comments/1ska2yx/learning_machine_learning_as_a_begineer/)
-
-**Learning machine learning as a begineer**
-
-I'm a medical student but I wanted to be an engineer, I had to chose medical because i was weak in maths. I genuinely always wanted to learn coding and play around with electrical components and make my own projects. It was like a dream, but now that I study medical, I want to start coding and machine learning just as a hobby, im very willing to.
-
-ofc I'm not going to make my living off of it, I just want so that I can make some basic-medium level projects easily.
-
-Can anybody suggest me some resources which are easy to comprehend to start from absolute beginning?
-
-Also, in how many months/years will I start to understand basic functions and make simple projects on my own without any major help?
-
----
-
-### Post 289
-**r/MLQuestions** · score=2 · comments=3 · upvote_ratio=0.75 · age=25d · [permalink](https://reddit.com/r/MLQuestions/comments/1t1ina0/need_guidance_to_start_learning_machine_learning/)
-
-**NEED GUIDANCE to start learning Machine Learning for a job as fresher.**
-
-(no body — link/image post)
-
----
-
-### Post 290
+### Post 253
 **r/MLQuestions** · score=2 · comments=7 · upvote_ratio=1.00 · age=77d · [permalink](https://reddit.com/r/MLQuestions/comments/1rqouta/firsttime_supervisor_for_a_machine_learning/)
 
 **First-time supervisor for a Machine Learning intern (Time Series). Blocked by data confidentiality and technical overwhelm. Need advice!**
@@ -5215,7 +4883,7 @@ Thank you in advance for your help!
 
 ---
 
-### Post 291
+### Post 254
 **r/MLQuestions** · score=2 · comments=2 · upvote_ratio=1.00 · age=63d · [permalink](https://reddit.com/r/MLQuestions/comments/1s3nxsw/andrew_ngs_machine_learning_course_or/)
 
 **Andrew Ng’s machine learning course or Introduction to Machine Learning (NPTEL) by Balaraman Ravindran??**
@@ -5224,16 +4892,7 @@ Andrew Ng cs229 or balaraman ravindran ml course which one to choose
 
 ---
 
-### Post 292
-**r/MLQuestions** · score=2 · comments=2 · upvote_ratio=1.00 · age=71d · [permalink](https://reddit.com/r/MLQuestions/comments/1rw5q5b/machine_learning_newbie/)
-
-**Machine Learning Newbie**
-
-(no body — link/image post)
-
----
-
-### Post 293
+### Post 255
 **r/MLQuestions** · score=2 · comments=1 · upvote_ratio=0.75 · age=73d · [permalink](https://reddit.com/r/MLQuestions/comments/1rutvj6/machine_learning_from_scratch_python_tutorials_by/)
 
 **Machine Learning from Scratch - Python Tutorials by Patrick Loeber**
@@ -5243,7 +4902,7 @@ If so, would you suggest other free yt alternatives
 
 ---
 
-### Post 294
+### Post 256
 **r/MLQuestions** · score=2 · comments=2 · upvote_ratio=0.75 · age=151d · [permalink](https://reddit.com/r/MLQuestions/comments/1pwvbj9/what_questions_i_can_expect_in_a_machine_learning/)
 
 **What questions I can expect in a Machine Learning interview for freshers role?**
@@ -5253,7 +4912,7 @@ Please help and Thank you
 
 ---
 
-### Post 295
+### Post 257
 **r/MLQuestions** · score=2 · comments=4 · upvote_ratio=0.75 · age=196d · [permalink](https://reddit.com/r/MLQuestions/comments/1ov2f6a/automated_machine_learning/)
 
 **Automated Machine Learning**
@@ -5266,7 +4925,7 @@ help pros!
 
 ---
 
-### Post 296
+### Post 258
 **r/MLQuestions** · score=2 · comments=3 · upvote_ratio=1.00 · age=198d · [permalink](https://reddit.com/r/MLQuestions/comments/1ot9tsp/trying_to_bring_machine_learning_to_my_logistics/)
 
 **Trying to bring machine learning to my logistics job any advice?**
@@ -5275,25 +4934,7 @@ I'm working at a non-tech company, but idk how to handle machine learning adopti
 
 ---
 
-### Post 297
-**r/MLQuestions** · score=2 · comments=0 · upvote_ratio=1.00 · age=173d · [permalink](https://reddit.com/r/MLQuestions/comments/1pepl3t/r_machine_learning_model_algorithm_for_sign/)
-
-**[R] Machine Learning Model Algorithm for Sign language**
-
-(no body — link/image post)
-
----
-
-### Post 298
-**r/MLQuestions** · score=2 · comments=3 · upvote_ratio=0.75 · age=211d · [permalink](https://reddit.com/r/MLQuestions/comments/1oi2vdq/im_starting_to_learn_machine_learning_is_anyone/)
-
-**I'm starting to learn Machine Learning is anyone interested in ML I need partner to learn together. DM me**
-
-(no body — link/image post)
-
----
-
-### Post 299
+### Post 259
 **r/MLQuestions** · score=2 · comments=7 · upvote_ratio=1.00 · age=282d · [permalink](https://reddit.com/r/MLQuestions/comments/1mtsuu6/how_can_i_build_a_number_memorability_score/)
 
 **How can I build a number memorability score algorithm? Should I use machine learning?**
@@ -5323,8 +4964,8 @@ Any pointers would be appreciated!
 
 ---
 
-### Post 300
-**r/deeplearning** · score=2 · comments=1 · upvote_ratio=1.00 · age=0d · [permalink](https://reddit.com/r/deeplearning/comments/1tp9c8m/must_read_books_for_machinedeep_learning/)
+### Post 260
+**r/deeplearning** · score=2 · comments=2 · upvote_ratio=1.00 · age=0d · [permalink](https://reddit.com/r/deeplearning/comments/1tp9c8m/must_read_books_for_machinedeep_learning/)
 
 **Must read books for machine/deep learning**
 
@@ -5332,7 +4973,7 @@ Many of the good books are outdated as of today. But some remain classic as Deep
 
 ---
 
-### Post 301
+### Post 261
 **r/deeplearning** · score=2 · comments=2 · upvote_ratio=0.75 · age=228d · [permalink](https://reddit.com/r/deeplearning/comments/1o47xbo/looking_for_resources_on_multimodal_machine/)
 
 **Looking for Resources on Multimodal Machine Learning**
@@ -5345,7 +4986,7 @@ Any good **books, papers, courses, or GitHub repos** you recommend to get both
 
 ---
 
-### Post 302
+### Post 262
 **r/deeplearning** · score=2 · comments=1 · upvote_ratio=1.00 · age=225d · [permalink](https://reddit.com/r/deeplearning/comments/1o6du62/exploring_aiml_technologies_eager_to_apply/)
 
 **Exploring AI/ML Technologies | Eager to Apply Machine Learning and AI in Real-World Projects**
@@ -5354,8 +4995,8 @@ I’m a developer with experience in Laravel, primarily in the InsurTech domain.
 
 ---
 
-### Post 303
-**r/deeplearning** · score=2 · comments=10 · upvote_ratio=0.75 · age=382d · [permalink](https://reddit.com/r/deeplearning/comments/1kj29nu/mathfocused_books_for_understanding_machine/)
+### Post 263
+**r/deeplearning** · score=2 · comments=10 · upvote_ratio=0.75 · age=383d · [permalink](https://reddit.com/r/deeplearning/comments/1kj29nu/mathfocused_books_for_understanding_machine/)
 
 **Math-Focused Books for Understanding Machine Learning and Deep Learning?**
 
@@ -5363,36 +5004,7 @@ Hi, I'm an undergraduate student in Korea majoring in AI. I'm currently learning
 
 ---
 
-### Post 304
-**r/deeplearning** · score=2 · comments=0 · upvote_ratio=0.75 · age=253d · [permalink](https://reddit.com/r/deeplearning/comments/1niamqx/highly_mathematical_machine_learning_resources/)
-
-**Highly mathematical machine learning resources**
-
-(no body — link/image post)
-
----
-
-### Post 305
-**r/deeplearning** · score=2 · comments=9 · upvote_ratio=0.63 · age=441d · [permalink](https://reddit.com/r/deeplearning/comments/1j9ybmd/m3_max_36_gb_1430_vs_m4_pro_24_gb_1216_which_one/)
-
-**M3 Max 36 gb 14/30 vs M4 Pro 24 gb 12/16... Which one for DS and Machine learning**
-
-I’m trying to decide between the **M3 Max (36GB, 14/30 GPU)** and the **M4 Pro (24GB, 12/16 GPU)** for data science and machine learning.
-
-I’ll primarily be working with **Python, Pandas, NumPy, Scikit-learn, TensorFlow/PyTorch**, and handling **medium to large datasets**. Occasional fine-tuning of models.
-
-Some key factors I’m considering:
-
-* **RAM:** 36GB vs. 24GB – How much does this matter for local experimentation?
-* **GPU Cores:** 30-core (M3 Max) vs. 16-core (M4 Pro) – How big of a difference does this make for ML workloads?
-* **CPU Performance:** M4 Pro is supposedly more efficient, but does that translate to real-world performance gains?
-* **Future-Proofing:** Which one will hold up better for DS/ML work over the next 3–5 years?
-
-Would love to hear insights from anyone using either of these for ML workloads. Thanks!
-
----
-
-### Post 306
+### Post 264
 **r/deeplearning** · score=2 · comments=1 · upvote_ratio=0.75 · age=420d · [permalink](https://reddit.com/r/deeplearning/comments/1jplmeq/research_topics_for_a_master_degree_in_the_fields/)
 
 **Research topics for a master degree in the fields of deep learning and machine learning**
@@ -5405,7 +5017,7 @@ I would love to hear your experiences on research in these fields
 
 ---
 
-### Post 307
+### Post 265
 **r/deeplearning** · score=2 · comments=7 · upvote_ratio=1.00 · age=555d · [permalink](https://reddit.com/r/deeplearning/comments/1guc95v/should_i_go_for_a_msc_in_machine_learning_at_eth/)
 
 **Should I go for a MSc in Machine Learning at ETH or University of Tuebingen?**
@@ -5414,7 +5026,7 @@ If allowed to study at ETH, would it be a no-brainer to do a master's here, or i
 
 ---
 
-### Post 308
+### Post 266
 **r/deeplearning** · score=2 · comments=4 · upvote_ratio=0.75 · age=671d · [permalink](https://reddit.com/r/deeplearning/comments/1ebwfld/deep_learning_on_local_machine/)
 
 **Deep Learning on Local Machine**
@@ -5423,7 +5035,7 @@ I newly have bought a laptop with i7-13650HX and Nvidia RTX4060 8GB  (Asus ROG S
 
 ---
 
-### Post 309
+### Post 267
 **r/deeplearning** · score=2 · comments=2 · upvote_ratio=1.00 · age=641d · [permalink](https://reddit.com/r/deeplearning/comments/1f060vc/where_to_buy_mathematics_for_machine_learning_book/)
 
 **Where to buy "Mathematics for Machine Learning" book?**
@@ -5434,16 +5046,7 @@ I searched for it on amazon and flipkart, but its not original. and the issue is
 
 ---
 
-### Post 310
-**r/learnmachinelearning** · score=1 · comments=17 · upvote_ratio=0.53 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tm7v63/datasets_are_fair_use_because_machine_learning/)
-
-**Datasets are fair use because machine learning inspires?**
-
-Im seeing a lot of debate especially in the Gen AI space about inspiration and was wondering from the perspective of people in our industry how they view this topic. Some argue that it should be fine using whatever datasets out there as its pretty much “fair use” their opinion is a humans copies and inspires in the same way Generative Ai does. So all human digital creations, your photos, your videos, your work should be allowed to be in these datasets as it’s no different to when a human through its lifetime gets inspired by everything around them.
-
----
-
-### Post 311
+### Post 268
 **r/MLQuestions** · score=1 · comments=6 · upvote_ratio=0.60 · age=4d · [permalink](https://reddit.com/r/MLQuestions/comments/1tlxbt7/feature_dominance_machine_learning/)
 
 **Feature Dominance Machine Learning**
@@ -5452,70 +5055,7 @@ I’m currently trying to train a classification model to predict NBA games. I r
 
 ---
 
-### Post 312
-**r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=0d · [permalink](https://reddit.com/r/MLQuestions/comments/1tp7ovv/need_help_in_finding_the_appropriate_path_to/)
-
-**Need help in finding the appropriate path to learn machine learning as a college sophomore.**
-
-(no body — link/image post)
-
----
-
-### Post 313
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=1d · [permalink](https://reddit.com/r/MLQuestions/comments/1to831e/machine_learning_from_a_probabilistic_perspective/)
-
-**Machine Learning from a Probabilistic Perspective.**
-
-(no body — link/image post)
-
----
-
-### Post 314
-**r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=17d · [permalink](https://reddit.com/r/MLQuestions/comments/1t8xykx/trying_to_build_a_machine_learning_model/)
-
-**Trying to build a machine learning model**
-
-(no body — link/image post)
-
----
-
-### Post 315
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=13d · [permalink](https://reddit.com/r/MLQuestions/comments/1td59u2/which_platform_to_learn_machine_learning/)
-
-**Which platform to learn Machine Learning**
-
-(no body — link/image post)
-
----
-
-### Post 316
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=14d · [permalink](https://reddit.com/r/MLQuestions/comments/1tbsq6p/d_i_built_a_free_platform_to_learn_machine/)
-
-**[D] I built a free platform to learn Machine Learning through interactive coding challenges**
-
-(no body — link/image post)
-
----
-
-### Post 317
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=30d · [permalink](https://reddit.com/r/MLQuestions/comments/1sx3jh4/are_there_any_good_end_to_end_machine_learning/)
-
-**Are there any good end to end machine learning projects available on the open internet??**
-
-(no body — link/image post)
-
----
-
-### Post 318
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=34d · [permalink](https://reddit.com/r/MLQuestions/comments/1stprwo/advice_from_experienced_machine_learning/)
-
-**Advice from experienced Machine Learning Engineers for a 18 year old about to start college [D]**
-
-(no body — link/image post)
-
----
-
-### Post 319
+### Post 269
 **r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=39d · [permalink](https://reddit.com/r/MLQuestions/comments/1soxxz1/how_much_about_coding_should_i_know_before/)
 
 **How much about coding should I know before getting into machine learning?**
@@ -5524,7 +5064,7 @@ Where should I start?
 
 ---
 
-### Post 320
+### Post 270
 **r/MLQuestions** · score=1 · comments=2 · upvote_ratio=1.00 · age=65d · [permalink](https://reddit.com/r/MLQuestions/comments/1s1mbl7/what_is_the_roadmap_for_understanding_machine/)
 
 **What is the roadmap for Understanding Machine Learning**
@@ -5539,16 +5079,7 @@ I’ve done basic mathematics most of my education,certain topics will really he
 
 ---
 
-### Post 321
-**r/MLQuestions** · score=1 · comments=14 · upvote_ratio=1.00 · age=213d · [permalink](https://reddit.com/r/MLQuestions/comments/1ogpkgy/a_gauge_equivariant_free_energy_principle_to/)
-
-**A gauge equivariant Free Energy Principle to bridge neuroscience and machine learning**
-
-(no body — link/image post)
-
----
-
-### Post 322
+### Post 271
 **r/MLQuestions** · score=1 · comments=3 · upvote_ratio=0.60 · age=121d · [permalink](https://reddit.com/r/MLQuestions/comments/1qnr8fb/machine_learning_as_beginner/)
 
 **Machine Learning as Beginner**
@@ -5557,25 +5088,7 @@ Hello everyone. I have a school project for Computer Vision. The project is "AI-
 
 ---
 
-### Post 323
-**r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=124d · [permalink](https://reddit.com/r/MLQuestions/comments/1qlb1cn/machine_learning_project/)
-
-**Machine learning project**
-
-(no body — link/image post)
-
----
-
-### Post 324
-**r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=142d · [permalink](https://reddit.com/r/MLQuestions/comments/1q55cpf/review_guidance_needed_for_handson_machine/)
-
-**Review/ Guidance Needed for Hands-On Machine Learning with Scikit-Learn and PyTorch : Concept, Tools and Technique to Build Intelligent Systems book**
-
-(no body — link/image post)
-
----
-
-### Post 325
+### Post 272
 **r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=133d · [permalink](https://reddit.com/r/MLQuestions/comments/1qcjewk/which_track_should_i_go_if_i_am_interested_in/)
 
 **Which track should I go if I am interested in machine learning theory?**
@@ -5584,25 +5097,7 @@ I am an undergraduate student majoring in physics. I am deeply attracted by phen
 
 ---
 
-### Post 326
-**r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=157d · [permalink](https://reddit.com/r/MLQuestions/comments/1psdwf1/machine_learning_beginner/)
-
-**Machine learning beginner**
-
-(no body — link/image post)
-
----
-
-### Post 327
-**r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=160d · [permalink](https://reddit.com/r/MLQuestions/comments/1ppl3xs/cs229a_applied_machine_learning/)
-
-**CS229A Applied Machine Learning**
-
-(no body — link/image post)
-
----
-
-### Post 328
+### Post 273
 **r/MLQuestions** · score=1 · comments=1 · upvote_ratio=1.00 · age=191d · [permalink](https://reddit.com/r/MLQuestions/comments/1ozhmcu/anyone_completed_googleprofessional_machine/)
 
 **Anyone completed Google-Professional Machine Learning Engineer Certification this month??**
@@ -5611,7 +5106,7 @@ I need help in questions to pass
 
 ---
 
-### Post 329
+### Post 274
 **r/MLQuestions** · score=1 · comments=4 · upvote_ratio=1.00 · age=234d · [permalink](https://reddit.com/r/MLQuestions/comments/1nyyusn/what_do_you_we_think_about_the_ibm_machine/)
 
 **What do you we think about the IBM Machine Learning Prof Cert?**
@@ -5644,7 +5139,7 @@ Please help with your opinions.
 
 ---
 
-### Post 330
+### Post 275
 **r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=189d · [permalink](https://reddit.com/r/MLQuestions/comments/1p179vu/machine_learning_youtuber/)
 
 **Machine learning youtuber?**
@@ -5654,7 +5149,7 @@ I know it’s vague but does anyone have any ideas
 
 ---
 
-### Post 331
+### Post 276
 **r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=193d · [permalink](https://reddit.com/r/MLQuestions/comments/1oxru4b/this_survey_aims_to_collect_insights_from_data/)
 
 **This survey aims to collect insights from data science experts, analysts, and students about the challenges faced when handling datasets with quality issues (such as missing values, duplicates, inconsistencies, and noise) and how these affect machine learning model performance.
@@ -5665,7 +5160,7 @@ The responses will h**
 
 ---
 
-### Post 332
+### Post 277
 **r/MLQuestions** · score=1 · comments=0 · upvote_ratio=1.00 · age=193d · [permalink](https://reddit.com/r/MLQuestions/comments/1oxrsn7/this_survey_aims_to_collect_insights_from_data/)
 
 **This survey aims to collect insights from data science experts, analysts, and students about the challenges faced when handling datasets with quality issues (such as missing values, duplicates, inconsistencies, and noise) and how these affect machine learning model performance.
@@ -5676,16 +5171,7 @@ The responses will h**
 
 ---
 
-### Post 333
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=10d · [permalink](https://reddit.com/r/deeplearning/comments/1tg07ie/sam_2_deep_dive_why_its_fifo_memory_eviction/)
-
-**SAM 2 deep dive: why its FIFO memory eviction bothers me (and what we could learn from RETRO & Neural Turing Machines)**
-
-(no body — link/image post)
-
----
-
-### Post 334
+### Post 278
 **r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=12d · [permalink](https://reddit.com/r/deeplearning/comments/1te1j7g/learn_the_foundation_of_machine_learning_with/)
 
 **Learn the foundation of machine learning with high quality animation. Here's my first video on my YouTube channel Vellumy**
@@ -5694,7 +5180,7 @@ The responses will h**
 
 ---
 
-### Post 335
+### Post 279
 **r/deeplearning** · score=1 · comments=4 · upvote_ratio=1.00 · age=45d · [permalink](https://reddit.com/r/deeplearning/comments/1sjq7td/python_machine_learning_help_fast_support_for/)
 
 **Python / Machine Learning help – fast support for projects, debugging, and assignments**
@@ -5716,16 +5202,7 @@ Feel free to send me a message with your problem 👍
 
 ---
 
-### Post 336
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=24d · [permalink](https://reddit.com/r/deeplearning/comments/1t2sozg/graphical_machine_learning_engine/)
-
-**Graphical Machine learning Engine**
-
-(no body — link/image post)
-
----
-
-### Post 337
+### Post 280
 **r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=48d · [permalink](https://reddit.com/r/deeplearning/comments/1sgn1d4/supervised_machine_learning_explained_visually/)
 
 **Supervised Machine Learning Explained Visually | Regression, Classification, Overfitting & Model Evaluation**
@@ -5742,34 +5219,7 @@ Have you run into issues with overfitting or poor generalization in your project
 
 ---
 
-### Post 338
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=106d · [permalink](https://reddit.com/r/deeplearning/comments/1r15zb1/a_newsletter_that_sends_you_daily_summaries_of/)
-
-**A newsletter that sends you daily summaries of top machine learning papers everyday**
-
-(no body — link/image post)
-
----
-
-### Post 339
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=124d · [permalink](https://reddit.com/r/deeplearning/comments/1qkxyq7/machine_learning_with_remote_sensing/)
-
-**Machine learning with Remote Sensing**
-
-(no body — link/image post)
-
----
-
-### Post 340
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=0.67 · age=136d · [permalink](https://reddit.com/r/deeplearning/comments/1qa3q76/the_continuous_thought_machine_a_brilliant/)
-
-**The Continuous Thought Machine: A brilliant example of how biology can still inspire deep learning**
-
-(no body — link/image post)
-
----
-
-### Post 341
+### Post 281
 **r/deeplearning** · score=1 · comments=0 · upvote_ratio=0.66 · age=141d · [permalink](https://reddit.com/r/deeplearning/comments/1q5qv3c/machine_learning/)
 
 **Machine learning**
@@ -5778,61 +5228,27 @@ Me gustaría empezar un proyecto de investigación sobre machine learning, pero 
 
 ---
 
-### Post 342
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=166d · [permalink](https://reddit.com/r/deeplearning/comments/1pkpzvp/12_best_online_courses_for_machine_learning_with/)
+### Post 282
+**r/deeplearning** · score=1 · comments=9 · upvote_ratio=0.56 · age=441d · [permalink](https://reddit.com/r/deeplearning/comments/1j9ybmd/m3_max_36_gb_1430_vs_m4_pro_24_gb_1216_which_one/)
 
-**12 Best Online Courses for Machine Learning with Python- 2025**
+**M3 Max 36 gb 14/30 vs M4 Pro 24 gb 12/16... Which one for DS and Machine learning**
 
-(no body — link/image post)
+I’m trying to decide between the **M3 Max (36GB, 14/30 GPU)** and the **M4 Pro (24GB, 12/16 GPU)** for data science and machine learning.
 
----
+I’ll primarily be working with **Python, Pandas, NumPy, Scikit-learn, TensorFlow/PyTorch**, and handling **medium to large datasets**. Occasional fine-tuning of models.
 
-### Post 343
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=178d · [permalink](https://reddit.com/r/deeplearning/comments/1pamf6r/learning_to_be_simple_machine_learning_uncovers/)
+Some key factors I’m considering:
 
-**Learning to be simple: machine learning uncovers structures in finite simple groups**
+* **RAM:** 36GB vs. 24GB – How much does this matter for local experimentation?
+* **GPU Cores:** 30-core (M3 Max) vs. 16-core (M4 Pro) – How big of a difference does this make for ML workloads?
+* **CPU Performance:** M4 Pro is supposedly more efficient, but does that translate to real-world performance gains?
+* **Future-Proofing:** Which one will hold up better for DS/ML work over the next 3–5 years?
 
-(no body — link/image post)
-
----
-
-### Post 344
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=184d · [permalink](https://reddit.com/r/deeplearning/comments/1p5bh45/machine_learning_roadmap_recommendation/)
-
-**Machine learning roadmap recommendation**
-
-(no body — link/image post)
+Would love to hear insights from anyone using either of these for ML workloads. Thanks!
 
 ---
 
-### Post 345
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=215d · [permalink](https://reddit.com/r/deeplearning/comments/1of0p8s/need_project_ideas_for_machine_learning_deep/)
-
-**Need Project Ideas for Machine Learning & Deep Learning (Beginner, MSc AI Graduate)**
-
-(no body — link/image post)
-
----
-
-### Post 346
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=248d · [permalink](https://reddit.com/r/deeplearning/comments/1nnc3re/supervised_machine_learning_project_in_rapid_miner/)
-
-**Supervised machine learning project in rapid Miner**
-
-(no body — link/image post)
-
----
-
-### Post 347
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=258d · [permalink](https://reddit.com/r/deeplearning/comments/1neiiz2/looking_for_machine_learning_engineers_to/)
-
-**Looking for Machine Learning Engineers to collaborate and research with**
-
-(no body — link/image post)
-
----
-
-### Post 348
+### Post 283
 **r/deeplearning** · score=1 · comments=2 · upvote_ratio=1.00 · age=378d · [permalink](https://reddit.com/r/deeplearning/comments/1kmdxa7/need_help_with_predicting_radiation_dose_in_3d/)
 
 **Need Help with Predicting Radiation Dose in 3D image datset (Machine Learning Project)**
@@ -5860,7 +5276,7 @@ I’m using 3D U Net right now and got great results but i wanna explore transfo
 
 ---
 
-### Post 349
+### Post 284
 **r/deeplearning** · score=1 · comments=2 · upvote_ratio=0.60 · age=403d · [permalink](https://reddit.com/r/deeplearning/comments/1k31asf/feature_selection_and_feature_extraction_in/)
 
 **FEATURE SELECTION AND FEATURE EXTRACTION IN MACHINE LEARNING**
@@ -5869,16 +5285,7 @@ How much i have to study about the feature extraction and  feature selection in 
 
 ---
 
-### Post 350
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=382d · [permalink](https://reddit.com/r/deeplearning/comments/1kjiy6k/making_amd_machine_learning_easier_to_get_started/)
-
-**Making AMD Machine Learning easier to get started with!**
-
-(no body — link/image post)
-
----
-
-### Post 351
+### Post 285
 **r/deeplearning** · score=1 · comments=7 · upvote_ratio=1.00 · age=614d · [permalink](https://reddit.com/r/deeplearning/comments/1flgfo2/help_needed_using_intel_arc_16gb_shared_memory/)
 
 **Help Needed: Using Intel Arc 16GB Shared Memory GPU for Machine Learning & Deep Learning Training**
@@ -5914,7 +5321,7 @@ Thanks in advance for any help! 😊
 
 ---
 
-### Post 352
+### Post 286
 **r/deeplearning** · score=1 · comments=26 · upvote_ratio=0.57 · age=1115d · [permalink](https://reddit.com/r/deeplearning/comments/13c5bnh/apple_m2_pro_16core_gpu_vs_nvidia_geforce_rtx/)
 
 **Apple M2 Pro 16-Core GPU vs NVIDIA GeForce RTX 3060 Ti , better for machine learning?**
@@ -5925,8 +5332,8 @@ a Apple M2 Pro 16-Core GPU (base model ) or a  NVIDIA GeForce RTX 3060 Ti ( with
 
 ---
 
-### Post 353
-**r/deeplearning** · score=1 · comments=1 · upvote_ratio=1.00 · age=595d · [permalink](https://reddit.com/r/deeplearning/comments/1fzk9w2/distributed_machine_learning/)
+### Post 287
+**r/deeplearning** · score=1 · comments=1 · upvote_ratio=1.00 · age=596d · [permalink](https://reddit.com/r/deeplearning/comments/1fzk9w2/distributed_machine_learning/)
 
 **Distributed Machine learning **
 
@@ -5940,17 +5347,8 @@ Additionally, I'd appreciate any suggestions on other architectures or tools tha
 
 ---
 
-### Post 354
-**r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=576d · [permalink](https://reddit.com/r/deeplearning/comments/1gelenp/machine_learning_integration_with_knowledge/)
-
-**Machine Learning Integration with Knowledge**
-
-(no body — link/image post)
-
----
-
-### Post 355
-**r/deeplearning** · score=1 · comments=4 · upvote_ratio=0.60 · age=699d · [permalink](https://reddit.com/r/deeplearning/comments/1dpj21o/help_needed_regarding_machine_learning_and_andrew/)
+### Post 288
+**r/deeplearning** · score=1 · comments=4 · upvote_ratio=0.60 · age=700d · [permalink](https://reddit.com/r/deeplearning/comments/1dpj21o/help_needed_regarding_machine_learning_and_andrew/)
 
 **Help Needed Regarding Machine Learning And Andrew NG Course, Please Help Me!**
 
@@ -5960,7 +5358,7 @@ bear engine plucky ludicrous chase expansion materialistic abounding carpenter c
 
 ---
 
-### Post 356
+### Post 289
 **r/deeplearning** · score=1 · comments=10 · upvote_ratio=0.60 · age=849d · [permalink](https://reddit.com/r/deeplearning/comments/1aefmb2/textsummarizer_machine_learning_model/)
 
 **Text-Summarizer Machine Learning Model**
@@ -5969,7 +5367,7 @@ How do i implement Text Summarizer model in PyTorch from scratch without using a
 
 ---
 
-### Post 357
+### Post 290
 **r/deeplearning** · score=1 · comments=0 · upvote_ratio=1.00 · age=612d · [permalink](https://reddit.com/r/deeplearning/comments/1fn9kpi/deep_learning_and_machine_learning_techniques_for/)
 
 **Deep learning and machine learning techniques for head pose estimation: a survey**
@@ -6016,7 +5414,7 @@ More video here
 
 ---
 
-### Post 358
+### Post 291
 **r/MachineLearning** · score=0 · comments=20 · upvote_ratio=0.43 · age=193d · [permalink](https://reddit.com/r/MachineLearning/comments/1oxm9l9/d_what_use_is_machine_learning_theory_when/)
 
 **[D] What use is machine learning theory when application has succeeded without theory?**
@@ -6038,7 +5436,7 @@ I am not talking about things like how "skip connection" helps training. That's 
 
 ---
 
-### Post 359
+### Post 292
 **r/learnmachinelearning** · score=0 · comments=26 · upvote_ratio=0.48 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tmd3tq/i_dont_like_machine_learning/)
 
 **I don't like machine learning**
@@ -6047,7 +5445,16 @@ I've just finished my school project into an introductory course. I didn't enjoy
 
 ---
 
-### Post 360
+### Post 293
+**r/learnmachinelearning** · score=0 · comments=17 · upvote_ratio=0.50 · age=3d · [permalink](https://reddit.com/r/learnmachinelearning/comments/1tm7v63/datasets_are_fair_use_because_machine_learning/)
+
+**Datasets are fair use because machine learning inspires?**
+
+Im seeing a lot of debate especially in the Gen AI space about inspiration and was wondering from the perspective of people in our industry how they view this topic. Some argue that it should be fine using whatever datasets out there as its pretty much “fair use” their opinion is a humans copies and inspires in the same way Generative Ai does. So all human digital creations, your photos, your videos, your work should be allowed to be in these datasets as it’s no different to when a human through its lifetime gets inspired by everything around them.
+
+---
+
+### Post 294
 **r/MLQuestions** · score=0 · comments=4 · upvote_ratio=0.50 · age=10d · [permalink](https://reddit.com/r/MLQuestions/comments/1tfoqr9/need_genuine_advice_regarding_learning_machine/)
 
 **Need genuine advice regarding learning Machine Learning**
@@ -6070,7 +5477,7 @@ what worked for you guys honestly
 
 ---
 
-### Post 361
+### Post 295
 **r/MLQuestions** · score=0 · comments=7 · upvote_ratio=0.22 · age=64d · [permalink](https://reddit.com/r/MLQuestions/comments/1s2k5w1/starting_machine_learning_at_17_am_i_behind/)
 
 **Starting Machine Learning at 17: Am I behind?**
@@ -6081,7 +5488,7 @@ I’m not sure if this is the right place to ask, but I would like to seek your 
 
 ---
 
-### Post 362
+### Post 296
 **r/MLQuestions** · score=0 · comments=4 · upvote_ratio=0.40 · age=59d · [permalink](https://reddit.com/r/MLQuestions/comments/1s6sbyl/what_implementations_of_machine_learning_could_be/)
 
 **What implementations of machine learning could be applied to an attendance system?**
@@ -6096,7 +5503,7 @@ They've stated examples like an ID scanning system that also has facial recognit
 
 ---
 
-### Post 363
+### Post 297
 **r/MLQuestions** · score=0 · comments=14 · upvote_ratio=0.38 · age=141d · [permalink](https://reddit.com/r/MLQuestions/comments/1q5qtu2/machine_learning/)
 
 **Machine learning**
@@ -6105,8 +5512,8 @@ I'd like to start a research project on machine learning, but I have little know
 
 ---
 
-### Post 364
-**r/MLQuestions** · score=0 · comments=5 · upvote_ratio=0.13 · age=72d · [permalink](https://reddit.com/r/MLQuestions/comments/1rvlyf7/machine_learning/)
+### Post 298
+**r/MLQuestions** · score=0 · comments=5 · upvote_ratio=0.22 · age=72d · [permalink](https://reddit.com/r/MLQuestions/comments/1rvlyf7/machine_learning/)
 
 **Machine learning**
 
@@ -6114,7 +5521,7 @@ I got dropped out from high school and right now i want to buy a laptop to learn
 
 ---
 
-### Post 365
+### Post 299
 **r/MLQuestions** · score=0 · comments=9 · upvote_ratio=0.13 · age=111d · [permalink](https://reddit.com/r/MLQuestions/comments/1qwpz78/i_am_looking_to_validate_a_machine_learning/)
 
 **I am looking to validate a machine learning algorithm**
@@ -6167,8 +5574,8 @@ I hope I've been clear in my approach and my solution. I would be very grateful 
 
 ---
 
-### Post 366
-**r/MLQuestions** · score=0 · comments=4 · upvote_ratio=0.38 · age=118d · [permalink](https://reddit.com/r/MLQuestions/comments/1qq863d/can_machine_learning_predict_obesity_risk_before/)
+### Post 300
+**r/MLQuestions** · score=0 · comments=4 · upvote_ratio=0.50 · age=118d · [permalink](https://reddit.com/r/MLQuestions/comments/1qq863d/can_machine_learning_predict_obesity_risk_before/)
 
 **Can Machine Learning predict obesity risk before it becomes a chronic issue?**
 
@@ -6189,16 +5596,7 @@ We would love to hear your feedback on the approach!
 
 ---
 
-### Post 367
-**r/MLQuestions** · score=0 · comments=0 · upvote_ratio=0.50 · age=124d · [permalink](https://reddit.com/r/MLQuestions/comments/1qkond2/machine_learning_resources_for_mathematicians_no/)
-
-**Machine Learning resources for MATHEMATICIANS (no baby steps, please)**
-
-(no body — link/image post)
-
----
-
-### Post 368
+### Post 301
 **r/MLQuestions** · score=0 · comments=3 · upvote_ratio=0.50 · age=158d · [permalink](https://reddit.com/r/MLQuestions/comments/1prhi5x/suggest_me_background_removal_machine_learning/)
 
 **Suggest me background removal machine learning modal which can run on web browser**
@@ -6211,7 +5609,7 @@ Suggest me background removal machine learning modal which can run on web browse
 
 ---
 
-### Post 369
+### Post 302
 **r/MLQuestions** · score=0 · comments=5 · upvote_ratio=0.25 · age=242d · [permalink](https://reddit.com/r/MLQuestions/comments/1ns1ubi/machine_learning_models_cost/)
 
 **Machine Learning models cost**
@@ -6230,16 +5628,7 @@ Would love to hear from anyone with real-world numbers. Thanks!
 
 ---
 
-### Post 370
-**r/MLQuestions** · score=0 · comments=5 · upvote_ratio=0.50 · age=243d · [permalink](https://reddit.com/r/MLQuestions/comments/1nrf37c/is_this_a_good_sequence_of_learning_these_data/)
-
-**is this a good sequence of learning these data science tools?, i already know python and machine learning**
-
-(no body — link/image post)
-
----
-
-### Post 371
+### Post 303
 **r/deeplearning** · score=0 · comments=15 · upvote_ratio=0.47 · age=51d · [permalink](https://reddit.com/r/deeplearning/comments/1segn4a/cuál_es_el_odio_de_las_físicas_aplicadas_a/)
 
 **Cuál es el odio de las físicas aplicadas a Machine Learning?**
@@ -6256,8 +5645,8 @@ Lo digo más que nada porque luego encuentro posts repetidos y sin mucha info es
 
 ---
 
-### Post 372
-**r/deeplearning** · score=0 · comments=8 · upvote_ratio=0.18 · age=47d · [permalink](https://reddit.com/r/deeplearning/comments/1shl2k6/artificial_intelligence_ai_vs_machine_learning_ml/)
+### Post 304
+**r/deeplearning** · score=0 · comments=8 · upvote_ratio=0.25 · age=47d · [permalink](https://reddit.com/r/deeplearning/comments/1shl2k6/artificial_intelligence_ai_vs_machine_learning_ml/)
 
 **Artificial Intelligence (AI) vs Machine Learning (ML) vs Deep Learning (DL)**
 
@@ -6277,7 +5666,7 @@ So guys what are your thoughts on **AI vs ML vs DL**?
 
 ---
 
-### Post 373
+### Post 305
 **r/deeplearning** · score=0 · comments=12 · upvote_ratio=0.22 · age=159d · [permalink](https://reddit.com/r/deeplearning/comments/1pr5hjn/can_a_machine_learning_course_help_you_switch/)
 
 **Can a Machine Learning Course Help You Switch Careers Without a Tech Background?**
@@ -6317,7 +5706,7 @@ Looking for honest stories — especially from non-tech backgrounds.
 
 ---
 
-### Post 374
+### Post 306
 **r/deeplearning** · score=0 · comments=6 · upvote_ratio=0.21 · age=150d · [permalink](https://reddit.com/r/deeplearning/comments/1pxmdhx/artificial_intelligence_vs_machine_learning_whats/)
 
 **Artificial Intelligence vs Machine Learning: What’s the Difference?**
@@ -6330,8 +5719,8 @@ Artificial Intelligence and Machine Learning are often used interchangeably, but
 
 ---
 
-### Post 375
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.22 · age=96d · [permalink](https://reddit.com/r/deeplearning/comments/1ra88ib/remote_opportunity_for_machine_learning_engineers/)
+### Post 307
+**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.14 · age=96d · [permalink](https://reddit.com/r/deeplearning/comments/1ra88ib/remote_opportunity_for_machine_learning_engineers/)
 
 **Remote Opportunity for Machine Learning Engineers - $100-$120/hr**
 
@@ -6357,43 +5746,7 @@ Feel free to visit the [job posting page here](https://t.mercor.com/qvXai) to le
 
 ---
 
-### Post 376
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.33 · age=125d · [permalink](https://reddit.com/r/deeplearning/comments/1qjrivq/best_machine_learning_courses_for_data_science/)
-
-**Best Machine Learning Courses for Data Science (2026)**
-
-(no body — link/image post)
-
----
-
-### Post 377
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.50 · age=161d · [permalink](https://reddit.com/r/deeplearning/comments/1pp1g4d/etl_paralellization_a_way_to_train_your_machine/)
-
-**ETL Paralellization: A way to train your machine learning models faster**
-
-(no body — link/image post)
-
----
-
-### Post 378
-**r/deeplearning** · score=0 · comments=1 · upvote_ratio=0.25 · age=218d · [permalink](https://reddit.com/r/deeplearning/comments/1ock6y5/i_want_to_train_a_machine_learning_model_which_is/)
-
-**I want to train A machine learning model which is taking a lot of time. How can I train it fast**
-
-(no body — link/image post)
-
----
-
-### Post 379
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.33 · age=220d · [permalink](https://reddit.com/r/deeplearning/comments/1ob2pa5/i_wrote_a_beginnerfriendly_pytorch_book_heres/)
-
-**I wrote a beginner-friendly PyTorch book — here’s what I learned about explaining machine learning simply 👇**
-
-(no body — link/image post)
-
----
-
-### Post 380
+### Post 308
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.25 · age=224d · [permalink](https://reddit.com/r/deeplearning/comments/1o78b9i/what_exactly_is_an_ai_pipeline_and_why_is_it/)
 
 **What exactly is an AI pipeline and why is it important in machine learning projects?**
@@ -6404,25 +5757,7 @@ An AI pipeline is a sequence of steps — from data collection, preprocessing, m
 
 ---
 
-### Post 381
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.22 · age=227d · [permalink](https://reddit.com/r/deeplearning/comments/1o4u4gv/ai_vs_machine_learning_vs_deep_learning_ultimate/)
-
-**AI vs Machine Learning vs Deep Learning: Ultimate Showdown!**
-
-(no body — link/image post)
-
----
-
-### Post 382
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.43 · age=228d · [permalink](https://reddit.com/r/deeplearning/comments/1o4262s/ai_vs_machine_learning_vs_deep_learning_explained/)
-
-**AI vs Machine Learning vs Deep Learning: EXPLAINED SIMPLY**
-
-(no body — link/image post)
-
----
-
-### Post 383
+### Post 309
 **r/deeplearning** · score=0 · comments=12 · upvote_ratio=0.40 · age=406d · [permalink](https://reddit.com/r/deeplearning/comments/1k0wvpf/is_rtx5070_ti_suitable_for_machine_learning/)
 
 **Is RTX5070 Ti suitable for machine learning?**
@@ -6435,7 +5770,7 @@ Note: I know used 3090 makes more sense but I cannot buy used stuff with the uni
 
 ---
 
-### Post 384
+### Post 310
 **r/deeplearning** · score=0 · comments=22 · upvote_ratio=0.23 · age=601d · [permalink](https://reddit.com/r/deeplearning/comments/1fv3lk1/dress_code_compliance_detection_using_machine/)
 
 **Dress Code Compliance Detection using Machine Learning**
@@ -6448,7 +5783,7 @@ By leveraging pre-trained models for face and object detection, I’ll fine-tune
 
 ---
 
-### Post 385
+### Post 311
 **r/deeplearning** · score=0 · comments=1 · upvote_ratio=0.50 · age=294d · [permalink](https://reddit.com/r/deeplearning/comments/1mjfkeb/r_mastering_modern_time_series_forecasting_still/)
 
 **[R] “Mastering Modern Time Series Forecasting” – Still #1 on Leanpub in Machine Learning, Forecasting & Time Series Week After Week 🚀**
@@ -6476,7 +5811,7 @@ Happy to discuss any chapter or topic in more depth — just drop a comment belo
 
 ---
 
-### Post 386
+### Post 312
 **r/deeplearning** · score=0 · comments=4 · upvote_ratio=0.50 · age=344d · [permalink](https://reddit.com/r/deeplearning/comments/1ldklfk/what_should_a_fresher_know_to_get_a_job_in/)
 
 **What should a fresher know to get a job in Machine Learning?**
@@ -6492,7 +5827,7 @@ Thanks in advance!
 
 ---
 
-### Post 387
+### Post 313
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.29 · age=319d · [permalink](https://reddit.com/r/deeplearning/comments/1lxwd8w/decoding_ai_research_explore_generative_ai/)
 
 **Decoding AI Research: Explore Generative AI, Machine Learning, and More on My Medium Blog!**
@@ -6513,7 +5848,7 @@ On my Medium blog, I explore topics such as Generative AI, Machine learning, Dee
 
 ---
 
-### Post 388
+### Post 314
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.33 · age=362d · [permalink](https://reddit.com/r/deeplearning/comments/1kyxbsz/packt_machine_learning_summit/)
 
 **Packt Machine Learning Summit**
@@ -6534,7 +5869,7 @@ Let’s push boundaries together this July!
 
 ---
 
-### Post 389
+### Post 315
 **r/deeplearning** · score=0 · comments=4 · upvote_ratio=0.50 · age=454d · [permalink](https://reddit.com/r/deeplearning/comments/1izgafs/lf_machine_learning_experts_to_scrutinize_our/)
 
 **Lf machine learning experts to scrutinize our study as newbie**
@@ -6548,8 +5883,8 @@ If you are an expert in this field or know someone who may be interested in help
 
 ---
 
-### Post 390
-**r/deeplearning** · score=0 · comments=15 · upvote_ratio=0.34 · age=666d · [permalink](https://reddit.com/r/deeplearning/comments/1efzuxj/why_are_big_tech_companies_witholding_advanced/)
+### Post 316
+**r/deeplearning** · score=0 · comments=15 · upvote_ratio=0.33 · age=666d · [permalink](https://reddit.com/r/deeplearning/comments/1efzuxj/why_are_big_tech_companies_witholding_advanced/)
 
 **Why are big tech companies witholding advanced deep learning and machine learning material/data/courses/training in order to avoid small businesses and regular people to scale and become knowledgeable?**
 
@@ -6561,7 +5896,7 @@ Any input would be great, especially from big tech folks in executive positions.
 
 ---
 
-### Post 391
+### Post 317
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.50 · age=422d · [permalink](https://reddit.com/r/deeplearning/comments/1jo4ngf/anyone_interested_in_joining_a_community_for/)
 
 **Anyone interested in joining a community for Machine Learning chats and discussions on different ML topics with community notes.**
@@ -6570,18 +5905,8 @@ Hi, I'm thinking of creating a category on my Discord server where I can share m
 
 ---
 
-### Post 392
-**r/deeplearning** · score=0 · comments=6 · upvote_ratio=0.33 · age=562d · [permalink](https://reddit.com/r/deeplearning/comments/1goyqsp/is_it_worth_learning_machine_learning_in/)
-
-**Is it worth learning machine learning in JavaScript or Python?
-**
-
-(no body — link/image post)
-
----
-
-### Post 393
-**r/deeplearning** · score=0 · comments=3 · upvote_ratio=0.27 · age=527d · [permalink](https://reddit.com/r/deeplearning/comments/1hfbkz9/can_i_get_job_by_doing_machine_learning_or_i_have/)
+### Post 318
+**r/deeplearning** · score=0 · comments=3 · upvote_ratio=0.25 · age=528d · [permalink](https://reddit.com/r/deeplearning/comments/1hfbkz9/can_i_get_job_by_doing_machine_learning_or_i_have/)
 
 **Can I get job by doing Machine learning or I have to learn deep learning **
 
@@ -6589,7 +5914,7 @@ Am undergraduate student I wanted to know that, making skill/learning  machine l
 
 ---
 
-### Post 394
+### Post 319
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.33 · age=494d · [permalink](https://reddit.com/r/deeplearning/comments/1i47pel/final_year_project_based_on_machine_learningdeep/)
 
 **Final year project based on machine learning/deep learning **
@@ -6598,8 +5923,8 @@ need some ideas what can I make for a final year project based on ml/dl.It will 
 
 ---
 
-### Post 395
-**r/deeplearning** · score=0 · comments=1 · upvote_ratio=0.33 · age=554d · [permalink](https://reddit.com/r/deeplearning/comments/1gv2af3/neo_a_fully_autonomous_machine_learning_engineer/)
+### Post 320
+**r/deeplearning** · score=0 · comments=1 · upvote_ratio=0.17 · age=554d · [permalink](https://reddit.com/r/deeplearning/comments/1gv2af3/neo_a_fully_autonomous_machine_learning_engineer/)
 
 **NEO: A fully autonomous Machine Learning Engineer**
 
@@ -6608,25 +5933,7 @@ https://heyneo.so/blog
 
 ---
 
-### Post 396
-**r/deeplearning** · score=0 · comments=1 · upvote_ratio=0.50 · age=547d · [permalink](https://reddit.com/r/deeplearning/comments/1h0fdo2/dive_into_learning_from_data_ultimate/)
-
-**Dive Into Learning From Data - Ultimate Introduction to Machine Learning**
-
-(no body — link/image post)
-
----
-
-### Post 397
-**r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.50 · age=529d · [permalink](https://reddit.com/r/deeplearning/comments/1he4g9m/which_is_the_best_machine_learningdlaids_course/)
-
-**Which is the best machine learning/dl/ai/ds course either in utube or udemy or coursera?**
-
-(no body — link/image post)
-
----
-
-### Post 398
+### Post 321
 **r/deeplearning** · score=0 · comments=0 · upvote_ratio=0.50 · age=550d · [permalink](https://reddit.com/r/deeplearning/comments/1gxsutp/building_a_space_for_fun_machine_learning/)
 
 **Building a Space for Fun, Machine Learning, Research, and Generative AI**
@@ -6649,20 +5956,11 @@ Let’s build something cool together.
 
 ---
 
-### Post 399
-**r/deeplearning** · score=0 · comments=4 · upvote_ratio=0.31 · age=661d · [permalink](https://reddit.com/r/deeplearning/comments/1ejt0wf/this_machine_learning_library_allows_you_to/)
+### Post 322
+**r/deeplearning** · score=0 · comments=4 · upvote_ratio=0.46 · age=661d · [permalink](https://reddit.com/r/deeplearning/comments/1ejt0wf/this_machine_learning_library_allows_you_to/)
 
 **This machine learning library allows you to easily train agents.**
 
 [https://github.com/NoteDance/Note](https://github.com/NoteDance/Note)
-
----
-
-### Post 400
-**r/deeplearning** · score=0 · comments=6 · upvote_ratio=0.50 · age=765d · [permalink](https://reddit.com/r/deeplearning/comments/1caguao/pc_building_suggestion_for_machine_learning/)
-
-**PC building suggestion for machine learning**
-
-Hello everyone. Plz suggest me a pc build in price range 600$-700$. I will use that for machine learning and deep learning research. 
 
 ---

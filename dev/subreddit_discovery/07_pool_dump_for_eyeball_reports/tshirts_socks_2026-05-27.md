@@ -2,22 +2,23 @@
 
 Query: `tshirts socks`
 Subs queried: r/streetwear, r/malefashionadvice, r/femalefashionadvice, r/fashion
-Pool size: 81 posts (after dedup)
+Pool size: 77 posts (after dedup + body filter)
+Dropped (no body): 4 posts
 Dedup ratio: 1.00
 
 ## Per-Sub Contribution
 
-| Sub | Raw | Contribution |
-|---|---|---|
-| r/streetwear | 12 | 12 |
-| r/malefashionadvice | 56 | 56 |
-| r/femalefashionadvice | 13 | 13 |
-| r/fashion | 0 | 0 |
+| Sub | Raw | With body | Contribution |
+|---|---|---|---|
+| r/streetwear | 12 | 8 | 8 |
+| r/malefashionadvice | 56 | 56 | 56 |
+| r/femalefashionadvice | 13 | 13 | 13 |
+| r/fashion | 0 | 0 | 0 |
 
 ## Full Pool (sorted by score desc)
 
 ### Post 1
-**r/malefashionadvice** · score=1353 · comments=232 · upvote_ratio=0.97 · age=1508d · [permalink](https://reddit.com/r/malefashionadvice/comments/u0to0u/how_to_dress_when_its_hot/)
+**r/malefashionadvice** · score=1350 · comments=232 · upvote_ratio=0.97 · age=1508d · [permalink](https://reddit.com/r/malefashionadvice/comments/u0to0u/how_to_dress_when_its_hot/)
 
 **How to Dress When It's Hot**
 
@@ -98,7 +99,7 @@ Summer is upon us. If you live in a hot climate like me and aren't sure what to 
 ---
 
 ### Post 2
-**r/malefashionadvice** · score=1202 · comments=116 · upvote_ratio=0.97 · age=2016d · [permalink](https://reddit.com/r/malefashionadvice/comments/jwgadg/the_best_relaxed_trousers_13_bought_and_tested/)
+**r/malefashionadvice** · score=1204 · comments=116 · upvote_ratio=0.97 · age=2016d · [permalink](https://reddit.com/r/malefashionadvice/comments/jwgadg/the_best_relaxed_trousers_13_bought_and_tested/)
 
 **The best relaxed trousers — 13 bought and tested**
 
@@ -211,7 +212,7 @@ Check out our previous guides on [polo shirts](https://www.reddit.com/r/malefash
 ---
 
 ### Post 3
-**r/malefashionadvice** · score=1070 · comments=211 · upvote_ratio=0.94 · age=1259d · [permalink](https://reddit.com/r/malefashionadvice/comments/zmuw6z/review_i_spent_1700_on_leather_sneakers_and_heres/)
+**r/malefashionadvice** · score=1074 · comments=211 · upvote_ratio=0.94 · age=1259d · [permalink](https://reddit.com/r/malefashionadvice/comments/zmuw6z/review_i_spent_1700_on_leather_sneakers_and_heres/)
 
 **[Review] I Spent $1700 on Leather Sneakers and Here’s What I Learned**
 
@@ -349,7 +350,7 @@ Album: [https://imgur.com/a/e1TOhgh](https://imgur.com/a/e1TOhgh)
 ---
 
 ### Post 4
-**r/streetwear** · score=1057 · comments=90 · upvote_ratio=0.92 · age=566d · [permalink](https://reddit.com/r/streetwear/comments/1glxlud/_/)
+**r/streetwear** · score=1051 · comments=90 · upvote_ratio=0.92 · age=566d · [permalink](https://reddit.com/r/streetwear/comments/1glxlud/_/)
 
 **🟡🌸**
 
@@ -364,7 +365,7 @@ Bracelets-david yurman
 ---
 
 ### Post 5
-**r/streetwear** · score=914 · comments=132 · upvote_ratio=0.98 · age=3797d · [permalink](https://reddit.com/r/streetwear/comments/3zaccy/waversacks_2016_guide_to_streetwear/)
+**r/streetwear** · score=913 · comments=132 · upvote_ratio=0.98 · age=3797d · [permalink](https://reddit.com/r/streetwear/comments/3zaccy/waversacks_2016_guide_to_streetwear/)
 
 **Waversack's 2016 Guide to Streetwear**
 
@@ -977,90 +978,7 @@ Other guides
 ---
 
 ### Post 6
-**r/malefashionadvice** · score=866 · comments=110 · upvote_ratio=0.97 · age=1938d · [permalink](https://reddit.com/r/malefashionadvice/comments/lc8sij/japanese_winter_fashion_trend_20202021/)
-
-**Japanese winter fashion trend 2020/2021**
-
-***Who am I***
-
-Just some guy who lives in Japan and travels all over the country because of work (I plan airports and rail). So I see the styles from Hokkaido to Okinawa. From big cities like Tokyo's wards, and small rural areas. I do live right next to a major shopping area in the center of my city, so I tend to be exposed to what youth are wearing and of course, the salary man.
-
-This is based on MY own personal observations. (I'm sure there's gonna be some one here with another observation).
-
-As for the examples.I had thought about just standing at the main station and taking photos, but not sure if it violates any privacy issues, so gonna use pics from forums and fashion sites that match what I see.
-
-***What is Trending***
-
-Its fair to say that in Japan, trends tend to change fast. And when it happens, lots of people follow it.  I would say trends change roughly every 3 years
-
-**Oversized fleece jackets** \- Although this was always around, it sure came in a BIG way this winter!! It's become super popular among youth (high schoolers, college age, but even 20s-30s). It's popular among all genders.  There are no specific recommended brands because everyone is making them. Patagonia, Colombia, for foreign brands. Uniqlo for local and cheap, or Ships for local and expensive. Popular colors are usually beige/camel, yellow, and other outdoorsy palettes
-
-[pic](https://i.imgur.com/lDBBP58.jpg)
-
-**Oversized puffy jackets** \- Again, always around but back in a big way, although more popular among younger males. Specifically, the North Face Nuptse is very popular, and its clones.  Another choice is the North Face Mountain Parka. This refers to the Japanese North Face Mountain Parka/Coat, not the US one.  North Face of Japan is a separate company owned by Goldwin which has the license to use the N orth Face name in Japan. (did you know KFC Japan is owned by Mitsubishi, Burberry Japan by Sanyo Shokai, etc?  thats why their products are different!).
-
-Popular colors are black-yellow, black-gold, black-brown
-
-[pic](https://i.imgur.com/zM3h2I7.jpg)
-
-**Ushankas** \- Normally most Japanese don't wear winter headgear unless you're in a really snowy area like Hokkaido or the Nihonkai prefectures.  Some wore beanies, the size/length, etc changing depending on whats on trend.  These days however, I am spotting more youths wearing Ushankas, which in Japanese is just called Rossia bo (Russian hat). I was walking in the station and saw a  young lady with one.  Then the next day two more people.  I go on instagram and all these random Japanese social media people were also wearing it.  really did not expect this. I'm sure this trend would die soon
-
-[pic](https://i.imgur.com/z1kEMOF.jpg)
-
-***Trends from previous seasons***
-
-**Wool long coats and hoodies** \- This was big perhaps around 2016-17ish. It got to the point that everyone was wearing it that even a motorcycle commercial made fun of it, about people not having an identity.  That said you can still find people sporting this fashion.
-
-[pic](https://i.imgur.com/0zIJ6Rr.jpg)
-
-**Liner jackets** \- those military surplus looking outwear that usually functions as a midlayer between a uniform, but is used here as an outerlayer.  This was big maybe around 2 years ago. It's still around. But These days it seems more popular among females than males
-
-[pic](https://i.imgur.com/CFf2QBe.jpg)
-
-***Trending brands***
-
-**North Face** \- In Japan, North Face always had a stable popularity. But this year it's grown huge!! A lot of it is for North face Japan items, not North Face global (but the Nuptse is really popular). The reason is due to Canada Goose fatigue, which I will explain more below.  North Face Japan items are pretty pricey though. That mountain coat I mentioned earlier costs roughly $700-800 USD, and is similar to the North Face McMurdo in size and function, which is less than half the price.  Although I find North Face Japan's winter stuff to be slimmer fitting with a nicer silhouette, however if you are concerned about ethical aspects such as RDS, it seems that they do not use RDS in that jacket.  But the manufacturer's site said it does use recycled down.
-
-**Pyrenex** \- the replacement of Canada goose. Many boutiques such as United Arrows, Beams, Ships, etc have started removing or reducing their CG inventory for Pyrenex
-
-**Arcteryx** \- For a long time, the Japanese associated Arcteryx only for its backpacks (same for Fjallraven). Recently Arcteryx has been trying to expand their brand presence in Japan by opening up a flag store in Tokyo. Of course the popularity with North Face is far different (for starters the Arcteryx flagship store is located next to TWO North Face stores in Harajuku, and both have queuing out the door while the Arcteryx store is small and no lines).  that said brand recognition is rising and I am noticing more people wearing their jackets.  the ATOM and other light mid layers or shells are popular. I've seen a lot of business people wearing it in black or navy colors as their outer layer.
-
-**Moose Knuckle** \- A very small presence in Japan but they now started selling here.  Moose knuckle is particularly popular among the 'night' industry crowd.  Those guys soliciting people to go to their bars, or other kind of establishments. Moose Knuckle is generally popular among them since its expensive and it shows money, and the styling (black, with metal accents) fits with their theme. Wearing moose knuckle in Japan may get you associated with that crowd.
-
-***Declining brands***
-
-**Canada Goose** \- This brand rose rapidly from the mid 2010s and it seems finally the Japanese are experiencing CG fatigue. You can still see quite a few of it around, but the removal or reduction of CG items in many stores indicates that people are ready to move on. I've asked a few of my friends why, as well as asking this on Japanese SNS sites.  The main two reasons are
-
-"Everyone now has one, and now I want to be more unique" (Ironically it means going to North face, which everyone also has)
-
-and
-
-"I don't want to look like tourists from XX country".  (this is in reference to how Canada goose is associated with tourists and exchange students from a country I shall not name. But the Japanese, especially, do not want to be confused for people from here).
-
-**Gap** \- you know how in the US people think Gap is meh. just a place for basics. While Uniqlo is the cool hypebeast place?  Well its kind of reverse in Japan.  But Gap has closed most of its shops here so there's no where to buy Gap from.
-
-**Adidas** \- Again always a stable brand, but it was incredibly big in Japan from the mid to late 2010s. But a lot less people wear their fall and winter clothes these days.
-
-***Stable brands***
-
-**Uniqlo** \- Everyone goes here, especially for their basics.  the Uniqlo U line, had a long line (pun intended). However a majority of the winter outerwear here, is mainly either the Hybrid Down Jacket and the Seamless Down Jacket.  Both are very popular.  Corduroy is also very popular, for both pants and as a mid layer, or even outer layer during the cooler months. What Japanese people tend to do is that we buy the base and mid layers from Uniqlo (tshirts, heattech, socks, shirts, sweaters).  But the jacket is where we spend on another brand. The reason for this is because Uniqlo is so well known in that its outerwear especially, can be easily identifiable.  While Japanese all go to Uniqlo, at the same time they feel embarrassed if some one points out their jacket is Uniqlo, so they try to spend more on another brand to flex that brand, or to look unique (but in the end, not looking so unique because everyone is doing the same thing).
-
-**Moncler** \- This brand also brings a similar connotation of wealth flexing like Canada Goose, but it doesn't have the same association with people from X country. So it maintains its stability in popularity.  That said, people here, for some reason, specifically like Moncler stuff in shiny glossy black. Which to me personally looks horrible,  like a trash bag (note, while trash bags in the US are black, in Japan they are white, usually white/green or white/red, so they don't have the same connotation here).
-
-**But what about XX brand** \- Usually whenever there's a discussion about what's going on in Japan, there are usually comments asking about some specific brands in Japan. The answer to that is most likely I don't know.  This thread is focused on general trends and the general Japanese population. What people in Japan tend to like, is usually different than what MFA members are searching for.
-
-For example, MFA has a strong interest in specialized Japanese denim brands, but in Japan, denim isn't that popular and most people here probably don't know them let alone wear them. Those unique makers found in Japanese mens magazines, are very niche and not main stream, so again, no one really knows who they are.  It doesn't mean these unique niche brands are bad or good, it just means they're not that well known (and usually quite expensive).
-
-Where do Japanese tend to shop?  Students go to cheap places like GU, WEGO, because they're usually strapped for cash and go somewhere cheap.  people in their 20s might go to slightly more expensive places like Global Works or Azul. early career people go to Green Label Relaxing, or if they have more money, directly to United Arrows or Beams.  People with more wealth like to flex that money by focusing on foreign brands like Canada Goose, Pyrenex, Moncler, etc.   Its the same reason why many here like Japanese stuff, because its exotic and foreign.  So the Japanese view American and European brands the same way.
-
-**Merger of Korean and Japanese styles** \- Generally speaking Korea and Japan went in separate directions as far as pop culture and fashion goes.  But lately its been converging. A lot of this has to do with the influence of BTS and Twice. Now there are lots of guys trying to mimic the fashion styles (hair to clothes) of whatever BTS does. For girls its more with Twice. As a result styles are now becoming similar to Korean fashion and even some Korean brands such as Nerdy, has started to become more popular here.
-
-&#x200B;
-
----
-
-### Post 7
-**r/malefashionadvice** · score=865 · comments=322 · upvote_ratio=0.86 · age=4770d · [permalink](https://reddit.com/r/malefashionadvice/comments/1dr04d/springsummer_guide_to_nightclub_wear/)
+**r/malefashionadvice** · score=868 · comments=322 · upvote_ratio=0.86 · age=4770d · [permalink](https://reddit.com/r/malefashionadvice/comments/1dr04d/springsummer_guide_to_nightclub_wear/)
 
 **Spring/Summer Guide to Nightclub Wear**
 
@@ -1153,8 +1071,91 @@ After a few comments about location, I should point out that is based on my pers
 
 ---
 
+### Post 7
+**r/malefashionadvice** · score=861 · comments=110 · upvote_ratio=0.97 · age=1938d · [permalink](https://reddit.com/r/malefashionadvice/comments/lc8sij/japanese_winter_fashion_trend_20202021/)
+
+**Japanese winter fashion trend 2020/2021**
+
+***Who am I***
+
+Just some guy who lives in Japan and travels all over the country because of work (I plan airports and rail). So I see the styles from Hokkaido to Okinawa. From big cities like Tokyo's wards, and small rural areas. I do live right next to a major shopping area in the center of my city, so I tend to be exposed to what youth are wearing and of course, the salary man.
+
+This is based on MY own personal observations. (I'm sure there's gonna be some one here with another observation).
+
+As for the examples.I had thought about just standing at the main station and taking photos, but not sure if it violates any privacy issues, so gonna use pics from forums and fashion sites that match what I see.
+
+***What is Trending***
+
+Its fair to say that in Japan, trends tend to change fast. And when it happens, lots of people follow it.  I would say trends change roughly every 3 years
+
+**Oversized fleece jackets** \- Although this was always around, it sure came in a BIG way this winter!! It's become super popular among youth (high schoolers, college age, but even 20s-30s). It's popular among all genders.  There are no specific recommended brands because everyone is making them. Patagonia, Colombia, for foreign brands. Uniqlo for local and cheap, or Ships for local and expensive. Popular colors are usually beige/camel, yellow, and other outdoorsy palettes
+
+[pic](https://i.imgur.com/lDBBP58.jpg)
+
+**Oversized puffy jackets** \- Again, always around but back in a big way, although more popular among younger males. Specifically, the North Face Nuptse is very popular, and its clones.  Another choice is the North Face Mountain Parka. This refers to the Japanese North Face Mountain Parka/Coat, not the US one.  North Face of Japan is a separate company owned by Goldwin which has the license to use the N orth Face name in Japan. (did you know KFC Japan is owned by Mitsubishi, Burberry Japan by Sanyo Shokai, etc?  thats why their products are different!).
+
+Popular colors are black-yellow, black-gold, black-brown
+
+[pic](https://i.imgur.com/zM3h2I7.jpg)
+
+**Ushankas** \- Normally most Japanese don't wear winter headgear unless you're in a really snowy area like Hokkaido or the Nihonkai prefectures.  Some wore beanies, the size/length, etc changing depending on whats on trend.  These days however, I am spotting more youths wearing Ushankas, which in Japanese is just called Rossia bo (Russian hat). I was walking in the station and saw a  young lady with one.  Then the next day two more people.  I go on instagram and all these random Japanese social media people were also wearing it.  really did not expect this. I'm sure this trend would die soon
+
+[pic](https://i.imgur.com/z1kEMOF.jpg)
+
+***Trends from previous seasons***
+
+**Wool long coats and hoodies** \- This was big perhaps around 2016-17ish. It got to the point that everyone was wearing it that even a motorcycle commercial made fun of it, about people not having an identity.  That said you can still find people sporting this fashion.
+
+[pic](https://i.imgur.com/0zIJ6Rr.jpg)
+
+**Liner jackets** \- those military surplus looking outwear that usually functions as a midlayer between a uniform, but is used here as an outerlayer.  This was big maybe around 2 years ago. It's still around. But These days it seems more popular among females than males
+
+[pic](https://i.imgur.com/CFf2QBe.jpg)
+
+***Trending brands***
+
+**North Face** \- In Japan, North Face always had a stable popularity. But this year it's grown huge!! A lot of it is for North face Japan items, not North Face global (but the Nuptse is really popular). The reason is due to Canada Goose fatigue, which I will explain more below.  North Face Japan items are pretty pricey though. That mountain coat I mentioned earlier costs roughly $700-800 USD, and is similar to the North Face McMurdo in size and function, which is less than half the price.  Although I find North Face Japan's winter stuff to be slimmer fitting with a nicer silhouette, however if you are concerned about ethical aspects such as RDS, it seems that they do not use RDS in that jacket.  But the manufacturer's site said it does use recycled down.
+
+**Pyrenex** \- the replacement of Canada goose. Many boutiques such as United Arrows, Beams, Ships, etc have started removing or reducing their CG inventory for Pyrenex
+
+**Arcteryx** \- For a long time, the Japanese associated Arcteryx only for its backpacks (same for Fjallraven). Recently Arcteryx has been trying to expand their brand presence in Japan by opening up a flag store in Tokyo. Of course the popularity with North Face is far different (for starters the Arcteryx flagship store is located next to TWO North Face stores in Harajuku, and both have queuing out the door while the Arcteryx store is small and no lines).  that said brand recognition is rising and I am noticing more people wearing their jackets.  the ATOM and other light mid layers or shells are popular. I've seen a lot of business people wearing it in black or navy colors as their outer layer.
+
+**Moose Knuckle** \- A very small presence in Japan but they now started selling here.  Moose knuckle is particularly popular among the 'night' industry crowd.  Those guys soliciting people to go to their bars, or other kind of establishments. Moose Knuckle is generally popular among them since its expensive and it shows money, and the styling (black, with metal accents) fits with their theme. Wearing moose knuckle in Japan may get you associated with that crowd.
+
+***Declining brands***
+
+**Canada Goose** \- This brand rose rapidly from the mid 2010s and it seems finally the Japanese are experiencing CG fatigue. You can still see quite a few of it around, but the removal or reduction of CG items in many stores indicates that people are ready to move on. I've asked a few of my friends why, as well as asking this on Japanese SNS sites.  The main two reasons are
+
+"Everyone now has one, and now I want to be more unique" (Ironically it means going to North face, which everyone also has)
+
+and
+
+"I don't want to look like tourists from XX country".  (this is in reference to how Canada goose is associated with tourists and exchange students from a country I shall not name. But the Japanese, especially, do not want to be confused for people from here).
+
+**Gap** \- you know how in the US people think Gap is meh. just a place for basics. While Uniqlo is the cool hypebeast place?  Well its kind of reverse in Japan.  But Gap has closed most of its shops here so there's no where to buy Gap from.
+
+**Adidas** \- Again always a stable brand, but it was incredibly big in Japan from the mid to late 2010s. But a lot less people wear their fall and winter clothes these days.
+
+***Stable brands***
+
+**Uniqlo** \- Everyone goes here, especially for their basics.  the Uniqlo U line, had a long line (pun intended). However a majority of the winter outerwear here, is mainly either the Hybrid Down Jacket and the Seamless Down Jacket.  Both are very popular.  Corduroy is also very popular, for both pants and as a mid layer, or even outer layer during the cooler months. What Japanese people tend to do is that we buy the base and mid layers from Uniqlo (tshirts, heattech, socks, shirts, sweaters).  But the jacket is where we spend on another brand. The reason for this is because Uniqlo is so well known in that its outerwear especially, can be easily identifiable.  While Japanese all go to Uniqlo, at the same time they feel embarrassed if some one points out their jacket is Uniqlo, so they try to spend more on another brand to flex that brand, or to look unique (but in the end, not looking so unique because everyone is doing the same thing).
+
+**Moncler** \- This brand also brings a similar connotation of wealth flexing like Canada Goose, but it doesn't have the same association with people from X country. So it maintains its stability in popularity.  That said, people here, for some reason, specifically like Moncler stuff in shiny glossy black. Which to me personally looks horrible,  like a trash bag (note, while trash bags in the US are black, in Japan they are white, usually white/green or white/red, so they don't have the same connotation here).
+
+**But what about XX brand** \- Usually whenever there's a discussion about what's going on in Japan, there are usually comments asking about some specific brands in Japan. The answer to that is most likely I don't know.  This thread is focused on general trends and the general Japanese population. What people in Japan tend to like, is usually different than what MFA members are searching for.
+
+For example, MFA has a strong interest in specialized Japanese denim brands, but in Japan, denim isn't that popular and most people here probably don't know them let alone wear them. Those unique makers found in Japanese mens magazines, are very niche and not main stream, so again, no one really knows who they are.  It doesn't mean these unique niche brands are bad or good, it just means they're not that well known (and usually quite expensive).
+
+Where do Japanese tend to shop?  Students go to cheap places like GU, WEGO, because they're usually strapped for cash and go somewhere cheap.  people in their 20s might go to slightly more expensive places like Global Works or Azul. early career people go to Green Label Relaxing, or if they have more money, directly to United Arrows or Beams.  People with more wealth like to flex that money by focusing on foreign brands like Canada Goose, Pyrenex, Moncler, etc.   Its the same reason why many here like Japanese stuff, because its exotic and foreign.  So the Japanese view American and European brands the same way.
+
+**Merger of Korean and Japanese styles** \- Generally speaking Korea and Japan went in separate directions as far as pop culture and fashion goes.  But lately its been converging. A lot of this has to do with the influence of BTS and Twice. Now there are lots of guys trying to mimic the fashion styles (hair to clothes) of whatever BTS does. For girls its more with Twice. As a result styles are now becoming similar to Korean fashion and even some Korean brands such as Nerdy, has started to become more popular here.
+
+&#x200B;
+
+---
+
 ### Post 8
-**r/malefashionadvice** · score=622 · comments=55 · upvote_ratio=0.98 · age=2535d · [permalink](https://reddit.com/r/malefashionadvice/comments/c1yp69/an_actual_comprehensive_guide_to_where_japanese/)
+**r/malefashionadvice** · score=617 · comments=55 · upvote_ratio=0.98 · age=2535d · [permalink](https://reddit.com/r/malefashionadvice/comments/c1yp69/an_actual_comprehensive_guide_to_where_japanese/)
 
 **An actual comprehensive guide to where Japanese shop for fashion/clothes**
 
@@ -1350,7 +1351,7 @@ Also most stores are overwhelmingly catered to women. I think more so than in th
 ---
 
 ### Post 9
-**r/malefashionadvice** · score=609 · comments=195 · upvote_ratio=0.95 · age=2054d · [permalink](https://reddit.com/r/malefashionadvice/comments/j945iq/the_best_polo_shirts_14_tested/)
+**r/malefashionadvice** · score=604 · comments=195 · upvote_ratio=0.95 · age=2054d · [permalink](https://reddit.com/r/malefashionadvice/comments/j945iq/the_best_polo_shirts_14_tested/)
 
 **The best polo shirts — 14 tested**
 
@@ -1469,7 +1470,7 @@ Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefas
 ---
 
 ### Post 10
-**r/femalefashionadvice** · score=513 · comments=29 · upvote_ratio=0.97 · age=2705d · [permalink](https://reddit.com/r/femalefashionadvice/comments/aav1el/2018_low_buy_year_summary/)
+**r/femalefashionadvice** · score=514 · comments=29 · upvote_ratio=0.97 · age=2705d · [permalink](https://reddit.com/r/femalefashionadvice/comments/aav1el/2018_low_buy_year_summary/)
 
 **2018 Low Buy Year Summary**
 
@@ -1566,7 +1567,7 @@ If you read all of this - Thanks for that! I hope this helps you put your goals 
 ---
 
 ### Post 11
-**r/malefashionadvice** · score=471 · comments=90 · upvote_ratio=0.85 · age=3638d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ni34i/breaking_down_the_bomber_jacket/)
+**r/malefashionadvice** · score=476 · comments=90 · upvote_ratio=0.85 · age=3638d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ni34i/breaking_down_the_bomber_jacket/)
 
 **Breaking Down the Bomber Jacket**
 
@@ -1626,7 +1627,7 @@ Hate to plug my stuff but if you'd like, check me out on Instagram @frugalfits. 
 ---
 
 ### Post 12
-**r/femalefashionadvice** · score=377 · comments=56 · upvote_ratio=0.96 · age=845d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1ahagee/im_compiling_advice_from_redditothers_on_making/)
+**r/femalefashionadvice** · score=378 · comments=56 · upvote_ratio=0.96 · age=845d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1ahagee/im_compiling_advice_from_redditothers_on_making/)
 
 **I'm compiling advice from Reddit/others on making fabric/fiber choices, natural vs synthetic, etc. Here's what I have so far.**
 
@@ -1853,7 +1854,7 @@ EDIT: In progress: I am incorporated some of the comments below. Currently tryin
 ---
 
 ### Post 13
-**r/femalefashionadvice** · score=331 · comments=118 · upvote_ratio=0.96 · age=3702d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4dubd8/what_to_wear_when_youre_actually_hikingin_the/)
+**r/femalefashionadvice** · score=332 · comments=118 · upvote_ratio=0.96 · age=3702d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4dubd8/what_to_wear_when_youre_actually_hikingin_the/)
 
 **What to wear when you're actually hiking/in the outdoors.**
 
@@ -1925,7 +1926,7 @@ EDIT:  Do I need to add?  Use basic common sense - dress/be prepared for all typ
 ---
 
 ### Post 14
-**r/malefashionadvice** · score=289 · comments=120 · upvote_ratio=0.88 · age=1884d · [permalink](https://reddit.com/r/malefashionadvice/comments/mggb60/how_often_do_you_replace/)
+**r/malefashionadvice** · score=295 · comments=120 · upvote_ratio=0.88 · age=1884d · [permalink](https://reddit.com/r/malefashionadvice/comments/mggb60/how_often_do_you_replace/)
 
 **How often do you replace.....**
 
@@ -1965,16 +1966,7 @@ reusable facemasks - still using my original set of Uniqlo airism masks. they sa
 ---
 
 ### Post 15
-**r/streetwear** · score=287 · comments=14 · upvote_ratio=0.93 · age=3329d · [permalink](https://reddit.com/r/streetwear/comments/65irce/wdywt_somethin_simple/)
-
-**[WDYWT] somethin simple**
-
-(no body — link/image post)
-
----
-
-### Post 16
-**r/femalefashionadvice** · score=284 · comments=54 · upvote_ratio=0.94 · age=3687d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4g0i9c/inspo_japanesekorean_semiminimalist_streetwear/)
+**r/femalefashionadvice** · score=285 · comments=54 · upvote_ratio=0.94 · age=3687d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4g0i9c/inspo_japanesekorean_semiminimalist_streetwear/)
 
 **Inspo: Japanese/Korean (Semi-)Minimalist Streetwear — cutesy meets normcore, playing with sillhouettes**
 
@@ -1996,8 +1988,8 @@ I'm kinda aware this is a very homogenous album, but most of my images are from 
 
 ---
 
-### Post 17
-**r/malefashionadvice** · score=256 · comments=47 · upvote_ratio=0.95 · age=198d · [permalink](https://reddit.com/r/malefashionadvice/comments/1otoofp/i_revamped_my_fall_wardrobe_heres_what_i_got/)
+### Post 16
+**r/malefashionadvice** · score=260 · comments=47 · upvote_ratio=0.95 · age=198d · [permalink](https://reddit.com/r/malefashionadvice/comments/1otoofp/i_revamped_my_fall_wardrobe_heres_what_i_got/)
 
 **I revamped my fall wardrobe. Here's what I got.**
 
@@ -2120,8 +2112,8 @@ That's it. Hopefully y'all found this entertaining and somewhat insightful. Happ
 
 ---
 
-### Post 18
-**r/malefashionadvice** · score=246 · comments=19 · upvote_ratio=0.90 · age=1792d · [permalink](https://reddit.com/r/malefashionadvice/comments/oawrl7/a_cooler_more_interesting_version_of_me/)
+### Post 17
+**r/malefashionadvice** · score=250 · comments=19 · upvote_ratio=0.90 · age=1792d · [permalink](https://reddit.com/r/malefashionadvice/comments/oawrl7/a_cooler_more_interesting_version_of_me/)
 
 **A Cooler, More Interesting Version of Me: /u/Himbilbibli's Clothing Goal (an MFA User Interview)**
 
@@ -2254,8 +2246,8 @@ Finally, in the [**"look into the future" fit**](https://imgur.com/OVBzHZz), thi
 
 ---
 
-### Post 19
-**r/malefashionadvice** · score=165 · comments=82 · upvote_ratio=0.80 · age=4701d · [permalink](https://reddit.com/r/malefashionadvice/comments/1i7tzu/a_years_worth_of_mfa_how_mfa_has_affected_my_last/)
+### Post 18
+**r/malefashionadvice** · score=166 · comments=82 · upvote_ratio=0.80 · age=4701d · [permalink](https://reddit.com/r/malefashionadvice/comments/1i7tzu/a_years_worth_of_mfa_how_mfa_has_affected_my_last/)
 
 **A year's worth of MFA (how MFA has affected my last year of growth)**
 
@@ -2284,17 +2276,8 @@ I don't know why I wrote this and don't expect much to come of this, but thanks 
 
 ---
 
-### Post 20
-**r/streetwear** · score=136 · comments=4 · upvote_ratio=0.95 · age=2605d · [permalink](https://reddit.com/r/streetwear/comments/bb961t/wdywt_diy_dyed_socks_detail_shot_in_comments/)
-
-**[WDYWT] DIY Dyed Socks (Detail shot in comments)**
-
-(no body — link/image post)
-
----
-
-### Post 21
-**r/malefashionadvice** · score=128 · comments=87 · upvote_ratio=0.84 · age=4134d · [permalink](https://reddit.com/r/malefashionadvice/comments/2udajr/how_do_you_wash_your_clothes/)
+### Post 19
+**r/malefashionadvice** · score=125 · comments=87 · upvote_ratio=0.84 · age=4134d · [permalink](https://reddit.com/r/malefashionadvice/comments/2udajr/how_do_you_wash_your_clothes/)
 
 **How do you wash your clothes?**
 
@@ -2302,8 +2285,8 @@ The basics, like socks, underwear, tshirts and maybe OCBDs. What settings do you
 
 ---
 
-### Post 22
-**r/malefashionadvice** · score=121 · comments=19 · upvote_ratio=0.91 · age=2124d · [permalink](https://reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/)
+### Post 20
+**r/malefashionadvice** · score=122 · comments=19 · upvote_ratio=0.91 · age=2124d · [permalink](https://reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/)
 
 **The best low top canvas sneakers — Typical Contents**
 
@@ -2457,7 +2440,7 @@ The boat shoe styling of the [Vans Authentic 44DX](https://www.endclothing.com/g
 
 ---
 
-### Post 23
+### Post 21
 **r/malefashionadvice** · score=100 · comments=59 · upvote_ratio=0.85 · age=5608d · [permalink](https://reddit.com/r/malefashionadvice/comments/f4oco/dear_mfa_can_you_please_start_listening_to_what/)
 
 **Dear MFA can you please start listening to what people are asking before answering .**
@@ -2470,8 +2453,8 @@ tl;dr If they are asking about tshirts give advice on tshirts or stfu cause you 
 
 ---
 
-### Post 24
-**r/malefashionadvice** · score=95 · comments=38 · upvote_ratio=0.92 · age=3985d · [permalink](https://reddit.com/r/malefashionadvice/comments/3bha75/how_do_you_keep_your_clothes_organized_in_your/)
+### Post 22
+**r/malefashionadvice** · score=95 · comments=38 · upvote_ratio=0.92 · age=3986d · [permalink](https://reddit.com/r/malefashionadvice/comments/3bha75/how_do_you_keep_your_clothes_organized_in_your/)
 
 **How do you keep your clothes organized in your room / closet?**
 
@@ -2493,8 +2476,17 @@ I appreciate any advice and apologize if this is not a good forum to ask this qu
 
 ---
 
-### Post 25
-**r/malefashionadvice** · score=94 · comments=51 · upvote_ratio=0.85 · age=3936d · [permalink](https://reddit.com/r/malefashionadvice/comments/3hatpm/i_have_realized_that_i_have_no_style/)
+### Post 23
+**r/malefashionadvice** · score=93 · comments=87 · upvote_ratio=0.80 · age=4320d · [permalink](https://reddit.com/r/malefashionadvice/comments/2c1c4m/college_student_in_need_of_waterproof_clothing/)
+
+**College student in need of waterproof clothing**
+
+I will be attending college this next fall at a college that is known for it's cold winters and windy atmosphere with some rain and snow(up to two feet). To give you a sense of what I wear, I would say that I'm pretty traditional and like to try to mix certain modern trends with traditional prep influences for the winter (ie slim jeans from pacsun with button up shirts from jcrew or pretty basic tshirts from wherever with either desert boots or vans, and sometimes sperrys.) And for warmer weather I generally go with jcrew shorts with either 9' or 7' inseams with jcrew button up shirts or basic/prep shirts with vans or sperrys(no socks with either of course). So I would just really like some help trying to find some clothing that would be appropriate for a future cold and wet college student. Also, it will take a maximum of about 15 minutes to walk between classes, dorms, dining hall, etc.
+
+---
+
+### Post 24
+**r/malefashionadvice** · score=92 · comments=51 · upvote_ratio=0.85 · age=3936d · [permalink](https://reddit.com/r/malefashionadvice/comments/3hatpm/i_have_realized_that_i_have_no_style/)
 
 **I have realized that I have no style**
 
@@ -2541,17 +2533,8 @@ After looking through my transaction history I realized that I bought Park Avenu
 
 ---
 
-### Post 26
-**r/malefashionadvice** · score=91 · comments=87 · upvote_ratio=0.80 · age=4320d · [permalink](https://reddit.com/r/malefashionadvice/comments/2c1c4m/college_student_in_need_of_waterproof_clothing/)
-
-**College student in need of waterproof clothing**
-
-I will be attending college this next fall at a college that is known for it's cold winters and windy atmosphere with some rain and snow(up to two feet). To give you a sense of what I wear, I would say that I'm pretty traditional and like to try to mix certain modern trends with traditional prep influences for the winter (ie slim jeans from pacsun with button up shirts from jcrew or pretty basic tshirts from wherever with either desert boots or vans, and sometimes sperrys.) And for warmer weather I generally go with jcrew shorts with either 9' or 7' inseams with jcrew button up shirts or basic/prep shirts with vans or sperrys(no socks with either of course). So I would just really like some help trying to find some clothing that would be appropriate for a future cold and wet college student. Also, it will take a maximum of about 15 minutes to walk between classes, dorms, dining hall, etc.
-
----
-
-### Post 27
-**r/malefashionadvice** · score=80 · comments=16 · upvote_ratio=0.93 · age=4039d · [permalink](https://reddit.com/r/malefashionadvice/comments/3549s1/guide_shopping_tips_for_men_losing_weight_or_who/)
+### Post 25
+**r/malefashionadvice** · score=79 · comments=16 · upvote_ratio=0.92 · age=4039d · [permalink](https://reddit.com/r/malefashionadvice/comments/3549s1/guide_shopping_tips_for_men_losing_weight_or_who/)
 
 **[Guide] Shopping Tips for Men Losing Weight or Who Have Recently Lost Weight**
 
@@ -2608,8 +2591,8 @@ TL;DR : Find new style, potentially. Start slow. Splurge. Congratulations.
 
 ---
 
-### Post 28
-**r/malefashionadvice** · score=77 · comments=17 · upvote_ratio=0.85 · age=2953d · [permalink](https://reddit.com/r/malefashionadvice/comments/8f3bof/starting_point_for_how_to_get_into_making_your/)
+### Post 26
+**r/malefashionadvice** · score=74 · comments=17 · upvote_ratio=0.84 · age=2953d · [permalink](https://reddit.com/r/malefashionadvice/comments/8f3bof/starting_point_for_how_to_get_into_making_your/)
 
 **Starting point for how to get into making your own clothes**
 
@@ -2661,7 +2644,7 @@ I paid $20 for a beginner silk screening kit at my local art store.
 
 ---
 
-### Post 29
+### Post 27
 **r/femalefashionadvice** · score=63 · comments=6 · upvote_ratio=0.94 · age=444d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1j72b94/another_inspo_album_chloe_sevigny_in_casual_style/)
 
 **Another inspo album: Chloe Sevigny in casual style!**
@@ -2677,17 +2660,8 @@ I really want to get into the signature coat game after this!
 
 ---
 
-### Post 30
-**r/streetwear** · score=62 · comments=6 · upvote_ratio=0.89 · age=2606d · [permalink](https://reddit.com/r/streetwear/comments/bav8p5/wdywt_overexposed/)
-
-**[WDYWT] overexposed**
-
-(no body — link/image post)
-
----
-
-### Post 31
-**r/malefashionadvice** · score=55 · comments=53 · upvote_ratio=0.82 · age=1149d · [permalink](https://reddit.com/r/malefashionadvice/comments/12c2jue/any_place_for_diagonalangular_styles/)
+### Post 28
+**r/malefashionadvice** · score=56 · comments=53 · upvote_ratio=0.82 · age=1149d · [permalink](https://reddit.com/r/malefashionadvice/comments/12c2jue/any_place_for_diagonalangular_styles/)
 
 **Any place for diagonal/angular styles?**
 
@@ -2703,7 +2677,7 @@ Not talking about formal/business situations of course, but it’s kinda frustra
 
 ---
 
-### Post 32
+### Post 29
 **r/femalefashionadvice** · score=52 · comments=14 · upvote_ratio=0.93 · age=3055d · [permalink](https://reddit.com/r/femalefashionadvice/comments/7qeem8/planning_your_shoppingkeeping_a_wishlist/)
 
 **Planning your shopping/keeping a wishlist**
@@ -2730,20 +2704,19 @@ Do you plan shopping trips or keep a wishlist?
 
 ---
 
-### Post 33
-**r/femalefashionadvice** · score=51 · comments=384 · upvote_ratio=0.93 · age=3229d · [permalink](https://reddit.com/r/femalefashionadvice/comments/6p8ksy/simple_questions_july_24_2017/)
+### Post 30
+**r/malefashionadvice** · score=50 · comments=25 · upvote_ratio=0.76 · age=3951d · [permalink](https://reddit.com/r/malefashionadvice/comments/3fhkbf/ive_been_wearing_cargo_shorts_for_the_past_6/)
 
-**Simple Questions - July 24, 2017**
+**I've been wearing cargo shorts for the past 6 years. How fucked am I?**
 
-This thread is for simple style questions that you may have, especially those that don't warrant their own thread. We all want a diversified opinion, so feel free to answer any questions (of which you know the answer).
+Going into my senior year in a week and I'm trying to turn my social image around. Freshman year was horrifying, I did so many cringy things, but I try to forget that happened. Sophmore was better, and Junior I was kinda being accepted into more groups, but I'm pretty sure I'm still known as that one awkward kid. Anyway, for the past 6 years my wardrobe has consisted of tshirts and cargo shorts. I live in AZ, so jeans are only an option for about 3 months but I did wear them when I could. 
 
-Example questions: What are your favorite black boots <$250? What should I wear on a date? Are there any good white t-shirts?  
-
+I want to change this, but I honestly have no idea where to start. Is this fixable or am I completely fucked.
 
 ---
 
-### Post 34
-**r/malefashionadvice** · score=50 · comments=26 · upvote_ratio=0.90 · age=3023d · [permalink](https://reddit.com/r/malefashionadvice/comments/7xrbj2/my_year_in_fashion/)
+### Post 31
+**r/malefashionadvice** · score=48 · comments=26 · upvote_ratio=0.89 · age=3023d · [permalink](https://reddit.com/r/malefashionadvice/comments/7xrbj2/my_year_in_fashion/)
 
 **My year in fashion!**
 
@@ -2805,19 +2778,20 @@ Some of you might find my style plain and expensive and that's okay, I'm a prett
 
 ---
 
-### Post 35
-**r/malefashionadvice** · score=49 · comments=25 · upvote_ratio=0.76 · age=3951d · [permalink](https://reddit.com/r/malefashionadvice/comments/3fhkbf/ive_been_wearing_cargo_shorts_for_the_past_6/)
+### Post 32
+**r/femalefashionadvice** · score=48 · comments=384 · upvote_ratio=0.92 · age=3229d · [permalink](https://reddit.com/r/femalefashionadvice/comments/6p8ksy/simple_questions_july_24_2017/)
 
-**I've been wearing cargo shorts for the past 6 years. How fucked am I?**
+**Simple Questions - July 24, 2017**
 
-Going into my senior year in a week and I'm trying to turn my social image around. Freshman year was horrifying, I did so many cringy things, but I try to forget that happened. Sophmore was better, and Junior I was kinda being accepted into more groups, but I'm pretty sure I'm still known as that one awkward kid. Anyway, for the past 6 years my wardrobe has consisted of tshirts and cargo shorts. I live in AZ, so jeans are only an option for about 3 months but I did wear them when I could. 
+This thread is for simple style questions that you may have, especially those that don't warrant their own thread. We all want a diversified opinion, so feel free to answer any questions (of which you know the answer).
 
-I want to change this, but I honestly have no idea where to start. Is this fixable or am I completely fucked.
+Example questions: What are your favorite black boots <$250? What should I wear on a date? Are there any good white t-shirts?  
+
 
 ---
 
-### Post 36
-**r/femalefashionadvice** · score=48 · comments=75 · upvote_ratio=0.94 · age=2848d · [permalink](https://reddit.com/r/femalefashionadvice/comments/95zmjr/travel_clotheshiking_clothes/)
+### Post 33
+**r/femalefashionadvice** · score=42 · comments=75 · upvote_ratio=0.90 · age=2848d · [permalink](https://reddit.com/r/femalefashionadvice/comments/95zmjr/travel_clotheshiking_clothes/)
 
 **Travel clothes/hiking clothes**
 
@@ -2831,7 +2805,7 @@ Specifically, would love to hear recommendations for light, long-sleeve tshirts 
 
 ---
 
-### Post 37
+### Post 34
 **r/streetwear** · score=38 · comments=23 · upvote_ratio=0.75 · age=4459d · [permalink](https://reddit.com/r/streetwear/comments/209w5p/tops_brief_guides_to_streetwear_fashion_how_to/)
 
 **Tops' Brief Guides to Streetwear Fashion: How to dress this S/S 14 season.**
@@ -2946,8 +2920,8 @@ Thanks everybody! If you have any tips on what I should add/change/get rid of fo
 
 ---
 
-### Post 38
-**r/malefashionadvice** · score=38 · comments=50 · upvote_ratio=0.93 · age=4981d · [permalink](https://reddit.com/r/malefashionadvice/comments/112j9s/speaking_holistically_about_an_entire_wardrobe/)
+### Post 35
+**r/malefashionadvice** · score=38 · comments=50 · upvote_ratio=0.90 · age=4981d · [permalink](https://reddit.com/r/malefashionadvice/comments/112j9s/speaking_holistically_about_an_entire_wardrobe/)
 
 **Speaking holistically about an entire wardrobe, what should you never skimp on and what should you never spend too much on?  **
 
@@ -2958,8 +2932,8 @@ Winter outerwear, suit(s), leather shoes, glasses/sunglasses, blazers/jackets, j
 
 ---
 
-### Post 39
-**r/malefashionadvice** · score=32 · comments=27 · upvote_ratio=0.81 · age=4302d · [permalink](https://reddit.com/r/malefashionadvice/comments/2dpaax/basic_college_wardrobe_under_500_what_are_your/)
+### Post 36
+**r/malefashionadvice** · score=29 · comments=27 · upvote_ratio=0.79 · age=4302d · [permalink](https://reddit.com/r/malefashionadvice/comments/2dpaax/basic_college_wardrobe_under_500_what_are_your/)
 
 **Basic college wardrobe under $500. What are your thoughts**
 
@@ -2994,168 +2968,8 @@ That's really it and I would really appreciate it if anyone can give me feedback
 
 ---
 
-### Post 40
-**r/streetwear** · score=25 · comments=19 · upvote_ratio=0.79 · age=3354d · [permalink](https://reddit.com/r/streetwear/comments/60o1kz/wdywt_kinda_feeling_this_fit_i_had_a_better/)
-
-**[WDYWT] Kinda feeling this fit. I had a better tshirt that went with the socks, but it was too cold to wear**
-
-(no body — link/image post)
-
----
-
-### Post 41
-**r/malefashionadvice** · score=25 · comments=13 · upvote_ratio=0.72 · age=2086d · [permalink](https://reddit.com/r/malefashionadvice/comments/ipfdr4/the_best_socks_for_summer_typical_contents_guide/)
-
-**The best socks for summer — Typical Contents guide**
-
-*Preface:*
-
-*This is the latest guide from [Typical Contents](https://www.typicalcontents.com/), the “wirecutter for clothes”. We review categories of clothing to find the best item(s) in that category.*
-
-*This guide focuses on finding the best socks for summer. We tested 20 pairs of socks, all of which were purchased with our own money.*
-
-Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefashionadvice/comments/hllkf4/the_best_boxer_briefs_typical_contents/), [plain t-shirts](https://www.reddit.com/r/malefashionadvice/comments/htzm96/the_best_plain_tshirt_typical_contents/), [low top canvas trainers](https://www.reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/), and [rain jackets](https://www.reddit.com/r/malefashionadvice/comments/iasebi/the_best_rain_jacket_typical_contents/).
-
-***
-
-After researching dozens and testing 20 pairs of socks in a locked-down London heatwave, we found the **Defeet Aireator 5″ D‑Logo (Double Cuff)** to be the best socks for casual use in the summer heat. We also found the **Balega Hidden Comfort** to be the best running socks — regardless of temperature.
-
-# Best for casual summer use
-
-> [**DeFeet Aireator 5” D-Logo Double Cuff**](https://imgur.com/YQghlI0)
-
-> Thin and airy yet substantial and hard wearing. A distinctive texture adds to their technical charm. Made ethically in the USA.
-
-> [$14.99 from Amazon (US)](https://www.amazon.com/gp/product/B01B4N0DOO/)
-
-> [£13.99 from Wiggle (UK)](https://www.wiggle.co.uk/defeet-aireator-d-logo-double-cuff-socksblack)
-
-The **DeFeet Aireator 5″ D‑Logo (Double Cuff)** were thin and airy, yet reassuringly substantial-feeling socks. Their compressive fit and light material kept our feet cool in 30°C+ (86°F+), humid weather. They strike a balance between lightness of material and cushioning, with a more dense material on the underside of the foot. The DeFeet socks were the only light feeling pair of socks that didn’t become sheer when stretched over foot. The texture on the Aireator is peculiar, varying by panel, and has a coarseness and density not seen in other socks we tested. The texture does give them a technical edge that other socks didn’t have, and that may turn off some.
-
-DeFeet are well known in the cycling community, and with those credentials comes a couple of features. They never fall down and are designed for a compressive fit to squeeze inside road cycling shoes. They are also hard wearing. I’ve seen pairs last more than a year with no significant signs of wear and tear, although the black band on our 1 inch model did fade somewhat after a few washes and wears.
-
-The Aireator is available in a wide range of lengths, from 1 to 6 inches, in 1 inch increments. They are available in a dizzying variety of colourways and patterns. Many of these colourways are terrible and kitschy. Highlights include [sushi](https://defeet.com/collections/aireator/products/aireator-6-sushi), [doughnuts](https://defeet.com/collections/aireator/products/aireator-6-doughnut-light-navy-celeste), and [a unicorn on a bike in space](https://defeet.com/collections/cycling-socks/products/aireator-womens-4-unicorn), lowlights include ​“[do epic shit](https://defeet.com/collections/aireator/products/aireator-6-do-epic-shit)”, and ​“[big balls](https://defeet.com/collections/aireator/products/aireator-6-big-balls-double-cuff).” However we strongly advise sticking with the solid options.
-
-It’s hard not to like DeFeet as a company. They were founded in North Carolina in 1992 by Shane Cooper, who remains CEO today. The company is still independent today too. Defeet’s socks are manufactured in their own factory in Hildebran, North Carolina in the US. Their polyester is made from recycled plastic bottles, and they have made efforts to reduce the amount of water their polyester yarn dying process consumes ([more information on their manufacturing and sustainability here](https://defeet.com/apps/help-center/#!hc-manufacturing-sustainability-1)). Their wool is local to the USA and fully traceable. More recently Defeet [published an equality statemen](https://defeet.com/pages/racial-equality)t which, to me, didn’t smack of the corporate non-speak that we’ve come to expect from brands today.
-
-## Downsides
-
-The Aireators aren’t perfect. Their thinness combined with their somewhat course texture means they don’t cope well on runs. 5 kilometre runs or shorter were passable, but longer than that resulted in some blistering — in my case on the inside of my foot. Don’t go running marathons in these.
-
-***
-
-# Best for running
-
-> [**Balega Hidden Comfort**](https://imgur.com/e0204IS)
-
-> No matter how far we ran, and no matter the temperature, the Balega Hidden Comfort excelled. Amazing blister resistance and great cushioning, although a little on the thick side. Made in South Africa.
-
-> [$14 at Amazon (US)](https://www.amazon.com/gp/product/B0016CFGT6)
-
-> [£13 at Wiggle (UK)](https://www.wiggle.co.uk/balega-hidden-comfort-socklets)
-
-The **Balega Hidden Comfort** socks are an internet darling for good reason: They stood above all others as running socks in our testing. No matter how far we ran in them, they exhibited stellar blister resistance and comfort. They were reliable, and durable. I’ve had pairs for upwards of two years — two years of multiple runs and washes per week — and they’re still holding up well, except for some light pilling. If I am getting ready for a run I instinctively reach for the Balegas.
-
-The Balegas are on the thicker side compared to many other socks we tested. So much so that we were initially a little put off. However, anything thinner we tested ended up giving blisters in longer or hotter runs. Although they are thicker, the compromise in thickness is ultimately worth the gain in cushioning and long-term comfort. The material wicked sweat well and dried out quickly after removing your shoes post run.
-
-Balega manufactures their socks in Cape Town, South Africa. Beyond reducing water consumption by ​“[up to 50%](https://balega-socks.implus.com/the-balega-socks-difference)”, Balega does not appear to have made huge efforts in improving its sustainability. It’s also disheartening to see Balega is owned by a big company that is in turn owned by a private equity firm, but it’s hard to argue with a product this good.
-
-***
-
-# What to look for
-
-**Material:** The most important aspect and a defining factor of a sock. For socks worn in the heat, lightness and airiness are desirable. There are a large variety of materials used in socks such as cotton, wool, nylon, polyamide, and elastane among others. Cotten and linen do not perform well in hot, sweaty conditions, get wet easily and take a long time to dry. Given the more technical nature of many of these socks they tend to use synthetic fibres.
-
-**Cushioning:** How much padding separates your foot from the (insole of the) shoe. The level of cushioning is inversely proportional to the thickness of the sock — the lighter the sock material, the less cushioning there is.
-
-**Blister resistance:** A combination of cushioning, texture and density of weave/​material and placement of panels on the sock (if any). This mostly came into play when it came to running, particularly in distances longer than 5 kilometres.
-
-**Sweat wicking:** How well the sock removed perspiration from your foot. A key point of consideration for a pair of summer socks and a couple of other use cases such as wearing boots.
-
-**Time to dry:** How fast the socks will dry if they get wet — mainly with sweat but also when they get washed. Especially relevant in summer.
-
-**Compression:** How compressive or tight fitting the socks are. Striking a balance is hard — too loose and the sock falls down, too tight and it becomes uncomfortable.
-
-**Seams:** Where different panels of the sock attach to one another. These seams can sometimes cause irritation if they are not high quality or are in awkward places where they will be felt on your foot. Particular attention should be paid to the toe box. This wasn’t an issue in most of the socks we tested.
-
-**Origin:** Where the socks are made. Many premium socks are made in developed countries. Cheaper socks tended to be made in Asia. Socks’ origins were more diverse than our other guides.
-
-**Transparency:** How forthcoming the company that makes the socks is about their factory conditions. Being made in a developed country doesn’t automatically mean a factory’s conditions are good, and being made in a developing country doesn’t necessarily mean their conditions are poor. We used Good On You, a fashion brand transparency directory, to augment our research.
-
-**Company history:** Has the brand been bought and sold, or is it independent? If a company has been acquired, who acquired it, and what other companies are in the acquirer’s portfolio? All things equal, preference is given to independent brands.
-
-**Cut/​length:** How high the sock comes up on the leg. We looked at two main cuts: ankle and calf (or ​“crew”) cuts.
-
-**Aesthetics:** Designs, graphics, logos, colours — we hate them all. Strong preference was given to socks with minimal details and available in plain colours.
-
-**Durability:** Socks were worn on many walks of varying length, and on multiple 5 and 10 kilometre runs. They were washed on hot and air dried multiple times.
-
-**Price:** Other than at the very cheap end, there was surprisingly little variation in pricing for mid to high-end socks. Most pairs tested fell between $12 and $20.
-
-**Purpose:** Many socks are created with specific purposes in mind, such as running, cycling, hiking, and so on. We didn’t have preconceived notions about what purpose would work best for summer (casual use or sports use), so we tested a range.
-
-**Availability:** We favoured socks in stock year round, that were part of a permanent collection, and available internationally. Notably a few brands were USA specific and were difficult to acquire outside the States.
-
-***
-
-# How we tested
-
-A lot has been written online about socks, so we started there. 6 subreddits provided most of the recommendations: r/​malefashionadvice ([post 1](https://www.reddit.com/r/malefashionadvice/comments/2lqgue/quality_everyday_socks_to_buy_lots_of/), [2](https://www.reddit.com/r/frugalmalefashion/comments/ae2ck0/best_socks_for_quality/), [3](https://www.reddit.com/r/malefashionadvice/comments/8y041c/your_favorite_for_socks/), [4](https://www.reddit.com/r/malefashionadvice/comments/8k6zb9/what_are_the_best_year_round_socks_to_get/), [5](https://www.reddit.com/r/malefashionadvice/comments/29q0wz/can_we_have_a_giant_thread_on_the_best_brands_for/), [6](https://www.reddit.com/r/malefashionadvice/comments/1biz07/a_guide_to_socks/)), r/​running ([post](https://www.reddit.com/r/running/comments/cp7zzm/running_socks_recommendations/)), r/​advancedrunning ([post](https://www.reddit.com/r/AdvancedRunning/comments/bubpng/best_running_socks_for_long_runs/)), r/​youshouldknow ([post](https://www.reddit.com/r/YouShouldKnow/comments/7f1pcf/ysk_you_should_know_about_merino_wool_socks/)), r/​cycling ([post](https://www.reddit.com/r/cycling/comments/cr50qp/cycling_socks/)), and r/​bicycling ([post 1](https://www.reddit.com/r/bicycling/comments/3erxhk/cycling_socks/), [post 2](https://www.reddit.com/r/bicycling/comments/18el6x/good_cycling_socks/)). We also researched what people were searching for on Google (mostly Nike). From these we compiled a short list of socks we wanted to buy and test. We bought every pair with our own money.
-
-We weren’t sure what type of sock would work well in summer conditions, so we tried a range of different types of socks. That meant trying socks made for a range of different sports and purposes: running, cycling, hiking, etc.
-
-We concentrated on two main cuts of sock, a mid calf (~5 inch) and an ankle cut. We tried to test at least these two from each brand, but that wasn’t always possible.
-
-The socks we tested were worn on long and short walks in the London summer. Temperature varied wildly, but it did include a 35°C (95°F) heat wave! On these long walks, we judged how cool or hot feet felt, how comfortable feet remained over the course of the walk, and if there was any rubbing against the inside of the shoes worn. It should be noted that for the walking tests, socks were mostly worn with sneakers (specifically the Novesta Star Master — runner up in our [best low-top canvas sneakers guide](https://www.typicalcontents.com/articles/the-best-unisex-white-canvas-sneakers-under-80-gbp)).
-
-Socks were also tested for running on short to medium distances of 5 – 15 kilometres. If socks tested well at those distances, they were tested on longer runs of around 20 kilometres. For running, socks were primarily judged first for their blister resistance, secondly for their ability to keep feet feeling cool and thirdly for their ability to dry quickly after becoming wet.
-
-Socks were washed multiple times in hot washes with detergent and fabric softener (probably against manufacturer guidelines, but who has time for that) and air dried.
-
-All socks that were tested were rotated through over the course of two to three months, and continue to be tested today. We will update this guide if anything noteworthy comes up in the future.
-
-***
-
-# The competition
-
-The **Balega Ultralight Crew** socks are part of Balega’s lightest range, and they certainly were light and airy feeling on foot. They were comfortable on the foot, and had decent blister resistance (I actually ran a 5 kilometer personal best in them). Their lightness did make them feel less supportive than other socks, and they exhibited a strange, chemical smell out of the box but that faded after the first wash. Unfortunately, the Balega Ultralight Crew get a failing grade on aesthetics. They are horrendously ugly, with bizarre, pseudo-technical patterns on the foot area. At least these designs are relegated to the foot and remain mostly unseen with sneakers on. Make no mistake, this is a good, lightweight sock. But the sub par looks took them out of the running for us.
-
-The **CDLP Bamboo Socks** came in a beautiful off-white colour and with minimal styling that really appealed to us. The bamboo material maintained a dry feeling even after long walks. Unfortunately however, the socks had an annoying tendency to fall down over time, giving them an untidy look, which was a deal breaker for us.
-
-The **CEP Compression Low Cut Socks 3.0** were unsurprisingly very compressive. They were on the lighter side of socks we tested. They didn’t have enough cushioning for decent length runs, and their blister resistance wasn’t great. They have their logo placed obnoxiously on the top of the (ankle length) sock, meaning half of the logo will peak over your shoe. Interestingly, the socks are manufactured in Germany, the only pair in our testing to originate from there. CEP is a subsidiary of a medical company called Medi, who specialise in compression wear for medical situations.
-
-The **Darn Tough Coolmax Vertex No Show Tab Ultra-Light Cushion** is comparable in many ways to our top pick for best running socks, the Balega Hidden Comfort. They tested nearly as well as our top pick, and cost $1 more. They are thicker than we would have preferred in a sock for use in the heat, especially considering they are marketed as ​“ultra-light”. All that aside, they were very comfortable, quite compressive (in a reassuring way), well made, and dried quickly. If the Balega Hidden Comfort socks are out of stock, consider these instead.
-
-**Darn Tough’s Element Crew Light Cushion** were some of the hardest socks in our shortlist to track down in Europe, being sold out almost everywhere. We found them thick for ​“light” socks, overly so for summer wear. They were thick enough that they could cause issue in some shoes, particularly tighter fitting sneakers. We liked their retro tennis sock styling though
-
-The **DeFeet Aireater 1″ Speede Sock** was originally one of our top picks, being the lower cut cousin of our top pick. We later discovered that the availability of this model was poor in some areas. Additionally DeFeet do not appear to be offering this model in solid colourways anymore. For these reasons we removed it as a pick.
-
-The **Feetures Elite Ultra Light Running Sock – No Show Tab** were incredibly tight fitting, especially considering we bought the large size, and when they come out of a wash you may think they will never fit on your feet again. But when you do squeeze your pins into these socks you’ll be greeted by one of the lightest socks in our testing. They are so light that every crevice and seam in your shoe will be felt. This means they offer essentially zero cushioning and blister resistance. They also had a frilly tab around the ankle opening which is meant to be used as a tab to pull on and off the socks but ends up making them feel akin to a little girl’s socks.
-
-The **Icebreaker Multisport Ultra Light Micro Socks** were not available in white, which was a bit of a downer to start on. They are an extremely light and airy feeling sock that wicks sweat and dries very quickly. They did fit large, and we would advise sizing down (I am a UK10 and bought a large, but would advise a medium). In fact they are so light that I could plainly see my toes through the material when I wore the socks! This lack of material meant the cushioning left a lot to be desired, and worried us in regards to durability (although they have had no issues in our testing to date).
-
-Alongside our running pick, the **Inijiji Ultra Run No-Show** are another darling of internet fitness communities. For those not in the know, they are toe socks, meaning each of your individual toes are wrapped in material, like a glove for your feet. This is said to prevent you from getting blisters. Personally I found the sensation of toe socks off-putting and strange. The sock material was high quality, with good blister resistance on par with our top running pick. The padding was good and the sock has a somewhat compressive feeling that was reassuring and supportive. Putting on the Inijijis was fiddly, and when taking them off I thought I was going to rip my toes off as they gripped my toes tightly. Additionally the toe sizing didn’t line up well with the length of my toes, some being too short and others too long (maybe I have weird toes though). Finally, and I would argue more importantly, they look terrible both because of the toe sock design but also because of the tacky graphics plastered on the sock. You will be judged for wearing these. Having said that, if you want to channel your big dad energy on a run, these are the socks for you.
-
-The **Muji Right Angle Rib Stitch Short Socks** were a beacon of minimal design in a sea of overlogo-ed, over branded, garish socks. They have a beautiful, understated style. They look great. However we didn’t find them well suited to warmer weather, and they didn’t stand out in terms of quality or performance. Muji talk about how their socks have a ​“right-angled” design, but in practice the benefit was subtle at best. These socks are rock bottom in terms of pricing. But with this comes some questionable (or at least opaque) manufacturing practices. For reference, Good On You rates Muji as ​“not good enough” in its company directory.
-
-The **Nike Sportswear Essential** socks were much too thick and warm for summer. Our feet remained hot from the moment they were put on and it was a relief to take them off. They also felt wet when feet were particularly sweaty. We did appreciate their retro and relatively minimal styling however. Due to misplacing the label the socks came with, we have been unable to determine the country of origin. Fashion transparency database Good On You rate Nike as ​“it’s a start”.
-
-The **Organic Basics SilverTech Active Ankle Socks** were scratchy feeling and were sheer when worn (I could see my toes through the material), which quickly discounted them. However the branding, design, packaging and presentation were brilliant, and we loved the mission, sustainability and transparency that Organic Basics showed.
-
-The best pair of tennis style socks we tested were the **Organic Basics SilverTech Active Tennis Socks**. They were much more comfortable and soft feeling than the other pairs of tennis style socks we tried. However they were too thick to recommend as a summer sock, and we feel cotton is a poor choice of material for this too. Organic Basics did an amazing job in presenting their brand and mission, which we are big fans of.
-
-The **Smartwool Phd Run** socks are a medium weight sock we tested. They were too warm feeling for hot weather, although they were also very soft and dried quickly when wet. We really didn’t like the design on our pair: a red smartwool logo on the back at the top of the sock, and grey panels on the ankle and toe area really disrupted the otherwise white sock.
-
-The **Swiftwick Aspire One** socks were a good all round pair of socks available in a huge range of cuff lengths. They were fairly light feeling, reassuringly compressive and comfortable, and had relatively restrained styling. The cuff is well designed with not excess material, and kept the sock up. The red ​“L” and ​“R” lettering on each sock is a nice detail. However the Switwick just doesn’t compare in terms of comfort or performance to our running pick, and wasn’t as comfortable as our casual pick.
-
-The **Uniqlo Pile Socks** were some of the thickest in our testing. This gave them very high amounts of cushioning which was pleasant. However their material caused feet to sweat profusely and didn’t let out any of the moisture generated.
-
-**Uniqlo’s Pile Mesh Short Socks** were thick and large fitting. The large fit meant they weren’t particularly comfortable when worn in tighter fitting sneakers. We found them to be quite hot feeling, causing feet to sweat more than usual and making the socks uncomfortable. As with Uniqlo’s other socks, we did like their minimal detailing and their affordable pricing.
-
----
-
-### Post 42
-**r/streetwear** · score=24 · comments=32 · upvote_ratio=0.90 · age=3406d · [permalink](https://reddit.com/r/streetwear/comments/5qpfcr/2017_trends/)
+### Post 37
+**r/streetwear** · score=25 · comments=32 · upvote_ratio=0.92 · age=3406d · [permalink](https://reddit.com/r/streetwear/comments/5qpfcr/2017_trends/)
 
 **2017 trends**
 
@@ -3163,8 +2977,8 @@ Some of 2016 trends were saint pablo merch, dad hats and others. But what can we
 
 ---
 
-### Post 43
-**r/malefashionadvice** · score=23 · comments=17 · upvote_ratio=0.76 · age=4273d · [permalink](https://reddit.com/r/malefashionadvice/comments/2gdnj5/request_comfortable_style_guide_stretchy_and_soft/)
+### Post 38
+**r/malefashionadvice** · score=25 · comments=17 · upvote_ratio=0.77 · age=4273d · [permalink](https://reddit.com/r/malefashionadvice/comments/2gdnj5/request_comfortable_style_guide_stretchy_and_soft/)
 
 **Request: Comfortable style guide (stretchy and soft clothes)**
 
@@ -3468,8 +3282,8 @@ Hanes [Comfortblend Underwear](http://www.hanes.com/clothing/men/underwear-colle
 
 ---
 
-### Post 44
-**r/malefashionadvice** · score=22 · comments=13 · upvote_ratio=0.93 · age=2249d · [permalink](https://reddit.com/r/malefashionadvice/comments/fs3gt7/where_to_buy_fashion_in_colombia_also_applies_for/)
+### Post 39
+**r/malefashionadvice** · score=23 · comments=13 · upvote_ratio=0.96 · age=2249d · [permalink](https://reddit.com/r/malefashionadvice/comments/fs3gt7/where_to_buy_fashion_in_colombia_also_applies_for/)
 
 **Where to buy fashion in Colombia (also applies for some Latin American countries)**
 
@@ -3519,8 +3333,8 @@ Hope this post helps the Colombian and Latinos in the comminity.
 
 ---
 
-### Post 45
-**r/femalefashionadvice** · score=22 · comments=31 · upvote_ratio=0.78 · age=3590d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4uz0xn/college_freshman_visual_wardrobe/)
+### Post 40
+**r/femalefashionadvice** · score=23 · comments=31 · upvote_ratio=0.78 · age=3591d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4uz0xn/college_freshman_visual_wardrobe/)
 
 **College Freshman Visual Wardrobe**
 
@@ -3556,8 +3370,159 @@ Don't hold back! Thanks!
 
 ---
 
-### Post 46
-**r/malefashionadvice** · score=18 · comments=10 · upvote_ratio=0.87 · age=924d · [permalink](https://reddit.com/r/malefashionadvice/comments/17vy3n6/waywt_what_are_you_wearing_today_15_november_2023/)
+### Post 41
+**r/malefashionadvice** · score=21 · comments=13 · upvote_ratio=0.70 · age=2086d · [permalink](https://reddit.com/r/malefashionadvice/comments/ipfdr4/the_best_socks_for_summer_typical_contents_guide/)
+
+**The best socks for summer — Typical Contents guide**
+
+*Preface:*
+
+*This is the latest guide from [Typical Contents](https://www.typicalcontents.com/), the “wirecutter for clothes”. We review categories of clothing to find the best item(s) in that category.*
+
+*This guide focuses on finding the best socks for summer. We tested 20 pairs of socks, all of which were purchased with our own money.*
+
+Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefashionadvice/comments/hllkf4/the_best_boxer_briefs_typical_contents/), [plain t-shirts](https://www.reddit.com/r/malefashionadvice/comments/htzm96/the_best_plain_tshirt_typical_contents/), [low top canvas trainers](https://www.reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/), and [rain jackets](https://www.reddit.com/r/malefashionadvice/comments/iasebi/the_best_rain_jacket_typical_contents/).
+
+***
+
+After researching dozens and testing 20 pairs of socks in a locked-down London heatwave, we found the **Defeet Aireator 5″ D‑Logo (Double Cuff)** to be the best socks for casual use in the summer heat. We also found the **Balega Hidden Comfort** to be the best running socks — regardless of temperature.
+
+# Best for casual summer use
+
+> [**DeFeet Aireator 5” D-Logo Double Cuff**](https://imgur.com/YQghlI0)
+
+> Thin and airy yet substantial and hard wearing. A distinctive texture adds to their technical charm. Made ethically in the USA.
+
+> [$14.99 from Amazon (US)](https://www.amazon.com/gp/product/B01B4N0DOO/)
+
+> [£13.99 from Wiggle (UK)](https://www.wiggle.co.uk/defeet-aireator-d-logo-double-cuff-socksblack)
+
+The **DeFeet Aireator 5″ D‑Logo (Double Cuff)** were thin and airy, yet reassuringly substantial-feeling socks. Their compressive fit and light material kept our feet cool in 30°C+ (86°F+), humid weather. They strike a balance between lightness of material and cushioning, with a more dense material on the underside of the foot. The DeFeet socks were the only light feeling pair of socks that didn’t become sheer when stretched over foot. The texture on the Aireator is peculiar, varying by panel, and has a coarseness and density not seen in other socks we tested. The texture does give them a technical edge that other socks didn’t have, and that may turn off some.
+
+DeFeet are well known in the cycling community, and with those credentials comes a couple of features. They never fall down and are designed for a compressive fit to squeeze inside road cycling shoes. They are also hard wearing. I’ve seen pairs last more than a year with no significant signs of wear and tear, although the black band on our 1 inch model did fade somewhat after a few washes and wears.
+
+The Aireator is available in a wide range of lengths, from 1 to 6 inches, in 1 inch increments. They are available in a dizzying variety of colourways and patterns. Many of these colourways are terrible and kitschy. Highlights include [sushi](https://defeet.com/collections/aireator/products/aireator-6-sushi), [doughnuts](https://defeet.com/collections/aireator/products/aireator-6-doughnut-light-navy-celeste), and [a unicorn on a bike in space](https://defeet.com/collections/cycling-socks/products/aireator-womens-4-unicorn), lowlights include ​“[do epic shit](https://defeet.com/collections/aireator/products/aireator-6-do-epic-shit)”, and ​“[big balls](https://defeet.com/collections/aireator/products/aireator-6-big-balls-double-cuff).” However we strongly advise sticking with the solid options.
+
+It’s hard not to like DeFeet as a company. They were founded in North Carolina in 1992 by Shane Cooper, who remains CEO today. The company is still independent today too. Defeet’s socks are manufactured in their own factory in Hildebran, North Carolina in the US. Their polyester is made from recycled plastic bottles, and they have made efforts to reduce the amount of water their polyester yarn dying process consumes ([more information on their manufacturing and sustainability here](https://defeet.com/apps/help-center/#!hc-manufacturing-sustainability-1)). Their wool is local to the USA and fully traceable. More recently Defeet [published an equality statemen](https://defeet.com/pages/racial-equality)t which, to me, didn’t smack of the corporate non-speak that we’ve come to expect from brands today.
+
+## Downsides
+
+The Aireators aren’t perfect. Their thinness combined with their somewhat course texture means they don’t cope well on runs. 5 kilometre runs or shorter were passable, but longer than that resulted in some blistering — in my case on the inside of my foot. Don’t go running marathons in these.
+
+***
+
+# Best for running
+
+> [**Balega Hidden Comfort**](https://imgur.com/e0204IS)
+
+> No matter how far we ran, and no matter the temperature, the Balega Hidden Comfort excelled. Amazing blister resistance and great cushioning, although a little on the thick side. Made in South Africa.
+
+> [$14 at Amazon (US)](https://www.amazon.com/gp/product/B0016CFGT6)
+
+> [£13 at Wiggle (UK)](https://www.wiggle.co.uk/balega-hidden-comfort-socklets)
+
+The **Balega Hidden Comfort** socks are an internet darling for good reason: They stood above all others as running socks in our testing. No matter how far we ran in them, they exhibited stellar blister resistance and comfort. They were reliable, and durable. I’ve had pairs for upwards of two years — two years of multiple runs and washes per week — and they’re still holding up well, except for some light pilling. If I am getting ready for a run I instinctively reach for the Balegas.
+
+The Balegas are on the thicker side compared to many other socks we tested. So much so that we were initially a little put off. However, anything thinner we tested ended up giving blisters in longer or hotter runs. Although they are thicker, the compromise in thickness is ultimately worth the gain in cushioning and long-term comfort. The material wicked sweat well and dried out quickly after removing your shoes post run.
+
+Balega manufactures their socks in Cape Town, South Africa. Beyond reducing water consumption by ​“[up to 50%](https://balega-socks.implus.com/the-balega-socks-difference)”, Balega does not appear to have made huge efforts in improving its sustainability. It’s also disheartening to see Balega is owned by a big company that is in turn owned by a private equity firm, but it’s hard to argue with a product this good.
+
+***
+
+# What to look for
+
+**Material:** The most important aspect and a defining factor of a sock. For socks worn in the heat, lightness and airiness are desirable. There are a large variety of materials used in socks such as cotton, wool, nylon, polyamide, and elastane among others. Cotten and linen do not perform well in hot, sweaty conditions, get wet easily and take a long time to dry. Given the more technical nature of many of these socks they tend to use synthetic fibres.
+
+**Cushioning:** How much padding separates your foot from the (insole of the) shoe. The level of cushioning is inversely proportional to the thickness of the sock — the lighter the sock material, the less cushioning there is.
+
+**Blister resistance:** A combination of cushioning, texture and density of weave/​material and placement of panels on the sock (if any). This mostly came into play when it came to running, particularly in distances longer than 5 kilometres.
+
+**Sweat wicking:** How well the sock removed perspiration from your foot. A key point of consideration for a pair of summer socks and a couple of other use cases such as wearing boots.
+
+**Time to dry:** How fast the socks will dry if they get wet — mainly with sweat but also when they get washed. Especially relevant in summer.
+
+**Compression:** How compressive or tight fitting the socks are. Striking a balance is hard — too loose and the sock falls down, too tight and it becomes uncomfortable.
+
+**Seams:** Where different panels of the sock attach to one another. These seams can sometimes cause irritation if they are not high quality or are in awkward places where they will be felt on your foot. Particular attention should be paid to the toe box. This wasn’t an issue in most of the socks we tested.
+
+**Origin:** Where the socks are made. Many premium socks are made in developed countries. Cheaper socks tended to be made in Asia. Socks’ origins were more diverse than our other guides.
+
+**Transparency:** How forthcoming the company that makes the socks is about their factory conditions. Being made in a developed country doesn’t automatically mean a factory’s conditions are good, and being made in a developing country doesn’t necessarily mean their conditions are poor. We used Good On You, a fashion brand transparency directory, to augment our research.
+
+**Company history:** Has the brand been bought and sold, or is it independent? If a company has been acquired, who acquired it, and what other companies are in the acquirer’s portfolio? All things equal, preference is given to independent brands.
+
+**Cut/​length:** How high the sock comes up on the leg. We looked at two main cuts: ankle and calf (or ​“crew”) cuts.
+
+**Aesthetics:** Designs, graphics, logos, colours — we hate them all. Strong preference was given to socks with minimal details and available in plain colours.
+
+**Durability:** Socks were worn on many walks of varying length, and on multiple 5 and 10 kilometre runs. They were washed on hot and air dried multiple times.
+
+**Price:** Other than at the very cheap end, there was surprisingly little variation in pricing for mid to high-end socks. Most pairs tested fell between $12 and $20.
+
+**Purpose:** Many socks are created with specific purposes in mind, such as running, cycling, hiking, and so on. We didn’t have preconceived notions about what purpose would work best for summer (casual use or sports use), so we tested a range.
+
+**Availability:** We favoured socks in stock year round, that were part of a permanent collection, and available internationally. Notably a few brands were USA specific and were difficult to acquire outside the States.
+
+***
+
+# How we tested
+
+A lot has been written online about socks, so we started there. 6 subreddits provided most of the recommendations: r/​malefashionadvice ([post 1](https://www.reddit.com/r/malefashionadvice/comments/2lqgue/quality_everyday_socks_to_buy_lots_of/), [2](https://www.reddit.com/r/frugalmalefashion/comments/ae2ck0/best_socks_for_quality/), [3](https://www.reddit.com/r/malefashionadvice/comments/8y041c/your_favorite_for_socks/), [4](https://www.reddit.com/r/malefashionadvice/comments/8k6zb9/what_are_the_best_year_round_socks_to_get/), [5](https://www.reddit.com/r/malefashionadvice/comments/29q0wz/can_we_have_a_giant_thread_on_the_best_brands_for/), [6](https://www.reddit.com/r/malefashionadvice/comments/1biz07/a_guide_to_socks/)), r/​running ([post](https://www.reddit.com/r/running/comments/cp7zzm/running_socks_recommendations/)), r/​advancedrunning ([post](https://www.reddit.com/r/AdvancedRunning/comments/bubpng/best_running_socks_for_long_runs/)), r/​youshouldknow ([post](https://www.reddit.com/r/YouShouldKnow/comments/7f1pcf/ysk_you_should_know_about_merino_wool_socks/)), r/​cycling ([post](https://www.reddit.com/r/cycling/comments/cr50qp/cycling_socks/)), and r/​bicycling ([post 1](https://www.reddit.com/r/bicycling/comments/3erxhk/cycling_socks/), [post 2](https://www.reddit.com/r/bicycling/comments/18el6x/good_cycling_socks/)). We also researched what people were searching for on Google (mostly Nike). From these we compiled a short list of socks we wanted to buy and test. We bought every pair with our own money.
+
+We weren’t sure what type of sock would work well in summer conditions, so we tried a range of different types of socks. That meant trying socks made for a range of different sports and purposes: running, cycling, hiking, etc.
+
+We concentrated on two main cuts of sock, a mid calf (~5 inch) and an ankle cut. We tried to test at least these two from each brand, but that wasn’t always possible.
+
+The socks we tested were worn on long and short walks in the London summer. Temperature varied wildly, but it did include a 35°C (95°F) heat wave! On these long walks, we judged how cool or hot feet felt, how comfortable feet remained over the course of the walk, and if there was any rubbing against the inside of the shoes worn. It should be noted that for the walking tests, socks were mostly worn with sneakers (specifically the Novesta Star Master — runner up in our [best low-top canvas sneakers guide](https://www.typicalcontents.com/articles/the-best-unisex-white-canvas-sneakers-under-80-gbp)).
+
+Socks were also tested for running on short to medium distances of 5 – 15 kilometres. If socks tested well at those distances, they were tested on longer runs of around 20 kilometres. For running, socks were primarily judged first for their blister resistance, secondly for their ability to keep feet feeling cool and thirdly for their ability to dry quickly after becoming wet.
+
+Socks were washed multiple times in hot washes with detergent and fabric softener (probably against manufacturer guidelines, but who has time for that) and air dried.
+
+All socks that were tested were rotated through over the course of two to three months, and continue to be tested today. We will update this guide if anything noteworthy comes up in the future.
+
+***
+
+# The competition
+
+The **Balega Ultralight Crew** socks are part of Balega’s lightest range, and they certainly were light and airy feeling on foot. They were comfortable on the foot, and had decent blister resistance (I actually ran a 5 kilometer personal best in them). Their lightness did make them feel less supportive than other socks, and they exhibited a strange, chemical smell out of the box but that faded after the first wash. Unfortunately, the Balega Ultralight Crew get a failing grade on aesthetics. They are horrendously ugly, with bizarre, pseudo-technical patterns on the foot area. At least these designs are relegated to the foot and remain mostly unseen with sneakers on. Make no mistake, this is a good, lightweight sock. But the sub par looks took them out of the running for us.
+
+The **CDLP Bamboo Socks** came in a beautiful off-white colour and with minimal styling that really appealed to us. The bamboo material maintained a dry feeling even after long walks. Unfortunately however, the socks had an annoying tendency to fall down over time, giving them an untidy look, which was a deal breaker for us.
+
+The **CEP Compression Low Cut Socks 3.0** were unsurprisingly very compressive. They were on the lighter side of socks we tested. They didn’t have enough cushioning for decent length runs, and their blister resistance wasn’t great. They have their logo placed obnoxiously on the top of the (ankle length) sock, meaning half of the logo will peak over your shoe. Interestingly, the socks are manufactured in Germany, the only pair in our testing to originate from there. CEP is a subsidiary of a medical company called Medi, who specialise in compression wear for medical situations.
+
+The **Darn Tough Coolmax Vertex No Show Tab Ultra-Light Cushion** is comparable in many ways to our top pick for best running socks, the Balega Hidden Comfort. They tested nearly as well as our top pick, and cost $1 more. They are thicker than we would have preferred in a sock for use in the heat, especially considering they are marketed as ​“ultra-light”. All that aside, they were very comfortable, quite compressive (in a reassuring way), well made, and dried quickly. If the Balega Hidden Comfort socks are out of stock, consider these instead.
+
+**Darn Tough’s Element Crew Light Cushion** were some of the hardest socks in our shortlist to track down in Europe, being sold out almost everywhere. We found them thick for ​“light” socks, overly so for summer wear. They were thick enough that they could cause issue in some shoes, particularly tighter fitting sneakers. We liked their retro tennis sock styling though
+
+The **DeFeet Aireater 1″ Speede Sock** was originally one of our top picks, being the lower cut cousin of our top pick. We later discovered that the availability of this model was poor in some areas. Additionally DeFeet do not appear to be offering this model in solid colourways anymore. For these reasons we removed it as a pick.
+
+The **Feetures Elite Ultra Light Running Sock – No Show Tab** were incredibly tight fitting, especially considering we bought the large size, and when they come out of a wash you may think they will never fit on your feet again. But when you do squeeze your pins into these socks you’ll be greeted by one of the lightest socks in our testing. They are so light that every crevice and seam in your shoe will be felt. This means they offer essentially zero cushioning and blister resistance. They also had a frilly tab around the ankle opening which is meant to be used as a tab to pull on and off the socks but ends up making them feel akin to a little girl’s socks.
+
+The **Icebreaker Multisport Ultra Light Micro Socks** were not available in white, which was a bit of a downer to start on. They are an extremely light and airy feeling sock that wicks sweat and dries very quickly. They did fit large, and we would advise sizing down (I am a UK10 and bought a large, but would advise a medium). In fact they are so light that I could plainly see my toes through the material when I wore the socks! This lack of material meant the cushioning left a lot to be desired, and worried us in regards to durability (although they have had no issues in our testing to date).
+
+Alongside our running pick, the **Inijiji Ultra Run No-Show** are another darling of internet fitness communities. For those not in the know, they are toe socks, meaning each of your individual toes are wrapped in material, like a glove for your feet. This is said to prevent you from getting blisters. Personally I found the sensation of toe socks off-putting and strange. The sock material was high quality, with good blister resistance on par with our top running pick. The padding was good and the sock has a somewhat compressive feeling that was reassuring and supportive. Putting on the Inijijis was fiddly, and when taking them off I thought I was going to rip my toes off as they gripped my toes tightly. Additionally the toe sizing didn’t line up well with the length of my toes, some being too short and others too long (maybe I have weird toes though). Finally, and I would argue more importantly, they look terrible both because of the toe sock design but also because of the tacky graphics plastered on the sock. You will be judged for wearing these. Having said that, if you want to channel your big dad energy on a run, these are the socks for you.
+
+The **Muji Right Angle Rib Stitch Short Socks** were a beacon of minimal design in a sea of overlogo-ed, over branded, garish socks. They have a beautiful, understated style. They look great. However we didn’t find them well suited to warmer weather, and they didn’t stand out in terms of quality or performance. Muji talk about how their socks have a ​“right-angled” design, but in practice the benefit was subtle at best. These socks are rock bottom in terms of pricing. But with this comes some questionable (or at least opaque) manufacturing practices. For reference, Good On You rates Muji as ​“not good enough” in its company directory.
+
+The **Nike Sportswear Essential** socks were much too thick and warm for summer. Our feet remained hot from the moment they were put on and it was a relief to take them off. They also felt wet when feet were particularly sweaty. We did appreciate their retro and relatively minimal styling however. Due to misplacing the label the socks came with, we have been unable to determine the country of origin. Fashion transparency database Good On You rate Nike as ​“it’s a start”.
+
+The **Organic Basics SilverTech Active Ankle Socks** were scratchy feeling and were sheer when worn (I could see my toes through the material), which quickly discounted them. However the branding, design, packaging and presentation were brilliant, and we loved the mission, sustainability and transparency that Organic Basics showed.
+
+The best pair of tennis style socks we tested were the **Organic Basics SilverTech Active Tennis Socks**. They were much more comfortable and soft feeling than the other pairs of tennis style socks we tried. However they were too thick to recommend as a summer sock, and we feel cotton is a poor choice of material for this too. Organic Basics did an amazing job in presenting their brand and mission, which we are big fans of.
+
+The **Smartwool Phd Run** socks are a medium weight sock we tested. They were too warm feeling for hot weather, although they were also very soft and dried quickly when wet. We really didn’t like the design on our pair: a red smartwool logo on the back at the top of the sock, and grey panels on the ankle and toe area really disrupted the otherwise white sock.
+
+The **Swiftwick Aspire One** socks were a good all round pair of socks available in a huge range of cuff lengths. They were fairly light feeling, reassuringly compressive and comfortable, and had relatively restrained styling. The cuff is well designed with not excess material, and kept the sock up. The red ​“L” and ​“R” lettering on each sock is a nice detail. However the Switwick just doesn’t compare in terms of comfort or performance to our running pick, and wasn’t as comfortable as our casual pick.
+
+The **Uniqlo Pile Socks** were some of the thickest in our testing. This gave them very high amounts of cushioning which was pleasant. However their material caused feet to sweat profusely and didn’t let out any of the moisture generated.
+
+**Uniqlo’s Pile Mesh Short Socks** were thick and large fitting. The large fit meant they weren’t particularly comfortable when worn in tighter fitting sneakers. We found them to be quite hot feeling, causing feet to sweat more than usual and making the socks uncomfortable. As with Uniqlo’s other socks, we did like their minimal detailing and their affordable pricing.
+
+---
+
+### Post 42
+**r/malefashionadvice** · score=20 · comments=10 · upvote_ratio=0.88 · age=924d · [permalink](https://reddit.com/r/malefashionadvice/comments/17vy3n6/waywt_what_are_you_wearing_today_15_november_2023/)
 
 **WAYWT (What Are You Wearing Today?) - 15 November 2023**
 
@@ -3583,8 +3548,8 @@ Want to know more tips and tricks? Read the guide [here](http://www.reddit.com/r
 
 ---
 
-### Post 47
-**r/streetwear** · score=16 · comments=47 · upvote_ratio=0.81 · age=4065d · [permalink](https://reddit.com/r/streetwear/comments/325o6x/am_i_a_fuccboi/)
+### Post 43
+**r/streetwear** · score=15 · comments=47 · upvote_ratio=0.81 · age=4065d · [permalink](https://reddit.com/r/streetwear/comments/325o6x/am_i_a_fuccboi/)
 
 **am i a fuccboi?**
 
@@ -3600,8 +3565,8 @@ i usually wear DC and such tshirt brands. opinions pls.
 
 ---
 
-### Post 48
-**r/femalefashionadvice** · score=16 · comments=17 · upvote_ratio=0.78 · age=4469d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1zdnh2/grown_up_gothpunk/)
+### Post 44
+**r/femalefashionadvice** · score=15 · comments=17 · upvote_ratio=0.77 · age=4469d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1zdnh2/grown_up_gothpunk/)
 
 **Grown up Goth/Punk?**
 
@@ -3613,8 +3578,8 @@ I saw [this thread] (http://www.reddit.com/r/femalefashionadvice/comments/1vuadc
 
 ---
 
-### Post 49
-**r/malefashionadvice** · score=12 · comments=16 · upvote_ratio=0.88 · age=5622d · [permalink](https://reddit.com/r/malefashionadvice/comments/ew207/how_does_mfa_wash_their_clothes/)
+### Post 45
+**r/malefashionadvice** · score=11 · comments=16 · upvote_ratio=0.87 · age=5622d · [permalink](https://reddit.com/r/malefashionadvice/comments/ew207/how_does_mfa_wash_their_clothes/)
 
 **How does MFA wash their clothes?**
 
@@ -3642,8 +3607,8 @@ That's pretty much me, how does everyone else do it? Hints on keeping my dark sh
 
 ---
 
-### Post 50
-**r/femalefashionadvice** · score=8 · comments=10 · upvote_ratio=0.85 · age=4896d · [permalink](https://reddit.com/r/femalefashionadvice/comments/15owye/im_a_girl_but_i_dont_like_wearing_heels_whats_a/)
+### Post 46
+**r/femalefashionadvice** · score=11 · comments=10 · upvote_ratio=0.93 · age=4896d · [permalink](https://reddit.com/r/femalefashionadvice/comments/15owye/im_a_girl_but_i_dont_like_wearing_heels_whats_a/)
 
 **I'm a girl, but I don't like wearing heels. What's a nice alternative to make my footwear more elegant and feminine?**
 
@@ -3653,8 +3618,17 @@ If someone could just recommend me a certain style of shoe, I'd be really gratef
 
 ---
 
-### Post 51
-**r/streetwear** · score=7 · comments=7 · upvote_ratio=0.77 · age=3868d · [permalink](https://reddit.com/r/streetwear/comments/3pzxoz/discussion_big_guy_who_has_and_still_loosing/)
+### Post 47
+**r/malefashionadvice** · score=8 · comments=15 · upvote_ratio=0.73 · age=3435d · [permalink](https://reddit.com/r/malefashionadvice/comments/5l7ce4/what_are_you_wearing_for_new_years_eve/)
+
+**What Are You Wearing For New Year's Eve?**
+
+I'm trying to get ideas for finding a good outfit for a New Year's Eve party and was wondering what you guys plan on wearing.
+
+---
+
+### Post 48
+**r/streetwear** · score=7 · comments=7 · upvote_ratio=0.77 · age=3869d · [permalink](https://reddit.com/r/streetwear/comments/3pzxoz/discussion_big_guy_who_has_and_still_loosing/)
 
 **[Discussion] Big guy (who has and still loosing weight) wants to start dressing better**
 
@@ -3699,8 +3673,8 @@ Also, i live in florida where it is really hot so i barely wear jackets but i do
 
 ---
 
-### Post 52
-**r/malefashionadvice** · score=6 · comments=3 · upvote_ratio=0.87 · age=533d · [permalink](https://reddit.com/r/malefashionadvice/comments/1hawl3l/creating_a_new_smart_casualformal_wardrobe_and/)
+### Post 49
+**r/malefashionadvice** · score=4 · comments=3 · upvote_ratio=0.75 · age=533d · [permalink](https://reddit.com/r/malefashionadvice/comments/1hawl3l/creating_a_new_smart_casualformal_wardrobe_and/)
 
 **Creating a new smart casual>formal wardrobe and don’t want any redundancies on the shoes I pick.**
 
@@ -3747,17 +3721,8 @@ Do these shoes cover all my bases outside of sandals and sneakers?
 
 ---
 
-### Post 53
-**r/malefashionadvice** · score=6 · comments=15 · upvote_ratio=0.67 · age=3435d · [permalink](https://reddit.com/r/malefashionadvice/comments/5l7ce4/what_are_you_wearing_for_new_years_eve/)
-
-**What Are You Wearing For New Year's Eve?**
-
-I'm trying to get ideas for finding a good outfit for a New Year's Eve party and was wondering what you guys plan on wearing.
-
----
-
-### Post 54
-**r/malefashionadvice** · score=6 · comments=10 · upvote_ratio=0.69 · age=4439d · [permalink](https://reddit.com/r/malefashionadvice/comments/21xtwh/going_to_iceland_i_want_mfas_take_on_gear/)
+### Post 50
+**r/malefashionadvice** · score=4 · comments=10 · upvote_ratio=0.63 · age=4439d · [permalink](https://reddit.com/r/malefashionadvice/comments/21xtwh/going_to_iceland_i_want_mfas_take_on_gear/)
 
 **Going to Iceland, I want MFA's take on gear!**
 
@@ -3771,8 +3736,8 @@ I suspect I will need all layers of clothing (socks, pants, underpants?, underwe
 
 ---
 
-### Post 55
-**r/malefashionadvice** · score=5 · comments=3 · upvote_ratio=0.78 · age=4076d · [permalink](https://reddit.com/r/malefashionadvice/comments/30tsvu/building_a_basic_wardrobe_how_far_i_came_why_i/)
+### Post 51
+**r/malefashionadvice** · score=4 · comments=3 · upvote_ratio=0.71 · age=4076d · [permalink](https://reddit.com/r/malefashionadvice/comments/30tsvu/building_a_basic_wardrobe_how_far_i_came_why_i/)
 
 **Building a basic wardrobe: how far i came, why i failed and how to improve.**
 
@@ -3802,16 +3767,7 @@ My questions are:
 
 ---
 
-### Post 56
-**r/malefashionadvice** · score=4 · comments=10 · upvote_ratio=0.62 · age=3669d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ip0li/i_recently_read_some_advice_that_left_me_thinking/)
-
-**I recently read some advice that left me thinking. Is it better to spend 3x the money on one pair of jeans, or the same amount of money for three cheaper pairs of jeans? And etc.**
-
-Just got me wondering about my shopping habits, not only regarding jeans, but basically all the clothes I buy. Barring maybe tshirts and socks. 
-
----
-
-### Post 57
+### Post 52
 **r/malefashionadvice** · score=3 · comments=22 · upvote_ratio=0.64 · age=5040d · [permalink](https://reddit.com/r/malefashionadvice/comments/xwm9l/what_first_impressions_does_my_appearance_conjure/)
 
 **What first impressions does my appearance conjure?**
@@ -3830,7 +3786,16 @@ Thanks in advance. :)
 
 ---
 
-### Post 58
+### Post 53
+**r/malefashionadvice** · score=3 · comments=10 · upvote_ratio=0.58 · age=3669d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ip0li/i_recently_read_some_advice_that_left_me_thinking/)
+
+**I recently read some advice that left me thinking. Is it better to spend 3x the money on one pair of jeans, or the same amount of money for three cheaper pairs of jeans? And etc.**
+
+Just got me wondering about my shopping habits, not only regarding jeans, but basically all the clothes I buy. Barring maybe tshirts and socks. 
+
+---
+
+### Post 54
 **r/malefashionadvice** · score=3 · comments=12 · upvote_ratio=1.00 · age=5096d · [permalink](https://reddit.com/r/malefashionadvice/comments/uzeo0/trying_to_complete_precollege_shopping/)
 
 **Trying to complete pre-college Shopping**
@@ -3871,7 +3836,7 @@ What am I missing? Do you guys have any specific recommendations?
 
 ---
 
-### Post 59
+### Post 55
 **r/malefashionadvice** · score=3 · comments=7 · upvote_ratio=0.80 · age=3977d · [permalink](https://reddit.com/r/malefashionadvice/comments/3ci7sa/washington_dc_wardrobe_questions/)
 
 **Washington DC Wardrobe Questions**
@@ -3951,7 +3916,7 @@ So yeah that's what I'm planning on getting, I also have a lot of sweatpants and
 
 ---
 
-### Post 60
+### Post 56
 **r/malefashionadvice** · score=3 · comments=3 · upvote_ratio=1.00 · age=5061d · [permalink](https://reddit.com/r/malefashionadvice/comments/wsbdp/polo_collar_permacrease/)
 
 **Polo collar perma-crease**
@@ -3962,7 +3927,83 @@ I have stopped using my dryer on anything but socks, undies and Tshirts, so hope
 
 ---
 
-### Post 61
+### Post 57
+**r/femalefashionadvice** · score=3 · comments=7 · upvote_ratio=0.55 · age=4205d · [permalink](https://reddit.com/r/femalefashionadvice/comments/2n1iyk/trying_to_tailor_my_wardrobe_into_a_style_dont/)
+
+**Trying to tailor my wardrobe into a 'style'; Don't know if my dream styles would suit me/my body type. First time poster.**
+
+Hello everyone! This will probably be a big post as I'm on the verbose side; pologies.
+
+I'm 23, graduating college this year (film acting, but I get to do all the other jobs too), and in the last year and a half or so I've become incredibly interested in cultivating my own style, and a wardrobe to match. I haven't cared about my appearance for a long time, other than 'is this clean' 'is this ripped' 'oh I like this specific outfit, let me wear it for weeks on end' (that last one was common for me from 13-15, and occasionally now as well)
+
+Unfortunately, I'm pretty lazy. I was a bit lazy before but in 2011 I had knee surgery and was limited to lounging about in bed doing nothing for about two weeks, and since then if I don't actively make myself do something I will laze around like a cat. As such, I'm pretty simple in the hair and makeup and clothing care departments.
+
+Makeup: I rarely wear makeup on a day-to-day. Reason: I like that extra 5-10-15 mins of sleep/internetting/not putting on makeup. I also like the people I interact with thinking of my blank face as my 'normal' face, so that any time I do put makeup on it it becomes an adding. I've had friends who wear makeup all the time, and the few days they go completely without they get a lot of comments of "Are you sick? You look different."
+
+Makeup I do wear: eyeliner, occasionally mascara, occasionally eye shadow, lipstick, occasionally lipgloss (usually over a matte lip color; I like mixing), rarely perfume, (almost) never nail polish (I don't enjoy it). I wear foundation sometimes to help with a character for a film shoot, but I don't wear it often and I don't really know what I'm doing with it. I usually apply my eyeshadow with my fingertips, as I like a smokey look (and that's really the only look I can successfully complete). Eyeliner: I line the top lids, right at the wet line (is that what it's called? Underneath the lashes) and also above the lashes, I have a teeeeeensy wing, and will line at the wet line halfway along my bottom lids. I don't have any lip liner but I really ought to get some as I have had problems with colour bleeding. I like the idea of a signature scent but I work at Starbucks and know several people with sensitivity to scents, so oftentimes I feel it would be too much hassle.
+
+Hair: I keep it down maybe one or two days a week, and really only after I've washed it. It's fine, and thick, and getting long (hitting my shoulder blades at least) and it flies into my hair if not held back. Or, I'll start playing with it, and it'll get dirty faster and look not very nice. My favourite hairstyles are: pulled half up, in a mini ponytail or a clip; one big clip holding all of it up in the back; the [Adele side bun](http://media-cache-ak0.pinimg.com/736x/f5/25/33/f525337baba0caf6f062a54a07a569d6.jpg), though I haven't worn that one for a while as it takes a bit of time, especially now that I'm using a doughnut sponge instead of a sock; side pony, especially when braided; [messy braided pigtails](http://media-cache-ak0.pinimg.com/736x/9d/f0/bf/9df0bf492be09f4b1f60c1732f50a579.jpg); and I've never done it yet but the [Gibson tuck](http://www.saralynnpaige.com/style/simple-gibson-tuck/) looks like it'd suit me super well. I like my hair parted to my left side, directly above the arch of my eyebrow or deeper. If my hair is pulled all the way back I feel like I look like my sister, and while she's a lovely gal she's not exactly my style inspiration haha.
+
+Clothing Care: Wash, dry, and fold/hang up. This is the first year where I've had a large enough closet to almost hang everything up, which is honestly what I prefer as it's faster. As I said, I'm extremely lazy. I have a few wool blend/beaded fancy shirts that I wash and then lay flat on a towel to dry, as my mum taught me. But she's not into high fashion or extreme garment care, so other than that I didn't learn a lot from her (sorting colours, yes, I know that, but I wash everything in cold and have hardly any whites/creams that could get ruined, so I've been washing all my clothes together for a few years now, with no mishaps).
+
+My lifestyle at the moment:
+
+Currently I'm going to school, as I said, and I work full-time at Starbucks as a barista/shift supervisor. School this year is basically a field placement, where I earn credits for writing scripts and shooting films. My career after school will continue like this, with more auditions (for theatre as well as film). Starbucks dress code: white or black top with a polo collar; black or tan pants or skirt with footed tights; black or tan shoes, no open toes, no denim or similar fabric. Hair pulled back and off the shoulders. Recently, the dress code changed, allowing for ties and neck scarves/kerchiefs, which I'm open to exploring.
+
+**My Dream Styles**
+
+One of the biggest things for me is comfort. I like to wear things that I can do stuff in, I don't like being too constricted or too loose.
+
+My first ideal style would be a [casual dandy](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fmedia-cache-ec0.pinimg.com%2F236x%2Fe0%2F49%2F55%2Fe04955abd0c9931ce46d8fba9d3c4917.jpg&imgrefurl=http%3A%2F%2Fwww.pinterest.com%2Fstjamesinfirm%2Fandrogyny-the-female-dandy%2F&h=354&w=236&tbnid=fD310GC7KPXAoM%3A&zoom=1&docid=ERhmUz7m8Wu5xM&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CCUQMygIMAg&iact=rc&uact=3&dur=460&page=1&start=0&ndsp=20). I love leather jackets like [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fi.ebayimg.com%2F00%2Fs%2FNjAwWDYwMA%253D%253D%2Fz%2F2wwAAMXQ8odRHv-z%2F%2524T2eC16NHJHYE9nzpcwejBRHv-ysiJw~~60_35.JPG&imgrefurl=http%3A%2F%2Fwww.ebay.com%2Fitm%2FKT-04-Korea-Mens-Leather-Jackets-Casual-Slim-Fitted-Dandy-Stylish-Fashion-3clr-%2F181081882196&h=300&w=300&tbnid=HkObxLWZROt19M%3A&zoom=1&docid=yNnUzQ6YzCrfpM&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CC8QMygSMBI&iact=rc&uact=3&dur=1911&page=1&start=0&ndsp=20) and I've always wanted to pull of [vests like this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fi.ebayimg.com%2F00%2Fs%2FNjAwWDYwMA%253D%253D%2Fz%2FXnYAAOxyn~pRz-P~%2F%2524T2eC16V%2C!ygE9s7HI7KkBRz-P-cFIQ~~60_35.JPG&imgrefurl=http%3A%2F%2Fwww.ebay.com%2Fitm%2FVE30-Korea-Mans-Casual-Slim-Line-Vest-Dandy-Fashion-suit-vests-3Color-%2F170879384784&h=300&w=300&tbnid=ZFH7tscKY4w6YM%3A&zoom=1&docid=rles_9NkLTT9-M&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CCkQMygMMAw&iact=rc&uact=3&dur=539&page=1&start=0&ndsp=20), with a tie. A sweatervest for that last ensemble is something I'd also really like.
+
+I'd wear tops like that with a wider-leg trouser, as I don't like skinnies (occasionally bootcuts work for me, it really depends on the style). Oxford flats and v. small heeled ankle boots is something I want to get more into with this style. This style could also be casual-ed down with dark cords, jeans, or less fitted tops (like newsboy style). I don't currently have much that would fit this style; a pair of dark brown cords and a Walmart blazer, off the rack, would be about it I think.
+
+The other style I like is on the other end of the spectrum, haha. I guess I'd describe it as femme-comfy-cute-adorable. I've been trying to find pictures but they're difficult to come by. One of my favourite outfits in this sort of style is a skirt in a floral pattern like [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fstaging.aforarcade.com%2Fimage%2Fcache%2Fdata%2FStay%252520Gold%2FWatercolour%252520Floral%252520Skirt%252520in%252520Aqua%2525204-700x1000.jpg&imgrefurl=http%3A%2F%2Fstaging.aforarcade.com%2Fwomen%2Findex.php%3Froute%3Dproduct%2Fproduct%26product_id%3D94&h=1000&w=700&tbnid=Z919IqJPdCLNkM%3A&zoom=1&docid=EpOt7BcZ7y9GSM&ei=UM5vVKHwAvSPsQT7j4LADg&tbm=isch&ved=0CGMQMyg8MDw&iact=rc&uact=3&dur=1214&page=2&start=32&ndsp=35) but cream-pale yellow-pale pink instead of blue, and longer (to my knees), with a long sleeves deep v neck top that's similar to [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fmedia-cache-ec0.pinimg.com%2F236x%2F33%2F87%2F28%2F338728dac4346fc9f5a0363ceb6c9242.jpg&imgrefurl=http%3A%2F%2Fwww.pinterest.com%2Fstoffenkatleen%2Fdamesblouses%2F&h=314&w=236&tbnid=wJQsFL3_AQBRfM%3A&zoom=1&docid=XJ2Mv3G7ONeYTM&ei=ds9vVNL0I4fmsASc6YCgCw&tbm=isch&ved=0CCAQMygBMAE&iact=rc&uact=3&dur=531&page=1&start=0&ndsp=26) but not as tight, and longer (it fits like a v short dress on me), with coloured tights, usually in a grey or blueish grey, and shoes that look a whole lot like [these](http://galleryplus.ebayimg.com/ws/web/181389278736_1_0_1/1000x1000.jpg) without being that high. For clothes in this style, I have a lot more tops and several skirts, that I haven't been wearing as last year I gained quite a bit of weight and they haven't been fitting as well. I wear the tops with jeans/other pants.
+
+**My Measurements**
+
+I'm 5'3", 215lbs
+37.6' underbust (on rib cage; that's the underbust, right)
+54" bust (I have large and long breasts haha)
+35" waist
+44" hips, at the hip exactly
+49.5" round the butt
+29.5" round the thigh
+My feet are a 7Wide in womens, usually. I don't buy shoes often so remembering that is difficult haha.
+
+Colouring: I've been researching my colouring, I've read almost all of into-mind and I've read that post that was on here about your seasons colouring. My eyes are brown, my hair is darkish brown with red and gold highlights in the sun, my skin has a warm tinge to it, I think (I tan easily and go golden brown like a marshmallow. My cheeks and face is usually a bit red/pink; I think I have a touch of rosacea).
+
+This is a conundrum for me as my favourite lipstick colour is cool Red Red Red. I think it looks good on me, but I don't know; my colouring says that a warmer red should suit me better.
+
+Inspired by a post on into-mind I made a palette of my favourite colours for a wardrobe. This was only a month ago or so that I made this, and as such haven't bought any new clothes (so if my favourite colours would really clash with my own body colours, or with my dream styles, lemme know c: )
+
+Base: [blue](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fimg3.findthebest.com%2Fsites%2Fdefault%2Ffiles%2F2307%2Fmedia%2Fimages%2Ft2%2FRoyal_Blue_2_1395416.png&imgrefurl=http%3A%2F%2Fcolors.findthebest.com%2Fcompare%2F390-984%2FTrue-Blue-vs-Royal-Blue-2&h=280&w=280&tbnid=PITn0zbLiQ5lkM%3A&zoom=1&docid=UZyVcnMete4DHM&ei=vMpvVMLMAo_IsQTm04HYCQ&tbm=isch&ved=0CDYQMygGMAY&iact=rc&uact=3&dur=399&page=1&start=0&ndsp=18) (I have two shirts in this blue and I love wearing it), orange-tan [1](http://media-cache-ec0.pinimg.com/236x/b8/89/57/b88957c648f5f00f6f1726a605ab1f80.jpg) [2](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fcms.ipressroom.com.s3.amazonaws.com%2F18%2Ffiles%2F20128%2F50538822fc96aa6707000c5d_Fall_Look_25%2FFall_Look_25_bc86846e-e7e6-49b1-bd64-5335db60a14c-prv.jpg&imgrefurl=http%3A%2F%2Fpressroom.target.com%2Fmultimedia%2Ffall-home-2012-look-book&h=357&w=488&tbnid=-9BPnAbHc7bAPM%3A&zoom=1&docid=Fo6iFeidc3oufM&ei=WcpvVNPzLeLCsAT6yYDYBw&tbm=isch&ved=0CCAQMygFMAU&iact=rc&uact=3&dur=1320&page=1&start=0&ndsp=20) [3](http://cdn.shopify.com/s/files/1/0248/8200/products/Front_72789cb9-e321-4396-a09d-10a7448d7f13_1024x1024.jpg?v=1396899798), and [dark brown](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.wampstore.com%2Fstore%2Fimage%2Fcache%2Fdata%2FWamp%2FProducts%2FVallejo%2FGerman%252520cam%252520Medium%252520Brown-900x900.jpg&imgrefurl=http%3A%2F%2Fwww.wampstore.com%2Fstore%2FVallejo-Panzer-series-german-cam-medium-brown&h=900&w=900&tbnid=v2jA2LkYX22YxM%3A&zoom=1&docid=OfU0sUywqmTqkM&ei=9MtvVOrxOsy0sAS83oHoCQ&tbm=isch&ved=0CDAQMygAMAA&iact=rc&uact=3&dur=983&page=1&start=0&ndsp=22)
+
+Neutral colours would be black and [cream](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.colorcombos.com%2Fimages%2Fcolors%2FFFFFCC.png&imgrefurl=http%3A%2F%2Fwww.colorcombos.com%2Ftags%2Fcolors%2Fcream&h=480&w=480&tbnid=SXbS5g-vOBqtJM%3A&zoom=1&docid=WIphVk6au4nNzM&ei=KMtvVIZMjI2xBOOIgOAK&tbm=isch&ved=0CDAQMygAMAA&iact=rc&uact=3&dur=385&page=1&start=0&ndsp=18)
+
+Accent colours would be [dark grey](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.jobsitesupply.com%2Fimg%2Fcolors%2Fchar100_detail.jpg&imgrefurl=http%3A%2F%2Fwww.jobsitesupply.com%2Fdecorative-tools.php&h=330&w=330&tbnid=6nY3fhW03rEXDM%3A&zoom=1&docid=AvRHdrS_7UAdfM&ei=PMtvVO-COI_LsATU9YCADA&tbm=isch&ved=0CB0QMygCMAI&iact=rc&uact=3&dur=2145&page=1&start=0&ndsp=23), [silver](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fjonberrydesign.net%2Fs%2FSilver_iPadAir_iOS7.png&imgrefurl=http%3A%2F%2Fwww.playbuzz.com%2Fbryantc10%2Fwhich-of-the-titans-are-you&h=2448&w=2448&tbnid=Di3hYtyg3yTtyM%3A&zoom=1&docid=9y4SEtnMUF9trM&ei=bstvVPrfCq-IsQSpw4CgCw&tbm=isch&ved=0CDMQMygDMAM&iact=rc&uact=3&dur=1813&page=1&start=0&ndsp=18), [red](http://www.google.ca/imgres?imgurl=http%3A%2F%2Frlv.zcache.com%2Fdark_maroon_red_solid_trend_color_blank_background_clock-r1a293f9a8d6f4649ab41822fe01404d1_fup1y_8byvr_512.jpg&imgrefurl=http%3A%2F%2Fwww.zazzle.com%2Fmaroon%2Bred%2Bclocks&h=512&w=512&tbnid=JsWMogNMOniSUM%3A&zoom=1&docid=HZgZTbO_zlR4PM&ei=jstvVPnQJpHIsQTN_IIg&tbm=isch&ved=0CCAQMygFMAU&iact=rc&uact=3&dur=1525&page=1&start=0&ndsp=17), and [light blue](http://www.google.ca/imgres?imgurl=http%3A%2F%2Flib.store.yahoo.net%2Flib%2Fnewtoto%2Fetamine-pale-blue-blue-sheer-fabric-solid-color.jpg&imgrefurl=http%3A%2F%2Fwww.totofabrics.com%2Fetamine-pale-blue-blue-sheer-fabric-val.html&h=509&w=700&tbnid=J5_OwFhymEIobM%3A&zoom=1&docid=edv4DH-rayCUXM&ei=VctvVMGxL-X9sATGlIHoBA&tbm=isch&ved=0CCIQMygHMAc&iact=rc&uact=3&dur=497&page=1&start=0&ndsp=25). I picked light blue mainly cause I thought it would be a good lighter colour that would match the other ones I'd picked.
+
+One of my blue shirts is a cowl neck sweater-shirt similar to [this](http://g.nordstromimage.com/imagegallery/store/product/Gigantic/13/_5976293.jpg). It's long but does not look like a dress on me, and it has short sleeves.
+
+I hate necks that are too tight. For tshirts, v-necks, scoop necks, and boat necks are what I like. My sweaters are usually cowl like that last image or a button/zip up that I can adjust to my preferred length. I don't usually worry about showing a bit of cleavage, as I tend to show cleavage in a turtleneck. :P I also prefer zips/buttoned longsleeves over pull overs as with the former I don't need to worry about mussing up my hair or fussing with my glasses. I do have on darker-grey wool-mix pullover sweater with a cowl neck that I just LOVE. It's so soft.
+
+For shoes, I do like boots and wedges, and shoes with a slight heel for day wear, if I'm not going with flat shoes. I like non-dangerous heels for when I'm feeling a bit fancier (I have a pair like [this](http://bestdelegate.com/wp-content/uploads/2012/02/China_OEM_High_heel_shoes2011341612072.jpg) that I hardly ever wear because that curve up at the toe!!! I've almost fallen so many times!!! And I like walking in heels normally!!). Typical flats I dislike as I find they fall off too easily on me.
+
+I love POCKETS. I have two purses, one a classic black leather [purse](http://indulgy.ccio.co/04/rE/p4/417vBy2BnFbL.jpg) (but decidedly nicer than that thing) that used to be my grandmother's. I have another one that is a bit larger that has 'Paris' and Eiffel towers stamped on it. I like the look of the black purse more, definitely, but the Paris one is a little bit larger, so I've been using it more since this summer. Ideally I would like a purse to have more than one pocket/side to it, and be able to fit my wallet, phone, keys, pen, small journal, small waterbottle, and some tampons and pads, and not much else. If a purse has room after that I'll end up throwing other random crap into it that just takes up wayyy too much space; I'm a bit of a hoarder.
+
+I've said a few times above that I have shirts that would almost be dresses. For me, though, I'm built like a snowman, and if I were to wear these shirts as dresses I would be showing a bit of underbum. It's aight though as I like longer shirts; I have one wide black belt that I sometimes wear with them, that I cinch at the waist.
+
+I like higher-waisted pants, as well, or rather, pants that actually fit at my waist and not at the top of my bum. As my breasts are v big my waist is rather close to where they end, even though I'm a bit longer in torso. I like my pants to be a bit longer as well, well over my ankle, almost (or actually) brushing the floor.
+
+Most of my shopping I do and have done at Value Village as I'm cheap, haha. I also don't enjoy shopping for too long. Taking off and putting on clothing over and over in rapid succession tires me out and bores me. I like books.
+
+I took some bad photos of me wearing my Red Red lipstick. I was trying to catch the natural light but by the time I got off work it was all but gone. Such is Canada. [Glasses](http://i119.photobucket.com/albums/o131/gigglespaz/IMG_20141121_165156.jpg) [No glasses](http://i119.photobucket.com/albums/o131/gigglespaz/IMG_20141121_165253.jpg)
+
+I think this is everything I wanted to ask you cats. I'm sorry it's so lengthy! I hope I gave enough information so that this is a usable post. And I hope everyone has a lovely weekend and a wonderful turkey day if you're eating turkey. :D
+
+---
+
+### Post 58
 **r/streetwear** · score=2 · comments=4 · upvote_ratio=0.75 · age=3758d · [permalink](https://reddit.com/r/streetwear/comments/45bh2u/is_it_weird_to_wear_the_same_jacket_pants_two/)
 
 **Is it weird to wear the same jacket & pants two days in a row?**
@@ -3977,7 +4018,7 @@ Is this weird..?
 
 ---
 
-### Post 62
+### Post 59
 **r/malefashionadvice** · score=2 · comments=0 · upvote_ratio=0.63 · age=4246d · [permalink](https://reddit.com/r/malefashionadvice/comments/2izq99/looking_for_2_things_high_quality_wool_socks_and/)
 
 **Looking for 2 things high quality wool socks and a high quality tshirt under $30**
@@ -3986,7 +4027,7 @@ I'm looking for good fair isle or other patterned socks under or around $20 and 
 
 ---
 
-### Post 63
+### Post 60
 **r/malefashionadvice** · score=2 · comments=9 · upvote_ratio=0.76 · age=4229d · [permalink](https://reddit.com/r/malefashionadvice/comments/2kkmxt/i_won_a_110_gift_card_for_merrellcom_but_dont/)
 
 **I won a $110 gift card for Merrell.com but don't know what to get..**
@@ -4021,7 +4062,7 @@ Outerwear:
 
 ---
 
-### Post 64
+### Post 61
 **r/malefashionadvice** · score=2 · comments=11 · upvote_ratio=0.75 · age=5185d · [permalink](https://reddit.com/r/malefashionadvice/comments/r00yj/casual_summer_shoes_with_socks/)
 
 **Casual summer shoes with socks**
@@ -4040,8 +4081,8 @@ Thanks guys.
 
 ---
 
-### Post 65
-**r/malefashionadvice** · score=2 · comments=4 · upvote_ratio=0.63 · age=4386d · [permalink](https://reddit.com/r/malefashionadvice/comments/26ctj2/i_live_in_vegas_and_its_almost_summer_i_know/)
+### Post 62
+**r/malefashionadvice** · score=2 · comments=4 · upvote_ratio=0.60 · age=4387d · [permalink](https://reddit.com/r/malefashionadvice/comments/26ctj2/i_live_in_vegas_and_its_almost_summer_i_know/)
 
 **I live in Vegas and it's almost summer. I know shorts/chinos are ideal, but I have chicken/skinny legs. Help me out, MFA!**
 
@@ -4057,7 +4098,7 @@ Thanks.
 
 ---
 
-### Post 66
+### Post 63
 **r/malefashionadvice** · score=2 · comments=2 · upvote_ratio=1.00 · age=4878d · [permalink](https://reddit.com/r/malefashionadvice/comments/16shi9/some_questions_about_washing_and_drying_ive_read/)
 
 **Some questions about washing and drying (I've read the sidebar)**
@@ -4076,7 +4117,7 @@ Thanks a lot guys. If you need more details I'd be happy to provide them.
 
 ---
 
-### Post 67
+### Post 64
 **r/streetwear** · score=1 · comments=7 · upvote_ratio=0.60 · age=3785d · [permalink](https://reddit.com/r/streetwear/comments/41602n/what_are_the_best_most_common_things_to_get_in/)
 
 **What are the best/ most common things to get in UNIQLO?**
@@ -4087,7 +4128,7 @@ Socks, flannels, tshirts? Anything else i should look out for specifically relat
 
 ---
 
-### Post 68
+### Post 65
 **r/malefashionadvice** · score=1 · comments=6 · upvote_ratio=1.00 · age=3654d · [permalink](https://reddit.com/r/malefashionadvice/comments/4l03ph/best_place_to_buy_clothes_in_sweden_and_europe/)
 
 **Best place to buy clothes in Sweden and Europe**
@@ -4098,7 +4139,7 @@ I however dont like clothing that has the brand on them, for example. Lee and Ja
 
 ---
 
-### Post 69
+### Post 66
 **r/malefashionadvice** · score=1 · comments=9 · upvote_ratio=1.00 · age=5707d · [permalink](https://reddit.com/r/malefashionadvice/comments/dpqg2/mfa_im_new_and_looking_for_some_guidance_im/)
 
 **MFA, I'm new and looking for some guidance! I'm graduating college and would like to upgrade my casual wardrobe. **
@@ -4125,7 +4166,7 @@ Thanks in advance for your help, MFA!!!
 
 ---
 
-### Post 70
+### Post 67
 **r/malefashionadvice** · score=1 · comments=5 · upvote_ratio=0.67 · age=5141d · [permalink](https://reddit.com/r/malefashionadvice/comments/sz3uo/first_time_asking_for_advice_summer_outfits_for_sf/)
 
 **First time asking for advice, summer outfits for SF?**
@@ -4229,7 +4270,7 @@ Site for coupons: retailmenot(http://www.retailmenot.com/view/bonobos.com)
 
 ---
 
-### Post 71
+### Post 68
 **r/malefashionadvice** · score=1 · comments=1 · upvote_ratio=0.66 · age=4262d · [permalink](https://reddit.com/r/malefashionadvice/comments/2heoc6/i_need_a_new_business_casual_wardrobe_for_300/)
 
 **I need a new business casual wardrobe for 300 Euros**
@@ -4257,83 +4298,7 @@ I am 178cm/90kg (5'10"/200lbs) with quite normal body build. The beer belly gots
 
 ---
 
-### Post 72
-**r/femalefashionadvice** · score=1 · comments=7 · upvote_ratio=0.52 · age=4205d · [permalink](https://reddit.com/r/femalefashionadvice/comments/2n1iyk/trying_to_tailor_my_wardrobe_into_a_style_dont/)
-
-**Trying to tailor my wardrobe into a 'style'; Don't know if my dream styles would suit me/my body type. First time poster.**
-
-Hello everyone! This will probably be a big post as I'm on the verbose side; pologies.
-
-I'm 23, graduating college this year (film acting, but I get to do all the other jobs too), and in the last year and a half or so I've become incredibly interested in cultivating my own style, and a wardrobe to match. I haven't cared about my appearance for a long time, other than 'is this clean' 'is this ripped' 'oh I like this specific outfit, let me wear it for weeks on end' (that last one was common for me from 13-15, and occasionally now as well)
-
-Unfortunately, I'm pretty lazy. I was a bit lazy before but in 2011 I had knee surgery and was limited to lounging about in bed doing nothing for about two weeks, and since then if I don't actively make myself do something I will laze around like a cat. As such, I'm pretty simple in the hair and makeup and clothing care departments.
-
-Makeup: I rarely wear makeup on a day-to-day. Reason: I like that extra 5-10-15 mins of sleep/internetting/not putting on makeup. I also like the people I interact with thinking of my blank face as my 'normal' face, so that any time I do put makeup on it it becomes an adding. I've had friends who wear makeup all the time, and the few days they go completely without they get a lot of comments of "Are you sick? You look different."
-
-Makeup I do wear: eyeliner, occasionally mascara, occasionally eye shadow, lipstick, occasionally lipgloss (usually over a matte lip color; I like mixing), rarely perfume, (almost) never nail polish (I don't enjoy it). I wear foundation sometimes to help with a character for a film shoot, but I don't wear it often and I don't really know what I'm doing with it. I usually apply my eyeshadow with my fingertips, as I like a smokey look (and that's really the only look I can successfully complete). Eyeliner: I line the top lids, right at the wet line (is that what it's called? Underneath the lashes) and also above the lashes, I have a teeeeeensy wing, and will line at the wet line halfway along my bottom lids. I don't have any lip liner but I really ought to get some as I have had problems with colour bleeding. I like the idea of a signature scent but I work at Starbucks and know several people with sensitivity to scents, so oftentimes I feel it would be too much hassle.
-
-Hair: I keep it down maybe one or two days a week, and really only after I've washed it. It's fine, and thick, and getting long (hitting my shoulder blades at least) and it flies into my hair if not held back. Or, I'll start playing with it, and it'll get dirty faster and look not very nice. My favourite hairstyles are: pulled half up, in a mini ponytail or a clip; one big clip holding all of it up in the back; the [Adele side bun](http://media-cache-ak0.pinimg.com/736x/f5/25/33/f525337baba0caf6f062a54a07a569d6.jpg), though I haven't worn that one for a while as it takes a bit of time, especially now that I'm using a doughnut sponge instead of a sock; side pony, especially when braided; [messy braided pigtails](http://media-cache-ak0.pinimg.com/736x/9d/f0/bf/9df0bf492be09f4b1f60c1732f50a579.jpg); and I've never done it yet but the [Gibson tuck](http://www.saralynnpaige.com/style/simple-gibson-tuck/) looks like it'd suit me super well. I like my hair parted to my left side, directly above the arch of my eyebrow or deeper. If my hair is pulled all the way back I feel like I look like my sister, and while she's a lovely gal she's not exactly my style inspiration haha.
-
-Clothing Care: Wash, dry, and fold/hang up. This is the first year where I've had a large enough closet to almost hang everything up, which is honestly what I prefer as it's faster. As I said, I'm extremely lazy. I have a few wool blend/beaded fancy shirts that I wash and then lay flat on a towel to dry, as my mum taught me. But she's not into high fashion or extreme garment care, so other than that I didn't learn a lot from her (sorting colours, yes, I know that, but I wash everything in cold and have hardly any whites/creams that could get ruined, so I've been washing all my clothes together for a few years now, with no mishaps).
-
-My lifestyle at the moment:
-
-Currently I'm going to school, as I said, and I work full-time at Starbucks as a barista/shift supervisor. School this year is basically a field placement, where I earn credits for writing scripts and shooting films. My career after school will continue like this, with more auditions (for theatre as well as film). Starbucks dress code: white or black top with a polo collar; black or tan pants or skirt with footed tights; black or tan shoes, no open toes, no denim or similar fabric. Hair pulled back and off the shoulders. Recently, the dress code changed, allowing for ties and neck scarves/kerchiefs, which I'm open to exploring.
-
-**My Dream Styles**
-
-One of the biggest things for me is comfort. I like to wear things that I can do stuff in, I don't like being too constricted or too loose.
-
-My first ideal style would be a [casual dandy](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fmedia-cache-ec0.pinimg.com%2F236x%2Fe0%2F49%2F55%2Fe04955abd0c9931ce46d8fba9d3c4917.jpg&imgrefurl=http%3A%2F%2Fwww.pinterest.com%2Fstjamesinfirm%2Fandrogyny-the-female-dandy%2F&h=354&w=236&tbnid=fD310GC7KPXAoM%3A&zoom=1&docid=ERhmUz7m8Wu5xM&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CCUQMygIMAg&iact=rc&uact=3&dur=460&page=1&start=0&ndsp=20). I love leather jackets like [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fi.ebayimg.com%2F00%2Fs%2FNjAwWDYwMA%253D%253D%2Fz%2F2wwAAMXQ8odRHv-z%2F%2524T2eC16NHJHYE9nzpcwejBRHv-ysiJw~~60_35.JPG&imgrefurl=http%3A%2F%2Fwww.ebay.com%2Fitm%2FKT-04-Korea-Mens-Leather-Jackets-Casual-Slim-Fitted-Dandy-Stylish-Fashion-3clr-%2F181081882196&h=300&w=300&tbnid=HkObxLWZROt19M%3A&zoom=1&docid=yNnUzQ6YzCrfpM&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CC8QMygSMBI&iact=rc&uact=3&dur=1911&page=1&start=0&ndsp=20) and I've always wanted to pull of [vests like this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fi.ebayimg.com%2F00%2Fs%2FNjAwWDYwMA%253D%253D%2Fz%2FXnYAAOxyn~pRz-P~%2F%2524T2eC16V%2C!ygE9s7HI7KkBRz-P-cFIQ~~60_35.JPG&imgrefurl=http%3A%2F%2Fwww.ebay.com%2Fitm%2FVE30-Korea-Mans-Casual-Slim-Line-Vest-Dandy-Fashion-suit-vests-3Color-%2F170879384784&h=300&w=300&tbnid=ZFH7tscKY4w6YM%3A&zoom=1&docid=rles_9NkLTT9-M&ei=6cxvVPuIHuPlsASTooLADA&tbm=isch&ved=0CCkQMygMMAw&iact=rc&uact=3&dur=539&page=1&start=0&ndsp=20), with a tie. A sweatervest for that last ensemble is something I'd also really like.
-
-I'd wear tops like that with a wider-leg trouser, as I don't like skinnies (occasionally bootcuts work for me, it really depends on the style). Oxford flats and v. small heeled ankle boots is something I want to get more into with this style. This style could also be casual-ed down with dark cords, jeans, or less fitted tops (like newsboy style). I don't currently have much that would fit this style; a pair of dark brown cords and a Walmart blazer, off the rack, would be about it I think.
-
-The other style I like is on the other end of the spectrum, haha. I guess I'd describe it as femme-comfy-cute-adorable. I've been trying to find pictures but they're difficult to come by. One of my favourite outfits in this sort of style is a skirt in a floral pattern like [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fstaging.aforarcade.com%2Fimage%2Fcache%2Fdata%2FStay%252520Gold%2FWatercolour%252520Floral%252520Skirt%252520in%252520Aqua%2525204-700x1000.jpg&imgrefurl=http%3A%2F%2Fstaging.aforarcade.com%2Fwomen%2Findex.php%3Froute%3Dproduct%2Fproduct%26product_id%3D94&h=1000&w=700&tbnid=Z919IqJPdCLNkM%3A&zoom=1&docid=EpOt7BcZ7y9GSM&ei=UM5vVKHwAvSPsQT7j4LADg&tbm=isch&ved=0CGMQMyg8MDw&iact=rc&uact=3&dur=1214&page=2&start=32&ndsp=35) but cream-pale yellow-pale pink instead of blue, and longer (to my knees), with a long sleeves deep v neck top that's similar to [this](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fmedia-cache-ec0.pinimg.com%2F236x%2F33%2F87%2F28%2F338728dac4346fc9f5a0363ceb6c9242.jpg&imgrefurl=http%3A%2F%2Fwww.pinterest.com%2Fstoffenkatleen%2Fdamesblouses%2F&h=314&w=236&tbnid=wJQsFL3_AQBRfM%3A&zoom=1&docid=XJ2Mv3G7ONeYTM&ei=ds9vVNL0I4fmsASc6YCgCw&tbm=isch&ved=0CCAQMygBMAE&iact=rc&uact=3&dur=531&page=1&start=0&ndsp=26) but not as tight, and longer (it fits like a v short dress on me), with coloured tights, usually in a grey or blueish grey, and shoes that look a whole lot like [these](http://galleryplus.ebayimg.com/ws/web/181389278736_1_0_1/1000x1000.jpg) without being that high. For clothes in this style, I have a lot more tops and several skirts, that I haven't been wearing as last year I gained quite a bit of weight and they haven't been fitting as well. I wear the tops with jeans/other pants.
-
-**My Measurements**
-
-I'm 5'3", 215lbs
-37.6' underbust (on rib cage; that's the underbust, right)
-54" bust (I have large and long breasts haha)
-35" waist
-44" hips, at the hip exactly
-49.5" round the butt
-29.5" round the thigh
-My feet are a 7Wide in womens, usually. I don't buy shoes often so remembering that is difficult haha.
-
-Colouring: I've been researching my colouring, I've read almost all of into-mind and I've read that post that was on here about your seasons colouring. My eyes are brown, my hair is darkish brown with red and gold highlights in the sun, my skin has a warm tinge to it, I think (I tan easily and go golden brown like a marshmallow. My cheeks and face is usually a bit red/pink; I think I have a touch of rosacea).
-
-This is a conundrum for me as my favourite lipstick colour is cool Red Red Red. I think it looks good on me, but I don't know; my colouring says that a warmer red should suit me better.
-
-Inspired by a post on into-mind I made a palette of my favourite colours for a wardrobe. This was only a month ago or so that I made this, and as such haven't bought any new clothes (so if my favourite colours would really clash with my own body colours, or with my dream styles, lemme know c: )
-
-Base: [blue](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fimg3.findthebest.com%2Fsites%2Fdefault%2Ffiles%2F2307%2Fmedia%2Fimages%2Ft2%2FRoyal_Blue_2_1395416.png&imgrefurl=http%3A%2F%2Fcolors.findthebest.com%2Fcompare%2F390-984%2FTrue-Blue-vs-Royal-Blue-2&h=280&w=280&tbnid=PITn0zbLiQ5lkM%3A&zoom=1&docid=UZyVcnMete4DHM&ei=vMpvVMLMAo_IsQTm04HYCQ&tbm=isch&ved=0CDYQMygGMAY&iact=rc&uact=3&dur=399&page=1&start=0&ndsp=18) (I have two shirts in this blue and I love wearing it), orange-tan [1](http://media-cache-ec0.pinimg.com/236x/b8/89/57/b88957c648f5f00f6f1726a605ab1f80.jpg) [2](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fcms.ipressroom.com.s3.amazonaws.com%2F18%2Ffiles%2F20128%2F50538822fc96aa6707000c5d_Fall_Look_25%2FFall_Look_25_bc86846e-e7e6-49b1-bd64-5335db60a14c-prv.jpg&imgrefurl=http%3A%2F%2Fpressroom.target.com%2Fmultimedia%2Ffall-home-2012-look-book&h=357&w=488&tbnid=-9BPnAbHc7bAPM%3A&zoom=1&docid=Fo6iFeidc3oufM&ei=WcpvVNPzLeLCsAT6yYDYBw&tbm=isch&ved=0CCAQMygFMAU&iact=rc&uact=3&dur=1320&page=1&start=0&ndsp=20) [3](http://cdn.shopify.com/s/files/1/0248/8200/products/Front_72789cb9-e321-4396-a09d-10a7448d7f13_1024x1024.jpg?v=1396899798), and [dark brown](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.wampstore.com%2Fstore%2Fimage%2Fcache%2Fdata%2FWamp%2FProducts%2FVallejo%2FGerman%252520cam%252520Medium%252520Brown-900x900.jpg&imgrefurl=http%3A%2F%2Fwww.wampstore.com%2Fstore%2FVallejo-Panzer-series-german-cam-medium-brown&h=900&w=900&tbnid=v2jA2LkYX22YxM%3A&zoom=1&docid=OfU0sUywqmTqkM&ei=9MtvVOrxOsy0sAS83oHoCQ&tbm=isch&ved=0CDAQMygAMAA&iact=rc&uact=3&dur=983&page=1&start=0&ndsp=22)
-
-Neutral colours would be black and [cream](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.colorcombos.com%2Fimages%2Fcolors%2FFFFFCC.png&imgrefurl=http%3A%2F%2Fwww.colorcombos.com%2Ftags%2Fcolors%2Fcream&h=480&w=480&tbnid=SXbS5g-vOBqtJM%3A&zoom=1&docid=WIphVk6au4nNzM&ei=KMtvVIZMjI2xBOOIgOAK&tbm=isch&ved=0CDAQMygAMAA&iact=rc&uact=3&dur=385&page=1&start=0&ndsp=18)
-
-Accent colours would be [dark grey](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fwww.jobsitesupply.com%2Fimg%2Fcolors%2Fchar100_detail.jpg&imgrefurl=http%3A%2F%2Fwww.jobsitesupply.com%2Fdecorative-tools.php&h=330&w=330&tbnid=6nY3fhW03rEXDM%3A&zoom=1&docid=AvRHdrS_7UAdfM&ei=PMtvVO-COI_LsATU9YCADA&tbm=isch&ved=0CB0QMygCMAI&iact=rc&uact=3&dur=2145&page=1&start=0&ndsp=23), [silver](http://www.google.ca/imgres?imgurl=http%3A%2F%2Fjonberrydesign.net%2Fs%2FSilver_iPadAir_iOS7.png&imgrefurl=http%3A%2F%2Fwww.playbuzz.com%2Fbryantc10%2Fwhich-of-the-titans-are-you&h=2448&w=2448&tbnid=Di3hYtyg3yTtyM%3A&zoom=1&docid=9y4SEtnMUF9trM&ei=bstvVPrfCq-IsQSpw4CgCw&tbm=isch&ved=0CDMQMygDMAM&iact=rc&uact=3&dur=1813&page=1&start=0&ndsp=18), [red](http://www.google.ca/imgres?imgurl=http%3A%2F%2Frlv.zcache.com%2Fdark_maroon_red_solid_trend_color_blank_background_clock-r1a293f9a8d6f4649ab41822fe01404d1_fup1y_8byvr_512.jpg&imgrefurl=http%3A%2F%2Fwww.zazzle.com%2Fmaroon%2Bred%2Bclocks&h=512&w=512&tbnid=JsWMogNMOniSUM%3A&zoom=1&docid=HZgZTbO_zlR4PM&ei=jstvVPnQJpHIsQTN_IIg&tbm=isch&ved=0CCAQMygFMAU&iact=rc&uact=3&dur=1525&page=1&start=0&ndsp=17), and [light blue](http://www.google.ca/imgres?imgurl=http%3A%2F%2Flib.store.yahoo.net%2Flib%2Fnewtoto%2Fetamine-pale-blue-blue-sheer-fabric-solid-color.jpg&imgrefurl=http%3A%2F%2Fwww.totofabrics.com%2Fetamine-pale-blue-blue-sheer-fabric-val.html&h=509&w=700&tbnid=J5_OwFhymEIobM%3A&zoom=1&docid=edv4DH-rayCUXM&ei=VctvVMGxL-X9sATGlIHoBA&tbm=isch&ved=0CCIQMygHMAc&iact=rc&uact=3&dur=497&page=1&start=0&ndsp=25). I picked light blue mainly cause I thought it would be a good lighter colour that would match the other ones I'd picked.
-
-One of my blue shirts is a cowl neck sweater-shirt similar to [this](http://g.nordstromimage.com/imagegallery/store/product/Gigantic/13/_5976293.jpg). It's long but does not look like a dress on me, and it has short sleeves.
-
-I hate necks that are too tight. For tshirts, v-necks, scoop necks, and boat necks are what I like. My sweaters are usually cowl like that last image or a button/zip up that I can adjust to my preferred length. I don't usually worry about showing a bit of cleavage, as I tend to show cleavage in a turtleneck. :P I also prefer zips/buttoned longsleeves over pull overs as with the former I don't need to worry about mussing up my hair or fussing with my glasses. I do have on darker-grey wool-mix pullover sweater with a cowl neck that I just LOVE. It's so soft.
-
-For shoes, I do like boots and wedges, and shoes with a slight heel for day wear, if I'm not going with flat shoes. I like non-dangerous heels for when I'm feeling a bit fancier (I have a pair like [this](http://bestdelegate.com/wp-content/uploads/2012/02/China_OEM_High_heel_shoes2011341612072.jpg) that I hardly ever wear because that curve up at the toe!!! I've almost fallen so many times!!! And I like walking in heels normally!!). Typical flats I dislike as I find they fall off too easily on me.
-
-I love POCKETS. I have two purses, one a classic black leather [purse](http://indulgy.ccio.co/04/rE/p4/417vBy2BnFbL.jpg) (but decidedly nicer than that thing) that used to be my grandmother's. I have another one that is a bit larger that has 'Paris' and Eiffel towers stamped on it. I like the look of the black purse more, definitely, but the Paris one is a little bit larger, so I've been using it more since this summer. Ideally I would like a purse to have more than one pocket/side to it, and be able to fit my wallet, phone, keys, pen, small journal, small waterbottle, and some tampons and pads, and not much else. If a purse has room after that I'll end up throwing other random crap into it that just takes up wayyy too much space; I'm a bit of a hoarder.
-
-I've said a few times above that I have shirts that would almost be dresses. For me, though, I'm built like a snowman, and if I were to wear these shirts as dresses I would be showing a bit of underbum. It's aight though as I like longer shirts; I have one wide black belt that I sometimes wear with them, that I cinch at the waist.
-
-I like higher-waisted pants, as well, or rather, pants that actually fit at my waist and not at the top of my bum. As my breasts are v big my waist is rather close to where they end, even though I'm a bit longer in torso. I like my pants to be a bit longer as well, well over my ankle, almost (or actually) brushing the floor.
-
-Most of my shopping I do and have done at Value Village as I'm cheap, haha. I also don't enjoy shopping for too long. Taking off and putting on clothing over and over in rapid succession tires me out and bores me. I like books.
-
-I took some bad photos of me wearing my Red Red lipstick. I was trying to catch the natural light but by the time I got off work it was all but gone. Such is Canada. [Glasses](http://i119.photobucket.com/albums/o131/gigglespaz/IMG_20141121_165156.jpg) [No glasses](http://i119.photobucket.com/albums/o131/gigglespaz/IMG_20141121_165253.jpg)
-
-I think this is everything I wanted to ask you cats. I'm sorry it's so lengthy! I hope I gave enough information so that this is a usable post. And I hope everyone has a lovely weekend and a wonderful turkey day if you're eating turkey. :D
-
----
-
-### Post 73
+### Post 69
 **r/femalefashionadvice** · score=1 · comments=2 · upvote_ratio=1.00 · age=4516d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1v90wl/tips_on_shoes_and_socks_for_a_very_casual_office/)
 
 **Tips on shoes and socks for a very casual office?**
@@ -4348,7 +4313,7 @@ And a follow up question: tips on socks to wear with these sorts of shoes? I hav
 
 ---
 
-### Post 74
+### Post 70
 **r/malefashionadvice** · score=0 · comments=6 · upvote_ratio=0.50 · age=279d · [permalink](https://reddit.com/r/malefashionadvice/comments/1mwtg5t/are_online_services_for_fashionclothes_recommended/)
 
 **Are online services for fashion/clothes recommended?**
@@ -4359,8 +4324,8 @@ I need help and not sure where the best place is. I was considering an online fa
 
 ---
 
-### Post 75
-**r/malefashionadvice** · score=0 · comments=6 · upvote_ratio=0.20 · age=366d · [permalink](https://reddit.com/r/malefashionadvice/comments/1kw2joj/dior_b35_shoes/)
+### Post 71
+**r/malefashionadvice** · score=0 · comments=6 · upvote_ratio=0.22 · age=366d · [permalink](https://reddit.com/r/malefashionadvice/comments/1kw2joj/dior_b35_shoes/)
 
 **Dior B35 shoes**
 
@@ -4372,7 +4337,7 @@ https://www.dior.com/en_us/fashion/products/3SN323ZFE_H118
 
 ---
 
-### Post 76
+### Post 72
 **r/malefashionadvice** · score=0 · comments=11 · upvote_ratio=0.16 · age=4651d · [permalink](https://reddit.com/r/malefashionadvice/comments/1lk0fe/what_to_wear_to_the_gym_201314/)
 
 **What to wear to the gym 2013-14**
@@ -4514,7 +4479,7 @@ TL;DR: Stop being like these guys: http://youtu.be/5CrRGphga5s?t=1m5s
 
 ---
 
-### Post 77
+### Post 73
 **r/malefashionadvice** · score=0 · comments=9 · upvote_ratio=0.50 · age=4408d · [permalink](https://reddit.com/r/malefashionadvice/comments/24l33o/im_slowly_trying_to_improve_my_wardrobe_and_im_in/)
 
 **I'm slowly trying to improve my wardrobe, and I'm in need of new shoes for an office job with a casual dress code**
@@ -4541,7 +4506,7 @@ EDIT: Also, any specific socks you might recommend? I've definitely got a budget
 
 ---
 
-### Post 78
+### Post 74
 **r/malefashionadvice** · score=0 · comments=8 · upvote_ratio=0.50 · age=5167d · [permalink](https://reddit.com/r/malefashionadvice/comments/rrj9w/help_i_need_a_new_wadrobe_and_i_have_a_ton_to/)
 
 **HELP!! I need a new wadrobe and I have a ton to spend on amazon/**
@@ -4583,7 +4548,7 @@ Sorry for the length but essentially I need comfortable relatively cheap as im l
 
 ---
 
-### Post 79
+### Post 75
 **r/malefashionadvice** · score=0 · comments=5 · upvote_ratio=0.50 · age=5182d · [permalink](https://reddit.com/r/malefashionadvice/comments/r4j0v/how_do_i_casually_wear_a_pair_of_loafers/)
 
 **How do I casually wear a pair of loafers?**
@@ -4596,7 +4561,7 @@ Greatly appreciated.
 
 ---
 
-### Post 80
+### Post 76
 **r/malefashionadvice** · score=0 · comments=4 · upvote_ratio=0.33 · age=5218d · [permalink](https://reddit.com/r/malefashionadvice/comments/pn12d/help_me_out_please/)
 
 **Help me out please!!**
@@ -4620,8 +4585,8 @@ black, blue, brown beaded bracelet
 
 ---
 
-### Post 81
-**r/malefashionadvice** · score=0 · comments=0 · upvote_ratio=0.13 · age=4842d · [permalink](https://reddit.com/r/malefashionadvice/comments/190ekg/fantasy_wardrobe/)
+### Post 77
+**r/malefashionadvice** · score=0 · comments=0 · upvote_ratio=0.25 · age=4842d · [permalink](https://reddit.com/r/malefashionadvice/comments/190ekg/fantasy_wardrobe/)
 
 **Fantasy wardrobe.**
 

@@ -46,7 +46,7 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 25 calls sequentially; dedup posts per query; return list of per-query result dicts
+# Run all 25 calls sequentially; filter no-body posts; dedup per query; return result dicts
 def run_all_queries(run_ts: datetime) -> list[dict]:
     call_n = 0
     results = []
@@ -57,7 +57,7 @@ def run_all_queries(run_ts: datetime) -> list[dict]:
 
         for sub in subs:
             call_n += 1
-            posts, status, latency = fetch_sub_search(sub, query_label)
+            posts, raw_count, status, latency = fetch_sub_search(sub, query_label)
             contribution = 0
             for post in posts:
                 if post["id"] not in seen_ids:
@@ -65,32 +65,35 @@ def run_all_queries(run_ts: datetime) -> list[dict]:
                     pool.append(post)
                     contribution += 1
             sub_stats.append({
-                "sub": sub, "raw": len(posts),
+                "sub": sub, "raw": raw_count, "with_body": len(posts),
                 "contribution": contribution, "http_status": status,
             })
             print(
                 f"[CALL {call_n:02d}/{TOTAL_CALLS}] q={query_label!r} | r/{sub} | "
-                f"raw={len(posts)} | contribution={contribution} | HTTP {status} | t={latency:.2f}s",
+                f"raw={raw_count} | with_body={len(posts)} | contribution={contribution} | "
+                f"HTTP {status} | t={latency:.2f}s",
                 flush=True,
             )
             time.sleep(1)
 
         pool_sorted = sorted(pool, key=lambda p: p["score"], reverse=True)
-        n_raw = sum(s["raw"] for s in sub_stats)
+        n_raw       = sum(s["raw"]       for s in sub_stats)
+        n_with_body = sum(s["with_body"] for s in sub_stats)
         results.append({
             "query_label": query_label,
             "subs": subs,
             "sub_stats": sub_stats,
             "pool": pool_sorted,
-            "n_pool": len(pool_sorted),
-            "n_raw": n_raw,
+            "n_pool":      len(pool_sorted),
+            "n_raw":       n_raw,
+            "n_with_body": n_with_body,
             "slug": query_slug(query_label),
         })
     return results
 
 
-# Fetch /r/<sub>/search.json with V1 baseline params; return (posts, http_status, latency_s)
-def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
+# Fetch /r/<sub>/search.json with V1 baseline params; return (posts, raw_count, http_status, latency_s)
+def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, int, float]:
     t0 = time.time()
     try:
         url = f"{API_BASE}/r/{sub}/search.json"
@@ -98,20 +101,25 @@ def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
                   "limit": 100, "restrict_sr": "true", "type": "link", "raw_json": 1}
         resp = requests.get(url, headers=HEADERS, params=params, timeout=15)
         latency_s = round(time.time() - t0, 2)
-        return parse_posts(resp.json()), resp.status_code, latency_s
+        posts, raw_count = parse_posts(resp.json())
+        return posts, raw_count, resp.status_code, latency_s
     except Exception:
-        return [], -1, round(time.time() - t0, 2)
+        return [], 0, -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into post dicts; compute age_days from created_utc; full selftext
-def parse_posts(body: dict) -> list[dict]:
+# Parse data.children; skip posts with no body; return (filtered_posts, raw_count)
+def parse_posts(body: dict) -> tuple[list[dict], int]:
     now_ts = datetime.now().timestamp()
+    children = body.get("data", {}).get("children", [])
+    raw_count = len(children)
     posts = []
-    for child in body.get("data", {}).get("children", []):
+    for child in children:
         d = child.get("data", {})
         selftext = d.get("selftext", "") or ""
         if selftext in ("[removed]", "[deleted]"):
             selftext = ""
+        if not selftext:
+            continue
         created = d.get("created_utc") or 0
         age_days = round((now_ts - created) / 86400) if created else 0
         posts.append({
@@ -125,17 +133,19 @@ def parse_posts(body: dict) -> list[dict]:
             "selftext":     selftext,
             "permalink":    d.get("permalink", ""),
         })
-    return posts
+    return posts, raw_count
 
 
-# Write one MD report for a single query's full post pool (per-post block format)
+# Write one MD report for a single query's post pool (per-post block format, body-only posts)
 def write_query_report(qr: dict, run_ts: datetime) -> None:
     date_str = run_ts.strftime("%Y-%m-%d")
     path = REPORT_DIR / f"{qr['slug']}_{date_str}.md"
 
-    n_raw  = qr["n_raw"]
-    n_pool = qr["n_pool"]
-    dedup_ratio = f"{n_pool / n_raw:.2f}" if n_raw > 0 else "—"
+    n_raw       = qr["n_raw"]
+    n_with_body = qr["n_with_body"]
+    n_pool      = qr["n_pool"]
+    n_dropped   = n_raw - n_with_body
+    dedup_ratio = f"{n_pool / n_with_body:.2f}" if n_with_body > 0 else "—"
     sub_labels  = ", ".join(f"r/{s}" for s in qr["subs"])
 
     L: list[str] = [
@@ -143,17 +153,18 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
         "",
         f"Query: `{qr['query_label']}`",
         f"Subs queried: {sub_labels}",
-        f"Pool size: {n_pool} posts (after dedup)",
+        f"Pool size: {n_pool} posts (after dedup + body filter)",
+        f"Dropped (no body): {n_dropped} posts",
         f"Dedup ratio: {dedup_ratio}",
         "",
         "## Per-Sub Contribution",
         "",
-        "| Sub | Raw | Contribution |",
-        "|---|---|---|",
+        "| Sub | Raw | With body | Contribution |",
+        "|---|---|---|---|",
     ]
     for s in qr["sub_stats"]:
         status_note = f" (HTTP {s['http_status']})" if s["http_status"] != 200 else ""
-        L.append(f"| r/{s['sub']} | {s['raw']}{status_note} | {s['contribution']} |")
+        L.append(f"| r/{s['sub']} | {s['raw']}{status_note} | {s['with_body']} | {s['contribution']} |")
 
     L += ["", "## Full Pool (sorted by score desc)", ""]
 
@@ -163,14 +174,13 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
         meta  = (f"**r/{post['subreddit']}** · score={post['score']} · "
                  f"comments={post['num_comments']} · upvote_ratio={ratio} · "
                  f"age={post['age_days']}d" + (f" · [permalink]({link})" if link else ""))
-        body  = post["selftext"] if post["selftext"] else "(no body — link/image post)"
         L += [
             f"### Post {i}",
             meta,
             "",
             f"**{post['title']}**",
             "",
-            body,
+            post["selftext"],
             "",
             "---",
             "",
@@ -179,16 +189,17 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
     path.write_text("\n".join(L))
 
 
-# Print stdout summary table (query, pool size, raw total, dedup ratio)
+# Print stdout summary table (query, raw, with-body, pool after dedup)
 def print_summary(query_results: list[dict]) -> None:
     print("", flush=True)
-    print(f"{'Query':<25} {'Pool':>6} {'Raw':>6} {'Dedup':>7}", flush=True)
-    print("-" * 50, flush=True)
+    print(f"{'Query':<25} {'Raw':>6} {'W.body':>8} {'Pool':>6} {'Dropped':>9}", flush=True)
+    print("-" * 60, flush=True)
     for qr in query_results:
-        n_raw  = qr["n_raw"]
-        n_pool = qr["n_pool"]
-        ratio  = f"{n_pool / n_raw:.2f}" if n_raw > 0 else "—"
-        print(f"{qr['query_label']:<25} {n_pool:>6} {n_raw:>6} {ratio:>7}", flush=True)
+        n_raw       = qr["n_raw"]
+        n_with_body = qr["n_with_body"]
+        n_pool      = qr["n_pool"]
+        n_dropped   = n_raw - n_with_body
+        print(f"{qr['query_label']:<25} {n_raw:>6} {n_with_body:>8} {n_pool:>6} {n_dropped:>9}", flush=True)
     print("", flush=True)
 
 
