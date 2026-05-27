@@ -32,6 +32,12 @@ Implementation: `dev/subreddit_discovery/04_final_two_endpoint_dedup.py` is the 
 - Output format for production (MD-Table vs JSON-structured) — decide at migration time
 - Whether to lower default top-N from 10 to 5 for narrow queries — observe usage patterns after pipeline validation
 - Homonym disambiguation for `rust` (game vs language) — may require Oberbegriff refinement in tool description ("rust programming" not "rust")
+- **Post-Selection vor Indexing.** 90% der 81–400 Posts pro Query sind low-quality/off-topic. Selection-Strategie (Score-Threshold, Top-N, combined-metric) bestimmt Indexing-Latenz und Output-Qualität. Empirische Klärung nötig.
+- **Persistent-DB-Policy.** Daten bleiben in der RAG-DB persistent. Purge-Schedule (alle paar Wochen) + Trigger noch zu definieren.
+- **Dedup gegen schon-indizierte Posts.** post_id-Check als Basis, Title-Hash als zusätzliche Schicht für Crossposts (gleicher Inhalt, verschiedene post_ids zwischen Subs).
+- **Crossposts-Erkennung.** Probe 5 Dedup-Ratio 1.00 ist potentiell irreführend — basiert nur auf post_id, nicht auf Inhalt. Manual Verification der Crossposts-Häufigkeit nötig.
+- **Score-vs-Combined-Ranking.** Final-Ranking-Heuristik (raw `score` vs `score × engagement` vs `score / age`) noch nicht validiert. Empirisch aus Probe 5 Top-10-Listen ableitbar.
+- **Reddit Tokenizer-Anomalien.** Mehrere Sub-Query-Kombos liefern unerwartete 0-Results (r/ClaudeAI für /btw, r/MachineLearning für context window, r/learnrust für rust async tokio, r/fashion für tshirts socks). Ursache und Workaround unbekannt.
 
 ## Quellen
 

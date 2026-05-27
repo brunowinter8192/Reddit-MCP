@@ -89,3 +89,62 @@ Implementation Status: dev-only — `dev/subreddit_discovery/04_final_two_endpoi
 - `dev/subreddit_discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`
 - `dev/subreddit_discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`
 - `Reddit_reference: Endpoints.md` (API-Dokumentation der drei Discovery-Endpoints)
+
+## Probe 5 — Content Search Pipeline Validation
+
+Setup: Content-Search innerhalb der von Probe 4 gepickten Subs. Endpoint: `GET /r/<sub>/search.json?q=<query>&restrict_sr=true&sort=relevance&limit=100`. 25 API-Calls total (4+3+3+4+4+3+4 Subs über 7 Queries), alle 25 × HTTP 200.
+
+**Dedup-Ratio 1.00 in allen 7 Queries.** Post-IDs überschneiden sich nie zwischen Subs derselben Query — `restrict_sr=true` scopet die Suche aufs jeweilige Subreddit, sodass ein Post nur in seiner eigenen Sub erscheint.
+
+**Wichtiger Caveat:** Dedup-Ratio 1.00 berücksichtigt keine Crossposts. Reddit's post_id ist unique pro Sub-Post — derselbe Inhalt cross-posted in zwei Subs erscheint mit zwei verschiedenen post_ids. Unsere Dedup-Logik erkennt das nicht als Duplikat. Manual Verification nötig: identische Title-Strings über Sub-Listen suchen. → Open Question.
+
+**Per-Query Yield (unique posts nach Dedup):**
+
+| Query | Subs | Unique Posts |
+|---|---|---|
+| claude | 4 | 400 |
+| fastapi | 3 | 300 |
+| /btw | 3 | 152 |
+| context window | 4 | 290 |
+| machine learning | 4 | 400 |
+| rust async tokio | 3 | 120 |
+| tshirts socks | 4 | 81 |
+
+Range: 81–400.
+
+**Cap-Hit-Pattern:** Wenn Query thematisch zur Sub passt, trifft Reddit's 100-Post-Cap — Sub hat mehr Posts als mit `limit=100` sichtbar.
+- `claude`: alle 4 Subs gecappt (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude)
+- `fastapi`: alle 3 Subs gecappt (r/FastAPI, r/Python, r/learnpython)
+- `/btw`: r/ClaudeCode gecappt; r/ClaudeAI → 0, r/Anthropic → 52
+- `context window`: r/LocalLLaMA + r/LLMDevs gecappt; r/LLM → 90, r/MachineLearning → 0
+- `machine learning`: alle 4 Subs gecappt
+- `rust async tokio`: r/rust gecappt; r/learnrust → 0, r/rust_gamedev → 20
+- `tshirts socks`: keine Sub gecappt (r/streetwear 12, r/malefashionadvice 56, r/femalefashionadvice 13, r/fashion 0)
+
+**Score-Sort als Final-Ranking-Heuristik funktioniert auf Stichprobenniveau.** Top-1-Posts sind on-topic:
+- `claude` → r/ClaudeAI, Score 13203 ("Taught Claude to talk like a caveman to use 75% less tokens")
+- `fastapi` → r/Python, Score 845 (SQLModel-Announcement von FastAPI-Autor)
+- `machine learning` → r/MachineLearning, Score 4726 ("[D] Types of Machine Learning Papers")
+
+**Anomalien — 0-Result-Subs (factual, keine Interpretation):**
+- `/btw` × r/ClaudeAI → 0 (r/ClaudeCode lieferte 100)
+- `context window` × r/MachineLearning → 0 (r/LocalLLaMA / r/LLMDevs lieferten viel)
+- `rust async tokio` × r/learnrust → 0 (r/rust lieferte 100)
+- `tshirts socks` × r/fashion → 0 (r/streetwear lieferte viel)
+
+Ursache unklar — Reddit's Sub-Scoped Search-Verhalten für bestimmte Query-Strings (z.B. `/`-Präfix, Multi-Word-Phrasen) ist opaque. Investigation per `curl` mit Variant-Query-Strings nötig. → Open Question.
+
+Referenz: `dev/subreddit_discovery/05_probe_content_search.py` + `05_probe_content_search_reports/2026-05-27_initial.md`.
+
+## Open Questions für Production
+
+Offene Fragen, die vor der Prod-Migration in der nächsten Session geklärt werden müssen:
+
+- **Crossposts-Verifikation.** Dedup-Ratio 1.00 aus Probe 5 berücksichtigt keine Crossposts (gleicher Inhalt, verschiedene post_ids). Manuelle Probe: identische Title-Strings über die Sub-Listen suchen, schauen ob Crossposts in unseren Picks Doppel-Inhalte produzieren. Falls ja, Title-basierte oder Content-Hash-basierte Dedup zusätzlich nötig.
+- **Reddit Search-Tokenizer-Verhalten.** Warum r/ClaudeAI 0 Posts für `/btw` liefert, r/MachineLearning 0 für `context window`, r/learnrust 0 für `rust async tokio`, r/fashion 0 für `tshirts socks` — alles thematisch passende Sub-Query-Kombinationen. Vermutete Ursachen: Slash-Tokenizer, Multi-Word-Phrasen-Handling, Sub-spezifische Search-Settings (Mods können Search-Indexing einschränken?), Index-Update-Delay. Investigation per `curl` mit Variant-Query-Strings nötig.
+- **Post-Selection-Strategie vor Indexing.** 400 Posts pro Query × 1s pro Chunk = ~1h Indexing-Zeit, davon ~90% Müll (low-score posts, off-topic im Cap-Hit-Tail). Auswahl der zu indexierenden Posts ist die zentrale Production-Frage. Optionen: hartes Score-Threshold (z.B. ≥ Median), Top-N nach Score, Top-N nach combined-metric (Score × num_comments × upvote_ratio), oder Hybrid mit minimum-engagement-Floor.
+- **Persistent DB Policy.** User-Entscheidung: Daten bleiben persistent in der RAG-DB. Vorteil: Re-Use bei thematisch wiederkehrenden Queries — keine 1h Wartezeit nochmal. Purge-Schedule: alle paar Wochen. Konkrete Schedule + Trigger noch zu definieren (Cron? Size-Cap? Last-Access-Timestamp?).
+- **Dedup gegen schon-indizierte Posts.** Bei persistenter DB: post_id-Check vor jedem Re-Index. Crossposts (s.o.) erschweren das — gleicher Inhalt mit zwei post_ids würde durch post_id-Check rutschen und doppelt indiziert werden. Title-Hash oder Content-Hash als zusätzlicher Dedup-Layer denkbar.
+- **Quality-vs-Latency-Tradeoff.** Reddit-CLI als Production-Pipe hat zwei Modi: (a) viele Posts, hoher Recall, lange Latenz (~1h pro frischer Query), (b) wenige Posts, scharfe Filter, niedrige Latenz (~Minuten). Beide haben Use-Cases — User entscheidet welcher Modus default ist (oder ob beide als CLI-Flag exposed).
+- **Score-vs-Combined-Ranking.** `score` allein ist naiv (alte Posts haben Kumul-Vorteil). Alternativen: `score × num_comments` (Engagement-Indikator), `score × upvote_ratio` (Quality-Indikator), `score / age_days` (recency-normalized). Empirische Validierung über die Top-10-Listen aus Probe 5 + manuelles Sichten welches Ranking die meisten on-topic Posts liefert.
+- **"10 Posts am Ende" Constraint.** User-Ziel: am Ende der Pipeline 10 Posts pro Query. Bei 4 Subs × 100 Posts = 400 → 10 ist ein Reduction-Faktor 40. Die Post-Selection-Strategie muss diesen Faktor schaffen ohne zu viel Signal zu verlieren.
