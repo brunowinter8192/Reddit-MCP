@@ -121,3 +121,15 @@ Usage (from worktree root):
 ```
 
 Writes 7 reports to `07_pool_dump_for_eyeball_reports/<query_slug>_<YYYY-MM-DD>.md`. Slugs: `claude`, `fastapi`, `btw`, `context_window`, `machine_learning`, `rust_async_tokio`, `tshirts_socks`.
+
+### 08_layer4_top5_per_sub.py
+
+Layer-4 validation probe against `eyeball_test_suite.md`. For each of 10 test tuples, fetches the Reddit relevance top-5 in each of the 4 claude-Subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with `limit=5, sort=relevance`. Gold-post is marked ⭐ when it appears in the top-5. Outputs one MD per tuple (10 total) with all 4 subs × 5 posts, plus `[gh: N]` / `[media: ...]` markers inherited from Probe 7. 40 calls total (10 tuples × 4 subs). Answers: "Does the L4 query surface the gold post at top-5 in the expected sub?"
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/08_layer4_top5_per_sub.py
+```
+
+Writes 10 reports to `08_layer4_top5_per_sub_reports/tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
