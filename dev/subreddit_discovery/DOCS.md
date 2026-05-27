@@ -31,6 +31,7 @@ No fix in production code — that decision is downstream of this investigation.
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
 | Oberbegriff-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 | Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
+| Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/subreddit_discovery_2026-05-27.md` |
 
 ## Scripts
 
@@ -71,3 +72,15 @@ Usage (from worktree root):
 ```
 
 Writes report to `03_probe_native_relevance_top20_reports/<YYYY-MM-DD>_initial.md`.
+
+### 04_final_two_endpoint_dedup.py
+
+Reference implementation of the converged discovery architecture (two sequential API calls + dedup + top-N). Calls `/subreddits/search` (topic results, native order) and `/api/subreddit_autocomplete_v2` (name-prefix safety net), dedup-merges by `display_name.lower()`, outputs top-10 with `source` tag ("topic" | "name" | "both"). Functions as both proof-of-concept and the model for future production code in `src/reddit/search_subreddits.py`. 14 calls total (7 queries × 2 endpoints).
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/04_final_two_endpoint_dedup.py
+```
+
+Writes report to `04_final_two_endpoint_dedup_reports/<YYYY-MM-DD>_initial.md`.
