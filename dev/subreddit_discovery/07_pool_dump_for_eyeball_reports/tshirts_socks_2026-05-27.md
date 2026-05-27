@@ -18,7 +18,7 @@ Dedup ratio: 1.00
 ## Full Pool (sorted by score desc)
 
 ### Post 1
-**r/malefashionadvice** · score=1350 · comments=232 · upvote_ratio=0.97 · age=1508d · [permalink](https://reddit.com/r/malefashionadvice/comments/u0to0u/how_to_dress_when_its_hot/)
+**r/malefashionadvice** · score=1351 · comments=232 · upvote_ratio=0.97 · age=1508d · [permalink](https://reddit.com/r/malefashionadvice/comments/u0to0u/how_to_dress_when_its_hot/)
 
 **How to Dress When It's Hot**
 
@@ -99,7 +99,7 @@ Summer is upon us. If you live in a hot climate like me and aren't sure what to 
 ---
 
 ### Post 2
-**r/malefashionadvice** · score=1204 · comments=116 · upvote_ratio=0.97 · age=2016d · [permalink](https://reddit.com/r/malefashionadvice/comments/jwgadg/the_best_relaxed_trousers_13_bought_and_tested/)
+**r/malefashionadvice** · score=1200 · comments=116 · upvote_ratio=0.97 · age=2016d · [permalink](https://reddit.com/r/malefashionadvice/comments/jwgadg/the_best_relaxed_trousers_13_bought_and_tested/)
 
 **The best relaxed trousers — 13 bought and tested**
 
@@ -212,7 +212,7 @@ Check out our previous guides on [polo shirts](https://www.reddit.com/r/malefash
 ---
 
 ### Post 3
-**r/malefashionadvice** · score=1074 · comments=211 · upvote_ratio=0.94 · age=1259d · [permalink](https://reddit.com/r/malefashionadvice/comments/zmuw6z/review_i_spent_1700_on_leather_sneakers_and_heres/)
+**r/malefashionadvice** · score=1074 · comments=211 · upvote_ratio=0.94 · age=1259d [media: self+attached] · [permalink](https://reddit.com/r/malefashionadvice/comments/zmuw6z/review_i_spent_1700_on_leather_sneakers_and_heres/)
 
 **[Review] I Spent $1700 on Leather Sneakers and Here’s What I Learned**
 
@@ -350,7 +350,7 @@ Album: [https://imgur.com/a/e1TOhgh](https://imgur.com/a/e1TOhgh)
 ---
 
 ### Post 4
-**r/streetwear** · score=1051 · comments=90 · upvote_ratio=0.92 · age=566d · [permalink](https://reddit.com/r/streetwear/comments/1glxlud/_/)
+**r/streetwear** · score=1052 · comments=90 · upvote_ratio=0.92 · age=566d [media: link: reddit.com] · [permalink](https://reddit.com/r/streetwear/comments/1glxlud/_/)
 
 **🟡🌸**
 
@@ -978,7 +978,7 @@ Other guides
 ---
 
 ### Post 6
-**r/malefashionadvice** · score=868 · comments=322 · upvote_ratio=0.86 · age=4770d · [permalink](https://reddit.com/r/malefashionadvice/comments/1dr04d/springsummer_guide_to_nightclub_wear/)
+**r/malefashionadvice** · score=866 · comments=322 · upvote_ratio=0.86 · age=4770d · [permalink](https://reddit.com/r/malefashionadvice/comments/1dr04d/springsummer_guide_to_nightclub_wear/)
 
 **Spring/Summer Guide to Nightclub Wear**
 
@@ -1072,7 +1072,7 @@ After a few comments about location, I should point out that is based on my pers
 ---
 
 ### Post 7
-**r/malefashionadvice** · score=861 · comments=110 · upvote_ratio=0.97 · age=1938d · [permalink](https://reddit.com/r/malefashionadvice/comments/lc8sij/japanese_winter_fashion_trend_20202021/)
+**r/malefashionadvice** · score=866 · comments=110 · upvote_ratio=0.97 · age=1938d · [permalink](https://reddit.com/r/malefashionadvice/comments/lc8sij/japanese_winter_fashion_trend_20202021/)
 
 **Japanese winter fashion trend 2020/2021**
 
@@ -1155,7 +1155,7 @@ Where do Japanese tend to shop?  Students go to cheap places like GU, WEGO, beca
 ---
 
 ### Post 8
-**r/malefashionadvice** · score=617 · comments=55 · upvote_ratio=0.98 · age=2535d · [permalink](https://reddit.com/r/malefashionadvice/comments/c1yp69/an_actual_comprehensive_guide_to_where_japanese/)
+**r/malefashionadvice** · score=615 · comments=55 · upvote_ratio=0.98 · age=2535d · [permalink](https://reddit.com/r/malefashionadvice/comments/c1yp69/an_actual_comprehensive_guide_to_where_japanese/)
 
 **An actual comprehensive guide to where Japanese shop for fashion/clothes**
 
@@ -1351,7 +1351,7 @@ Also most stores are overwhelmingly catered to women. I think more so than in th
 ---
 
 ### Post 9
-**r/malefashionadvice** · score=604 · comments=195 · upvote_ratio=0.95 · age=2054d · [permalink](https://reddit.com/r/malefashionadvice/comments/j945iq/the_best_polo_shirts_14_tested/)
+**r/malefashionadvice** · score=605 · comments=195 · upvote_ratio=0.95 · age=2054d · [permalink](https://reddit.com/r/malefashionadvice/comments/j945iq/the_best_polo_shirts_14_tested/)
 
 **The best polo shirts — 14 tested**
 
@@ -1470,7 +1470,7 @@ Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefas
 ---
 
 ### Post 10
-**r/femalefashionadvice** · score=514 · comments=29 · upvote_ratio=0.97 · age=2705d · [permalink](https://reddit.com/r/femalefashionadvice/comments/aav1el/2018_low_buy_year_summary/)
+**r/femalefashionadvice** · score=511 · comments=29 · upvote_ratio=0.97 · age=2705d · [permalink](https://reddit.com/r/femalefashionadvice/comments/aav1el/2018_low_buy_year_summary/)
 
 **2018 Low Buy Year Summary**
 
@@ -1567,7 +1567,7 @@ If you read all of this - Thanks for that! I hope this helps you put your goals 
 ---
 
 ### Post 11
-**r/malefashionadvice** · score=476 · comments=90 · upvote_ratio=0.85 · age=3638d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ni34i/breaking_down_the_bomber_jacket/)
+**r/malefashionadvice** · score=473 · comments=90 · upvote_ratio=0.85 · age=3638d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ni34i/breaking_down_the_bomber_jacket/)
 
 **Breaking Down the Bomber Jacket**
 
@@ -1627,7 +1627,7 @@ Hate to plug my stuff but if you'd like, check me out on Instagram @frugalfits. 
 ---
 
 ### Post 12
-**r/femalefashionadvice** · score=378 · comments=56 · upvote_ratio=0.96 · age=845d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1ahagee/im_compiling_advice_from_redditothers_on_making/)
+**r/femalefashionadvice** · score=383 · comments=56 · upvote_ratio=0.96 · age=845d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1ahagee/im_compiling_advice_from_redditothers_on_making/)
 
 **I'm compiling advice from Reddit/others on making fabric/fiber choices, natural vs synthetic, etc. Here's what I have so far.**
 
@@ -1854,7 +1854,7 @@ EDIT: In progress: I am incorporated some of the comments below. Currently tryin
 ---
 
 ### Post 13
-**r/femalefashionadvice** · score=332 · comments=118 · upvote_ratio=0.96 · age=3702d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4dubd8/what_to_wear_when_youre_actually_hikingin_the/)
+**r/femalefashionadvice** · score=328 · comments=118 · upvote_ratio=0.96 · age=3702d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4dubd8/what_to_wear_when_youre_actually_hikingin_the/)
 
 **What to wear when you're actually hiking/in the outdoors.**
 
@@ -1966,7 +1966,7 @@ reusable facemasks - still using my original set of Uniqlo airism masks. they sa
 ---
 
 ### Post 15
-**r/femalefashionadvice** · score=285 · comments=54 · upvote_ratio=0.94 · age=3687d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4g0i9c/inspo_japanesekorean_semiminimalist_streetwear/)
+**r/femalefashionadvice** · score=283 · comments=54 · upvote_ratio=0.94 · age=3687d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4g0i9c/inspo_japanesekorean_semiminimalist_streetwear/)
 
 **Inspo: Japanese/Korean (Semi-)Minimalist Streetwear — cutesy meets normcore, playing with sillhouettes**
 
@@ -2247,7 +2247,7 @@ Finally, in the [**"look into the future" fit**](https://imgur.com/OVBzHZz), thi
 ---
 
 ### Post 18
-**r/malefashionadvice** · score=166 · comments=82 · upvote_ratio=0.80 · age=4701d · [permalink](https://reddit.com/r/malefashionadvice/comments/1i7tzu/a_years_worth_of_mfa_how_mfa_has_affected_my_last/)
+**r/malefashionadvice** · score=162 · comments=82 · upvote_ratio=0.80 · age=4701d · [permalink](https://reddit.com/r/malefashionadvice/comments/1i7tzu/a_years_worth_of_mfa_how_mfa_has_affected_my_last/)
 
 **A year's worth of MFA (how MFA has affected my last year of growth)**
 
@@ -2277,7 +2277,7 @@ I don't know why I wrote this and don't expect much to come of this, but thanks 
 ---
 
 ### Post 19
-**r/malefashionadvice** · score=125 · comments=87 · upvote_ratio=0.84 · age=4134d · [permalink](https://reddit.com/r/malefashionadvice/comments/2udajr/how_do_you_wash_your_clothes/)
+**r/malefashionadvice** · score=130 · comments=87 · upvote_ratio=0.84 · age=4134d · [permalink](https://reddit.com/r/malefashionadvice/comments/2udajr/how_do_you_wash_your_clothes/)
 
 **How do you wash your clothes?**
 
@@ -2286,7 +2286,7 @@ The basics, like socks, underwear, tshirts and maybe OCBDs. What settings do you
 ---
 
 ### Post 20
-**r/malefashionadvice** · score=122 · comments=19 · upvote_ratio=0.91 · age=2124d · [permalink](https://reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/)
+**r/malefashionadvice** · score=124 · comments=19 · upvote_ratio=0.91 · age=2124d · [permalink](https://reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/)
 
 **The best low top canvas sneakers — Typical Contents**
 
@@ -2441,7 +2441,7 @@ The boat shoe styling of the [Vans Authentic 44DX](https://www.endclothing.com/g
 ---
 
 ### Post 21
-**r/malefashionadvice** · score=100 · comments=59 · upvote_ratio=0.85 · age=5608d · [permalink](https://reddit.com/r/malefashionadvice/comments/f4oco/dear_mfa_can_you_please_start_listening_to_what/)
+**r/malefashionadvice** · score=98 · comments=59 · upvote_ratio=0.85 · age=5608d · [permalink](https://reddit.com/r/malefashionadvice/comments/f4oco/dear_mfa_can_you_please_start_listening_to_what/)
 
 **Dear MFA can you please start listening to what people are asking before answering .**
 
@@ -2454,39 +2454,7 @@ tl;dr If they are asking about tshirts give advice on tshirts or stfu cause you 
 ---
 
 ### Post 22
-**r/malefashionadvice** · score=95 · comments=38 · upvote_ratio=0.92 · age=3986d · [permalink](https://reddit.com/r/malefashionadvice/comments/3bha75/how_do_you_keep_your_clothes_organized_in_your/)
-
-**How do you keep your clothes organized in your room / closet?**
-
-I'm having a crisis of organization.
-
-I don't have *that* many clothes, but I don't really have a good system for keeping it all organized. I have a 5' x 5' closet with a hanging rail, with about 12 shirts, 10 sweater/jackets, some random old clothes. Then I have two small shitty shelves underneath where I basically have a pile of 30 tshirts and some folded sweaters / misc items which I will likely never actually wear due to (lack of) organization.
-
-In my room I have a dresser with three drawers for (1) socks/underwear, (2) pants and (3) shorts / athletic wear / misc.
-
-I basically alternate between two raw denim jeans and two chinos, so I wear once then throw somewhere in the corner of my room (on top of hamper) then attempt to rewear later. If I'm not careful then I cover it with other dirty clothes that I don't actually intend to rewear. End result is laundry pile grows quickly and is a mix of will rewear / wont rewear.
-
-I'm rather discouraged. I have two main questions:
-
-**1. What is a good way of organizing tshirts and foldables otehr than a large pile?**
-
-**2. What is a good piece of furniture / tactic for differentiating between clothes to rewear and clothes which require washing?**
-
-I appreciate any advice and apologize if this is not a good forum to ask this question.
-
----
-
-### Post 23
-**r/malefashionadvice** · score=93 · comments=87 · upvote_ratio=0.80 · age=4320d · [permalink](https://reddit.com/r/malefashionadvice/comments/2c1c4m/college_student_in_need_of_waterproof_clothing/)
-
-**College student in need of waterproof clothing**
-
-I will be attending college this next fall at a college that is known for it's cold winters and windy atmosphere with some rain and snow(up to two feet). To give you a sense of what I wear, I would say that I'm pretty traditional and like to try to mix certain modern trends with traditional prep influences for the winter (ie slim jeans from pacsun with button up shirts from jcrew or pretty basic tshirts from wherever with either desert boots or vans, and sometimes sperrys.) And for warmer weather I generally go with jcrew shorts with either 9' or 7' inseams with jcrew button up shirts or basic/prep shirts with vans or sperrys(no socks with either of course). So I would just really like some help trying to find some clothing that would be appropriate for a future cold and wet college student. Also, it will take a maximum of about 15 minutes to walk between classes, dorms, dining hall, etc.
-
----
-
-### Post 24
-**r/malefashionadvice** · score=92 · comments=51 · upvote_ratio=0.85 · age=3936d · [permalink](https://reddit.com/r/malefashionadvice/comments/3hatpm/i_have_realized_that_i_have_no_style/)
+**r/malefashionadvice** · score=95 · comments=51 · upvote_ratio=0.85 · age=3936d · [permalink](https://reddit.com/r/malefashionadvice/comments/3hatpm/i_have_realized_that_i_have_no_style/)
 
 **I have realized that I have no style**
 
@@ -2533,8 +2501,93 @@ After looking through my transaction history I realized that I bought Park Avenu
 
 ---
 
+### Post 23
+**r/malefashionadvice** · score=94 · comments=38 · upvote_ratio=0.92 · age=3986d · [permalink](https://reddit.com/r/malefashionadvice/comments/3bha75/how_do_you_keep_your_clothes_organized_in_your/)
+
+**How do you keep your clothes organized in your room / closet?**
+
+I'm having a crisis of organization.
+
+I don't have *that* many clothes, but I don't really have a good system for keeping it all organized. I have a 5' x 5' closet with a hanging rail, with about 12 shirts, 10 sweater/jackets, some random old clothes. Then I have two small shitty shelves underneath where I basically have a pile of 30 tshirts and some folded sweaters / misc items which I will likely never actually wear due to (lack of) organization.
+
+In my room I have a dresser with three drawers for (1) socks/underwear, (2) pants and (3) shorts / athletic wear / misc.
+
+I basically alternate between two raw denim jeans and two chinos, so I wear once then throw somewhere in the corner of my room (on top of hamper) then attempt to rewear later. If I'm not careful then I cover it with other dirty clothes that I don't actually intend to rewear. End result is laundry pile grows quickly and is a mix of will rewear / wont rewear.
+
+I'm rather discouraged. I have two main questions:
+
+**1. What is a good way of organizing tshirts and foldables otehr than a large pile?**
+
+**2. What is a good piece of furniture / tactic for differentiating between clothes to rewear and clothes which require washing?**
+
+I appreciate any advice and apologize if this is not a good forum to ask this question.
+
+---
+
+### Post 24
+**r/malefashionadvice** · score=92 · comments=87 · upvote_ratio=0.80 · age=4320d · [permalink](https://reddit.com/r/malefashionadvice/comments/2c1c4m/college_student_in_need_of_waterproof_clothing/)
+
+**College student in need of waterproof clothing**
+
+I will be attending college this next fall at a college that is known for it's cold winters and windy atmosphere with some rain and snow(up to two feet). To give you a sense of what I wear, I would say that I'm pretty traditional and like to try to mix certain modern trends with traditional prep influences for the winter (ie slim jeans from pacsun with button up shirts from jcrew or pretty basic tshirts from wherever with either desert boots or vans, and sometimes sperrys.) And for warmer weather I generally go with jcrew shorts with either 9' or 7' inseams with jcrew button up shirts or basic/prep shirts with vans or sperrys(no socks with either of course). So I would just really like some help trying to find some clothing that would be appropriate for a future cold and wet college student. Also, it will take a maximum of about 15 minutes to walk between classes, dorms, dining hall, etc.
+
+---
+
 ### Post 25
-**r/malefashionadvice** · score=79 · comments=16 · upvote_ratio=0.92 · age=4039d · [permalink](https://reddit.com/r/malefashionadvice/comments/3549s1/guide_shopping_tips_for_men_losing_weight_or_who/)
+**r/malefashionadvice** · score=77 · comments=17 · upvote_ratio=0.85 · age=2953d · [permalink](https://reddit.com/r/malefashionadvice/comments/8f3bof/starting_point_for_how_to_get_into_making_your/)
+
+**Starting point for how to get into making your own clothes**
+
+**Comment of the Whatever Throwback Thursday**
+
+*I mean to take no credit for these words, all credit is due to /u/themcp. Context to this discussion is OP was responding to Where would I start making my own clothes?*
+
+Find several local sewing machine dealers, go visit them, and explain that you're looking to buy your first sewing machine. (Not a department store that happens to sell sewing machines, not a fabric store that happens to sell sewing machines, you want a store that sells sewing machines as its primary business.) See what they recommend, and test drive the machines. They should have fabric for you to test with, and they should be comfortable with showing you how to make a few stitches to see how it feels to operate the machine. If they're not nice about this, you want to buy elsewhere. You should be writing down makes and models and prices - they should be recommending machines under $300, or you should go elsewhere. (I paid $160 for the first machine I bought, and a comparable machine still goes for about $200, possibly as low as $160 on sale. It's a great machine and I still have it 15-ish years later.)
+
+Also while you're at the dealer, inquire about classes. Most dealers offer a "get to know your new machine" class with purchase of the machine for free or for no more than about $20. (In that you'd just learn how to operate the machine, not how to really make stuff.) An introductory sewing class shouldn't run you more than about $50, I'd mostly expect about $30. Almost all dealers offer classes, or are affiliated with someone who does. If they can't help hook you up with classes, that's very weird and I'd go elsewhere.
+
+Ultimately you should make your decision based on what machine felt right to you, and comes from a dealer you felt comfortable with, at a price you can afford. If you love a machine but hate the dealer, look for other dealers selling that brand. The first dealer I went to wanted to treat me like an idiot because I'm male despite that the first thing I told them is "I make all my own clothes and I'm looking for a machine with these features...". The second dealer treated me like visiting royalty and made me completely comfortable, and I not only bought my machine from them but ended up teaching classes for them. So, your experience may vary a lot. Go someplace you're comfortable, because you want to have a positive relationship with them for classes.
+
+Don't be afraid of asian or european brands of machine, and don't buy a Singer just because your grandmother had one, they're not special any more. Don't be afraid of plastic, the very best sewing machines have a lot of plastic now because it's a great material with properties that lend it toward a reliable machine. If you really want some help, my book, "How to buy a sewing machine", is available on Kindle for a few dollars, but my best advice is above.
+
+Aside from buying a machine and some lessons, buy some books. Get yourself a good basic guide to sewing, there are several and you can find them on amazon or there's a book list on SewingWithTom.com as well. Read my Sewing FAQ there. On top of whatever other books you get, please let me recommend you buy Shirtmaking, by David Page Coffin (there's also a video) - David is a great expert on making shirts and the book is wonderful, the only advice I'll give you about it is try not to let it make you get too anal-retentive, you can be more casual about your process and still produce beautiful shirts. And, in that vein, I also recommend Sewing Secrets from the Fashion Industry, edited by Susan Huxley. That will teach you about how to apply industrial technique in the home to substantially accelerate your method versus what your sewing teacher will teach you.
+
+Finally, you want a rotary cutting mat and rotary cutters. The cutters are like a pizza cutter for fabric, only sharper than a surgeon's blade. You lay out the fabric, place the pattern piece on it, weight it down (they sell weights or you can use tuna cans for all it matters) to keep it in place, and zoom, cut around it with the rotary cutter. Be very careful with them, they're super sharp, and dangerous. The rotary cutting mat protects your table from being destroyed by the cutter the first time you use it. Really, you need the mat. Both cutters and mat come from Olfa brand. Buy the biggest mat you can get, you'll want it, it costs about $80, and the cutter is about $20 - you'll want a smallish (but not super tiny) one, and maybe a somewhat larger one too - but I like the size they call "small". Seriously, I know this sounds expensive when scissors will do, but really it will reduce your cutting time by 80%, and your overall time by perhaps 40%, so you really want to use these.
+
+And skip the ironing, unless the fabric is so wrinkled you can't work with it. Sewing teachers are often ironing crazy. Just smile, nod, and don't do it. If you have to press something some way for construction purposes, just press it that way with your fingers and it should be fine.
+
+Are there places to buy cool fabrics?
+
+Yes. You can get some very nice fabrics almost anywhere, but if you're in a rural area your choices may be limited by what's around. Rural areas tend to have only a small number of fabric stores, chain brands like Jo-Ann Fabrics. They're okay, and they usually have a few nice fabrics, but you'll get a lot more selection if you can also visit a variety of independent fabric shops, so look for what's around. You can use the list on my web site at SewingWithTom.com but it's a bit out of date so honestly searching on google, on google maps, or in your yellow pages (if they still exist) are good options too. And ask at your local sewing machine dealers, they can often tell you where to find good stuff. :)
+
+If you happen to be in or near a major city, you'll have more options. If you happen to be in New York, you've hit the jackpot, there are hundreds of fabric stores in the garment district. If you're in a more rural area, it's not a bad idea to do some fabric shopping when you're in a city on vacation.
+
+No one fabric store is the be all and end all of fabric shopping. Almost all of us have several stores we visit for different purposes. Shop around and learn what stores have so that when you want something, you know which stores have that kind of thing. It's also worth doing some shopping now and then to see if they have anything new that you want to snap up while it's available - fabrics come and go, so when you see something you love, buy it.
+
+If you're not finding what you want, ask for it at stores you trust. I know several stores that will custom order for me if I ask. One of them is able to get me finest quality shirting fabrics that I can't find anywhere else. Fabric stores are usually (and should be) friendly, especially to regulars, and are usually eager to help if they can.
+
+Will it even save me money in the end or is just too big of a hassle?
+
+That depends on what you're making and what your goals are. I can make a long sleeve men's button down shirt for as little as $7 of materials, or as much as $80 of materials. Both will be superbly sewn, but one will have prettier fabric, last a lot longer, and have fancier buttons.
+
+If your goal is "I want to make clothes cheap", you can make a lot of things cheaper than you can buy them. (Things you can't make cheaper include tshirts, undies, socks, jeans, and khakis.) However, clothes you make cheap will use cheap fabric and not necessarily be as nice or as lasting as you might desire.
+
+If your goal is "I want clothes that are as good as very expensive clothes but I want them to be less expensive", that's achievable: I can make a shirt for about $50 that is, in my opinion, as good as or better than a $600 Armani shirt (and I have one of the latter for comparison), but that's because I took the time to acquire that level of skill. Practice makes perfect. My first shirt was garbage. Six months later I was churning out masterpieces, but I was unemployed and could devote all my time to practicing my sewing. Your experience will vary.
+
+If your goal is to produce clothes that maybe cost as much as you might pay in a store but are tailored to fit you and made in the fabrics you love, you can certainly do that.
+
+How much would it cost me to start screen printing things?
+
+I paid $20 for a beginner silk screening kit at my local art store.
+
+---
+
+*[COTW Archive can be found here](https://www.reddit.com/r/malefashionadvice/wiki/cotw)*
+
+---
+
+### Post 26
+**r/malefashionadvice** · score=76 · comments=16 · upvote_ratio=0.92 · age=4039d · [permalink](https://reddit.com/r/malefashionadvice/comments/3549s1/guide_shopping_tips_for_men_losing_weight_or_who/)
 
 **[Guide] Shopping Tips for Men Losing Weight or Who Have Recently Lost Weight**
 
@@ -2591,61 +2644,8 @@ TL;DR : Find new style, potentially. Start slow. Splurge. Congratulations.
 
 ---
 
-### Post 26
-**r/malefashionadvice** · score=74 · comments=17 · upvote_ratio=0.84 · age=2953d · [permalink](https://reddit.com/r/malefashionadvice/comments/8f3bof/starting_point_for_how_to_get_into_making_your/)
-
-**Starting point for how to get into making your own clothes**
-
-**Comment of the Whatever Throwback Thursday**
-
-*I mean to take no credit for these words, all credit is due to /u/themcp. Context to this discussion is OP was responding to Where would I start making my own clothes?*
-
-Find several local sewing machine dealers, go visit them, and explain that you're looking to buy your first sewing machine. (Not a department store that happens to sell sewing machines, not a fabric store that happens to sell sewing machines, you want a store that sells sewing machines as its primary business.) See what they recommend, and test drive the machines. They should have fabric for you to test with, and they should be comfortable with showing you how to make a few stitches to see how it feels to operate the machine. If they're not nice about this, you want to buy elsewhere. You should be writing down makes and models and prices - they should be recommending machines under $300, or you should go elsewhere. (I paid $160 for the first machine I bought, and a comparable machine still goes for about $200, possibly as low as $160 on sale. It's a great machine and I still have it 15-ish years later.)
-
-Also while you're at the dealer, inquire about classes. Most dealers offer a "get to know your new machine" class with purchase of the machine for free or for no more than about $20. (In that you'd just learn how to operate the machine, not how to really make stuff.) An introductory sewing class shouldn't run you more than about $50, I'd mostly expect about $30. Almost all dealers offer classes, or are affiliated with someone who does. If they can't help hook you up with classes, that's very weird and I'd go elsewhere.
-
-Ultimately you should make your decision based on what machine felt right to you, and comes from a dealer you felt comfortable with, at a price you can afford. If you love a machine but hate the dealer, look for other dealers selling that brand. The first dealer I went to wanted to treat me like an idiot because I'm male despite that the first thing I told them is "I make all my own clothes and I'm looking for a machine with these features...". The second dealer treated me like visiting royalty and made me completely comfortable, and I not only bought my machine from them but ended up teaching classes for them. So, your experience may vary a lot. Go someplace you're comfortable, because you want to have a positive relationship with them for classes.
-
-Don't be afraid of asian or european brands of machine, and don't buy a Singer just because your grandmother had one, they're not special any more. Don't be afraid of plastic, the very best sewing machines have a lot of plastic now because it's a great material with properties that lend it toward a reliable machine. If you really want some help, my book, "How to buy a sewing machine", is available on Kindle for a few dollars, but my best advice is above.
-
-Aside from buying a machine and some lessons, buy some books. Get yourself a good basic guide to sewing, there are several and you can find them on amazon or there's a book list on SewingWithTom.com as well. Read my Sewing FAQ there. On top of whatever other books you get, please let me recommend you buy Shirtmaking, by David Page Coffin (there's also a video) - David is a great expert on making shirts and the book is wonderful, the only advice I'll give you about it is try not to let it make you get too anal-retentive, you can be more casual about your process and still produce beautiful shirts. And, in that vein, I also recommend Sewing Secrets from the Fashion Industry, edited by Susan Huxley. That will teach you about how to apply industrial technique in the home to substantially accelerate your method versus what your sewing teacher will teach you.
-
-Finally, you want a rotary cutting mat and rotary cutters. The cutters are like a pizza cutter for fabric, only sharper than a surgeon's blade. You lay out the fabric, place the pattern piece on it, weight it down (they sell weights or you can use tuna cans for all it matters) to keep it in place, and zoom, cut around it with the rotary cutter. Be very careful with them, they're super sharp, and dangerous. The rotary cutting mat protects your table from being destroyed by the cutter the first time you use it. Really, you need the mat. Both cutters and mat come from Olfa brand. Buy the biggest mat you can get, you'll want it, it costs about $80, and the cutter is about $20 - you'll want a smallish (but not super tiny) one, and maybe a somewhat larger one too - but I like the size they call "small". Seriously, I know this sounds expensive when scissors will do, but really it will reduce your cutting time by 80%, and your overall time by perhaps 40%, so you really want to use these.
-
-And skip the ironing, unless the fabric is so wrinkled you can't work with it. Sewing teachers are often ironing crazy. Just smile, nod, and don't do it. If you have to press something some way for construction purposes, just press it that way with your fingers and it should be fine.
-
-Are there places to buy cool fabrics?
-
-Yes. You can get some very nice fabrics almost anywhere, but if you're in a rural area your choices may be limited by what's around. Rural areas tend to have only a small number of fabric stores, chain brands like Jo-Ann Fabrics. They're okay, and they usually have a few nice fabrics, but you'll get a lot more selection if you can also visit a variety of independent fabric shops, so look for what's around. You can use the list on my web site at SewingWithTom.com but it's a bit out of date so honestly searching on google, on google maps, or in your yellow pages (if they still exist) are good options too. And ask at your local sewing machine dealers, they can often tell you where to find good stuff. :)
-
-If you happen to be in or near a major city, you'll have more options. If you happen to be in New York, you've hit the jackpot, there are hundreds of fabric stores in the garment district. If you're in a more rural area, it's not a bad idea to do some fabric shopping when you're in a city on vacation.
-
-No one fabric store is the be all and end all of fabric shopping. Almost all of us have several stores we visit for different purposes. Shop around and learn what stores have so that when you want something, you know which stores have that kind of thing. It's also worth doing some shopping now and then to see if they have anything new that you want to snap up while it's available - fabrics come and go, so when you see something you love, buy it.
-
-If you're not finding what you want, ask for it at stores you trust. I know several stores that will custom order for me if I ask. One of them is able to get me finest quality shirting fabrics that I can't find anywhere else. Fabric stores are usually (and should be) friendly, especially to regulars, and are usually eager to help if they can.
-
-Will it even save me money in the end or is just too big of a hassle?
-
-That depends on what you're making and what your goals are. I can make a long sleeve men's button down shirt for as little as $7 of materials, or as much as $80 of materials. Both will be superbly sewn, but one will have prettier fabric, last a lot longer, and have fancier buttons.
-
-If your goal is "I want to make clothes cheap", you can make a lot of things cheaper than you can buy them. (Things you can't make cheaper include tshirts, undies, socks, jeans, and khakis.) However, clothes you make cheap will use cheap fabric and not necessarily be as nice or as lasting as you might desire.
-
-If your goal is "I want clothes that are as good as very expensive clothes but I want them to be less expensive", that's achievable: I can make a shirt for about $50 that is, in my opinion, as good as or better than a $600 Armani shirt (and I have one of the latter for comparison), but that's because I took the time to acquire that level of skill. Practice makes perfect. My first shirt was garbage. Six months later I was churning out masterpieces, but I was unemployed and could devote all my time to practicing my sewing. Your experience will vary.
-
-If your goal is to produce clothes that maybe cost as much as you might pay in a store but are tailored to fit you and made in the fabrics you love, you can certainly do that.
-
-How much would it cost me to start screen printing things?
-
-I paid $20 for a beginner silk screening kit at my local art store.
-
----
-
-*[COTW Archive can be found here](https://www.reddit.com/r/malefashionadvice/wiki/cotw)*
-
----
-
 ### Post 27
-**r/femalefashionadvice** · score=63 · comments=6 · upvote_ratio=0.94 · age=444d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1j72b94/another_inspo_album_chloe_sevigny_in_casual_style/)
+**r/femalefashionadvice** · score=66 · comments=6 · upvote_ratio=0.95 · age=444d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1j72b94/another_inspo_album_chloe_sevigny_in_casual_style/)
 
 **Another inspo album: Chloe Sevigny in casual style!**
 
@@ -2661,62 +2661,7 @@ I really want to get into the signature coat game after this!
 ---
 
 ### Post 28
-**r/malefashionadvice** · score=56 · comments=53 · upvote_ratio=0.82 · age=1149d · [permalink](https://reddit.com/r/malefashionadvice/comments/12c2jue/any_place_for_diagonalangular_styles/)
-
-**Any place for diagonal/angular styles?**
-
-Is there any place for designs (ie the physical shape) that are more angular and not just straight lines? Like a basic tshirt shape is |_| and the sleeves are just smaller |_|s and pant legs are just double |_|s but longer as are socks.
-
-I’m not interested in wearing women’s fashion, but I’ve always been jealous that there’s much more variety in design shapes. Like a dress/skirt isn’t just |_| but could be diagonal in different directions, same with a blouse hem or sleeves…though I guess we share sock shapes.
-
-Even when people discuss more avant-garde mens fashion at like the MET Gala, the “bold” clothing usually involves an atypical color or pattern, but not the physical shape of the garment itself. Apparently it “bold” if a guy wears a regular suit, but omg it’s hot pink and has a floral print—how avant-garde!!!!
-
-Like if a woman wears a dress that, for example, ends at one knee and goes to the opposite ankle, the male equivalent maybe be a shirt the ends at the right hip and goes down to left mid thigh?
-
-Not talking about formal/business situations of course, but it’s kinda frustrating for me that basically the |_| shape is all I have to work with.
-
----
-
-### Post 29
-**r/femalefashionadvice** · score=52 · comments=14 · upvote_ratio=0.93 · age=3055d · [permalink](https://reddit.com/r/femalefashionadvice/comments/7qeem8/planning_your_shoppingkeeping_a_wishlist/)
-
-**Planning your shopping/keeping a wishlist**
-
-I've noticed that I derive a weird amount of pleasure from keeping a notepad file saved on my desktop with a list of things I want. Not specific items that exist, but general things. I've had my current list for almost a year! 
-I'm starting a new job though, and want to spruce up, so I'm planning on spending a day shopping in person next week and I'm so excited. 
-A) Because I'm going in the middle of a weekday, so it won't be busy, 
-B) Because I'll be by myself, so I can stay focused, 
-C) I have money earmarked for it, and 
-D) I'm almost 30 and I've never had this kind of back-to-school type of shopping spree. Currently it is at:
-
-- dark jeans
-- wideleg pants or cool structural pants
-- knit shirt with interesting neckline/structure
-- solid tights - gray, black
-- loafers (black or port)
-- thin dress socks, shoe liners
-- bra
-- bag
-
-I've bought all of my clothes online for so long, it's weird to think about having this much instant gratification! I hope this list will keep me from coming home with just 4 striped tshirts.
-
-Do you plan shopping trips or keep a wishlist?
-
----
-
-### Post 30
-**r/malefashionadvice** · score=50 · comments=25 · upvote_ratio=0.76 · age=3951d · [permalink](https://reddit.com/r/malefashionadvice/comments/3fhkbf/ive_been_wearing_cargo_shorts_for_the_past_6/)
-
-**I've been wearing cargo shorts for the past 6 years. How fucked am I?**
-
-Going into my senior year in a week and I'm trying to turn my social image around. Freshman year was horrifying, I did so many cringy things, but I try to forget that happened. Sophmore was better, and Junior I was kinda being accepted into more groups, but I'm pretty sure I'm still known as that one awkward kid. Anyway, for the past 6 years my wardrobe has consisted of tshirts and cargo shorts. I live in AZ, so jeans are only an option for about 3 months but I did wear them when I could. 
-
-I want to change this, but I honestly have no idea where to start. Is this fixable or am I completely fucked.
-
----
-
-### Post 31
-**r/malefashionadvice** · score=48 · comments=26 · upvote_ratio=0.89 · age=3023d · [permalink](https://reddit.com/r/malefashionadvice/comments/7xrbj2/my_year_in_fashion/)
+**r/malefashionadvice** · score=53 · comments=26 · upvote_ratio=0.90 · age=3023d · [permalink](https://reddit.com/r/malefashionadvice/comments/7xrbj2/my_year_in_fashion/)
 
 **My year in fashion!**
 
@@ -2778,8 +2723,8 @@ Some of you might find my style plain and expensive and that's okay, I'm a prett
 
 ---
 
-### Post 32
-**r/femalefashionadvice** · score=48 · comments=384 · upvote_ratio=0.92 · age=3229d · [permalink](https://reddit.com/r/femalefashionadvice/comments/6p8ksy/simple_questions_july_24_2017/)
+### Post 29
+**r/femalefashionadvice** · score=53 · comments=384 · upvote_ratio=0.95 · age=3229d · [permalink](https://reddit.com/r/femalefashionadvice/comments/6p8ksy/simple_questions_july_24_2017/)
 
 **Simple Questions - July 24, 2017**
 
@@ -2790,8 +2735,25 @@ Example questions: What are your favorite black boots <$250? What should I wear 
 
 ---
 
-### Post 33
-**r/femalefashionadvice** · score=42 · comments=75 · upvote_ratio=0.90 · age=2848d · [permalink](https://reddit.com/r/femalefashionadvice/comments/95zmjr/travel_clotheshiking_clothes/)
+### Post 30
+**r/malefashionadvice** · score=52 · comments=53 · upvote_ratio=0.80 · age=1149d · [permalink](https://reddit.com/r/malefashionadvice/comments/12c2jue/any_place_for_diagonalangular_styles/)
+
+**Any place for diagonal/angular styles?**
+
+Is there any place for designs (ie the physical shape) that are more angular and not just straight lines? Like a basic tshirt shape is |_| and the sleeves are just smaller |_|s and pant legs are just double |_|s but longer as are socks.
+
+I’m not interested in wearing women’s fashion, but I’ve always been jealous that there’s much more variety in design shapes. Like a dress/skirt isn’t just |_| but could be diagonal in different directions, same with a blouse hem or sleeves…though I guess we share sock shapes.
+
+Even when people discuss more avant-garde mens fashion at like the MET Gala, the “bold” clothing usually involves an atypical color or pattern, but not the physical shape of the garment itself. Apparently it “bold” if a guy wears a regular suit, but omg it’s hot pink and has a floral print—how avant-garde!!!!
+
+Like if a woman wears a dress that, for example, ends at one knee and goes to the opposite ankle, the male equivalent maybe be a shirt the ends at the right hip and goes down to left mid thigh?
+
+Not talking about formal/business situations of course, but it’s kinda frustrating for me that basically the |_| shape is all I have to work with.
+
+---
+
+### Post 31
+**r/femalefashionadvice** · score=47 · comments=75 · upvote_ratio=0.94 · age=2848d · [permalink](https://reddit.com/r/femalefashionadvice/comments/95zmjr/travel_clotheshiking_clothes/)
 
 **Travel clothes/hiking clothes**
 
@@ -2805,8 +2767,46 @@ Specifically, would love to hear recommendations for light, long-sleeve tshirts 
 
 ---
 
+### Post 32
+**r/femalefashionadvice** · score=47 · comments=14 · upvote_ratio=0.91 · age=3055d · [permalink](https://reddit.com/r/femalefashionadvice/comments/7qeem8/planning_your_shoppingkeeping_a_wishlist/)
+
+**Planning your shopping/keeping a wishlist**
+
+I've noticed that I derive a weird amount of pleasure from keeping a notepad file saved on my desktop with a list of things I want. Not specific items that exist, but general things. I've had my current list for almost a year! 
+I'm starting a new job though, and want to spruce up, so I'm planning on spending a day shopping in person next week and I'm so excited. 
+A) Because I'm going in the middle of a weekday, so it won't be busy, 
+B) Because I'll be by myself, so I can stay focused, 
+C) I have money earmarked for it, and 
+D) I'm almost 30 and I've never had this kind of back-to-school type of shopping spree. Currently it is at:
+
+- dark jeans
+- wideleg pants or cool structural pants
+- knit shirt with interesting neckline/structure
+- solid tights - gray, black
+- loafers (black or port)
+- thin dress socks, shoe liners
+- bra
+- bag
+
+I've bought all of my clothes online for so long, it's weird to think about having this much instant gratification! I hope this list will keep me from coming home with just 4 striped tshirts.
+
+Do you plan shopping trips or keep a wishlist?
+
+---
+
+### Post 33
+**r/malefashionadvice** · score=45 · comments=25 · upvote_ratio=0.75 · age=3951d · [permalink](https://reddit.com/r/malefashionadvice/comments/3fhkbf/ive_been_wearing_cargo_shorts_for_the_past_6/)
+
+**I've been wearing cargo shorts for the past 6 years. How fucked am I?**
+
+Going into my senior year in a week and I'm trying to turn my social image around. Freshman year was horrifying, I did so many cringy things, but I try to forget that happened. Sophmore was better, and Junior I was kinda being accepted into more groups, but I'm pretty sure I'm still known as that one awkward kid. Anyway, for the past 6 years my wardrobe has consisted of tshirts and cargo shorts. I live in AZ, so jeans are only an option for about 3 months but I did wear them when I could. 
+
+I want to change this, but I honestly have no idea where to start. Is this fixable or am I completely fucked.
+
+---
+
 ### Post 34
-**r/streetwear** · score=38 · comments=23 · upvote_ratio=0.75 · age=4459d · [permalink](https://reddit.com/r/streetwear/comments/209w5p/tops_brief_guides_to_streetwear_fashion_how_to/)
+**r/streetwear** · score=39 · comments=23 · upvote_ratio=0.76 · age=4459d · [permalink](https://reddit.com/r/streetwear/comments/209w5p/tops_brief_guides_to_streetwear_fashion_how_to/)
 
 **Tops' Brief Guides to Streetwear Fashion: How to dress this S/S 14 season.**
 
@@ -2921,7 +2921,7 @@ Thanks everybody! If you have any tips on what I should add/change/get rid of fo
 ---
 
 ### Post 35
-**r/malefashionadvice** · score=38 · comments=50 · upvote_ratio=0.90 · age=4981d · [permalink](https://reddit.com/r/malefashionadvice/comments/112j9s/speaking_holistically_about_an_entire_wardrobe/)
+**r/malefashionadvice** · score=37 · comments=50 · upvote_ratio=0.92 · age=4981d · [permalink](https://reddit.com/r/malefashionadvice/comments/112j9s/speaking_holistically_about_an_entire_wardrobe/)
 
 **Speaking holistically about an entire wardrobe, what should you never skimp on and what should you never spend too much on?  **
 
@@ -2933,7 +2933,7 @@ Winter outerwear, suit(s), leather shoes, glasses/sunglasses, blazers/jackets, j
 ---
 
 ### Post 36
-**r/malefashionadvice** · score=29 · comments=27 · upvote_ratio=0.79 · age=4302d · [permalink](https://reddit.com/r/malefashionadvice/comments/2dpaax/basic_college_wardrobe_under_500_what_are_your/)
+**r/malefashionadvice** · score=30 · comments=27 · upvote_ratio=0.79 · age=4302d · [permalink](https://reddit.com/r/malefashionadvice/comments/2dpaax/basic_college_wardrobe_under_500_what_are_your/)
 
 **Basic college wardrobe under $500. What are your thoughts**
 
@@ -2969,7 +2969,7 @@ That's really it and I would really appreciate it if anyone can give me feedback
 ---
 
 ### Post 37
-**r/streetwear** · score=25 · comments=32 · upvote_ratio=0.92 · age=3406d · [permalink](https://reddit.com/r/streetwear/comments/5qpfcr/2017_trends/)
+**r/streetwear** · score=24 · comments=32 · upvote_ratio=0.90 · age=3406d · [permalink](https://reddit.com/r/streetwear/comments/5qpfcr/2017_trends/)
 
 **2017 trends**
 
@@ -2978,7 +2978,209 @@ Some of 2016 trends were saint pablo merch, dad hats and others. But what can we
 ---
 
 ### Post 38
-**r/malefashionadvice** · score=25 · comments=17 · upvote_ratio=0.77 · age=4273d · [permalink](https://reddit.com/r/malefashionadvice/comments/2gdnj5/request_comfortable_style_guide_stretchy_and_soft/)
+**r/malefashionadvice** · score=24 · comments=13 · upvote_ratio=0.73 · age=2086d · [permalink](https://reddit.com/r/malefashionadvice/comments/ipfdr4/the_best_socks_for_summer_typical_contents_guide/)
+
+**The best socks for summer — Typical Contents guide**
+
+*Preface:*
+
+*This is the latest guide from [Typical Contents](https://www.typicalcontents.com/), the “wirecutter for clothes”. We review categories of clothing to find the best item(s) in that category.*
+
+*This guide focuses on finding the best socks for summer. We tested 20 pairs of socks, all of which were purchased with our own money.*
+
+Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefashionadvice/comments/hllkf4/the_best_boxer_briefs_typical_contents/), [plain t-shirts](https://www.reddit.com/r/malefashionadvice/comments/htzm96/the_best_plain_tshirt_typical_contents/), [low top canvas trainers](https://www.reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/), and [rain jackets](https://www.reddit.com/r/malefashionadvice/comments/iasebi/the_best_rain_jacket_typical_contents/).
+
+***
+
+After researching dozens and testing 20 pairs of socks in a locked-down London heatwave, we found the **Defeet Aireator 5″ D‑Logo (Double Cuff)** to be the best socks for casual use in the summer heat. We also found the **Balega Hidden Comfort** to be the best running socks — regardless of temperature.
+
+# Best for casual summer use
+
+> [**DeFeet Aireator 5” D-Logo Double Cuff**](https://imgur.com/YQghlI0)
+
+> Thin and airy yet substantial and hard wearing. A distinctive texture adds to their technical charm. Made ethically in the USA.
+
+> [$14.99 from Amazon (US)](https://www.amazon.com/gp/product/B01B4N0DOO/)
+
+> [£13.99 from Wiggle (UK)](https://www.wiggle.co.uk/defeet-aireator-d-logo-double-cuff-socksblack)
+
+The **DeFeet Aireator 5″ D‑Logo (Double Cuff)** were thin and airy, yet reassuringly substantial-feeling socks. Their compressive fit and light material kept our feet cool in 30°C+ (86°F+), humid weather. They strike a balance between lightness of material and cushioning, with a more dense material on the underside of the foot. The DeFeet socks were the only light feeling pair of socks that didn’t become sheer when stretched over foot. The texture on the Aireator is peculiar, varying by panel, and has a coarseness and density not seen in other socks we tested. The texture does give them a technical edge that other socks didn’t have, and that may turn off some.
+
+DeFeet are well known in the cycling community, and with those credentials comes a couple of features. They never fall down and are designed for a compressive fit to squeeze inside road cycling shoes. They are also hard wearing. I’ve seen pairs last more than a year with no significant signs of wear and tear, although the black band on our 1 inch model did fade somewhat after a few washes and wears.
+
+The Aireator is available in a wide range of lengths, from 1 to 6 inches, in 1 inch increments. They are available in a dizzying variety of colourways and patterns. Many of these colourways are terrible and kitschy. Highlights include [sushi](https://defeet.com/collections/aireator/products/aireator-6-sushi), [doughnuts](https://defeet.com/collections/aireator/products/aireator-6-doughnut-light-navy-celeste), and [a unicorn on a bike in space](https://defeet.com/collections/cycling-socks/products/aireator-womens-4-unicorn), lowlights include ​“[do epic shit](https://defeet.com/collections/aireator/products/aireator-6-do-epic-shit)”, and ​“[big balls](https://defeet.com/collections/aireator/products/aireator-6-big-balls-double-cuff).” However we strongly advise sticking with the solid options.
+
+It’s hard not to like DeFeet as a company. They were founded in North Carolina in 1992 by Shane Cooper, who remains CEO today. The company is still independent today too. Defeet’s socks are manufactured in their own factory in Hildebran, North Carolina in the US. Their polyester is made from recycled plastic bottles, and they have made efforts to reduce the amount of water their polyester yarn dying process consumes ([more information on their manufacturing and sustainability here](https://defeet.com/apps/help-center/#!hc-manufacturing-sustainability-1)). Their wool is local to the USA and fully traceable. More recently Defeet [published an equality statemen](https://defeet.com/pages/racial-equality)t which, to me, didn’t smack of the corporate non-speak that we’ve come to expect from brands today.
+
+## Downsides
+
+The Aireators aren’t perfect. Their thinness combined with their somewhat course texture means they don’t cope well on runs. 5 kilometre runs or shorter were passable, but longer than that resulted in some blistering — in my case on the inside of my foot. Don’t go running marathons in these.
+
+***
+
+# Best for running
+
+> [**Balega Hidden Comfort**](https://imgur.com/e0204IS)
+
+> No matter how far we ran, and no matter the temperature, the Balega Hidden Comfort excelled. Amazing blister resistance and great cushioning, although a little on the thick side. Made in South Africa.
+
+> [$14 at Amazon (US)](https://www.amazon.com/gp/product/B0016CFGT6)
+
+> [£13 at Wiggle (UK)](https://www.wiggle.co.uk/balega-hidden-comfort-socklets)
+
+The **Balega Hidden Comfort** socks are an internet darling for good reason: They stood above all others as running socks in our testing. No matter how far we ran in them, they exhibited stellar blister resistance and comfort. They were reliable, and durable. I’ve had pairs for upwards of two years — two years of multiple runs and washes per week — and they’re still holding up well, except for some light pilling. If I am getting ready for a run I instinctively reach for the Balegas.
+
+The Balegas are on the thicker side compared to many other socks we tested. So much so that we were initially a little put off. However, anything thinner we tested ended up giving blisters in longer or hotter runs. Although they are thicker, the compromise in thickness is ultimately worth the gain in cushioning and long-term comfort. The material wicked sweat well and dried out quickly after removing your shoes post run.
+
+Balega manufactures their socks in Cape Town, South Africa. Beyond reducing water consumption by ​“[up to 50%](https://balega-socks.implus.com/the-balega-socks-difference)”, Balega does not appear to have made huge efforts in improving its sustainability. It’s also disheartening to see Balega is owned by a big company that is in turn owned by a private equity firm, but it’s hard to argue with a product this good.
+
+***
+
+# What to look for
+
+**Material:** The most important aspect and a defining factor of a sock. For socks worn in the heat, lightness and airiness are desirable. There are a large variety of materials used in socks such as cotton, wool, nylon, polyamide, and elastane among others. Cotten and linen do not perform well in hot, sweaty conditions, get wet easily and take a long time to dry. Given the more technical nature of many of these socks they tend to use synthetic fibres.
+
+**Cushioning:** How much padding separates your foot from the (insole of the) shoe. The level of cushioning is inversely proportional to the thickness of the sock — the lighter the sock material, the less cushioning there is.
+
+**Blister resistance:** A combination of cushioning, texture and density of weave/​material and placement of panels on the sock (if any). This mostly came into play when it came to running, particularly in distances longer than 5 kilometres.
+
+**Sweat wicking:** How well the sock removed perspiration from your foot. A key point of consideration for a pair of summer socks and a couple of other use cases such as wearing boots.
+
+**Time to dry:** How fast the socks will dry if they get wet — mainly with sweat but also when they get washed. Especially relevant in summer.
+
+**Compression:** How compressive or tight fitting the socks are. Striking a balance is hard — too loose and the sock falls down, too tight and it becomes uncomfortable.
+
+**Seams:** Where different panels of the sock attach to one another. These seams can sometimes cause irritation if they are not high quality or are in awkward places where they will be felt on your foot. Particular attention should be paid to the toe box. This wasn’t an issue in most of the socks we tested.
+
+**Origin:** Where the socks are made. Many premium socks are made in developed countries. Cheaper socks tended to be made in Asia. Socks’ origins were more diverse than our other guides.
+
+**Transparency:** How forthcoming the company that makes the socks is about their factory conditions. Being made in a developed country doesn’t automatically mean a factory’s conditions are good, and being made in a developing country doesn’t necessarily mean their conditions are poor. We used Good On You, a fashion brand transparency directory, to augment our research.
+
+**Company history:** Has the brand been bought and sold, or is it independent? If a company has been acquired, who acquired it, and what other companies are in the acquirer’s portfolio? All things equal, preference is given to independent brands.
+
+**Cut/​length:** How high the sock comes up on the leg. We looked at two main cuts: ankle and calf (or ​“crew”) cuts.
+
+**Aesthetics:** Designs, graphics, logos, colours — we hate them all. Strong preference was given to socks with minimal details and available in plain colours.
+
+**Durability:** Socks were worn on many walks of varying length, and on multiple 5 and 10 kilometre runs. They were washed on hot and air dried multiple times.
+
+**Price:** Other than at the very cheap end, there was surprisingly little variation in pricing for mid to high-end socks. Most pairs tested fell between $12 and $20.
+
+**Purpose:** Many socks are created with specific purposes in mind, such as running, cycling, hiking, and so on. We didn’t have preconceived notions about what purpose would work best for summer (casual use or sports use), so we tested a range.
+
+**Availability:** We favoured socks in stock year round, that were part of a permanent collection, and available internationally. Notably a few brands were USA specific and were difficult to acquire outside the States.
+
+***
+
+# How we tested
+
+A lot has been written online about socks, so we started there. 6 subreddits provided most of the recommendations: r/​malefashionadvice ([post 1](https://www.reddit.com/r/malefashionadvice/comments/2lqgue/quality_everyday_socks_to_buy_lots_of/), [2](https://www.reddit.com/r/frugalmalefashion/comments/ae2ck0/best_socks_for_quality/), [3](https://www.reddit.com/r/malefashionadvice/comments/8y041c/your_favorite_for_socks/), [4](https://www.reddit.com/r/malefashionadvice/comments/8k6zb9/what_are_the_best_year_round_socks_to_get/), [5](https://www.reddit.com/r/malefashionadvice/comments/29q0wz/can_we_have_a_giant_thread_on_the_best_brands_for/), [6](https://www.reddit.com/r/malefashionadvice/comments/1biz07/a_guide_to_socks/)), r/​running ([post](https://www.reddit.com/r/running/comments/cp7zzm/running_socks_recommendations/)), r/​advancedrunning ([post](https://www.reddit.com/r/AdvancedRunning/comments/bubpng/best_running_socks_for_long_runs/)), r/​youshouldknow ([post](https://www.reddit.com/r/YouShouldKnow/comments/7f1pcf/ysk_you_should_know_about_merino_wool_socks/)), r/​cycling ([post](https://www.reddit.com/r/cycling/comments/cr50qp/cycling_socks/)), and r/​bicycling ([post 1](https://www.reddit.com/r/bicycling/comments/3erxhk/cycling_socks/), [post 2](https://www.reddit.com/r/bicycling/comments/18el6x/good_cycling_socks/)). We also researched what people were searching for on Google (mostly Nike). From these we compiled a short list of socks we wanted to buy and test. We bought every pair with our own money.
+
+We weren’t sure what type of sock would work well in summer conditions, so we tried a range of different types of socks. That meant trying socks made for a range of different sports and purposes: running, cycling, hiking, etc.
+
+We concentrated on two main cuts of sock, a mid calf (~5 inch) and an ankle cut. We tried to test at least these two from each brand, but that wasn’t always possible.
+
+The socks we tested were worn on long and short walks in the London summer. Temperature varied wildly, but it did include a 35°C (95°F) heat wave! On these long walks, we judged how cool or hot feet felt, how comfortable feet remained over the course of the walk, and if there was any rubbing against the inside of the shoes worn. It should be noted that for the walking tests, socks were mostly worn with sneakers (specifically the Novesta Star Master — runner up in our [best low-top canvas sneakers guide](https://www.typicalcontents.com/articles/the-best-unisex-white-canvas-sneakers-under-80-gbp)).
+
+Socks were also tested for running on short to medium distances of 5 – 15 kilometres. If socks tested well at those distances, they were tested on longer runs of around 20 kilometres. For running, socks were primarily judged first for their blister resistance, secondly for their ability to keep feet feeling cool and thirdly for their ability to dry quickly after becoming wet.
+
+Socks were washed multiple times in hot washes with detergent and fabric softener (probably against manufacturer guidelines, but who has time for that) and air dried.
+
+All socks that were tested were rotated through over the course of two to three months, and continue to be tested today. We will update this guide if anything noteworthy comes up in the future.
+
+***
+
+# The competition
+
+The **Balega Ultralight Crew** socks are part of Balega’s lightest range, and they certainly were light and airy feeling on foot. They were comfortable on the foot, and had decent blister resistance (I actually ran a 5 kilometer personal best in them). Their lightness did make them feel less supportive than other socks, and they exhibited a strange, chemical smell out of the box but that faded after the first wash. Unfortunately, the Balega Ultralight Crew get a failing grade on aesthetics. They are horrendously ugly, with bizarre, pseudo-technical patterns on the foot area. At least these designs are relegated to the foot and remain mostly unseen with sneakers on. Make no mistake, this is a good, lightweight sock. But the sub par looks took them out of the running for us.
+
+The **CDLP Bamboo Socks** came in a beautiful off-white colour and with minimal styling that really appealed to us. The bamboo material maintained a dry feeling even after long walks. Unfortunately however, the socks had an annoying tendency to fall down over time, giving them an untidy look, which was a deal breaker for us.
+
+The **CEP Compression Low Cut Socks 3.0** were unsurprisingly very compressive. They were on the lighter side of socks we tested. They didn’t have enough cushioning for decent length runs, and their blister resistance wasn’t great. They have their logo placed obnoxiously on the top of the (ankle length) sock, meaning half of the logo will peak over your shoe. Interestingly, the socks are manufactured in Germany, the only pair in our testing to originate from there. CEP is a subsidiary of a medical company called Medi, who specialise in compression wear for medical situations.
+
+The **Darn Tough Coolmax Vertex No Show Tab Ultra-Light Cushion** is comparable in many ways to our top pick for best running socks, the Balega Hidden Comfort. They tested nearly as well as our top pick, and cost $1 more. They are thicker than we would have preferred in a sock for use in the heat, especially considering they are marketed as ​“ultra-light”. All that aside, they were very comfortable, quite compressive (in a reassuring way), well made, and dried quickly. If the Balega Hidden Comfort socks are out of stock, consider these instead.
+
+**Darn Tough’s Element Crew Light Cushion** were some of the hardest socks in our shortlist to track down in Europe, being sold out almost everywhere. We found them thick for ​“light” socks, overly so for summer wear. They were thick enough that they could cause issue in some shoes, particularly tighter fitting sneakers. We liked their retro tennis sock styling though
+
+The **DeFeet Aireater 1″ Speede Sock** was originally one of our top picks, being the lower cut cousin of our top pick. We later discovered that the availability of this model was poor in some areas. Additionally DeFeet do not appear to be offering this model in solid colourways anymore. For these reasons we removed it as a pick.
+
+The **Feetures Elite Ultra Light Running Sock – No Show Tab** were incredibly tight fitting, especially considering we bought the large size, and when they come out of a wash you may think they will never fit on your feet again. But when you do squeeze your pins into these socks you’ll be greeted by one of the lightest socks in our testing. They are so light that every crevice and seam in your shoe will be felt. This means they offer essentially zero cushioning and blister resistance. They also had a frilly tab around the ankle opening which is meant to be used as a tab to pull on and off the socks but ends up making them feel akin to a little girl’s socks.
+
+The **Icebreaker Multisport Ultra Light Micro Socks** were not available in white, which was a bit of a downer to start on. They are an extremely light and airy feeling sock that wicks sweat and dries very quickly. They did fit large, and we would advise sizing down (I am a UK10 and bought a large, but would advise a medium). In fact they are so light that I could plainly see my toes through the material when I wore the socks! This lack of material meant the cushioning left a lot to be desired, and worried us in regards to durability (although they have had no issues in our testing to date).
+
+Alongside our running pick, the **Inijiji Ultra Run No-Show** are another darling of internet fitness communities. For those not in the know, they are toe socks, meaning each of your individual toes are wrapped in material, like a glove for your feet. This is said to prevent you from getting blisters. Personally I found the sensation of toe socks off-putting and strange. The sock material was high quality, with good blister resistance on par with our top running pick. The padding was good and the sock has a somewhat compressive feeling that was reassuring and supportive. Putting on the Inijijis was fiddly, and when taking them off I thought I was going to rip my toes off as they gripped my toes tightly. Additionally the toe sizing didn’t line up well with the length of my toes, some being too short and others too long (maybe I have weird toes though). Finally, and I would argue more importantly, they look terrible both because of the toe sock design but also because of the tacky graphics plastered on the sock. You will be judged for wearing these. Having said that, if you want to channel your big dad energy on a run, these are the socks for you.
+
+The **Muji Right Angle Rib Stitch Short Socks** were a beacon of minimal design in a sea of overlogo-ed, over branded, garish socks. They have a beautiful, understated style. They look great. However we didn’t find them well suited to warmer weather, and they didn’t stand out in terms of quality or performance. Muji talk about how their socks have a ​“right-angled” design, but in practice the benefit was subtle at best. These socks are rock bottom in terms of pricing. But with this comes some questionable (or at least opaque) manufacturing practices. For reference, Good On You rates Muji as ​“not good enough” in its company directory.
+
+The **Nike Sportswear Essential** socks were much too thick and warm for summer. Our feet remained hot from the moment they were put on and it was a relief to take them off. They also felt wet when feet were particularly sweaty. We did appreciate their retro and relatively minimal styling however. Due to misplacing the label the socks came with, we have been unable to determine the country of origin. Fashion transparency database Good On You rate Nike as ​“it’s a start”.
+
+The **Organic Basics SilverTech Active Ankle Socks** were scratchy feeling and were sheer when worn (I could see my toes through the material), which quickly discounted them. However the branding, design, packaging and presentation were brilliant, and we loved the mission, sustainability and transparency that Organic Basics showed.
+
+The best pair of tennis style socks we tested were the **Organic Basics SilverTech Active Tennis Socks**. They were much more comfortable and soft feeling than the other pairs of tennis style socks we tried. However they were too thick to recommend as a summer sock, and we feel cotton is a poor choice of material for this too. Organic Basics did an amazing job in presenting their brand and mission, which we are big fans of.
+
+The **Smartwool Phd Run** socks are a medium weight sock we tested. They were too warm feeling for hot weather, although they were also very soft and dried quickly when wet. We really didn’t like the design on our pair: a red smartwool logo on the back at the top of the sock, and grey panels on the ankle and toe area really disrupted the otherwise white sock.
+
+The **Swiftwick Aspire One** socks were a good all round pair of socks available in a huge range of cuff lengths. They were fairly light feeling, reassuringly compressive and comfortable, and had relatively restrained styling. The cuff is well designed with not excess material, and kept the sock up. The red ​“L” and ​“R” lettering on each sock is a nice detail. However the Switwick just doesn’t compare in terms of comfort or performance to our running pick, and wasn’t as comfortable as our casual pick.
+
+The **Uniqlo Pile Socks** were some of the thickest in our testing. This gave them very high amounts of cushioning which was pleasant. However their material caused feet to sweat profusely and didn’t let out any of the moisture generated.
+
+**Uniqlo’s Pile Mesh Short Socks** were thick and large fitting. The large fit meant they weren’t particularly comfortable when worn in tighter fitting sneakers. We found them to be quite hot feeling, causing feet to sweat more than usual and making the socks uncomfortable. As with Uniqlo’s other socks, we did like their minimal detailing and their affordable pricing.
+
+---
+
+### Post 39
+**r/malefashionadvice** · score=24 · comments=13 · upvote_ratio=0.96 · age=2249d · [permalink](https://reddit.com/r/malefashionadvice/comments/fs3gt7/where_to_buy_fashion_in_colombia_also_applies_for/)
+
+**Where to buy fashion in Colombia (also applies for some Latin American countries)**
+
+My first post here
+
+I do not have any particular interest/stake in any of the brands I'm about to mention. I will not mention the brands I do have stakes in (through my grandsfather's textile company and my father's family alligator leather farms)
+
+To be honest, I'm just posting this because 
+
+1. I did not see any quality posts about the topic focused towards my country or latin america
+2. I like the topic
+3. I'm bored and in quarantine
+
+I'm 21M from Medellín. Did not know how to dress before 14 and just let my parents dress me. Took it from there afterwards. College student. Comfortable socioeconomic situation, I can try the brands I want to try. 
+
+Take into account that when I buy clothes I take my grandfather (who's been in the textile business for 50 years) with me or ask him. So he taught me to know what I'm talking about.
+
+Best places to buy clothing and accesories: 
+
+Falabella (I cannot stress enough how good this retailer is, you can find ANYTHING at an amazing price. And their brand Christian Lacroix is amazing quality). Their online store is amazing and their supply chain is top notch. Go to their physical stores to see how the clothes fit. I use it for New Balance shoes, Adidas shoes, Nike shoes, Asics shoes, La Martina polo shirts, Levis Jeans, Jcrew tshirts shirts and sweaters. I also used it for CK underwear before I switched. You can even find authentic crocodile leather wallets for under 60 dollars in this very moment, enough said...(no, the brand is not the brand I have stakes in)
+
+Dafiti. Amazing concept, amazing supply chain and a good variety of brands. You can get very good Items at a very good price BUT in all honesty I think falabella is still better. I use it for Nautica. 
+
+Mercado Libre. Its like a mini amazon for Colombia and Argentina. Make sure to buy from official stores only, there is a LOT of counterfeit going around. Same applies for Amazon. In Amazon take advantage of free shipping and Aeropost and services like it. 
+
+INN (The calanoian online chain). It is a HUGE outlet for everything you can think of. Just take into account that it will take considerable time to arrive if you do not pay premium shipping. Not paying premium shipping has an advantage though, it is highly probable that your items will arrive without any import duties (I will not elaborate much, if you know you know). Use it for European brands. 
+
+American Eagle. Their modal boxers are the best I have ever worn, dropped CK after I tried them. Their jeans are very good and so are their joggers. Their strecht polos and t-shirts are very good. I have seen a lot of people hating on strecht clothing, so remember the following: 100% cotton is cheaper to make than 98% cotton with 2% elastane. I also like their sweaters a lot and are top notch nitting. Their online store is literally always on sale. Almost all of my non formal closet is AEO. I even use their bathing suits.
+
+Chevignon. Second most present brand in my closet. Awesome casual long and short sleeve shirts. Awesome jeans. Very good t-shirts and polos. I got my leather jacket from them, barely use but it is awesome quality. Do not buy chinos from them under any circumstance though, 3 of mine lost their color after under 2 years. 
+
+Moft. Like Levis? This store literally sells the leftovers from Levis maquila in Colombia (the owners own the maquila, the products that do not go towards Levis get turned into these jeans). You literally get almost the same jeans minus the tags for a quarter of the price. 
+
+Arturo Calle and Carlos Nieto are very good for formalwear. I personally prefer arturo calle, as for the price of Carlos Nieto I can just get my things made to measure. Their formal shirts, chinos, ties, socks and suits (only the 100% woolen ones) are very good. 
+
+Reebok, Nike, Adidas and Underarmour for athletic clothing. I doubt that I need to go into details. 
+
+Totto and Jansport for luggage and Informal backpacks. If you want to step it up Osprey and North face backpacks are very good and can even outlast you. I'm not kidding. 
+
+Finally, for leather goods Vélez is the way to go. Their backpacks and sneakers are so good. Bosi is a good option but is under Vélez in everything but some of their formal shoes. The shoes and boots from both brands will last you a lifetime. 
+
+10 degree celcuis is cold where I live. So I only use winter clothing when abroad. That is why I did not see the need to mention it. 
+
+To end this post, I do have a request. I need recomendations for buying used watches in Colombia. I recently got bit by the bug and I do not know if there is a reliable marketplace to do do. I would really appreciate your knowledge of it if you have it. 
+
+Hope this post helps the Colombian and Latinos in the comminity.
+
+---
+
+### Post 40
+**r/malefashionadvice** · score=22 · comments=17 · upvote_ratio=0.74 · age=4273d · [permalink](https://reddit.com/r/malefashionadvice/comments/2gdnj5/request_comfortable_style_guide_stretchy_and_soft/)
 
 **Request: Comfortable style guide (stretchy and soft clothes)**
 
@@ -3282,59 +3484,8 @@ Hanes [Comfortblend Underwear](http://www.hanes.com/clothing/men/underwear-colle
 
 ---
 
-### Post 39
-**r/malefashionadvice** · score=23 · comments=13 · upvote_ratio=0.96 · age=2249d · [permalink](https://reddit.com/r/malefashionadvice/comments/fs3gt7/where_to_buy_fashion_in_colombia_also_applies_for/)
-
-**Where to buy fashion in Colombia (also applies for some Latin American countries)**
-
-My first post here
-
-I do not have any particular interest/stake in any of the brands I'm about to mention. I will not mention the brands I do have stakes in (through my grandsfather's textile company and my father's family alligator leather farms)
-
-To be honest, I'm just posting this because 
-
-1. I did not see any quality posts about the topic focused towards my country or latin america
-2. I like the topic
-3. I'm bored and in quarantine
-
-I'm 21M from Medellín. Did not know how to dress before 14 and just let my parents dress me. Took it from there afterwards. College student. Comfortable socioeconomic situation, I can try the brands I want to try. 
-
-Take into account that when I buy clothes I take my grandfather (who's been in the textile business for 50 years) with me or ask him. So he taught me to know what I'm talking about.
-
-Best places to buy clothing and accesories: 
-
-Falabella (I cannot stress enough how good this retailer is, you can find ANYTHING at an amazing price. And their brand Christian Lacroix is amazing quality). Their online store is amazing and their supply chain is top notch. Go to their physical stores to see how the clothes fit. I use it for New Balance shoes, Adidas shoes, Nike shoes, Asics shoes, La Martina polo shirts, Levis Jeans, Jcrew tshirts shirts and sweaters. I also used it for CK underwear before I switched. You can even find authentic crocodile leather wallets for under 60 dollars in this very moment, enough said...(no, the brand is not the brand I have stakes in)
-
-Dafiti. Amazing concept, amazing supply chain and a good variety of brands. You can get very good Items at a very good price BUT in all honesty I think falabella is still better. I use it for Nautica. 
-
-Mercado Libre. Its like a mini amazon for Colombia and Argentina. Make sure to buy from official stores only, there is a LOT of counterfeit going around. Same applies for Amazon. In Amazon take advantage of free shipping and Aeropost and services like it. 
-
-INN (The calanoian online chain). It is a HUGE outlet for everything you can think of. Just take into account that it will take considerable time to arrive if you do not pay premium shipping. Not paying premium shipping has an advantage though, it is highly probable that your items will arrive without any import duties (I will not elaborate much, if you know you know). Use it for European brands. 
-
-American Eagle. Their modal boxers are the best I have ever worn, dropped CK after I tried them. Their jeans are very good and so are their joggers. Their strecht polos and t-shirts are very good. I have seen a lot of people hating on strecht clothing, so remember the following: 100% cotton is cheaper to make than 98% cotton with 2% elastane. I also like their sweaters a lot and are top notch nitting. Their online store is literally always on sale. Almost all of my non formal closet is AEO. I even use their bathing suits.
-
-Chevignon. Second most present brand in my closet. Awesome casual long and short sleeve shirts. Awesome jeans. Very good t-shirts and polos. I got my leather jacket from them, barely use but it is awesome quality. Do not buy chinos from them under any circumstance though, 3 of mine lost their color after under 2 years. 
-
-Moft. Like Levis? This store literally sells the leftovers from Levis maquila in Colombia (the owners own the maquila, the products that do not go towards Levis get turned into these jeans). You literally get almost the same jeans minus the tags for a quarter of the price. 
-
-Arturo Calle and Carlos Nieto are very good for formalwear. I personally prefer arturo calle, as for the price of Carlos Nieto I can just get my things made to measure. Their formal shirts, chinos, ties, socks and suits (only the 100% woolen ones) are very good. 
-
-Reebok, Nike, Adidas and Underarmour for athletic clothing. I doubt that I need to go into details. 
-
-Totto and Jansport for luggage and Informal backpacks. If you want to step it up Osprey and North face backpacks are very good and can even outlast you. I'm not kidding. 
-
-Finally, for leather goods Vélez is the way to go. Their backpacks and sneakers are so good. Bosi is a good option but is under Vélez in everything but some of their formal shoes. The shoes and boots from both brands will last you a lifetime. 
-
-10 degree celcuis is cold where I live. So I only use winter clothing when abroad. That is why I did not see the need to mention it. 
-
-To end this post, I do have a request. I need recomendations for buying used watches in Colombia. I recently got bit by the bug and I do not know if there is a reliable marketplace to do do. I would really appreciate your knowledge of it if you have it. 
-
-Hope this post helps the Colombian and Latinos in the comminity.
-
----
-
-### Post 40
-**r/femalefashionadvice** · score=23 · comments=31 · upvote_ratio=0.78 · age=3591d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4uz0xn/college_freshman_visual_wardrobe/)
+### Post 41
+**r/femalefashionadvice** · score=21 · comments=31 · upvote_ratio=0.76 · age=3591d · [permalink](https://reddit.com/r/femalefashionadvice/comments/4uz0xn/college_freshman_visual_wardrobe/)
 
 **College Freshman Visual Wardrobe**
 
@@ -3370,159 +3521,8 @@ Don't hold back! Thanks!
 
 ---
 
-### Post 41
-**r/malefashionadvice** · score=21 · comments=13 · upvote_ratio=0.70 · age=2086d · [permalink](https://reddit.com/r/malefashionadvice/comments/ipfdr4/the_best_socks_for_summer_typical_contents_guide/)
-
-**The best socks for summer — Typical Contents guide**
-
-*Preface:*
-
-*This is the latest guide from [Typical Contents](https://www.typicalcontents.com/), the “wirecutter for clothes”. We review categories of clothing to find the best item(s) in that category.*
-
-*This guide focuses on finding the best socks for summer. We tested 20 pairs of socks, all of which were purchased with our own money.*
-
-Check out our previous guides on [boxer briefs](https://www.reddit.com/r/malefashionadvice/comments/hllkf4/the_best_boxer_briefs_typical_contents/), [plain t-shirts](https://www.reddit.com/r/malefashionadvice/comments/htzm96/the_best_plain_tshirt_typical_contents/), [low top canvas trainers](https://www.reddit.com/r/malefashionadvice/comments/i2az0y/the_best_low_top_canvas_sneakers_typical_contents/), and [rain jackets](https://www.reddit.com/r/malefashionadvice/comments/iasebi/the_best_rain_jacket_typical_contents/).
-
-***
-
-After researching dozens and testing 20 pairs of socks in a locked-down London heatwave, we found the **Defeet Aireator 5″ D‑Logo (Double Cuff)** to be the best socks for casual use in the summer heat. We also found the **Balega Hidden Comfort** to be the best running socks — regardless of temperature.
-
-# Best for casual summer use
-
-> [**DeFeet Aireator 5” D-Logo Double Cuff**](https://imgur.com/YQghlI0)
-
-> Thin and airy yet substantial and hard wearing. A distinctive texture adds to their technical charm. Made ethically in the USA.
-
-> [$14.99 from Amazon (US)](https://www.amazon.com/gp/product/B01B4N0DOO/)
-
-> [£13.99 from Wiggle (UK)](https://www.wiggle.co.uk/defeet-aireator-d-logo-double-cuff-socksblack)
-
-The **DeFeet Aireator 5″ D‑Logo (Double Cuff)** were thin and airy, yet reassuringly substantial-feeling socks. Their compressive fit and light material kept our feet cool in 30°C+ (86°F+), humid weather. They strike a balance between lightness of material and cushioning, with a more dense material on the underside of the foot. The DeFeet socks were the only light feeling pair of socks that didn’t become sheer when stretched over foot. The texture on the Aireator is peculiar, varying by panel, and has a coarseness and density not seen in other socks we tested. The texture does give them a technical edge that other socks didn’t have, and that may turn off some.
-
-DeFeet are well known in the cycling community, and with those credentials comes a couple of features. They never fall down and are designed for a compressive fit to squeeze inside road cycling shoes. They are also hard wearing. I’ve seen pairs last more than a year with no significant signs of wear and tear, although the black band on our 1 inch model did fade somewhat after a few washes and wears.
-
-The Aireator is available in a wide range of lengths, from 1 to 6 inches, in 1 inch increments. They are available in a dizzying variety of colourways and patterns. Many of these colourways are terrible and kitschy. Highlights include [sushi](https://defeet.com/collections/aireator/products/aireator-6-sushi), [doughnuts](https://defeet.com/collections/aireator/products/aireator-6-doughnut-light-navy-celeste), and [a unicorn on a bike in space](https://defeet.com/collections/cycling-socks/products/aireator-womens-4-unicorn), lowlights include ​“[do epic shit](https://defeet.com/collections/aireator/products/aireator-6-do-epic-shit)”, and ​“[big balls](https://defeet.com/collections/aireator/products/aireator-6-big-balls-double-cuff).” However we strongly advise sticking with the solid options.
-
-It’s hard not to like DeFeet as a company. They were founded in North Carolina in 1992 by Shane Cooper, who remains CEO today. The company is still independent today too. Defeet’s socks are manufactured in their own factory in Hildebran, North Carolina in the US. Their polyester is made from recycled plastic bottles, and they have made efforts to reduce the amount of water their polyester yarn dying process consumes ([more information on their manufacturing and sustainability here](https://defeet.com/apps/help-center/#!hc-manufacturing-sustainability-1)). Their wool is local to the USA and fully traceable. More recently Defeet [published an equality statemen](https://defeet.com/pages/racial-equality)t which, to me, didn’t smack of the corporate non-speak that we’ve come to expect from brands today.
-
-## Downsides
-
-The Aireators aren’t perfect. Their thinness combined with their somewhat course texture means they don’t cope well on runs. 5 kilometre runs or shorter were passable, but longer than that resulted in some blistering — in my case on the inside of my foot. Don’t go running marathons in these.
-
-***
-
-# Best for running
-
-> [**Balega Hidden Comfort**](https://imgur.com/e0204IS)
-
-> No matter how far we ran, and no matter the temperature, the Balega Hidden Comfort excelled. Amazing blister resistance and great cushioning, although a little on the thick side. Made in South Africa.
-
-> [$14 at Amazon (US)](https://www.amazon.com/gp/product/B0016CFGT6)
-
-> [£13 at Wiggle (UK)](https://www.wiggle.co.uk/balega-hidden-comfort-socklets)
-
-The **Balega Hidden Comfort** socks are an internet darling for good reason: They stood above all others as running socks in our testing. No matter how far we ran in them, they exhibited stellar blister resistance and comfort. They were reliable, and durable. I’ve had pairs for upwards of two years — two years of multiple runs and washes per week — and they’re still holding up well, except for some light pilling. If I am getting ready for a run I instinctively reach for the Balegas.
-
-The Balegas are on the thicker side compared to many other socks we tested. So much so that we were initially a little put off. However, anything thinner we tested ended up giving blisters in longer or hotter runs. Although they are thicker, the compromise in thickness is ultimately worth the gain in cushioning and long-term comfort. The material wicked sweat well and dried out quickly after removing your shoes post run.
-
-Balega manufactures their socks in Cape Town, South Africa. Beyond reducing water consumption by ​“[up to 50%](https://balega-socks.implus.com/the-balega-socks-difference)”, Balega does not appear to have made huge efforts in improving its sustainability. It’s also disheartening to see Balega is owned by a big company that is in turn owned by a private equity firm, but it’s hard to argue with a product this good.
-
-***
-
-# What to look for
-
-**Material:** The most important aspect and a defining factor of a sock. For socks worn in the heat, lightness and airiness are desirable. There are a large variety of materials used in socks such as cotton, wool, nylon, polyamide, and elastane among others. Cotten and linen do not perform well in hot, sweaty conditions, get wet easily and take a long time to dry. Given the more technical nature of many of these socks they tend to use synthetic fibres.
-
-**Cushioning:** How much padding separates your foot from the (insole of the) shoe. The level of cushioning is inversely proportional to the thickness of the sock — the lighter the sock material, the less cushioning there is.
-
-**Blister resistance:** A combination of cushioning, texture and density of weave/​material and placement of panels on the sock (if any). This mostly came into play when it came to running, particularly in distances longer than 5 kilometres.
-
-**Sweat wicking:** How well the sock removed perspiration from your foot. A key point of consideration for a pair of summer socks and a couple of other use cases such as wearing boots.
-
-**Time to dry:** How fast the socks will dry if they get wet — mainly with sweat but also when they get washed. Especially relevant in summer.
-
-**Compression:** How compressive or tight fitting the socks are. Striking a balance is hard — too loose and the sock falls down, too tight and it becomes uncomfortable.
-
-**Seams:** Where different panels of the sock attach to one another. These seams can sometimes cause irritation if they are not high quality or are in awkward places where they will be felt on your foot. Particular attention should be paid to the toe box. This wasn’t an issue in most of the socks we tested.
-
-**Origin:** Where the socks are made. Many premium socks are made in developed countries. Cheaper socks tended to be made in Asia. Socks’ origins were more diverse than our other guides.
-
-**Transparency:** How forthcoming the company that makes the socks is about their factory conditions. Being made in a developed country doesn’t automatically mean a factory’s conditions are good, and being made in a developing country doesn’t necessarily mean their conditions are poor. We used Good On You, a fashion brand transparency directory, to augment our research.
-
-**Company history:** Has the brand been bought and sold, or is it independent? If a company has been acquired, who acquired it, and what other companies are in the acquirer’s portfolio? All things equal, preference is given to independent brands.
-
-**Cut/​length:** How high the sock comes up on the leg. We looked at two main cuts: ankle and calf (or ​“crew”) cuts.
-
-**Aesthetics:** Designs, graphics, logos, colours — we hate them all. Strong preference was given to socks with minimal details and available in plain colours.
-
-**Durability:** Socks were worn on many walks of varying length, and on multiple 5 and 10 kilometre runs. They were washed on hot and air dried multiple times.
-
-**Price:** Other than at the very cheap end, there was surprisingly little variation in pricing for mid to high-end socks. Most pairs tested fell between $12 and $20.
-
-**Purpose:** Many socks are created with specific purposes in mind, such as running, cycling, hiking, and so on. We didn’t have preconceived notions about what purpose would work best for summer (casual use or sports use), so we tested a range.
-
-**Availability:** We favoured socks in stock year round, that were part of a permanent collection, and available internationally. Notably a few brands were USA specific and were difficult to acquire outside the States.
-
-***
-
-# How we tested
-
-A lot has been written online about socks, so we started there. 6 subreddits provided most of the recommendations: r/​malefashionadvice ([post 1](https://www.reddit.com/r/malefashionadvice/comments/2lqgue/quality_everyday_socks_to_buy_lots_of/), [2](https://www.reddit.com/r/frugalmalefashion/comments/ae2ck0/best_socks_for_quality/), [3](https://www.reddit.com/r/malefashionadvice/comments/8y041c/your_favorite_for_socks/), [4](https://www.reddit.com/r/malefashionadvice/comments/8k6zb9/what_are_the_best_year_round_socks_to_get/), [5](https://www.reddit.com/r/malefashionadvice/comments/29q0wz/can_we_have_a_giant_thread_on_the_best_brands_for/), [6](https://www.reddit.com/r/malefashionadvice/comments/1biz07/a_guide_to_socks/)), r/​running ([post](https://www.reddit.com/r/running/comments/cp7zzm/running_socks_recommendations/)), r/​advancedrunning ([post](https://www.reddit.com/r/AdvancedRunning/comments/bubpng/best_running_socks_for_long_runs/)), r/​youshouldknow ([post](https://www.reddit.com/r/YouShouldKnow/comments/7f1pcf/ysk_you_should_know_about_merino_wool_socks/)), r/​cycling ([post](https://www.reddit.com/r/cycling/comments/cr50qp/cycling_socks/)), and r/​bicycling ([post 1](https://www.reddit.com/r/bicycling/comments/3erxhk/cycling_socks/), [post 2](https://www.reddit.com/r/bicycling/comments/18el6x/good_cycling_socks/)). We also researched what people were searching for on Google (mostly Nike). From these we compiled a short list of socks we wanted to buy and test. We bought every pair with our own money.
-
-We weren’t sure what type of sock would work well in summer conditions, so we tried a range of different types of socks. That meant trying socks made for a range of different sports and purposes: running, cycling, hiking, etc.
-
-We concentrated on two main cuts of sock, a mid calf (~5 inch) and an ankle cut. We tried to test at least these two from each brand, but that wasn’t always possible.
-
-The socks we tested were worn on long and short walks in the London summer. Temperature varied wildly, but it did include a 35°C (95°F) heat wave! On these long walks, we judged how cool or hot feet felt, how comfortable feet remained over the course of the walk, and if there was any rubbing against the inside of the shoes worn. It should be noted that for the walking tests, socks were mostly worn with sneakers (specifically the Novesta Star Master — runner up in our [best low-top canvas sneakers guide](https://www.typicalcontents.com/articles/the-best-unisex-white-canvas-sneakers-under-80-gbp)).
-
-Socks were also tested for running on short to medium distances of 5 – 15 kilometres. If socks tested well at those distances, they were tested on longer runs of around 20 kilometres. For running, socks were primarily judged first for their blister resistance, secondly for their ability to keep feet feeling cool and thirdly for their ability to dry quickly after becoming wet.
-
-Socks were washed multiple times in hot washes with detergent and fabric softener (probably against manufacturer guidelines, but who has time for that) and air dried.
-
-All socks that were tested were rotated through over the course of two to three months, and continue to be tested today. We will update this guide if anything noteworthy comes up in the future.
-
-***
-
-# The competition
-
-The **Balega Ultralight Crew** socks are part of Balega’s lightest range, and they certainly were light and airy feeling on foot. They were comfortable on the foot, and had decent blister resistance (I actually ran a 5 kilometer personal best in them). Their lightness did make them feel less supportive than other socks, and they exhibited a strange, chemical smell out of the box but that faded after the first wash. Unfortunately, the Balega Ultralight Crew get a failing grade on aesthetics. They are horrendously ugly, with bizarre, pseudo-technical patterns on the foot area. At least these designs are relegated to the foot and remain mostly unseen with sneakers on. Make no mistake, this is a good, lightweight sock. But the sub par looks took them out of the running for us.
-
-The **CDLP Bamboo Socks** came in a beautiful off-white colour and with minimal styling that really appealed to us. The bamboo material maintained a dry feeling even after long walks. Unfortunately however, the socks had an annoying tendency to fall down over time, giving them an untidy look, which was a deal breaker for us.
-
-The **CEP Compression Low Cut Socks 3.0** were unsurprisingly very compressive. They were on the lighter side of socks we tested. They didn’t have enough cushioning for decent length runs, and their blister resistance wasn’t great. They have their logo placed obnoxiously on the top of the (ankle length) sock, meaning half of the logo will peak over your shoe. Interestingly, the socks are manufactured in Germany, the only pair in our testing to originate from there. CEP is a subsidiary of a medical company called Medi, who specialise in compression wear for medical situations.
-
-The **Darn Tough Coolmax Vertex No Show Tab Ultra-Light Cushion** is comparable in many ways to our top pick for best running socks, the Balega Hidden Comfort. They tested nearly as well as our top pick, and cost $1 more. They are thicker than we would have preferred in a sock for use in the heat, especially considering they are marketed as ​“ultra-light”. All that aside, they were very comfortable, quite compressive (in a reassuring way), well made, and dried quickly. If the Balega Hidden Comfort socks are out of stock, consider these instead.
-
-**Darn Tough’s Element Crew Light Cushion** were some of the hardest socks in our shortlist to track down in Europe, being sold out almost everywhere. We found them thick for ​“light” socks, overly so for summer wear. They were thick enough that they could cause issue in some shoes, particularly tighter fitting sneakers. We liked their retro tennis sock styling though
-
-The **DeFeet Aireater 1″ Speede Sock** was originally one of our top picks, being the lower cut cousin of our top pick. We later discovered that the availability of this model was poor in some areas. Additionally DeFeet do not appear to be offering this model in solid colourways anymore. For these reasons we removed it as a pick.
-
-The **Feetures Elite Ultra Light Running Sock – No Show Tab** were incredibly tight fitting, especially considering we bought the large size, and when they come out of a wash you may think they will never fit on your feet again. But when you do squeeze your pins into these socks you’ll be greeted by one of the lightest socks in our testing. They are so light that every crevice and seam in your shoe will be felt. This means they offer essentially zero cushioning and blister resistance. They also had a frilly tab around the ankle opening which is meant to be used as a tab to pull on and off the socks but ends up making them feel akin to a little girl’s socks.
-
-The **Icebreaker Multisport Ultra Light Micro Socks** were not available in white, which was a bit of a downer to start on. They are an extremely light and airy feeling sock that wicks sweat and dries very quickly. They did fit large, and we would advise sizing down (I am a UK10 and bought a large, but would advise a medium). In fact they are so light that I could plainly see my toes through the material when I wore the socks! This lack of material meant the cushioning left a lot to be desired, and worried us in regards to durability (although they have had no issues in our testing to date).
-
-Alongside our running pick, the **Inijiji Ultra Run No-Show** are another darling of internet fitness communities. For those not in the know, they are toe socks, meaning each of your individual toes are wrapped in material, like a glove for your feet. This is said to prevent you from getting blisters. Personally I found the sensation of toe socks off-putting and strange. The sock material was high quality, with good blister resistance on par with our top running pick. The padding was good and the sock has a somewhat compressive feeling that was reassuring and supportive. Putting on the Inijijis was fiddly, and when taking them off I thought I was going to rip my toes off as they gripped my toes tightly. Additionally the toe sizing didn’t line up well with the length of my toes, some being too short and others too long (maybe I have weird toes though). Finally, and I would argue more importantly, they look terrible both because of the toe sock design but also because of the tacky graphics plastered on the sock. You will be judged for wearing these. Having said that, if you want to channel your big dad energy on a run, these are the socks for you.
-
-The **Muji Right Angle Rib Stitch Short Socks** were a beacon of minimal design in a sea of overlogo-ed, over branded, garish socks. They have a beautiful, understated style. They look great. However we didn’t find them well suited to warmer weather, and they didn’t stand out in terms of quality or performance. Muji talk about how their socks have a ​“right-angled” design, but in practice the benefit was subtle at best. These socks are rock bottom in terms of pricing. But with this comes some questionable (or at least opaque) manufacturing practices. For reference, Good On You rates Muji as ​“not good enough” in its company directory.
-
-The **Nike Sportswear Essential** socks were much too thick and warm for summer. Our feet remained hot from the moment they were put on and it was a relief to take them off. They also felt wet when feet were particularly sweaty. We did appreciate their retro and relatively minimal styling however. Due to misplacing the label the socks came with, we have been unable to determine the country of origin. Fashion transparency database Good On You rate Nike as ​“it’s a start”.
-
-The **Organic Basics SilverTech Active Ankle Socks** were scratchy feeling and were sheer when worn (I could see my toes through the material), which quickly discounted them. However the branding, design, packaging and presentation were brilliant, and we loved the mission, sustainability and transparency that Organic Basics showed.
-
-The best pair of tennis style socks we tested were the **Organic Basics SilverTech Active Tennis Socks**. They were much more comfortable and soft feeling than the other pairs of tennis style socks we tried. However they were too thick to recommend as a summer sock, and we feel cotton is a poor choice of material for this too. Organic Basics did an amazing job in presenting their brand and mission, which we are big fans of.
-
-The **Smartwool Phd Run** socks are a medium weight sock we tested. They were too warm feeling for hot weather, although they were also very soft and dried quickly when wet. We really didn’t like the design on our pair: a red smartwool logo on the back at the top of the sock, and grey panels on the ankle and toe area really disrupted the otherwise white sock.
-
-The **Swiftwick Aspire One** socks were a good all round pair of socks available in a huge range of cuff lengths. They were fairly light feeling, reassuringly compressive and comfortable, and had relatively restrained styling. The cuff is well designed with not excess material, and kept the sock up. The red ​“L” and ​“R” lettering on each sock is a nice detail. However the Switwick just doesn’t compare in terms of comfort or performance to our running pick, and wasn’t as comfortable as our casual pick.
-
-The **Uniqlo Pile Socks** were some of the thickest in our testing. This gave them very high amounts of cushioning which was pleasant. However their material caused feet to sweat profusely and didn’t let out any of the moisture generated.
-
-**Uniqlo’s Pile Mesh Short Socks** were thick and large fitting. The large fit meant they weren’t particularly comfortable when worn in tighter fitting sneakers. We found them to be quite hot feeling, causing feet to sweat more than usual and making the socks uncomfortable. As with Uniqlo’s other socks, we did like their minimal detailing and their affordable pricing.
-
----
-
 ### Post 42
-**r/malefashionadvice** · score=20 · comments=10 · upvote_ratio=0.88 · age=924d · [permalink](https://reddit.com/r/malefashionadvice/comments/17vy3n6/waywt_what_are_you_wearing_today_15_november_2023/)
+**r/malefashionadvice** · score=20 · comments=10 · upvote_ratio=0.93 · age=924d · [permalink](https://reddit.com/r/malefashionadvice/comments/17vy3n6/waywt_what_are_you_wearing_today_15_november_2023/)
 
 **WAYWT (What Are You Wearing Today?) - 15 November 2023**
 
@@ -3549,7 +3549,20 @@ Want to know more tips and tricks? Read the guide [here](http://www.reddit.com/r
 ---
 
 ### Post 43
-**r/streetwear** · score=15 · comments=47 · upvote_ratio=0.81 · age=4065d · [permalink](https://reddit.com/r/streetwear/comments/325o6x/am_i_a_fuccboi/)
+**r/femalefashionadvice** · score=15 · comments=17 · upvote_ratio=0.79 · age=4469d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1zdnh2/grown_up_gothpunk/)
+
+**Grown up Goth/Punk?**
+
+Hey all, I've been lurking for a while, and was hoping you could help me. I'm 25, a female professional in an engineering field, and would really like to do a wardrobe overhaul. Most of what I have in my closet right now is holdover from trying to find a style since graduating college. I've tried being a big girl and wearing suits (I was living on the east coast for a while) but I've now moved to California, the land of casual day every day.
+
+In trying to figure out what I liked, I hit upon what I really miss- the goth/punk style that I could rock in high school. Spiked anything and black nail polish make me ridiculously happy, and I was hoping there was a good way to transition this to a slightly more professional look- edgy but not over the top. For reference, because I work with mostly engineers, my office is mostly tshirts to flip flops. Things like suits will earn strange looks, so something casual would be better. The problem I run into is that when I try to dress down, I tend to look like I'm trying to relive my high school days.
+
+I saw [this thread] (http://www.reddit.com/r/femalefashionadvice/comments/1vuadc/the_functional_gothninja_woman_featuring_a_giant/) and really liked a lot of the pieces, but it seemed much more towards the monochromatic, less of the punk aspect I was hoping to preserve. Pinterest has some interesting pieces if you search "grown up goth", but many of them seem very over the top for a work environment. Is there any way to rock the punk look as an adult, or do I need to grow up for good?
+
+---
+
+### Post 44
+**r/streetwear** · score=14 · comments=47 · upvote_ratio=0.78 · age=4065d · [permalink](https://reddit.com/r/streetwear/comments/325o6x/am_i_a_fuccboi/)
 
 **am i a fuccboi?**
 
@@ -3562,19 +3575,6 @@ I never wear ankle socks, i usually wear all kinds of colored socks. Should i be
 where to cop some cheap?
 
 i usually wear DC and such tshirt brands. opinions pls.
-
----
-
-### Post 44
-**r/femalefashionadvice** · score=15 · comments=17 · upvote_ratio=0.77 · age=4469d · [permalink](https://reddit.com/r/femalefashionadvice/comments/1zdnh2/grown_up_gothpunk/)
-
-**Grown up Goth/Punk?**
-
-Hey all, I've been lurking for a while, and was hoping you could help me. I'm 25, a female professional in an engineering field, and would really like to do a wardrobe overhaul. Most of what I have in my closet right now is holdover from trying to find a style since graduating college. I've tried being a big girl and wearing suits (I was living on the east coast for a while) but I've now moved to California, the land of casual day every day.
-
-In trying to figure out what I liked, I hit upon what I really miss- the goth/punk style that I could rock in high school. Spiked anything and black nail polish make me ridiculously happy, and I was hoping there was a good way to transition this to a slightly more professional look- edgy but not over the top. For reference, because I work with mostly engineers, my office is mostly tshirts to flip flops. Things like suits will earn strange looks, so something casual would be better. The problem I run into is that when I try to dress down, I tend to look like I'm trying to relive my high school days.
-
-I saw [this thread] (http://www.reddit.com/r/femalefashionadvice/comments/1vuadc/the_functional_gothninja_woman_featuring_a_giant/) and really liked a lot of the pieces, but it seemed much more towards the monochromatic, less of the punk aspect I was hoping to preserve. Pinterest has some interesting pieces if you search "grown up goth", but many of them seem very over the top for a work environment. Is there any way to rock the punk look as an adult, or do I need to grow up for good?
 
 ---
 
@@ -3619,7 +3619,7 @@ If someone could just recommend me a certain style of shoe, I'd be really gratef
 ---
 
 ### Post 47
-**r/malefashionadvice** · score=8 · comments=15 · upvote_ratio=0.73 · age=3435d · [permalink](https://reddit.com/r/malefashionadvice/comments/5l7ce4/what_are_you_wearing_for_new_years_eve/)
+**r/malefashionadvice** · score=7 · comments=15 · upvote_ratio=0.69 · age=3435d · [permalink](https://reddit.com/r/malefashionadvice/comments/5l7ce4/what_are_you_wearing_for_new_years_eve/)
 
 **What Are You Wearing For New Year's Eve?**
 
@@ -3628,7 +3628,53 @@ I'm trying to get ideas for finding a good outfit for a New Year's Eve party and
 ---
 
 ### Post 48
-**r/streetwear** · score=7 · comments=7 · upvote_ratio=0.77 · age=3869d · [permalink](https://reddit.com/r/streetwear/comments/3pzxoz/discussion_big_guy_who_has_and_still_loosing/)
+**r/malefashionadvice** · score=7 · comments=3 · upvote_ratio=0.89 · age=4076d · [permalink](https://reddit.com/r/malefashionadvice/comments/30tsvu/building_a_basic_wardrobe_how_far_i_came_why_i/)
+
+**Building a basic wardrobe: how far i came, why i failed and how to improve.**
+
+Hey,
+my goal is to build a basic wardrobe. The style is supposed to go from americana to casual friday. No need for the super dressed up branch, because i aim for a wardrobe suiting my lifestyle: hanging in bars, clubs, cafes, librarys, lectures, cycling through the city, etc. It should work like this: easy to combine parts that mix versatile with each other, so i look well dressed without putting much effort into it (uh thats an illusion so far, but maybe one day ill archive this).
+
+After mucking out my dress room and spending 1 year of reading through the basic guides i ended up with:
+http://imgur.com/a/d5cZA
+Underwear, socks, basic polos and tshirts in white grey navy arent shown.  
+  
+Here are the mistakes i consider worth mentioning:  
+  
+1: the sude chukkas are to formal due to their sharp tip  
+2: the dark-charcoal sportscoat doesnt go well with anything, because its almost black, not charcoal  
+3:i rushed with the raw denim not really knowing how to find a well fitting one. it has a strong bootcut. while i like it for the americana style, it doesnt really serve as an acceptable pant for clubs/bars.  
+4: i bought a grey wool trouser: but i dont own items that share the formality and i dont see any outfit that i can build with it   based on my wardrobe.  
+5: the knitwear is too cheap/simple, no details. i find it very boring to wear them with chinos and jeans. maybe with OCBD  they are okay.  
+6: fit in general. im about 77inch tall and athletic. i have low bodyfat but very big tights and butt. so all pants have too low rise and are too short in general, same for shirts, sweaters and coats. i have no pant/shirt that can server as a blueprint for measures. i received a custom shirt from luxire based on bodymeasurements witch was "ok". but finding no well fitting cloth really frustrates me.  
+  
+My questions are:  
+-witch items would boost my versatility the most and thus be purchased next: brown dress shows or a navy coat?  
+-how can i get well fitting stuff for my size? are the custom jeans of luxire worth trying?  
+-what should i do twith the black charcoal suit and the wool pants?  
+-any bigger mistakes im doing so far?  
+
+
+
+---
+
+### Post 49
+**r/malefashionadvice** · score=6 · comments=10 · upvote_ratio=0.69 · age=4439d · [permalink](https://reddit.com/r/malefashionadvice/comments/21xtwh/going_to_iceland_i_want_mfas_take_on_gear/)
+
+**Going to Iceland, I want MFA's take on gear!**
+
+Since we're currently 2 seasons away from my departure, I figure now would be the best time for clothing discounts. I'm looking to mix /mfa and /hiking. Weather isn't supposed to be entirely predictable, and can be perfectly warm one day with snow the next. I'll be hopping on and off the bus with a friend throughout the trip, so probably won't have anywhere to store anything.      
+    
+26, M, 6'1, 160 lb's, 32'' waist, 34'' length (32'' shrinks and gets too short. 34'' needs slight rolling up), 15.5'' neck, can't remember my chest size (I'm pretty sure I'm awfully close to an off the rack 36). 11 shoe     
+    
+I have a peacoat, jeans, Iron Ranger's, a bathing suit, oxfords, flannels. I'm pretty sure none of this will apply to the climate, except maybe a bathing suit for hot spring lounging. I have a [5.11 Tactical Rush 12 Backpack](http://www.amazon.com/gp/product/B003HHV0QQ/ref=oh_details_o09_s00_i01?ie=UTF8&psc=1) that I could probably bring some stuff in, but might not be big enough for trekking across the country.    
+    
+I suspect I will need all layers of clothing (socks, pants, underpants?, underwear?, tshirts?, jacket, etc.), something comfortable to carry my stuff in, comfortable shoes or boots. Aaannddd I'm not sure what else I will need. I'll probably check out /r/travel and /r/hiking for more info, but I wanted the MFA take! Especially since this is my first time traveling, and traveling abroad. 
+
+---
+
+### Post 50
+**r/streetwear** · score=5 · comments=7 · upvote_ratio=0.70 · age=3869d · [permalink](https://reddit.com/r/streetwear/comments/3pzxoz/discussion_big_guy_who_has_and_still_loosing/)
 
 **[Discussion] Big guy (who has and still loosing weight) wants to start dressing better**
 
@@ -3673,8 +3719,8 @@ Also, i live in florida where it is really hot so i barely wear jackets but i do
 
 ---
 
-### Post 49
-**r/malefashionadvice** · score=4 · comments=3 · upvote_ratio=0.75 · age=533d · [permalink](https://reddit.com/r/malefashionadvice/comments/1hawl3l/creating_a_new_smart_casualformal_wardrobe_and/)
+### Post 51
+**r/malefashionadvice** · score=5 · comments=3 · upvote_ratio=0.86 · age=533d · [permalink](https://reddit.com/r/malefashionadvice/comments/1hawl3l/creating_a_new_smart_casualformal_wardrobe_and/)
 
 **Creating a new smart casual>formal wardrobe and don’t want any redundancies on the shoes I pick.**
 
@@ -3721,73 +3767,8 @@ Do these shoes cover all my bases outside of sandals and sneakers?
 
 ---
 
-### Post 50
-**r/malefashionadvice** · score=4 · comments=10 · upvote_ratio=0.63 · age=4439d · [permalink](https://reddit.com/r/malefashionadvice/comments/21xtwh/going_to_iceland_i_want_mfas_take_on_gear/)
-
-**Going to Iceland, I want MFA's take on gear!**
-
-Since we're currently 2 seasons away from my departure, I figure now would be the best time for clothing discounts. I'm looking to mix /mfa and /hiking. Weather isn't supposed to be entirely predictable, and can be perfectly warm one day with snow the next. I'll be hopping on and off the bus with a friend throughout the trip, so probably won't have anywhere to store anything.      
-    
-26, M, 6'1, 160 lb's, 32'' waist, 34'' length (32'' shrinks and gets too short. 34'' needs slight rolling up), 15.5'' neck, can't remember my chest size (I'm pretty sure I'm awfully close to an off the rack 36). 11 shoe     
-    
-I have a peacoat, jeans, Iron Ranger's, a bathing suit, oxfords, flannels. I'm pretty sure none of this will apply to the climate, except maybe a bathing suit for hot spring lounging. I have a [5.11 Tactical Rush 12 Backpack](http://www.amazon.com/gp/product/B003HHV0QQ/ref=oh_details_o09_s00_i01?ie=UTF8&psc=1) that I could probably bring some stuff in, but might not be big enough for trekking across the country.    
-    
-I suspect I will need all layers of clothing (socks, pants, underpants?, underwear?, tshirts?, jacket, etc.), something comfortable to carry my stuff in, comfortable shoes or boots. Aaannddd I'm not sure what else I will need. I'll probably check out /r/travel and /r/hiking for more info, but I wanted the MFA take! Especially since this is my first time traveling, and traveling abroad. 
-
----
-
-### Post 51
-**r/malefashionadvice** · score=4 · comments=3 · upvote_ratio=0.71 · age=4076d · [permalink](https://reddit.com/r/malefashionadvice/comments/30tsvu/building_a_basic_wardrobe_how_far_i_came_why_i/)
-
-**Building a basic wardrobe: how far i came, why i failed and how to improve.**
-
-Hey,
-my goal is to build a basic wardrobe. The style is supposed to go from americana to casual friday. No need for the super dressed up branch, because i aim for a wardrobe suiting my lifestyle: hanging in bars, clubs, cafes, librarys, lectures, cycling through the city, etc. It should work like this: easy to combine parts that mix versatile with each other, so i look well dressed without putting much effort into it (uh thats an illusion so far, but maybe one day ill archive this).
-
-After mucking out my dress room and spending 1 year of reading through the basic guides i ended up with:
-http://imgur.com/a/d5cZA
-Underwear, socks, basic polos and tshirts in white grey navy arent shown.  
-  
-Here are the mistakes i consider worth mentioning:  
-  
-1: the sude chukkas are to formal due to their sharp tip  
-2: the dark-charcoal sportscoat doesnt go well with anything, because its almost black, not charcoal  
-3:i rushed with the raw denim not really knowing how to find a well fitting one. it has a strong bootcut. while i like it for the americana style, it doesnt really serve as an acceptable pant for clubs/bars.  
-4: i bought a grey wool trouser: but i dont own items that share the formality and i dont see any outfit that i can build with it   based on my wardrobe.  
-5: the knitwear is too cheap/simple, no details. i find it very boring to wear them with chinos and jeans. maybe with OCBD  they are okay.  
-6: fit in general. im about 77inch tall and athletic. i have low bodyfat but very big tights and butt. so all pants have too low rise and are too short in general, same for shirts, sweaters and coats. i have no pant/shirt that can server as a blueprint for measures. i received a custom shirt from luxire based on bodymeasurements witch was "ok". but finding no well fitting cloth really frustrates me.  
-  
-My questions are:  
--witch items would boost my versatility the most and thus be purchased next: brown dress shows or a navy coat?  
--how can i get well fitting stuff for my size? are the custom jeans of luxire worth trying?  
--what should i do twith the black charcoal suit and the wool pants?  
--any bigger mistakes im doing so far?  
-
-
-
----
-
 ### Post 52
-**r/malefashionadvice** · score=3 · comments=22 · upvote_ratio=0.64 · age=5040d · [permalink](https://reddit.com/r/malefashionadvice/comments/xwm9l/what_first_impressions_does_my_appearance_conjure/)
-
-**What first impressions does my appearance conjure?**
-
-Hi MFA!
-
-Long time lurker, first time poster... I'm not sure if this is the done thing here - and I'm hoping I'm not Doing It Wrong - but I was wondering if I could get your first impressions based on my appearance? I find it kinda difficult judging my outward appearance and it'd be really helpful.
-
-The pic: http://i.imgur.com/MtJPh.jpg
-
-This is my usual work/day-to-day attire; different logo'd tshirts, usually 3/4 length denim shorts or combat pants, sneaker-socks, DC sneakers... So, if you were to see me walking down the street, what would your first thoughts/impressions be? Perhaps you have some idea's about what could be changed to create a better impression? What age would you plug me at?
-
-Thanks in advance. :)
-
-[EDIT: Actually, just noticed I was wearing two different coloured - one purple and one green - normal socks that day! That happens occasionally. :B ]
-
----
-
-### Post 53
-**r/malefashionadvice** · score=3 · comments=10 · upvote_ratio=0.58 · age=3669d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ip0li/i_recently_read_some_advice_that_left_me_thinking/)
+**r/malefashionadvice** · score=4 · comments=10 · upvote_ratio=0.64 · age=3669d · [permalink](https://reddit.com/r/malefashionadvice/comments/4ip0li/i_recently_read_some_advice_that_left_me_thinking/)
 
 **I recently read some advice that left me thinking. Is it better to spend 3x the money on one pair of jeans, or the same amount of money for three cheaper pairs of jeans? And etc.**
 
@@ -3795,7 +3776,7 @@ Just got me wondering about my shopping habits, not only regarding jeans, but ba
 
 ---
 
-### Post 54
+### Post 53
 **r/malefashionadvice** · score=3 · comments=12 · upvote_ratio=1.00 · age=5096d · [permalink](https://reddit.com/r/malefashionadvice/comments/uzeo0/trying_to_complete_precollege_shopping/)
 
 **Trying to complete pre-college Shopping**
@@ -3836,7 +3817,7 @@ What am I missing? Do you guys have any specific recommendations?
 
 ---
 
-### Post 55
+### Post 54
 **r/malefashionadvice** · score=3 · comments=7 · upvote_ratio=0.80 · age=3977d · [permalink](https://reddit.com/r/malefashionadvice/comments/3ci7sa/washington_dc_wardrobe_questions/)
 
 **Washington DC Wardrobe Questions**
@@ -3916,7 +3897,7 @@ So yeah that's what I'm planning on getting, I also have a lot of sweatpants and
 
 ---
 
-### Post 56
+### Post 55
 **r/malefashionadvice** · score=3 · comments=3 · upvote_ratio=1.00 · age=5061d · [permalink](https://reddit.com/r/malefashionadvice/comments/wsbdp/polo_collar_permacrease/)
 
 **Polo collar perma-crease**
@@ -3927,8 +3908,124 @@ I have stopped using my dryer on anything but socks, undies and Tshirts, so hope
 
 ---
 
+### Post 56
+**r/streetwear** · score=2 · comments=4 · upvote_ratio=0.75 · age=3758d · [permalink](https://reddit.com/r/streetwear/comments/45bh2u/is_it_weird_to_wear_the_same_jacket_pants_two/)
+
+**Is it weird to wear the same jacket & pants two days in a row?**
+
+I'm genuinely curious because I really like how these two pieces fit on me and just overall look dope.
+
+
+I'll be changing the hoodie i wore underneath from white to black as well as the shoes.
+
+
+Is this weird..?
+
+---
+
 ### Post 57
-**r/femalefashionadvice** · score=3 · comments=7 · upvote_ratio=0.55 · age=4205d · [permalink](https://reddit.com/r/femalefashionadvice/comments/2n1iyk/trying_to_tailor_my_wardrobe_into_a_style_dont/)
+**r/malefashionadvice** · score=2 · comments=0 · upvote_ratio=0.63 · age=4246d · [permalink](https://reddit.com/r/malefashionadvice/comments/2izq99/looking_for_2_things_high_quality_wool_socks_and/)
+
+**Looking for 2 things high quality wool socks and a high quality tshirt under $30**
+
+I'm looking for good fair isle or other patterned socks under or around $20 and a nice thick white tee under thirty and not a two pack pls.  
+
+---
+
+### Post 58
+**r/malefashionadvice** · score=2 · comments=22 · upvote_ratio=0.58 · age=5040d · [permalink](https://reddit.com/r/malefashionadvice/comments/xwm9l/what_first_impressions_does_my_appearance_conjure/)
+
+**What first impressions does my appearance conjure?**
+
+Hi MFA!
+
+Long time lurker, first time poster... I'm not sure if this is the done thing here - and I'm hoping I'm not Doing It Wrong - but I was wondering if I could get your first impressions based on my appearance? I find it kinda difficult judging my outward appearance and it'd be really helpful.
+
+The pic: http://i.imgur.com/MtJPh.jpg
+
+This is my usual work/day-to-day attire; different logo'd tshirts, usually 3/4 length denim shorts or combat pants, sneaker-socks, DC sneakers... So, if you were to see me walking down the street, what would your first thoughts/impressions be? Perhaps you have some idea's about what could be changed to create a better impression? What age would you plug me at?
+
+Thanks in advance. :)
+
+[EDIT: Actually, just noticed I was wearing two different coloured - one purple and one green - normal socks that day! That happens occasionally. :B ]
+
+---
+
+### Post 59
+**r/malefashionadvice** · score=2 · comments=9 · upvote_ratio=0.76 · age=4229d · [permalink](https://reddit.com/r/malefashionadvice/comments/2kkmxt/i_won_a_110_gift_card_for_merrellcom_but_dont/)
+
+**I won a $110 gift card for Merrell.com but don't know what to get..**
+
+I participated in an event and won a $110 g/c to merrell.com and would like to get something fashionable as my entire wardrobe is plain jeans, tennis shoes, and tshirts. For outerwear I have a snap-on mechanics jacket, and a bunch of sporty stuff like northface softshell etc. 
+
+I've picked out a few things on merrell.com and was wondering what you guys think if I am trying to move towards a more fashionable wardrobe. 
+
+I really really appreciate any advice on this stuff. Thanks. 
+
+
+
+Footwear:
+
+[Realm Chukka in cinnamon](http://www.merrell.com/US/en-US/Product.mvc.aspx/32182M/78663/Mens/Realm-Chukka?dimensions=0)
+
+[Realm Sky in saddle brown](http://www.merrell.com/US/en-US/Product.mvc.aspx/35195M/87499/Mens/Realm-Sky?dimensions=0)
+
+
+Shirts:
+
+[Sawyer in red ale or ash](http://www.merrell.com/US/en-US/Product.mvc.aspx/32807M/89971/Mens/Sawyer?dimensions=0)
+
+[Field Shirt as an overshirt? I don't know how I would wear this](http://www.merrell.com/US/en-US/Product.mvc.aspx/35401M/88057/Mens/Field-Shirt?dimensions=0)
+
+
+Outerwear:
+
+[Catalyst Jacket in grey](http://www.merrell.com/US/en-US/Product.mvc.aspx/33053M/0/Mens/Catalyst-Insulated-Jacket?recID=257528913) 
+
+[Big Sky Hybrid in blue/heather](http://www.merrell.com/US/en-US/Product.mvc.aspx/33038M/81218/Mens/Big-Sky-Hybrid?dimensions=0)
+
+---
+
+### Post 60
+**r/malefashionadvice** · score=2 · comments=11 · upvote_ratio=0.75 · age=5185d · [permalink](https://reddit.com/r/malefashionadvice/comments/r00yj/casual_summer_shoes_with_socks/)
+
+**Casual summer shoes with socks**
+
+As the title says, I'm looking for a pair of casual summer shoes that I can wear with socks. As we've had our first pretty spring week this week, I've been scoping out people's footwear. While I like the shorts I've been seeing, I really dislike boat shoes with no socks. It's not so much a fashion issue (although I don't think it looks all that good), it's just that I don't like wearing shoes without socks. It makes my feet feel gross and I'm not comfortable at all.
+
+I have a pair of Sambas and some Reeboks. I'm looking for something less "formal" than loafers (which I also have) but more formal than tennis.
+
+I've been looking at these [LLBean mocs](http://www.llbean.com/llb/shop/65128?feat=handsewn%20moccasin-SR0#BVRRWidgetID). Can these be worn with socks? I'm assuming white ankle socks wouldn't be kosher, but what about something with color?
+
+Any other ideas for a suede/leather casual shoe that I can sport with some khaki/grey/green shorts and a tshirt or polo?
+
+Worst case scenario, canvas slipons?
+
+Thanks guys.
+
+---
+
+### Post 61
+**r/malefashionadvice** · score=2 · comments=2 · upvote_ratio=1.00 · age=4878d · [permalink](https://reddit.com/r/malefashionadvice/comments/16shi9/some_questions_about_washing_and_drying_ive_read/)
+
+**Some questions about washing and drying (I've read the sidebar)**
+
+Hi guys, lurker here with some questions about washing and drying clothing. I've read the sidebar guide, but still have some questions.
+
+I machine wash machine and dry socks, underwear, tshirts, and casual long sleeve shirts (not button-down shirts, but long sleeve casual shirts- think college long sleeve shirts and the like).
+
+The items in question are my chinos, button-downs, and jeans. The jeans are not raw denim (Levi's 514s).
+
+From now on, I'm going to wash these items on cold (or as cold as the crappy dorm laundry machines allow). Is it correct to turn the pants inside-out? I've picked that up during my time lurking but I could be wrong.
+
+I have extremely limited closet space, and I do mean EXTREMELY. I want to hang-dry everything, but it's not an option at this point. What should I make my priority for hang-drying clothing- pants or shirts? I can really only choose one. Also, is hang-drying even totally necessary? I understand it might increase the longevity of my clothes, but by how much? Is it worth the hassle in a limited living space?
+
+Thanks a lot guys. If you need more details I'd be happy to provide them.
+
+---
+
+### Post 62
+**r/femalefashionadvice** · score=2 · comments=7 · upvote_ratio=0.53 · age=4205d · [permalink](https://reddit.com/r/femalefashionadvice/comments/2n1iyk/trying_to_tailor_my_wardrobe_into_a_style_dont/)
 
 **Trying to tailor my wardrobe into a 'style'; Don't know if my dream styles would suit me/my body type. First time poster.**
 
@@ -4003,121 +4100,7 @@ I think this is everything I wanted to ask you cats. I'm sorry it's so lengthy! 
 
 ---
 
-### Post 58
-**r/streetwear** · score=2 · comments=4 · upvote_ratio=0.75 · age=3758d · [permalink](https://reddit.com/r/streetwear/comments/45bh2u/is_it_weird_to_wear_the_same_jacket_pants_two/)
-
-**Is it weird to wear the same jacket & pants two days in a row?**
-
-I'm genuinely curious because I really like how these two pieces fit on me and just overall look dope.
-
-
-I'll be changing the hoodie i wore underneath from white to black as well as the shoes.
-
-
-Is this weird..?
-
----
-
-### Post 59
-**r/malefashionadvice** · score=2 · comments=0 · upvote_ratio=0.63 · age=4246d · [permalink](https://reddit.com/r/malefashionadvice/comments/2izq99/looking_for_2_things_high_quality_wool_socks_and/)
-
-**Looking for 2 things high quality wool socks and a high quality tshirt under $30**
-
-I'm looking for good fair isle or other patterned socks under or around $20 and a nice thick white tee under thirty and not a two pack pls.  
-
----
-
-### Post 60
-**r/malefashionadvice** · score=2 · comments=9 · upvote_ratio=0.76 · age=4229d · [permalink](https://reddit.com/r/malefashionadvice/comments/2kkmxt/i_won_a_110_gift_card_for_merrellcom_but_dont/)
-
-**I won a $110 gift card for Merrell.com but don't know what to get..**
-
-I participated in an event and won a $110 g/c to merrell.com and would like to get something fashionable as my entire wardrobe is plain jeans, tennis shoes, and tshirts. For outerwear I have a snap-on mechanics jacket, and a bunch of sporty stuff like northface softshell etc. 
-
-I've picked out a few things on merrell.com and was wondering what you guys think if I am trying to move towards a more fashionable wardrobe. 
-
-I really really appreciate any advice on this stuff. Thanks. 
-
-
-
-Footwear:
-
-[Realm Chukka in cinnamon](http://www.merrell.com/US/en-US/Product.mvc.aspx/32182M/78663/Mens/Realm-Chukka?dimensions=0)
-
-[Realm Sky in saddle brown](http://www.merrell.com/US/en-US/Product.mvc.aspx/35195M/87499/Mens/Realm-Sky?dimensions=0)
-
-
-Shirts:
-
-[Sawyer in red ale or ash](http://www.merrell.com/US/en-US/Product.mvc.aspx/32807M/89971/Mens/Sawyer?dimensions=0)
-
-[Field Shirt as an overshirt? I don't know how I would wear this](http://www.merrell.com/US/en-US/Product.mvc.aspx/35401M/88057/Mens/Field-Shirt?dimensions=0)
-
-
-Outerwear:
-
-[Catalyst Jacket in grey](http://www.merrell.com/US/en-US/Product.mvc.aspx/33053M/0/Mens/Catalyst-Insulated-Jacket?recID=257528913) 
-
-[Big Sky Hybrid in blue/heather](http://www.merrell.com/US/en-US/Product.mvc.aspx/33038M/81218/Mens/Big-Sky-Hybrid?dimensions=0)
-
----
-
-### Post 61
-**r/malefashionadvice** · score=2 · comments=11 · upvote_ratio=0.75 · age=5185d · [permalink](https://reddit.com/r/malefashionadvice/comments/r00yj/casual_summer_shoes_with_socks/)
-
-**Casual summer shoes with socks**
-
-As the title says, I'm looking for a pair of casual summer shoes that I can wear with socks. As we've had our first pretty spring week this week, I've been scoping out people's footwear. While I like the shorts I've been seeing, I really dislike boat shoes with no socks. It's not so much a fashion issue (although I don't think it looks all that good), it's just that I don't like wearing shoes without socks. It makes my feet feel gross and I'm not comfortable at all.
-
-I have a pair of Sambas and some Reeboks. I'm looking for something less "formal" than loafers (which I also have) but more formal than tennis.
-
-I've been looking at these [LLBean mocs](http://www.llbean.com/llb/shop/65128?feat=handsewn%20moccasin-SR0#BVRRWidgetID). Can these be worn with socks? I'm assuming white ankle socks wouldn't be kosher, but what about something with color?
-
-Any other ideas for a suede/leather casual shoe that I can sport with some khaki/grey/green shorts and a tshirt or polo?
-
-Worst case scenario, canvas slipons?
-
-Thanks guys.
-
----
-
-### Post 62
-**r/malefashionadvice** · score=2 · comments=4 · upvote_ratio=0.60 · age=4387d · [permalink](https://reddit.com/r/malefashionadvice/comments/26ctj2/i_live_in_vegas_and_its_almost_summer_i_know/)
-
-**I live in Vegas and it's almost summer. I know shorts/chinos are ideal, but I have chicken/skinny legs. Help me out, MFA!**
-
-Hey, MFA. I'm a bit new to this subreddit.
-
-As the title says, shorts are definitely a must for summer in Vegas.
-
-And I always wanted to wear chino shorts with ankle socks, but I only see dudes with muscular legs/big calves wear them. Should I just rock them regardless?
-
-I'm also wondering what I shirts/tshirts I would wear with chinos if I did go that route. Any ideas?
-
-Thanks.
-
----
-
 ### Post 63
-**r/malefashionadvice** · score=2 · comments=2 · upvote_ratio=1.00 · age=4878d · [permalink](https://reddit.com/r/malefashionadvice/comments/16shi9/some_questions_about_washing_and_drying_ive_read/)
-
-**Some questions about washing and drying (I've read the sidebar)**
-
-Hi guys, lurker here with some questions about washing and drying clothing. I've read the sidebar guide, but still have some questions.
-
-I machine wash machine and dry socks, underwear, tshirts, and casual long sleeve shirts (not button-down shirts, but long sleeve casual shirts- think college long sleeve shirts and the like).
-
-The items in question are my chinos, button-downs, and jeans. The jeans are not raw denim (Levi's 514s).
-
-From now on, I'm going to wash these items on cold (or as cold as the crappy dorm laundry machines allow). Is it correct to turn the pants inside-out? I've picked that up during my time lurking but I could be wrong.
-
-I have extremely limited closet space, and I do mean EXTREMELY. I want to hang-dry everything, but it's not an option at this point. What should I make my priority for hang-drying clothing- pants or shirts? I can really only choose one. Also, is hang-drying even totally necessary? I understand it might increase the longevity of my clothes, but by how much? Is it worth the hassle in a limited living space?
-
-Thanks a lot guys. If you need more details I'd be happy to provide them.
-
----
-
-### Post 64
 **r/streetwear** · score=1 · comments=7 · upvote_ratio=0.60 · age=3785d · [permalink](https://reddit.com/r/streetwear/comments/41602n/what_are_the_best_most_common_things_to_get_in/)
 
 **What are the best/ most common things to get in UNIQLO?**
@@ -4128,7 +4111,7 @@ Socks, flannels, tshirts? Anything else i should look out for specifically relat
 
 ---
 
-### Post 65
+### Post 64
 **r/malefashionadvice** · score=1 · comments=6 · upvote_ratio=1.00 · age=3654d · [permalink](https://reddit.com/r/malefashionadvice/comments/4l03ph/best_place_to_buy_clothes_in_sweden_and_europe/)
 
 **Best place to buy clothes in Sweden and Europe**
@@ -4139,7 +4122,7 @@ I however dont like clothing that has the brand on them, for example. Lee and Ja
 
 ---
 
-### Post 66
+### Post 65
 **r/malefashionadvice** · score=1 · comments=9 · upvote_ratio=1.00 · age=5707d · [permalink](https://reddit.com/r/malefashionadvice/comments/dpqg2/mfa_im_new_and_looking_for_some_guidance_im/)
 
 **MFA, I'm new and looking for some guidance! I'm graduating college and would like to upgrade my casual wardrobe. **
@@ -4163,6 +4146,23 @@ JEWELRY: I'm not sure if it would look good on me but I'd like to try a simple n
 Finally, VESTS: From what I've read, most of you are not fans of vests. I don't own any but honestly, I have never actually shopped for one. I typically dress in earthy/brown tones and was wondering if a nice vest(s) would compliment my style. Where should I go to look for these?
 
 Thanks in advance for your help, MFA!!!
+
+---
+
+### Post 66
+**r/malefashionadvice** · score=1 · comments=4 · upvote_ratio=0.57 · age=4387d · [permalink](https://reddit.com/r/malefashionadvice/comments/26ctj2/i_live_in_vegas_and_its_almost_summer_i_know/)
+
+**I live in Vegas and it's almost summer. I know shorts/chinos are ideal, but I have chicken/skinny legs. Help me out, MFA!**
+
+Hey, MFA. I'm a bit new to this subreddit.
+
+As the title says, shorts are definitely a must for summer in Vegas.
+
+And I always wanted to wear chino shorts with ankle socks, but I only see dudes with muscular legs/big calves wear them. Should I just rock them regardless?
+
+I'm also wondering what I shirts/tshirts I would wear with chinos if I did go that route. Any ideas?
+
+Thanks.
 
 ---
 
@@ -4338,7 +4338,7 @@ https://www.dior.com/en_us/fashion/products/3SN323ZFE_H118
 ---
 
 ### Post 72
-**r/malefashionadvice** · score=0 · comments=11 · upvote_ratio=0.16 · age=4651d · [permalink](https://reddit.com/r/malefashionadvice/comments/1lk0fe/what_to_wear_to_the_gym_201314/)
+**r/malefashionadvice** · score=0 · comments=11 · upvote_ratio=0.11 · age=4651d · [permalink](https://reddit.com/r/malefashionadvice/comments/1lk0fe/what_to_wear_to_the_gym_201314/)
 
 **What to wear to the gym 2013-14**
 
@@ -4586,7 +4586,7 @@ black, blue, brown beaded bracelet
 ---
 
 ### Post 77
-**r/malefashionadvice** · score=0 · comments=0 · upvote_ratio=0.25 · age=4842d · [permalink](https://reddit.com/r/malefashionadvice/comments/190ekg/fantasy_wardrobe/)
+**r/malefashionadvice** · score=0 · comments=0 · upvote_ratio=0.14 · age=4842d · [permalink](https://reddit.com/r/malefashionadvice/comments/190ekg/fantasy_wardrobe/)
 
 **Fantasy wardrobe.**
 

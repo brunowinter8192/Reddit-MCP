@@ -24,6 +24,8 @@ PICKS = [
 REPORT_DIR  = Path(__file__).parent / "07_pool_dump_for_eyeball_reports"
 TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)  # 25
 
+GH_PATTERN  = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)
+
 
 # ORCHESTRATOR
 
@@ -79,6 +81,8 @@ def run_all_queries(run_ts: datetime) -> list[dict]:
         pool_sorted = sorted(pool, key=lambda p: p["score"], reverse=True)
         n_raw       = sum(s["raw"]       for s in sub_stats)
         n_with_body = sum(s["with_body"] for s in sub_stats)
+        n_gh    = sum(1 for p in pool_sorted if count_github_urls(p["selftext"]) > 0)
+        n_media = sum(1 for p in pool_sorted if derive_media_marker(p) is not None)
         results.append({
             "query_label": query_label,
             "subs": subs,
@@ -87,6 +91,8 @@ def run_all_queries(run_ts: datetime) -> list[dict]:
             "n_pool":      len(pool_sorted),
             "n_raw":       n_raw,
             "n_with_body": n_with_body,
+            "n_gh":        n_gh,
+            "n_media":     n_media,
             "slug": query_slug(query_label),
         })
     return results
@@ -123,17 +129,43 @@ def parse_posts(body: dict) -> tuple[list[dict], int]:
         created = d.get("created_utc") or 0
         age_days = round((now_ts - created) / 86400) if created else 0
         posts.append({
-            "id":           d.get("id", ""),
-            "title":        d.get("title", ""),
-            "subreddit":    d.get("subreddit", ""),
-            "score":        d.get("score") or 0,
-            "num_comments": d.get("num_comments") or 0,
-            "upvote_ratio": d.get("upvote_ratio"),
-            "age_days":     age_days,
-            "selftext":     selftext,
-            "permalink":    d.get("permalink", ""),
+            "id":                d.get("id", ""),
+            "title":             d.get("title", ""),
+            "subreddit":         d.get("subreddit", ""),
+            "score":             d.get("score") or 0,
+            "num_comments":      d.get("num_comments") or 0,
+            "upvote_ratio":      d.get("upvote_ratio"),
+            "age_days":          age_days,
+            "selftext":          selftext,
+            "permalink":         d.get("permalink", ""),
+            "is_self":           d.get("is_self") or False,
+            "post_hint":         d.get("post_hint") or "",
+            "url":               d.get("url") or "",
+            "domain":            d.get("domain") or "",
+            "has_media_metadata": bool(d.get("media_metadata")),
+            "has_gallery_data":  bool(d.get("gallery_data")),
         })
     return posts, raw_count
+
+
+# Count unique GitHub URLs in text (deduplicated); returns 0 for empty text
+def count_github_urls(text: str) -> int:
+    return len(set(GH_PATTERN.findall(text)))
+
+
+# Derive media marker string for meta line; returns None for plain self-posts
+def derive_media_marker(post: dict) -> str | None:
+    if post["is_self"]:
+        if post["has_media_metadata"] or post["has_gallery_data"]:
+            return "[media: self+attached]"
+        return None
+    hint = post["post_hint"]
+    domain = post["domain"]
+    if hint == "image":
+        return "[media: image]"
+    if "video" in hint:
+        return "[media: video]"
+    return f"[media: link: {domain}]" if domain else "[media: link]"
 
 
 # Write one MD report for a single query's post pool (per-post block format, body-only posts)
@@ -171,9 +203,17 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
     for i, post in enumerate(qr["pool"], 1):
         link  = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
         ratio = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
+        gh_count     = count_github_urls(post["selftext"])
+        media_marker = derive_media_marker(post)
+        markers = []
+        if gh_count > 0:
+            markers.append(f"[gh: {gh_count}]")
+        if media_marker:
+            markers.append(media_marker)
+        marker_str = (" " + " ".join(markers)) if markers else ""
         meta  = (f"**r/{post['subreddit']}** · score={post['score']} · "
                  f"comments={post['num_comments']} · upvote_ratio={ratio} · "
-                 f"age={post['age_days']}d" + (f" · [permalink]({link})" if link else ""))
+                 f"age={post['age_days']}d{marker_str}" + (f" · [permalink]({link})" if link else ""))
         L += [
             f"### Post {i}",
             meta,
@@ -189,17 +229,21 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
     path.write_text("\n".join(L))
 
 
-# Print stdout summary table (query, raw, with-body, pool after dedup)
+# Print stdout summary table (query, raw, with-body, pool, dropped, gh-posts, media-posts)
 def print_summary(query_results: list[dict]) -> None:
     print("", flush=True)
-    print(f"{'Query':<25} {'Raw':>6} {'W.body':>8} {'Pool':>6} {'Dropped':>9}", flush=True)
-    print("-" * 60, flush=True)
+    print(f"{'Query':<25} {'Raw':>6} {'W.body':>8} {'Pool':>6} {'Dropped':>9} {'GH':>5} {'Media':>7}", flush=True)
+    print("-" * 73, flush=True)
     for qr in query_results:
         n_raw       = qr["n_raw"]
         n_with_body = qr["n_with_body"]
         n_pool      = qr["n_pool"]
         n_dropped   = n_raw - n_with_body
-        print(f"{qr['query_label']:<25} {n_raw:>6} {n_with_body:>8} {n_pool:>6} {n_dropped:>9}", flush=True)
+        print(
+            f"{qr['query_label']:<25} {n_raw:>6} {n_with_body:>8} {n_pool:>6}"
+            f" {n_dropped:>9} {qr['n_gh']:>5} {qr['n_media']:>7}",
+            flush=True,
+        )
     print("", flush=True)
 
 

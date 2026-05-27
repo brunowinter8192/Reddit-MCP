@@ -112,7 +112,7 @@ Writes report to `06_api_anomaly_probe_reports/<YYYY-MM-DD>_initial.md`.
 
 ### 07_pool_dump_for_eyeball.py
 
-Full post-pool dump for all 7 queries across the manually-picked subs from `picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, as per-post blocks: sub, score, comments, upvote_ratio, age_days, permalink, full selftext (no truncation). Filters out posts with no body (link/image posts) — only text posts with non-empty selftext are included. Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
+Full post-pool dump for all 7 queries across the manually-picked subs from `picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, as per-post blocks: sub, score, comments, upvote_ratio, age_days, permalink, full selftext (no truncation). Filters out posts with no body (link/image posts) — only text posts with non-empty selftext are included. Exposes `[gh: N]` and `[media: ...]` markers per post for filter-relevance: `[gh: N]` counts unique GitHub URLs in selftext; `[media: ...]` identifies attached images/video/links (image, video, self+attached, link:domain). Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
 
 Usage (from worktree root):
 
