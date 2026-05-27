@@ -221,3 +221,127 @@ Empfehlung: Option B als opt-in Flag (`fallback_single_term=True`), default off.
 `type=link` und UA bleiben in beiden Optionen unverändert.
 
 Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/subreddit_discovery/05_probe_content_search_reports/2026-05-27_initial.md` (Cross-Evidence).
+
+## Eyeball Methodology — 4-Layer Information-Need Model
+
+Methodischer Reset nach Probe 7: die ursprünglichen Test-Queries (`claude`, `fastapi`, `/btw`, `context window`, `machine learning`, `rust async tokio`, `tshirts socks`) sind **Discovery-Queries** (Layer 3 — "in welchen Subs findet die Community sich"), aber wir hatten sie als **Content-Queries** (Layer 4 — "welche Posts beantworten meine konkrete Frage") missbraucht. Das ist methodisch fehlerhaft weil Layer 3 breit-tag-artig ist und Layer 4 spezifisch-frage-artig — kein Mensch tippt "claude" in Reddit's Search-Box wenn er eine konkrete Frage hat.
+
+Konsequenz: das 4-Layer-Modell für jede User-Information-Need:
+
+| Layer | Inhalt | Beispiel |
+|---|---|---|
+| L1 | Konkretes Problem des Users | "Mein Frontend sieht scheiße aus" |
+| L2 | Frage die der User beantwortet haben will | "Gibt es CC-Möglichkeiten die ich nicht nutze als Frontend-Dev?" |
+| L3 | Sub-Discovery-Query (trivial — Tool 1) | "claude" |
+| L4 | Intra-Sub-Search-Query (was in die Search-Box getippt wird) | "frontend design" |
+
+L3 wurde in Probes 1–4 validiert. L4 ist der eigentliche Engpass — und Reddit's Sub-Scoped Search funktioniert für L4 viel besser als zuerst gedacht (siehe Probe 8 Findings).
+
+## Probe 7 Iterations — Pool-Dump für Eyeballing
+
+Drei In-Place-Iterationen am gleichen Skript `dev/subreddit_discovery/07_pool_dump_for_eyeball.py`:
+
+1. **v1** — Pool-Dump für 7 Discovery-Test-Queries × 3-4 Subs (aus `picked_subs.md`). Sort=relevance, top-100 pro Sub. Output: 1 MD pro Query mit Metadata-Tabelle + Top-Score-Liste. **Problem**: Body nur 300-Char-Preview, Score-DESC-Sortierung verlor Reddit's Per-Sub-Relevance-Rank.
+2. **v2** — Body-Filter: Posts mit leerem selftext werden gedropt (Embedding nicht möglich). Per-Sub-Contribution-Tabelle bekommt extra Spalte `With body`. Drop-Raten: claude 20%, fastapi 3%, machine learning 20% — bestätigt dass programmer-subs text-lastiger sind als meme-heavy subs.
+3. **v3** — Per-Post-Block-Output mit vollem Selftext (Reddit API liefert ihn vollständig, war in Probe 3 `dev/api_limits/` validiert). Filter-Metadaten schlank: score / comments / upvote_ratio / age / sub.
+4. **v4** — Marker-Schema `[gh: N]` für GitHub-URLs im Selftext, `[media: image|video|link|self+attached]` für attached media. Sichtbarkeit für Filter-Entscheidungen, NICHT auto-filter. Begründung: Posts mit GH-Link + sparsen Selftext (z.B. Tool-Releases mit Demo-Video) sind Gold, dürfen nicht durch No-Body-Filter sterben; und Self-Posts mit attached Image (z.B. die "Iran Thinking"-Screenshot-Posts wo Selftext nur "vibes shifted" ist) sollen explizit erkennbar bleiben.
+
+Iterationen wurden nicht versioniert — gleiche Datei `07_…py`, neue Runs überschreiben die 7 Pool-MDs. Git-History trägt die Diffs.
+
+## Probe 8 — Layer-4 Validation Findings
+
+Eyeball-Test-Suite `dev/subreddit_discovery/eyeball_test_suite.md` formuliert: 10 Tupel aus Bottom-Up-Eyeballing des claude.md Pools, jedes mit L1/L2/L3/L4 + Gold-Post. Probe 8 (`08_layer4_top5_per_sub.py`) läuft pro Tupel L4 gegen die 4 discovered Subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) mit sort=relevance, limit=5 → 40 API-Calls, 10 MD-Reports.
+
+**Überraschend starkes Ergebnis: 9/10 Tupel HIT, 8 davon auf Rank 1 im primären Sub.**
+
+| Tupel | L4-Query | Status |
+|---|---|---|
+| 1 | claude code workflow tips | HIT Rank 1 r/ClaudeAI |
+| 2 | best claude code skills | HIT Rank 2 r/claude |
+| 3 | claude code LSP | HIT Rank 1 r/ClaudeCode |
+| 4 | claude code token usage audit | HIT Rank 1 r/ClaudeCode |
+| 5 | claude code cache bug | HIT Rank 1 r/ClaudeCode |
+| 6 | claude code extra usage billing | HIT Rank 1 r/ClaudeAI |
+| 7 | claude code cheap model delegate | HIT Rank 1 r/ClaudeAI |
+| 8 | claude code reverse engineering | HIT Rank 1 r/ClaudeAI |
+| 9 | claude code legacy code reverse | **MISS** |
+| 10 | claude code design judgment | HIT Rank 1 r/ClaudeAI |
+
+**Implikation**: Reddit's Per-Sub-Relevance-Algorithmus ist für gut formulierte L4-Queries erstaunlich präzise. Wir brauchen **kein Reranking** nach Score/Engagement — Reddit hat die Sortier-Arbeit schon gemacht. Der eigentliche Engineering-Hebel liegt nicht im Reranking sondern im **L4-Formulierungs-Qualität** und der **Pool-Reduction** (was sind die 5 Garbage-Posts neben dem 1 Gold-Post in den Top-5).
+
+**T9-MISS-Diagnose**: L4 `claude code legacy code reverse` matched weder Title noch Body des Gold-Posts (Post 11 — 1992 MUD Resurrection, Wortwahl: "30-year-old files", "bring back to life", "reconstructed"). Reddit's Search ist Wort-Match-getrieben — wenn L4-Wording nicht trifft, kein Treffer. Production-Implikation: User-L4 sollte LLM-vorverarbeitet werden zu 2-3 Wording-Varianten, alle laufen, Union ist der Pool.
+
+## Eyeball Classification — Pool-Qualität (Probe 8 Output)
+
+Manuelle Klassifikation der 200 Posts (10 Tupel × 20) gegen die L1/L2 in `dev/subreddit_discovery/eyeball_classification_report.md`. Labels USEFUL / PARTIAL / GARBAGE. Resultat:
+
+- **57 USEFUL (28.5%)** — substantieller Content, würden wir indexieren
+- **43 PARTIAL (21.5%)** — tangential relevant, Indexierung als Recall-Boost möglich aber nicht core
+- **100 GARBAGE (50%)** — würden Noise im Index erzeugen
+
+Pro-Tupel-Spannweite USEFUL: 1 bis 11 (Median 5.5). Best: T1 (workflow tips), T8 (reverse engineering) jeweils 11 USEFUL. Worst: T9 MISS (1 USEFUL), T6 (extra usage billing, 2 USEFUL — Billing-Posts sind zu großen Anteilen Pure-Complaints).
+
+**Garbage-Pattern-Klassifikation** (aus den 100 GARBAGE-Posts):
+
+| Pattern | Anteil | Strukturell erkennbar? |
+|---|---|---|
+| Off-topic aber thematisch-nah (Modell-Comparisons, Anthropic-Drama, Plan-Change-News) | ~40% | NEIN — Topic-Match-Problem |
+| Pure Complaints ohne Diagnose | ~20% | JA — niedrige upvote_ratio |
+| Memes / Image-only / kein Body | ~15% | JA — `is_self=False AND post_hint=image AND len(selftext)<200` |
+| Tangent topics | ~20% | NEIN — semantisch |
+| Pure Announcements ("Introducing Opus 4.7") | ~10% | TEILS — Title-Regex |
+| Crosspost-Duplikate desselben Posts | ~5% | JA — Title-Hash |
+
+→ Etwa 40-50% des Garbages hat topic-unabhängige strukturelle Marker. Der Rest (40%) ist Topic-Match-Problem und braucht semantisches Reranking oder LLM-Judging.
+
+## Probe 9 — Structural Garbage Filter — Negative Result
+
+`09_garbage_filter_probe.py` implementiert 8 strukturelle Filter (F1A no-body / F2A upvote_ratio<0.70 / F2B score<5 AND comments<5 / F3A `^Introducing` / F3B version-release-Pattern / F3C Drama-Wörter / F3D Question-ohne-Antwort / F4A Title-Hash-Crosspost-Dedup). Operiert lokal auf den 200 Probe-8-Posts, keine API-Calls.
+
+**Ergebnis: enttäuschend.**
+
+- 78 von 200 gedropt → 122 überleben
+- **Garbage Recall: 48%** (48 von 100 Garbage erwischt) — die Hälfte rutscht durch
+- **Useful Recall: 68%** (39 von 57 Useful überleben) — wir verlieren 18 wertvolle Posts
+- Filter Precision: 55% (43 TP / 78 dropped)
+
+**Pro-Filter-Performance:**
+
+| Filter | Drops | TP | FP | Precision |
+|---|---|---|---|---|
+| F1A (no body) | 10 | 4 | 6 | 40% |
+| F2A (upvote_ratio<0.70) | 30 | 21 | 9 | 70% |
+| F2B (score<5 AND comments<5) | 14 | 7 | 7 | 50% |
+| F3A (`^Introducing`) | 2 | 2 | 0 | **100%** |
+| F3B (version-release) | 2 | 2 | 0 | **100%** |
+| F3C (Drama-Wörter) | 14 | 6 | 8 | 43% |
+| F3D (Question-pattern) | 0 | 0 | 0 | — |
+| F4A (Title-Hash-Dedup) | 6 | 1 | 5 | 17% |
+
+**Konkrete Bugs in Filter-Design:**
+
+1. **F3C `silently`-Pattern killt die wichtigsten Gold-Posts.** Drama-Regex enthielt "silently" weil "Anthropic silently nerfed Claude" Garbage ist. ABER: technische PSAs benutzen "silently" als Beschreibungs-Term — "PSA: Cache bugs that can **silently** 10-20x your costs" (T5 Gold), "HERMES.md **silently** routes billing" (T6 Gold), "Max effort thinking **silently** broken" (T5 R4). Der Filter killt die wertvollsten technischen Posts während er die Drama-Posts nur teilweise trifft.
+
+2. **F2A hat einen Sub-Bias.** r/Anthropic hat niedrigere Upvote-Ratio-Baseline (vermutlich kleineres Engagement-Volumen → einzelne Downvotes wiegen schwerer). T8 verlor 4 USEFUL r/Anthropic-Posts an F2A/F2B obwohl die Posts inhaltlich Gold waren.
+
+3. **F4A "False Positives" sind eigentlich korrekt.** Dedup kickt Crossposts mit niedrigerem Score. Beide Crossposts waren als USEFUL gelabeled (weil als Einzelposts beide gut sind), aber für die Indexierung WOLLEN wir nicht den gleichen Content zweimal embedden. Die FP-Zählung ist hier methodisch irreführend — F4A funktioniert wie beabsichtigt.
+
+4. **T2 (best claude code skills) — 0/7 Garbage erwischt.** Der gesamte Garbage in T2 ist topic-related (Off-Topic-Workflows, falsche Vergleiche). Strukturell nicht erkennbar.
+
+**Lehre — algorithmische Content-Filterung ist Sackgasse.** Selbst mit Bug-Fixes (F3C scope reduzieren, F2A Threshold senken, F4A als korrekt akzeptieren) würden wir Useful-Recall vielleicht auf 80% heben — aber Garbage-Recall bleibt bei ~50% weil die topic-abhängigen 40% strukturell nicht fassbar sind. Weiteres Threshold-Tuning ist Rabbit-Hole. Strategie-Wechsel: keine algorithmische Content-Filterung, stattdessen auf die Recall-Stärke von Reddit's Native-Relevance vertrauen und nur das eindeutig redundante (Crossposts) deduplizieren.
+
+## Production-Direction Decision (2026-05-27)
+
+Für sub-restricted Content-Search (`src/reddit/search_subreddit.py` Production-Migration):
+
+- **4 discovered Subs × 5 top-relevance Posts pro L4-Query = 20 Posts pro Query**
+- **Title-Hash Crosspost-Dedup** als EINZIGE Filter-Layer über Reddit's Native-Relevance-Order
+- **KEIN algorithmisches Content-Scoring** jenseits dessen was Reddit selbst macht
+- **KEIN Reranking** nach Score / Engagement / Combined-Metric
+- **KEIN strukturelles Garbage-Filtering** (F1-F3 aus Probe 9 verworfen)
+
+Begründung: Probe 8 zeigt Reddit-Per-Sub-Relevance ist für gut formulierte L4 stark genug (9/10 HIT, 8 auf Rank 1). Probe 9 zeigt dass algorithmische Garbage-Entfernung mehr Useful zerstört als Garbage rettet. Pragmatische Position: 20 Posts pro Query ist ein eyeball-bares Pool für den Endnutzer, Garbage-Anteil im Pool ist tolerierbar als Trade-Off gegen Recall-Garantie.
+
+Crosspost-Dedup-Logik-Design ist **Next-Session-Scope**. Open Question: nur Title-Hash, oder Content-Hash (für same-content/different-title)? Probe 5 hatte Dedup-Ratio 1.00 per post_id über die Sub-Listen — Title-Hash würde diese Zahl realistischer machen.
+
+Referenz: `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + `dev/subreddit_discovery/eyeball_test_suite.md` + `dev/subreddit_discovery/eyeball_classification_report.md` + `dev/subreddit_discovery/09_garbage_filter_probe.py` (Negative-Result-Reference).
