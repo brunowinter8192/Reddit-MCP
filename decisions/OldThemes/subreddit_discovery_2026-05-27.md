@@ -148,3 +148,63 @@ Offene Fragen, die vor der Prod-Migration in der nächsten Session geklärt werd
 - **Quality-vs-Latency-Tradeoff.** Reddit-CLI als Production-Pipe hat zwei Modi: (a) viele Posts, hoher Recall, lange Latenz (~1h pro frischer Query), (b) wenige Posts, scharfe Filter, niedrige Latenz (~Minuten). Beide haben Use-Cases — User entscheidet welcher Modus default ist (oder ob beide als CLI-Flag exposed).
 - **Score-vs-Combined-Ranking.** `score` allein ist naiv (alte Posts haben Kumul-Vorteil). Alternativen: `score × num_comments` (Engagement-Indikator), `score × upvote_ratio` (Quality-Indikator), `score / age_days` (recency-normalized). Empirische Validierung über die Top-10-Listen aus Probe 5 + manuelles Sichten welches Ranking die meisten on-topic Posts liefert.
 - **"10 Posts am Ende" Constraint.** User-Ziel: am Ende der Pipeline 10 Posts pro Query. Bei 4 Subs × 100 Posts = 400 → 10 ist ein Reduction-Faktor 40. Die Post-Selection-Strategie muss diesen Faktor schaffen ohne zu viel Signal zu verlieren.
+
+## API Anomaly Investigation — Probe 6 (2026-05-27)
+
+### Setup
+
+4 Anomaly-Cases (Sub × Query-Kombinationen, die in Probe 5 0 Posts lieferten) × 7 Param/UA-Varianten = 28 Calls + 1 Control = 29 Calls total. Ziel: isolieren welcher Param oder UA-Change die 0-Results verursacht.
+
+| Case | Sub | Query |
+|---|---|---|
+| 1 | r/ClaudeAI | `/btw` |
+| 2 | r/MachineLearning | `context window` |
+| 3 | r/learnrust | `rust async tokio` |
+| 4 | r/fashion | `tshirts socks` |
+
+Varianten-Matrix (Achsen: Params und UA):
+
+| Variant | Params | UA |
+|---|---|---|
+| V1 | Baseline (q, sort=relevance, t=all, limit=100, restrict_sr=true, type=link, raw_json=1) | Bland `MCP-Reddit/1.0` |
+| V2 | V1 minus `type=link` | Bland |
+| V3 | V1 minus `restrict_sr=true` | Bland |
+| V4 | V1 minus `type` + `restrict_sr` | Bland |
+| V5 | V1 + Query-Mutation (slash-strip / quote / term-split / single-term) | Bland |
+| V6 | V1 | Browser Chrome/120 |
+| V7 | V4 | Browser Chrome/120 |
+
+### Findings — Summary Table
+
+| Case | V1 | V2 | V3 | V4 | V5 | V6 | V7 |
+|---|---|---|---|---|---|---|---|
+| 1 r/ClaudeAI × `/btw` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 2 r/MachineLearning × `context window` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 3 r/learnrust × `rust async tokio` | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 4 r/fashion × `tshirts socks` | **0** | **0** | 100 | 100 | 100 | **0** | 100 |
+| 5 r/ClaudeAI × `claude` (control) | 100 | — | — | — | — | — | — |
+
+### Findings — Interpretation
+
+**Cases 1–3: Transient Anomalien.** V1-Baseline liefert heute 100 Posts — die Probe-5 0-Results waren Reddit-Search-Index-Zustand oder Tageszeit-Variation. Kein spezifischer Param oder UA ist schuld. Kein Production-Fix nötig.
+
+**Case 4 (`r/fashion` × `tshirts socks`): Persistente Anomalie.** Isolationsdiagnose:
+- V2 (drop `type=link`, behalte `restrict_sr=true`) → **0**: `type=link` ist NICHT die Ursache.
+- V3 (drop `restrict_sr=true`, behalte `type=link`) → **100**: `restrict_sr=true` IST die Ursache — aber V3-Recovery ist Reddit-weit (kein `restrict_sr` = global search), nicht Sub-Scoped.
+- V6 (Browser-UA + V1-Params) → **0**: UA ist NICHT die Ursache.
+- V5 (Single-Term `tshirts`, behalte `restrict_sr=true`) → **100**: Single-Term-Query innerhalb `restrict_sr=true` Scope funktioniert. Das ist der echte Sub-Scoped Fix.
+
+**Ursache:** `restrict_sr=true` kombiniert mit Multi-Word-Query `tshirts socks` liefert 0 in r/fashion. Reddit's Sub-Scoped Search indexed diesen Multi-Word-Begriff nicht innerhalb des fashion-Subs.
+
+**Production Fix:** Query-Normalisierung — falls `restrict_sr=true` + Multi-Word-Query 0 liefert, Retry mit dem dominanten Einzel-Term. NICHT `restrict_sr` droppen (das würde auf Reddit-Wide-Search umschalten und den Sub-Scope-Zweck zerstören).
+
+### Implikation für Production-Migration
+
+In `src/reddit/search_subreddits.py` (Content-Search-Pfad) braucht die `fetch_sub_search`-Funktion eine Fallback-Logik:
+1. Erster Call: volle Multi-Word-Query mit `restrict_sr=true`.
+2. Falls 0 results: Retry mit dem ersten Token der Query (Split auf Whitespace, nehme `parts[0]`).
+3. Falls immer noch 0: gib leere Liste zurück, logge als "no sub-scoped content found".
+
+`type=link` und UA bleiben unverändert. Die Slash-Prefix-Anomalie (`/btw`) und die anderen Multi-Word-Cases sind transient — kein Normalisierungs-Code dafür nötig.
+
+Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md`.

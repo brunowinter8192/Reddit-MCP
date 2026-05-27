@@ -97,3 +97,15 @@ Usage (from worktree root):
 ```
 
 Writes report to `05_probe_content_search_reports/<YYYY-MM-DD>_initial.md`.
+
+### 06_api_anomaly_probe.py
+
+Variant matrix probe to isolate the cause of 0-result anomalies found in Probe 5. Tests 4 anomaly cases (sub × query pairs that returned 0) across 7 param/UA variants each, plus 1 control case (V1 only). 29 calls total. Variants: V1 Probe-5 baseline, V2 drop `type=link`, V3 drop `restrict_sr=true`, V4 drop both, V5 query mutation (slash-strip / quote / term-split), V6 browser UA, V7 V4+browser UA.
+
+Usage (from worktree root):
+
+```bash
+/path/to/.venv/bin/python dev/subreddit_discovery/06_api_anomaly_probe.py
+```
+
+Writes report to `06_api_anomaly_probe_reports/<YYYY-MM-DD>_initial.md`.
