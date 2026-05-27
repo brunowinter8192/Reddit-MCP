@@ -186,25 +186,38 @@ Varianten-Matrix (Achsen: Params und UA):
 
 ### Findings — Interpretation
 
-**Cases 1–3: Transient Anomalien.** V1-Baseline liefert heute 100 Posts — die Probe-5 0-Results waren Reddit-Search-Index-Zustand oder Tageszeit-Variation. Kein spezifischer Param oder UA ist schuld. Kein Production-Fix nötig.
+**Cases 1–3: Transient Anomalien.** V1-Baseline liefert heute 100 Posts — die Probe-5 0-Results waren Reddit-Search-Index-Zustand oder Tageszeit-Variation. Kein spezifischer Param oder UA ist schuld. Kein Production-Fix nötig. Mechanismus: Reddit's Sub-Scoped Search-Index ist eventually-consistent — Posts können zum Probe-5-Zeitpunkt existiert haben, aber noch nicht im AND-Index des Subs erfasst gewesen sein; bis Probe 6 hatte der Index aufgeholt. Production-Implikation: 0-Results aus Sub-Scoped-Search sind nicht permanent; ein Retry zu späterer Zeit kann andere Ergebnisse liefern.
 
-**Case 4 (`r/fashion` × `tshirts socks`): Persistente Anomalie.** Isolationsdiagnose:
-- V2 (drop `type=link`, behalte `restrict_sr=true`) → **0**: `type=link` ist NICHT die Ursache.
-- V3 (drop `restrict_sr=true`, behalte `type=link`) → **100**: `restrict_sr=true` IST die Ursache — aber V3-Recovery ist Reddit-weit (kein `restrict_sr` = global search), nicht Sub-Scoped.
-- V6 (Browser-UA + V1-Params) → **0**: UA ist NICHT die Ursache.
-- V5 (Single-Term `tshirts`, behalte `restrict_sr=true`) → **100**: Single-Term-Query innerhalb `restrict_sr=true` Scope funktioniert. Das ist der echte Sub-Scoped Fix.
+**Case 4 (`r/fashion` × `tshirts socks`): Variant-Matrix-Daten.** Isolationsdiagnose:
+- V2 (drop `type=link`, behalte `restrict_sr=true`) → **0**: `type=link` ist NICHT der Diskriminator.
+- V3 (drop `restrict_sr=true`, behalte `type=link`) → **100**: `restrict_sr` ist der Diskriminator für 0-vs-100.
+- V6 (Browser-UA + V1-Params) → **0**: UA ist NICHT der Diskriminator.
+- V5 (Single-Term `tshirts`, behalte `restrict_sr=true`) → **100**: Single-Term funktioniert innerhalb `restrict_sr=true` Scope.
 
-**Ursache:** `restrict_sr=true` kombiniert mit Multi-Word-Query `tshirts socks` liefert 0 in r/fashion. Reddit's Sub-Scoped Search indexed diesen Multi-Word-Begriff nicht innerhalb des fashion-Subs.
+**Aber: Variant-Matrix kann zwischen API-Bug und ehrlichem Empty-Result nicht diskriminieren.** Beide Hypothesen sagen V2=0, V3=100, V5=100 vorher — das Variant-Matrix-Muster ist zur Kausalaussage nicht hinreichend.
 
-**Production Fix:** Query-Normalisierung — falls `restrict_sr=true` + Multi-Word-Query 0 liefert, Retry mit dem dominanten Einzel-Term. NICHT `restrict_sr` droppen (das würde auf Reddit-Wide-Search umschalten und den Sub-Scope-Zweck zerstören).
+**Cross-Evidence aus Probe 5 entscheidet.** Für dieselbe Query `tshirts socks` mit identischen V1-Params:
+- r/streetwear: 12 Posts
+- r/malefashionadvice: 56 Posts
+- r/femalefashionadvice: 13 Posts
+- r/fashion: 0 Posts
+
+Drei Geschwister-Subs mit denselben V1-Params liefern Non-Zero-Counts. Das falsifiziert die Lesart "restrict_sr=true ist kausal für 0" — Sub-Scoped AND-Search funktioniert korrekt für Multi-Word-Queries. r/fashion enthält schlicht keine Posts, die beide Terms `tshirts` AND `socks` tragen. Kein API-Bug, sondern sparser r/fashion-Korpus für diese spezifische Term-Kombination.
+
+`restrict_sr` ist der technische Diskriminator (V3 ohne restrict_sr = Reddit-wide, liefert 100), aber nicht die Ursache für das 0-Result; die Ursache ist das Sub-Korpus.
 
 ### Implikation für Production-Migration
 
-In `src/reddit/search_subreddits.py` (Content-Search-Pfad) braucht die `fetch_sub_search`-Funktion eine Fallback-Logik:
-1. Erster Call: volle Multi-Word-Query mit `restrict_sr=true`.
-2. Falls 0 results: Retry mit dem ersten Token der Query (Split auf Whitespace, nehme `parts[0]`).
-3. Falls immer noch 0: gib leere Liste zurück, logge als "no sub-scoped content found".
+Es gibt **keinen Bug zu fixen.** r/fashion liefert legitim 0 für `tshirts socks` — Sub-Scoped AND-Search verhält sich korrekt.
 
-`type=link` und UA bleiben unverändert. Die Slash-Prefix-Anomalie (`/btw`) und die anderen Multi-Word-Cases sind transient — kein Normalisierungs-Code dafür nötig.
+Die offene Frage ist eine **UX-Strategy-Choice:** akzeptieren wir 0-Results als legitimes "no sub-content matches", oder bauen wir Graceful-Degradation?
 
-Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md`.
+**Option A — Kein Fallback:** 0-Result wird direkt zurückgegeben. Korrekt, ehrlich, kein Query-Drift. Nachteil: User sieht 0 Posts für thematisch naheliegende Queries, wenn der Sub-Korpus zu spärlich ist.
+
+**Option B — Multi-Stage Recall-Expansion (optional):** Falls `restrict_sr=true` + volle Multi-Word-Query → 0, Retry mit dem dominanten Einzel-Term (z.B. `tshirts socks` → `tshirts`). Falls immer noch 0, leere Liste zurückgeben. `restrict_sr` NICHT droppen (würde auf Reddit-Wide-Search umschalten, Sub-Scope-Zweck zerstört). Diese Option erhöht Recall für spärliche Subs, führt aber zu leicht anderen Ergebnis-Semantiken (Einzel-Term ist breiter als AND der Terms).
+
+Empfehlung: Option B als opt-in Flag (`fallback_single_term=True`), default off. Implementierung in `src/reddit/search_subreddits.py` Content-Search-Pfad. Entscheidung liegt beim User.
+
+`type=link` und UA bleiben in beiden Optionen unverändert.
+
+Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/subreddit_discovery/05_probe_content_search_reports/2026-05-27_initial.md` (Cross-Evidence).
