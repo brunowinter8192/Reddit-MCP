@@ -2,7 +2,9 @@
 
 ## Status Quo (IST)
 
-Post search and listing tools (`search_posts`, `search_subreddit`, `get_hot_posts`, `get_top_posts`, `get_new_posts`, `get_rising_posts`, `search_subreddits`) all use `requests.get` against `www.reddit.com` public JSON endpoints (`/search.json`, `/r/{sub}/hot.json`, etc.) with `raw_json=1`. Limit floor is enforced at 10 (agent cannot go below). MAX_LIMIT=100. `format_posts()` deduplicates results by (title.lower, author.lower) key — highest-scoring post per group is kept, cross-post subreddits listed in output. Selftext preview truncated at 300 chars.
+`index_subreddits` (`src/reddit/index_subreddits.py`) accepts a query + list of Discovery-Subs and executes: per-sub fan-out (`/r/<sub>/search.json`, `sort=relevance, t=all, limit=5, restrict_sr=true, type=link, raw_json=1`, 1s sleep between calls) → cross-batch dedup against the entire existing `reddit_posts` collection (post_id match + title-hash match) → intra-batch F4A (title-hash, keep highest-score) → write net-new MDs to `RAG/data/documents/reddit_posts/` → `workflow.py index-dir` (incremental, no `--force`) → return TextContent summary (net-new count, dedup breakdown, collection size, indexing duration).
+
+Other post-search and listing tools (`search_posts`, `get_hot_posts`, `get_top_posts`, `get_new_posts`, `get_rising_posts`, `search_subreddits`) are unchanged: `requests.get` against `www.reddit.com` public JSON endpoints with `raw_json=1`, limit floor 10, MAX_LIMIT=100, `format_posts()` output.
 
 ## Evidenz
 
@@ -38,29 +40,18 @@ Post search and listing tools (`search_posts`, `search_subreddit`, `get_hot_post
 
 ## Recommendation (SOLL)
 
-**Change:** `search_subreddit` Production-Migration auf folgende Architektur:
+**Keep** — `index_subreddits` migrated to validated 5-per-sub + title-hash-dedup + persistent-collection pattern (see § Status Quo). 02-probe baseline measurement confirms expected indexing latency (~76s for 17 posts / 69 chunks at ~1.1s/chunk).
 
-- Eingabe: L4-Query + Liste von Discovery-Subs (aus Tool 1)
-- Pro Sub: 1 API-Call `sort=relevance, t=all, limit=5, restrict_sr=true, type=link, raw_json=1` (bland UA, identisch zu Probe-8-Baseline)
-- Aggregation: Union über alle Sub-Returns
-- **Filter-Layer (einziger):** Title-Hash-Dedup. `hash(post.title.lower().strip())` — bei Hash-Kollisionen behalte Instance mit höchstem Score, droppe alle anderen
-- **Kein** algorithmisches Content-Scoring jenseits Reddit's Native-Relevance-Order
-- **Kein** Reranking nach Score/Engagement/Combined-Metric
-- **Kein** strukturelles Garbage-Filtering (F1-F3 aus Probe 9 explizit verworfen)
-- Output: dedup-bereinigter Pool (typisch 15-20 Posts bei 4 Subs)
-
-Begründung: Probe 8 zeigt Reddit's Per-Sub-Relevance ist für gut formulierte L4 ausreichend präzise (8/10 Gold auf Rank 1). Probe 9 zeigt dass algorithmische Garbage-Entfernung den Use-Recall mehr beschädigt als sie Noise reduziert. Pragmatischer Trade-Off: ~50% Garbage im Pool ist akzeptabel als Preis für maximalen Recall und Vermeidung von False-Drops bei technischen PSAs.
-
-Crosspost-Dedup-Logik-Detail (Title-Hash vs Content-Hash) ist Implementation-Scope der nächsten Session.
+Open observability item: Content-Hash layer for same-content/different-title reposts is NOT implemented — observe in production whether frequency justifies adding a third dedup layer. Currently: post_id + title-hash only.
 
 ## Offene Fragen
 
 - **Content-Hash vs Title-Hash für Dedup:** Title-Hash fängt offensichtliche Crossposts. Same-Content / Different-Title (Reposts mit Edits) bleibt offen. Empirisch in Production beobachten ob Häufigkeit Content-Hash-Layer rechtfertigt.
-- Limit floor (10) im aktuellen Code — beim Refactor auf 5-per-Sub-Logik wird der Floor neu evaluiert. Server-side oder agent-konfigurierbar?
 - L4-Query-Wording-Robustness: Probe 8 T9 zeigt, dass wenn L4 weder Title noch Body matched, Reddit den Post nicht findet. Production-Frage: L4 LLM-vorverarbeiten zu 2-3 Wording-Varianten und Union der Pools? Probe noch ausstehend.
 
 ## Quellen
 
+- `dev/meta_tool_probe/02_index_5_per_sub.py` + Report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md` — End-to-End Indexing Duration Baseline
 - `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + Reports — Layer-4-Validation
 - `dev/subreddit_discovery/09_garbage_filter_probe.py` + Reports — Negative-Result Structural Filtering
 - `dev/subreddit_discovery/eyeball_test_suite.md` — 10 4-Layer-Tupel mit Gold-Posts

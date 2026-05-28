@@ -9,7 +9,7 @@ import argparse
 import asyncio
 
 from src.reddit.search_posts import search_posts_workflow
-from src.reddit.search_subreddit import search_subreddit_workflow
+from src.reddit.index_subreddits import index_subreddits_workflow
 from src.reddit.get_post_comments import get_post_comments_workflow
 from src.reddit.get_hot_posts import get_hot_posts_workflow
 from src.reddit.get_top_posts import get_top_posts_workflow
@@ -56,16 +56,10 @@ def build_search_parsers(sub):
                    default="all")
     p.add_argument("--limit", type=int, default=25)
 
-    p = sub.add_parser("search_subreddit", help="Search posts within a subreddit.")
-    p.add_argument("subreddit", help="Subreddit name without r/ prefix")
-    p.add_argument("query", help="Search terms within the subreddit")
-    p.add_argument("--sort-by", dest="sort_by",
-                   choices=["relevance", "hot", "top", "new", "comments"],
-                   default="relevance")
-    p.add_argument("--time-filter", dest="time_filter",
-                   choices=["hour", "day", "week", "month", "year", "all"],
-                   default="all")
-    p.add_argument("--limit", type=int, default=25)
+    p = sub.add_parser("index_subreddits",
+                       help="Fan-out search across N subreddits and index results into RAG (background-mode recommended; ~75-100s).")
+    p.add_argument("query", help="Search terms")
+    p.add_argument("subreddits", nargs='+', help="One or more subreddit names without r/ prefix")
 
     p = sub.add_parser("get_post_comments", help="Read post and full comment tree.")
     p.add_argument("subreddit", help="Subreddit name without r/ prefix")
@@ -162,10 +156,8 @@ def build_write_parsers(sub):
 def dispatch_search(args):
     if args.cmd == "search_posts":
         return search_posts_workflow(args.query, args.sort_by, args.time_filter, args.limit)
-    if args.cmd == "search_subreddit":
-        return search_subreddit_workflow(
-            args.subreddit, args.query, args.sort_by, args.time_filter, args.limit
-        )
+    if args.cmd == "index_subreddits":
+        return index_subreddits_workflow(args.query, args.subreddits)
     if args.cmd == "get_post_comments":
         return get_post_comments_workflow(
             args.subreddit, args.post_id, args.sort_by, args.limit,

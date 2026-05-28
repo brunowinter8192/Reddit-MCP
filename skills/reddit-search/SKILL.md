@@ -21,7 +21,7 @@ reddit-cli search_subreddits "rust programming" --sort-by activity
 
 # Post Discovery
 reddit-cli search_posts "fastapi authentication" --sort-by top --time-filter year --limit 25
-reddit-cli search_subreddit python "async programming" --sort-by relevance
+reddit-cli index_subreddits "claude code workflow tips" ClaudeAI ClaudeCode Anthropic claude
 reddit-cli get_hot_posts machinelearning --limit 25
 reddit-cli get_top_posts python --time-filter month --limit 25
 reddit-cli get_rising_posts programming
@@ -57,7 +57,7 @@ On error: the CLI prints to stderr and exits non-zero. Write tools require a val
 | Tool | Purpose |
 |------|---------|
 | search_posts | Find posts across all of Reddit by keyword |
-| search_subreddit | Find posts within a specific community |
+| index_subreddits | Pre-index posts from N subreddits into RAG for hybrid retrieval (background, ~85s) |
 | get_hot_posts | Browse currently trending posts in a subreddit (no query needed) |
 | get_top_posts | Highest-scoring posts in a subreddit over a time period |
 | get_rising_posts | Posts gaining traction early in a subreddit (real-time) |
@@ -79,7 +79,7 @@ For any research task where subreddits are NOT already known:
 
 ```
 1. DISCOVER — search_subreddits("topic") → identify relevant communities
-2. SEARCH — search_subreddit / search_posts in those communities
+2. SEARCH — index_subreddits (background, ~85s) to pre-index, then rag-cli search_hybrid; or search_posts for instant lookup
 3. DEEP DIVE — get_post_comments on top results
 ```
 
@@ -88,8 +88,8 @@ For any research task where subreddits are NOT already known:
 ### Search Modes
 
 - **Targeted search** (specific discussion, answer, or experience):
-  Use precise, short queries. Use `search_subreddit` if the community is known. Always read comments on top results — titles are clickbait, value is in the discussion.
-  1. `search_subreddit` with known subreddit, or `search_posts` for broad search
+  Use precise, short queries. If communities are known, use `index_subreddits` (background, ~85s) to pre-index, then retrieve with `rag-cli search_hybrid`; use `search_posts` for instant one-shot lookup. Always read comments on top results — titles are clickbait, value is in the discussion.
+  1. `index_subreddits` (known subs, background) then `rag-cli search_hybrid`, or `search_posts` for immediate results
   2. Check top 3-5 results by score
   3. `get_post_comments` on the most relevant posts
   4. Only after 2-3 failed query reformulations → report as NOT FOUND
@@ -140,15 +140,28 @@ Reddit search is weak. Systematic reformulation is essential.
 | time_filter | hour/day/week/month/year/all | all | Time range for results |
 | limit | int (10-100) | 25 | Max results to return (floor: 10) |
 
-### search_subreddit
+### index_subreddits
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| subreddit | str | required | Subreddit name without r/ prefix (e.g., "python", "learnprogramming") |
-| query | str | required | Search terms within the subreddit |
-| sort_by | relevance/hot/top/new/comments | relevance | Sort order |
-| time_filter | hour/day/week/month/year/all | all | Time range for results |
-| limit | int (10-100) | 25 | Max results to return (floor: 10) |
+Fan-out post search across N subreddits, dedup crossposts (intra-batch + against entire prior collection), index results into RAG collection `reddit_posts` for hybrid retrieval.
+
+**Background-only.** Indexing takes ~75-100s per typical query (4 subs × 5 posts ≈ 15-20 net-new posts after dedup, ~70-80 chunks at ~1.1s/chunk). Bash auto-sets `run_in_background=true` for this command via a global hook — do NOT wait for the call inline.
+
+| arg | type | default | description |
+|---|---|---|---|
+| query | str | required | L4-style search terms (post-content-level, not topic-level) |
+| subreddits | list[str] | required | One or more subreddit names without r/ prefix (typically 3-5 from prior `search_subreddits` discovery) |
+
+Usage:
+```bash
+reddit-cli index_subreddits "claude code workflow tips" ClaudeAI ClaudeCode Anthropic claude
+```
+
+Retrieve indexed content with:
+```bash
+rag-cli search_hybrid "claude code workflow tips" reddit_posts
+```
+
+The collection is persistent and grows across invocations. Cross-batch dedup ensures the same post (by ID) or same content (by title-hash) is never indexed twice. Output summary reports net-new count, dedup drops by reason, and current collection size.
 
 ### get_hot_posts
 
@@ -228,7 +241,7 @@ If the task does NOT specify subreddits, use `search_subreddits` first to find r
 
 ### Phase 1: Search — COLLECT POSTS
 
-Use `search_posts` for broad search or `search_subreddit` for community-specific search. Try 2-3 query variations (synonyms, different abstraction levels).
+Use `search_posts` for broad search. For known communities, pre-index with `index_subreddits` (background, ~85s) then retrieve with `rag-cli search_hybrid`. Try 2-3 query variations (synonyms, different abstraction levels).
 
 Listing tools when no search query is needed:
 - `get_hot_posts` — currently trending posts
@@ -237,7 +250,7 @@ Listing tools when no search query is needed:
 - `get_new_posts` — most recent posts (fresh content)
 - `get_user_posts` — all posts by a specific user
 
-**Subreddit Coverage:** If the task prompt lists specific subreddits, search ALL of them — not just the ones that appear in broad search results. Use `search_subreddit` for each named subreddit with the most relevant query.
+**Subreddit Coverage:** If the task prompt lists specific subreddits, search ALL of them — not just the ones that appear in broad search results. Use `index_subreddits` for all named subreddits in one call, then retrieve with `rag-cli search_hybrid`.
 
 **Phase 1 ends with an explicit checkpoint.** Before moving to Phase 2, output:
 ```
@@ -328,12 +341,9 @@ The bad example has no separate Subreddit/Post ID fields and just rephrases the 
 Reddit search degrades rapidly with 3+ keywords. Follow this order:
 
 1. **Start with 1-2 words** — the core topic keyword(s) only
-2. **Use `search_subreddit` BEFORE `search_posts`** — searching within a known subreddit with 1 keyword beats global search with 3 keywords
+2. **For known subreddits: pre-index with `index_subreddits` (background, ~85s), retrieve later with `rag-cli search_hybrid "<query>" reddit_posts`. For instant one-shot lookup without RAG: `search_posts` with focused keywords.**
 3. **Only add keywords if too many irrelevant results** — not preemptively
 4. **Try synonyms as separate searches** — don't combine them into one query
-
-**BAD:** `search_posts(query="claude code worktree isolation")` → 0 results
-**GOOD:** `search_subreddit(subreddit="ClaudeAI", query="worktree")` → 10+ results
 
 **The pattern:** Short query + right subreddit > long query + global search
 
@@ -379,7 +389,7 @@ The server enforces minimum values (floors) and caps. Values below the floor are
 | Tool | Parameter | Floor | Cap |
 |------|-----------|-------|-----|
 | search_posts | limit | 10 | 100 |
-| search_subreddit | limit | 10 | 100 |
+| index_subreddits | — | — | — (all params hardcoded: limit=5, sort=relevance) |
 | search_subreddits | limit | 5 | 100 |
 | get_hot/top/new/rising_posts | limit | 10 | 100 |
 | get_user_posts/comments | limit | 10 | 100 |
