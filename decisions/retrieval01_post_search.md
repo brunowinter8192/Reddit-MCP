@@ -21,6 +21,21 @@ Post search and listing tools (`search_posts`, `search_subreddit`, `get_hot_post
 
 **Probe 5 (`dev/subreddit_discovery/05_probe_content_search.py`):** Dedup-Ratio per post_id = 1.00 über 4 Subs × 7 Queries. Indiziert dass post_id-Dedup keine Duplikate findet — aber Probe 9 F4A zeigt: Title-Hash-Dedup findet sehr wohl Crossposts (gleicher Title, verschiedene post_ids zwischen Subs).
 
+**02-Probe — End-to-End Indexing Duration (`dev/meta_tool_probe/02_index_5_per_sub.py`, Report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md`, Dataset: `reddit_posts`, Tupel 1: `claude code workflow tips` × 4 claude-Subs, 17 Posts / 69 Chunks):**
+
+| Stage | Duration |
+|---|---|
+| Stage 1 fetch (4 API calls + 1s sleep each) | 6.38s |
+| Stage 2 write Markdown (17 files) | ~0s |
+| Stage 3 index (chunk + embed 69 chunks) | 76.59s |
+| Stage 4 search (`rag-cli search_hybrid`) | 3.89s |
+
+- Fetch: 20 Posts (5 per Sub, alle unique IDs) → 17 nach F4A-Title-Hash-Dedup (3 Crossposts gedroppt)
+- Indexing Bottleneck: 76.6s für 17 Posts / 69 Chunks (~1.11s/Chunk Embedding-Latenz auf Qwen3-8B)
+- Extrapolation limit=5 Production: 4 Subs → 15–20 Posts → ~70–80 Chunks → ~75–90s Indexing
+- Gold-Post `1oivjvm` (Tupel 1, r/ClaudeAI): gefetcht, 27 Chunks indexiert, erscheint in RAG-Search Rank 2/3/7 von 12; Score-Range 0.9981–0.9999
+- F4A-Dedup: 3 Crossposts erkannt, higher-score-Instance behalten — Mechanismus funktioniert wie spezifiziert
+
 ## Recommendation (SOLL)
 
 **Change:** `search_subreddit` Production-Migration auf folgende Architektur:
