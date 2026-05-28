@@ -48,6 +48,7 @@ Open observability item: Content-Hash layer for same-content/different-title rep
 
 - **Content-Hash vs Title-Hash für Dedup:** Title-Hash fängt offensichtliche Crossposts. Same-Content / Different-Title (Reposts mit Edits) bleibt offen. Empirisch in Production beobachten ob Häufigkeit Content-Hash-Layer rechtfertigt.
 - L4-Query-Wording-Robustness: Probe 8 T9 zeigt, dass wenn L4 weder Title noch Body matched, Reddit den Post nicht findet. Production-Frage: L4 LLM-vorverarbeiten zu 2-3 Wording-Varianten und Union der Pools? Probe noch ausstehend.
+- **Comments-Integration (in Planung):** Comments werden nicht im `index_subreddits` Pipeline mit-indexiert. Design steht (Top 10 by Score depth-agnostisch, tree-grouped MDs, Metadata-Reduktion auf Title only), Production-Migration pending — siehe `decisions/OldThemes/comments_integration/2026-05-28_probe_and_md_design.md` und `decisions/retrieval02_comment_tree.md` für Probe-Daten und Architektur. Pre-Migration-Step: aktuelle Test-Collection wipen, dann clean re-index mit Comments-enabled MDs.
 
 ## Quellen
 
