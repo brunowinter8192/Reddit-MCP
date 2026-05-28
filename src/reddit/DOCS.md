@@ -26,7 +26,7 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Builds the User-Agent header dict for read-only Reddit API requests.
 **Reads:** `REDDIT_USER_AGENT` env var (optional); falls back to `MCP-Reddit/1.0 (Read-Only)`.
 **Writes:** nothing.
-**Called by:** `search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`
+**Called by:** `search_posts.py`, `index_subreddits.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`
 **Calls out:** none (stdlib only)
 
 ---
@@ -46,7 +46,7 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Shared constants and OAuth auth utilities. Provides `API_BASE`, `MAX_LIMIT`, `COMMENTS_MAX_LIMIT`, `INBOX_MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules.
 **Reads:** browser session via `browser.py`; Reddit cookies for token extraction.
 **Writes:** nothing.
-**Called by:** all 14 workflow modules (`search_posts.py`, `search_subreddit.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
+**Called by:** all 14 workflow modules (`search_posts.py`, `index_subreddits.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
 **Calls out:** none (stdlib only; browser.py is an internal dependency)
 
 ---
@@ -56,7 +56,7 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Shared output formatters for posts, comments, messages, and relative timestamps. Includes crosspost deduplication.
 **Reads:** raw API response dicts.
 **Writes:** nothing (returns formatted strings).
-**Called by:** `search_posts.py`, `search_subreddit.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `get_post_comments.py`, `search_subreddits.py`, `get_inbox.py`
+**Called by:** `search_posts.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `get_post_comments.py`, `search_subreddits.py`, `get_inbox.py`
 **Calls out:** none (stdlib only)
 
 ---
@@ -71,13 +71,13 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### search_subreddit.py (45 LOC)
+### index_subreddits.py (208 LOC)
 
-**Purpose:** Post search scoped to a single subreddit.
-**Reads:** `www.reddit.com/r/{subreddit}/search.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
+**Purpose:** Fan-out post search across N subreddits → cross-batch dedup (post_id + title-hash against prior collection) + intra-batch F4A → write net-new MDs → incremental RAG index into persistent `reddit_posts` collection.
+**Reads:** `www.reddit.com/r/{subreddit}/search.json` (GET, one call per sub); existing `*.md` files in `RAG/data/documents/reddit_posts/` (for cross-batch dedup state).
+**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (writes embeddings to RAG Postgres backend).
 **Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
+**Calls out:** `requests`, `mcp.types`, `subprocess` (for `workflow.py index-dir` and `rag-cli list_collections`)
 
 ---
 
@@ -208,7 +208,7 @@ from src.reddit.<module> import <name>_workflow
 | CLI Command | HTTP Method | Endpoint | Module |
 |-------------|-------------|----------|--------|
 | search_posts | GET | `/search.json` | search_posts.py |
-| search_subreddit | GET | `/r/{subreddit}/search.json` | search_subreddit.py |
+| index_subreddits | GET | `/r/{subreddit}/search.json` (one call per sub) | index_subreddits.py |
 | get_post_comments | GET | `/r/{subreddit}/comments/{post_id}.json` | get_post_comments.py |
 | get_hot_posts | GET | `/r/{subreddit}/hot.json` | get_hot_posts.py |
 | get_top_posts | GET | `/r/{subreddit}/top.json` | get_top_posts.py |
