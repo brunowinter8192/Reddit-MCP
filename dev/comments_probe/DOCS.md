@@ -50,4 +50,4 @@ Empirical probe: fetches comment trees for 35 claude-sub posts, walks trees for 
 /path/to/.venv/bin/python3 dev/comments_probe/01_fetch_inspect.py > /tmp/comments_probe_run.md 2>&1
 ```
 
-Output: `dev/comments_probe/01_fetch_inspect_reports/YYYY-MM-DD_claude_subs.md`
+Output: `dev/comments_probe/01_fetch_inspect_reports/<date>_claude_subs.md` (e.g. `2026-05-28_claude_subs.md`)
