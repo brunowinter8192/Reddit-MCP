@@ -71,13 +71,18 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (208 LOC)
+### index_subreddits.py (328 LOC)
 
-**Purpose:** Fan-out post search across N subreddits → cross-batch dedup (post_id + title-hash against prior collection) + intra-batch F4A → write net-new MDs → incremental RAG index into persistent `reddit_posts` collection.
-**Reads:** `www.reddit.com/r/{subreddit}/search.json` (GET, one call per sub); existing `*.md` files in `RAG/data/documents/reddit_posts/` (for cross-batch dedup state).
-**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (writes embeddings to RAG Postgres backend).
+**Purpose:** Fan-out post search across N subreddits → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step.
+**Reads:** `oauth.reddit.com/r/{sub}/search` (OAuth Bearer, 1 call/sub); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/` (post_id from stem split on `__`).
+**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`).
 **Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`, `subprocess` (for `workflow.py index-dir` and `rag-cli list_collections`)
+**Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `src.reddit.client` for OAuth headed-Chrome token)
+**New functions (2026-05-29):** `_mint_token`, `fetch_all_comments`, `fetch_post_comments_md`, `collect_comments`, `walk_comments`, `render_comments_md`
+
+**Gotchas:**
+- `os.environ['REDDIT_HEADED']='1'` set at **module load**. Any import of this module triggers headed Chrome on first workflow call. Headless mode silently fails — Reddit blocks JS, `token_v2` never set (see `decisions/OldThemes/reddit_oauth_headed_auth/`).
+- `asyncio.run(_mint_token())` is incompatible with callers already inside an async event loop.
 
 ---
 
