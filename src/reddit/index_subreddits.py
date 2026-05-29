@@ -45,6 +45,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
         raw_posts, existing_post_ids, existing_title_hashes
     )
     new_posts, f4a_drops = dedup_f4a(filtered)
+    new_posts = fetch_all_comments(new_posts, headers)
     write_new_posts(new_posts)
 
     index_duration = round(time.time() - t_index_start, 1)
@@ -171,6 +172,106 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
         survivors.append(keeper)
         dropped += len(group) - 1
     return survivors, dropped
+
+
+# Fetch top comments for each post; attach _comments_md; 1s sleep between calls
+def fetch_all_comments(posts: list[dict], headers: dict) -> list[dict]:
+    result = []
+    for i, post in enumerate(posts):
+        sub     = post.get("subreddit", "")
+        post_id = post.get("id", "")
+        comments_md = fetch_post_comments_md(sub, post_id, headers)
+        result.append({**post, "_comments_md": comments_md})
+        if i < len(posts) - 1:
+            time.sleep(1)
+    return result
+
+
+# Fetch comment tree for one post via OAuth; return rendered MD block or ""
+def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
+    url    = f"{OAUTH_BASE}/r/{sub}/comments/{post_id}"
+    params = {"sort": "top", "limit": 1000, "raw_json": 1}
+    try:
+        resp = requests.get(url, headers=headers, params=params, timeout=30)
+        resp.raise_for_status()
+        comments = collect_comments(resp.json())
+        return render_comments_md(comments)
+    except Exception as exc:
+        logging.warning(f"index_subreddits: r/{sub}/{post_id} comments failed: {exc}")
+        return ""
+
+
+# Extract flat comment list from raw two-element API response
+def collect_comments(raw_data: list) -> list[dict]:
+    children = raw_data[1].get("data", {}).get("children", [])
+    return walk_comments(children)
+
+
+# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body)
+def walk_comments(children: list) -> list[dict]:
+    result = []
+    for item in children:
+        if item.get("kind") != "t1":
+            continue
+        data = item.get("data", {})
+        result.append({
+            "id":        data.get("id", ""),
+            "parent_id": data.get("parent_id", ""),
+            "depth":     data.get("depth", 0),
+            "score":     data.get("score", 0),
+            "author":    data.get("author", "[deleted]"),
+            "body":      data.get("body", ""),
+        })
+        replies = data.get("replies")
+        if replies and isinstance(replies, dict):
+            result.extend(walk_comments(replies.get("data", {}).get("children", [])))
+    return result
+
+
+# Render top-10-by-score comments as tree-grouped MD block (design-v3)
+def render_comments_md(comments: list[dict]) -> str:
+    if not comments:
+        return ""
+
+    top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
+    top10_fullids = {f"t1_{c['id']}" for c in top10}
+
+    depth0_picks = sorted(
+        [c for c in top10 if c["depth"] == 0],
+        key=lambda c: c["score"], reverse=True,
+    )
+    children_of: dict[str, list[dict]] = {}
+    orphans: list[dict] = []
+    for c in top10:
+        if c["depth"] == 0:
+            continue
+        if c["parent_id"] in top10_fullids:
+            children_of.setdefault(c["parent_id"], []).append(c)
+        else:
+            orphans.append(c)
+
+    lines: list[str] = ["## Top Comments (10 score-sorted, tree-grouped)", ""]
+
+    def render_node(c: dict, level: int) -> None:
+        heading = "#" * (3 + min(level, 2))
+        prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
+        lines.append(f"{heading} {prefix}u/{c['author']} (score {c['score']})")
+        lines.append("")
+        lines.append(c["body"].strip())
+        lines.append("")
+        fullid = f"t1_{c['id']}"
+        for child in sorted(children_of.get(fullid, []), key=lambda x: x["score"], reverse=True):
+            render_node(child, level + 1)
+
+    for c in depth0_picks:
+        render_node(c, 0)
+
+    if orphans:
+        lines += ["---", "", "## Standalone replies (parent not in top 10)", ""]
+        for c in sorted(orphans, key=lambda x: x["score"], reverse=True):
+            render_node(c, c["depth"])
+
+    return "\n".join(lines)
 
 
 # Render one post dict as Markdown — title + selftext + comments block (design-v3: no metadata)
