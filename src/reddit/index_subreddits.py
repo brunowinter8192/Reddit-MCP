@@ -1,17 +1,24 @@
 # INFRASTRUCTURE
+import asyncio
 import logging
+import os
 import re
 import subprocess
 import time
-from datetime import datetime, timezone
 from pathlib import Path
+
+os.environ['REDDIT_HEADED'] = '1'  # headed required — headless blocks token_v2 (see OldThemes/reddit_oauth_headed_auth)
 
 import requests
 from mcp.types import TextContent
 
-from src.reddit.auth import get_headers
-# From client.py: Shared read-only API constants
-from src.reddit.client import API_BASE
+# From client.py: OAuth read path (headed Chrome → token_v2 → oauth.reddit.com)
+from src.reddit.client import (
+    OAUTH_BASE,
+    build_auth_headers,
+    get_authenticated_tab,
+    get_token_v2,
+)
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG")
 RAG_PYTHON  = RAG_ROOT / "venv" / "bin" / "python"
@@ -23,48 +30,71 @@ LIMIT       = 5
 # ORCHESTRATOR
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
-def index_subreddits_workflow(query: str, subreddits: list[str]) -> list[TextContent]:
+def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> list[TextContent]:
     logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
 
     t_index_start = time.time()
 
-    raw_posts = fetch_all_subs(query, subreddits)
+    token = asyncio.run(_mint_token())
+    headers = build_auth_headers(token)
+
+    raw_posts = fetch_all_subs(query, subreddits, headers)
     existing_post_ids, existing_title_hashes = read_existing_state()
     filtered, id_drops, hash_drops = filter_against_existing(
         raw_posts, existing_post_ids, existing_title_hashes
     )
     new_posts, f4a_drops = dedup_f4a(filtered)
     write_new_posts(new_posts)
-    new_chunks = run_index()
-    total_mds, total_chunks = get_collection_stats()
 
     index_duration = round(time.time() - t_index_start, 1)
-
     skipped_total = id_drops + hash_drops
-    summary = (
-        f"Indexed {len(new_posts)} new posts "
-        f"({len(raw_posts) - len(new_posts)} skipped: "
-        f"{id_drops} post_id duplicates, "
-        f"{hash_drops} title-hash duplicates against prior collection; "
-        f"{f4a_drops} intra-batch F4A crossposts).\n"
-        f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
-        f"Run details:\n"
-        f"- Query: {query}\n"
-        f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-        f"- Indexing duration: {index_duration}s\n"
-        f"- New chunks added this run: {new_chunks}"
-    )
+
+    if skip_index:
+        summary = (
+            f"Wrote {len(new_posts)} new post MDs "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates; "
+            f"{f4a_drops} intra-batch F4A crossposts). "
+            f"Indexing skipped (--skip-index).\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Duration: {index_duration}s"
+        )
+    else:
+        new_chunks = run_index()
+        total_mds, total_chunks = get_collection_stats()
+        summary = (
+            f"Indexed {len(new_posts)} new posts "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates against prior collection; "
+            f"{f4a_drops} intra-batch F4A crossposts).\n"
+            f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Indexing duration: {index_duration}s\n"
+            f"- New chunks added this run: {new_chunks}"
+        )
     return [TextContent(type="text", text=summary)]
 
 
 # FUNCTIONS
 
+# Mint OAuth Bearer token via headed Chrome browser session
+async def _mint_token() -> str:
+    tab = await get_authenticated_tab()
+    return await get_token_v2(tab)
+
+
 # Fetch top-5-by-relevance from each sub; 1s sleep between calls; return raw post list
-def fetch_all_subs(query: str, subreddits: list[str]) -> list[dict]:
+def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:
     seen: dict[str, dict] = {}
     for sub in subreddits:
-        raw = fetch_sub_posts(sub, query)
+        raw = fetch_sub_posts(sub, query, headers)
         for post in raw:
             pid = post.get("id", "")
             if pid and pid not in seen:
@@ -78,13 +108,13 @@ def fetch_all_subs(query: str, subreddits: list[str]) -> list[dict]:
     return list(seen.values())
 
 
-# Fetch /r/<sub>/search.json sort=relevance limit=5; return raw child data list
-def fetch_sub_posts(sub: str, query: str) -> list[dict]:
-    url    = f"{API_BASE}/r/{sub}/search.json"
+# Fetch /r/<sub>/search sort=relevance limit=5 via OAuth; return raw child data list
+def fetch_sub_posts(sub: str, query: str, headers: dict) -> list[dict]:
+    url    = f"{OAUTH_BASE}/r/{sub}/search"
     params = {"q": query, "sort": "relevance", "t": "all",
               "limit": LIMIT, "restrict_sr": "true", "type": "link", "raw_json": 1}
     try:
-        resp = requests.get(url, headers=get_headers(), params=params, timeout=15)
+        resp = requests.get(url, headers=headers, params=params, timeout=15)
         resp.raise_for_status()
         return [child["data"] for child in resp.json()["data"]["children"]]
     except Exception as exc:
