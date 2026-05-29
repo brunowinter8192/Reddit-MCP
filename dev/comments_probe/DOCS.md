@@ -38,6 +38,7 @@ Probe uses `limit=500, depth=10` to maximise initial-call coverage (exploration-
 | One `/comments/{id}.json` call fetches all comments | **Partially confirmed** — with `limit=500, depth=10` | 29/35 posts ≥95% coverage; 6/35 posts contain more-stubs (17.1%). Min coverage 50%, median 97.7%. More-stubs carry very small hidden_est (total 5 across 6 stubs), suggesting near-complete retrieval even at production `depth=5, limit=500`. |
 | Posts with high `num_comments` produce >0 more-stubs | **Active** — not strictly confirmed | Stubs observed on posts with `num_comments` 42–442; but most high-count posts (including 432-comment `1srtzk4`) have 0 stubs. Stub appearance depends on thread topology, not just total count. |
 | Comment depth follows long-tail distribution (most comments shallow) | **Confirmed** | 71.6% of all 3329 comments sit at depth 0–1; max depth 9 seen on multiple posts. Distribution is strongly shallow. |
+| Single-call top-10-by-score is stable (no high-score comment hidden in stubs) | **Confirmed** — `r/ClaudeAI/1q3t579`, 2026-05-29 | All 10 true top-10 comments present in the initial call. Global highest-scored stub-hidden comment: rank #31, score 3 vs rank-10 cutoff score 17 → safety margin 14 points. Full tree required only 1 extra morechildren call (3 hidden comments, none near top-10). See `02_single_call_topn_stability_reports/2026-05-29_1q3t579.md`. |
 
 ## Scripts
 
@@ -51,3 +52,21 @@ Empirical probe: fetches comment trees for 35 claude-sub posts, walks trees for 
 ```
 
 Output: `dev/comments_probe/01_fetch_inspect_reports/<date>_claude_subs.md` (e.g. `2026-05-28_claude_subs.md`)
+
+### 02_single_call_topn_stability.py
+
+Top-N stability probe on a single high-comment-count post (`r/ClaudeAI/1q3t579`, 442 comments).
+Measures whether one API call captures the genuine top-10-by-score comments, or whether
+`more`-stubs can hide a high-score comment. Uses OAuth Bearer auth (headed Chrome required —
+see `decisions/OldThemes/reddit_oauth_headed_auth/`).
+
+Three steps: (1) single call with `sort=top, limit=1000`, (2) recursive morechildren expansion
+of all stubs until 0 remain, (3) sort complete set by score → true top 10 with initial/loaded
+labels + global safety margin of highest-scored loaded comment vs rank-10 cutoff.
+
+```bash
+# Run from project root — requires headed Chrome (REDDIT_HEADED=1 set inside script)
+.venv/bin/python3 dev/comments_probe/02_single_call_topn_stability.py > /tmp/02_probe.txt 2>&1
+```
+
+Output: `dev/comments_probe/02_single_call_topn_stability_reports/2026-05-29_1q3t579.md`
