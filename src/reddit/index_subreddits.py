@@ -122,17 +122,16 @@ def fetch_sub_posts(sub: str, query: str, headers: dict) -> list[dict]:
         return []
 
 
-# Glob existing MDs; extract post_id and title-hash per file; return two frozen sets
+# Glob existing MDs; parse post_id from filename, title-hash from # heading; return two frozen sets
 def read_existing_state() -> tuple[set[str], set[int]]:
     post_ids:     set[str] = set()
     title_hashes: set[int] = set()
-    id_re    = re.compile(r"^\*\*Post ID:\*\* (\w+)", re.MULTILINE)
     title_re = re.compile(r"^# (.+)$", re.MULTILINE)
     for md_path in RAG_DOC_DIR.glob("*.md"):
+        stem = md_path.stem  # "{sub}__{post_id}"
+        if "__" in stem:
+            post_ids.add(stem.split("__", 1)[1])
         text = md_path.read_text(encoding="utf-8")
-        m_id = id_re.search(text)
-        if m_id:
-            post_ids.add(m_id.group(1))
         m_title = title_re.search(text)
         if m_title:
             title_hashes.add(hash(m_title.group(1).lower().strip()))
@@ -174,25 +173,15 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Render one post dict as Markdown (title/meta header + selftext verbatim)
+# Render one post dict as Markdown — title + selftext + comments block (design-v3: no metadata)
 def build_markdown(post: dict) -> str:
-    created = datetime.fromtimestamp(
-        float(post.get("created_utc") or 0), tz=timezone.utc
-    ).strftime("%Y-%m-%d")
-    lines = [
-        f"# {post.get('title', '')}",
-        "",
-        f"**Subreddit:** r/{post.get('subreddit', '')}",
-        f"**Post ID:** {post.get('id', '')}",
-        f"**Author:** u/{post.get('author', '')}",
-        f"**Score:** {post.get('score') or 0} | **Comments:** {post.get('num_comments') or 0}",
-        f"**Created:** {created}",
-        f"**Permalink:** https://reddit.com{post.get('permalink', '')}",
-        f"**URL:** {post.get('url', '')}",
-    ]
+    lines = [f"# {post.get('title', '')}"]
     selftext = str(post.get("selftext", "")).strip()
     if selftext:
         lines += ["", "---", "", selftext]
+    comments_md = post.get("_comments_md", "")
+    if comments_md:
+        lines += ["", "---", "", comments_md]
     return "\n".join(lines)
 
 
