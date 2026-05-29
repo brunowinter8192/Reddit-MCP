@@ -1,17 +1,24 @@
 # INFRASTRUCTURE
+import asyncio
 import logging
+import os
 import re
 import subprocess
 import time
-from datetime import datetime, timezone
 from pathlib import Path
+
+os.environ['REDDIT_HEADED'] = '1'  # headed required — headless blocks token_v2 (see OldThemes/reddit_oauth_headed_auth)
 
 import requests
 from mcp.types import TextContent
 
-from src.reddit.auth import get_headers
-# From client.py: Shared read-only API constants
-from src.reddit.client import API_BASE
+# From client.py: OAuth read path (headed Chrome → token_v2 → oauth.reddit.com)
+from src.reddit.client import (
+    OAUTH_BASE,
+    build_auth_headers,
+    get_authenticated_tab,
+    get_token_v2,
+)
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG")
 RAG_PYTHON  = RAG_ROOT / "venv" / "bin" / "python"
@@ -23,48 +30,72 @@ LIMIT       = 5
 # ORCHESTRATOR
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
-def index_subreddits_workflow(query: str, subreddits: list[str]) -> list[TextContent]:
+def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> list[TextContent]:
     logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
 
     t_index_start = time.time()
 
-    raw_posts = fetch_all_subs(query, subreddits)
+    token = asyncio.run(_mint_token())
+    headers = build_auth_headers(token)
+
+    raw_posts = fetch_all_subs(query, subreddits, headers)
     existing_post_ids, existing_title_hashes = read_existing_state()
     filtered, id_drops, hash_drops = filter_against_existing(
         raw_posts, existing_post_ids, existing_title_hashes
     )
     new_posts, f4a_drops = dedup_f4a(filtered)
+    new_posts = fetch_all_comments(new_posts, headers)
     write_new_posts(new_posts)
-    new_chunks = run_index()
-    total_mds, total_chunks = get_collection_stats()
 
     index_duration = round(time.time() - t_index_start, 1)
-
     skipped_total = id_drops + hash_drops
-    summary = (
-        f"Indexed {len(new_posts)} new posts "
-        f"({len(raw_posts) - len(new_posts)} skipped: "
-        f"{id_drops} post_id duplicates, "
-        f"{hash_drops} title-hash duplicates against prior collection; "
-        f"{f4a_drops} intra-batch F4A crossposts).\n"
-        f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
-        f"Run details:\n"
-        f"- Query: {query}\n"
-        f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-        f"- Indexing duration: {index_duration}s\n"
-        f"- New chunks added this run: {new_chunks}"
-    )
+
+    if skip_index:
+        summary = (
+            f"Wrote {len(new_posts)} new post MDs "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates; "
+            f"{f4a_drops} intra-batch F4A crossposts). "
+            f"Indexing skipped (--skip-index).\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Duration: {index_duration}s"
+        )
+    else:
+        new_chunks = run_index()
+        total_mds, total_chunks = get_collection_stats()
+        summary = (
+            f"Indexed {len(new_posts)} new posts "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates against prior collection; "
+            f"{f4a_drops} intra-batch F4A crossposts).\n"
+            f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Indexing duration: {index_duration}s\n"
+            f"- New chunks added this run: {new_chunks}"
+        )
     return [TextContent(type="text", text=summary)]
 
 
 # FUNCTIONS
 
+# Mint OAuth Bearer token via headed Chrome browser session
+async def _mint_token() -> str:
+    tab = await get_authenticated_tab()
+    return await get_token_v2(tab)
+
+
 # Fetch top-5-by-relevance from each sub; 1s sleep between calls; return raw post list
-def fetch_all_subs(query: str, subreddits: list[str]) -> list[dict]:
+def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:
     seen: dict[str, dict] = {}
     for sub in subreddits:
-        raw = fetch_sub_posts(sub, query)
+        raw = fetch_sub_posts(sub, query, headers)
         for post in raw:
             pid = post.get("id", "")
             if pid and pid not in seen:
@@ -78,13 +109,13 @@ def fetch_all_subs(query: str, subreddits: list[str]) -> list[dict]:
     return list(seen.values())
 
 
-# Fetch /r/<sub>/search.json sort=relevance limit=5; return raw child data list
-def fetch_sub_posts(sub: str, query: str) -> list[dict]:
-    url    = f"{API_BASE}/r/{sub}/search.json"
+# Fetch /r/<sub>/search sort=relevance limit=5 via OAuth; return raw child data list
+def fetch_sub_posts(sub: str, query: str, headers: dict) -> list[dict]:
+    url    = f"{OAUTH_BASE}/r/{sub}/search"
     params = {"q": query, "sort": "relevance", "t": "all",
               "limit": LIMIT, "restrict_sr": "true", "type": "link", "raw_json": 1}
     try:
-        resp = requests.get(url, headers=get_headers(), params=params, timeout=15)
+        resp = requests.get(url, headers=headers, params=params, timeout=15)
         resp.raise_for_status()
         return [child["data"] for child in resp.json()["data"]["children"]]
     except Exception as exc:
@@ -92,17 +123,16 @@ def fetch_sub_posts(sub: str, query: str) -> list[dict]:
         return []
 
 
-# Glob existing MDs; extract post_id and title-hash per file; return two frozen sets
+# Glob existing MDs; parse post_id from filename, title-hash from # heading; return two frozen sets
 def read_existing_state() -> tuple[set[str], set[int]]:
     post_ids:     set[str] = set()
     title_hashes: set[int] = set()
-    id_re    = re.compile(r"^\*\*Post ID:\*\* (\w+)", re.MULTILINE)
     title_re = re.compile(r"^# (.+)$", re.MULTILINE)
     for md_path in RAG_DOC_DIR.glob("*.md"):
+        stem = md_path.stem  # "{sub}__{post_id}"
+        if "__" in stem:
+            post_ids.add(stem.split("__", 1)[1])
         text = md_path.read_text(encoding="utf-8")
-        m_id = id_re.search(text)
-        if m_id:
-            post_ids.add(m_id.group(1))
         m_title = title_re.search(text)
         if m_title:
             title_hashes.add(hash(m_title.group(1).lower().strip()))
@@ -144,25 +174,115 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Render one post dict as Markdown (title/meta header + selftext verbatim)
+# Fetch top comments for each post; attach _comments_md; 1s sleep between calls
+def fetch_all_comments(posts: list[dict], headers: dict) -> list[dict]:
+    result = []
+    for i, post in enumerate(posts):
+        sub     = post.get("subreddit", "")
+        post_id = post.get("id", "")
+        comments_md = fetch_post_comments_md(sub, post_id, headers)
+        result.append({**post, "_comments_md": comments_md})
+        if i < len(posts) - 1:
+            time.sleep(1)
+    return result
+
+
+# Fetch comment tree for one post via OAuth; return rendered MD block or ""
+def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
+    url    = f"{OAUTH_BASE}/r/{sub}/comments/{post_id}"
+    params = {"sort": "top", "limit": 1000, "raw_json": 1}
+    try:
+        resp = requests.get(url, headers=headers, params=params, timeout=30)
+        resp.raise_for_status()
+        comments = collect_comments(resp.json())
+        return render_comments_md(comments)
+    except Exception as exc:
+        logging.warning(f"index_subreddits: r/{sub}/{post_id} comments failed: {exc}")
+        return ""
+
+
+# Extract flat comment list from raw two-element API response
+def collect_comments(raw_data: list) -> list[dict]:
+    children = raw_data[1].get("data", {}).get("children", [])
+    return walk_comments(children)
+
+
+# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body)
+def walk_comments(children: list) -> list[dict]:
+    result = []
+    for item in children:
+        if item.get("kind") != "t1":
+            continue
+        data = item.get("data", {})
+        result.append({
+            "id":        data.get("id", ""),
+            "parent_id": data.get("parent_id", ""),
+            "depth":     data.get("depth", 0),
+            "score":     data.get("score", 0),
+            "author":    data.get("author", "[deleted]"),
+            "body":      data.get("body", ""),
+        })
+        replies = data.get("replies")
+        if replies and isinstance(replies, dict):
+            result.extend(walk_comments(replies.get("data", {}).get("children", [])))
+    return result
+
+
+# Render top-10-by-score comments as tree-grouped MD block (design-v3)
+def render_comments_md(comments: list[dict]) -> str:
+    if not comments:
+        return ""
+
+    top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
+    top10_fullids = {f"t1_{c['id']}" for c in top10}
+
+    depth0_picks = sorted(
+        [c for c in top10 if c["depth"] == 0],
+        key=lambda c: c["score"], reverse=True,
+    )
+    children_of: dict[str, list[dict]] = {}
+    orphans: list[dict] = []
+    for c in top10:
+        if c["depth"] == 0:
+            continue
+        if c["parent_id"] in top10_fullids:
+            children_of.setdefault(c["parent_id"], []).append(c)
+        else:
+            orphans.append(c)
+
+    lines: list[str] = ["## Top Comments (10 score-sorted, tree-grouped)", ""]
+
+    def render_node(c: dict, level: int) -> None:
+        heading = "#" * (3 + min(level, 2))
+        prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
+        lines.append(f"{heading} {prefix}u/{c['author']} (score {c['score']})")
+        lines.append("")
+        lines.append(c["body"].strip())
+        lines.append("")
+        fullid = f"t1_{c['id']}"
+        for child in sorted(children_of.get(fullid, []), key=lambda x: x["score"], reverse=True):
+            render_node(child, level + 1)
+
+    for c in depth0_picks:
+        render_node(c, 0)
+
+    if orphans:
+        lines += ["---", "", "## Standalone replies (parent not in top 10)", ""]
+        for c in sorted(orphans, key=lambda x: x["score"], reverse=True):
+            render_node(c, c["depth"])
+
+    return "\n".join(lines)
+
+
+# Render one post dict as Markdown — title + selftext + comments block (design-v3: no metadata)
 def build_markdown(post: dict) -> str:
-    created = datetime.fromtimestamp(
-        float(post.get("created_utc") or 0), tz=timezone.utc
-    ).strftime("%Y-%m-%d")
-    lines = [
-        f"# {post.get('title', '')}",
-        "",
-        f"**Subreddit:** r/{post.get('subreddit', '')}",
-        f"**Post ID:** {post.get('id', '')}",
-        f"**Author:** u/{post.get('author', '')}",
-        f"**Score:** {post.get('score') or 0} | **Comments:** {post.get('num_comments') or 0}",
-        f"**Created:** {created}",
-        f"**Permalink:** https://reddit.com{post.get('permalink', '')}",
-        f"**URL:** {post.get('url', '')}",
-    ]
+    lines = [f"# {post.get('title', '')}"]
     selftext = str(post.get("selftext", "")).strip()
     if selftext:
         lines += ["", "---", "", selftext]
+    comments_md = post.get("_comments_md", "")
+    if comments_md:
+        lines += ["", "---", "", comments_md]
     return "\n".join(lines)
 
 

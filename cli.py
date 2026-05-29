@@ -60,6 +60,8 @@ def build_search_parsers(sub):
                        help="Fan-out search across N subreddits and index results into RAG (background-mode recommended; ~75-100s).")
     p.add_argument("query", help="Search terms")
     p.add_argument("subreddits", nargs='+', help="One or more subreddit names without r/ prefix")
+    p.add_argument("--skip-index", dest="skip_index", action="store_true", default=False,
+                   help="Write MDs but skip RAG indexing (inspect output before committing to index)")
 
     p = sub.add_parser("get_post_comments", help="Read post and full comment tree.")
     p.add_argument("subreddit", help="Subreddit name without r/ prefix")
@@ -157,7 +159,7 @@ def dispatch_search(args):
     if args.cmd == "search_posts":
         return search_posts_workflow(args.query, args.sort_by, args.time_filter, args.limit)
     if args.cmd == "index_subreddits":
-        return index_subreddits_workflow(args.query, args.subreddits)
+        return index_subreddits_workflow(args.query, args.subreddits, skip_index=args.skip_index)
     if args.cmd == "get_post_comments":
         return get_post_comments_workflow(
             args.subreddit, args.post_id, args.sort_by, args.limit,

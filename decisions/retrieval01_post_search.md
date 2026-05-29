@@ -2,7 +2,7 @@
 
 ## Status Quo (IST)
 
-`index_subreddits` (`src/reddit/index_subreddits.py`) accepts a query + list of Discovery-Subs and executes: per-sub fan-out (`/r/<sub>/search.json`, `sort=relevance, t=all, limit=5, restrict_sr=true, type=link, raw_json=1`, 1s sleep between calls) → cross-batch dedup against the entire existing `reddit_posts` collection (post_id match + title-hash match) → intra-batch F4A (title-hash, keep highest-score) → write net-new MDs to `RAG/data/documents/reddit_posts/` → `workflow.py index-dir` (incremental, no `--force`) → return TextContent summary (net-new count, dedup breakdown, collection size, indexing duration).
+`index_subreddits` (`src/reddit/index_subreddits.py`) accepts a query + list of Discovery-Subs and executes: OAuth token mint once via headed Chrome (`_mint_token()` → `get_authenticated_tab()` → `get_token_v2(tab)` → `build_auth_headers(token)`) → per-sub fan-out (`oauth.reddit.com/r/{sub}/search`, `sort=relevance, t=all, limit=5, restrict_sr=true, type=link, raw_json=1`, Bearer headers, 1s sleep between calls) → cross-batch dedup (post_id from `{sub}__{post_id}.md` filename stem + title-hash from `# title` line) → intra-batch F4A (title-hash, keep highest-score) → comments fetch per net-new post (see `retrieval02_comment_tree.md`) → write net-new MDs → optional `workflow.py index-dir` (skipped when `--skip-index`). Public `www.reddit.com` endpoint is IP-blocked; all reads are now via `oauth.reddit.com` with Bearer token.
 
 Other post-search and listing tools (`search_posts`, `get_hot_posts`, `get_top_posts`, `get_new_posts`, `get_rising_posts`, `search_subreddits`) are unchanged: `requests.get` against `www.reddit.com` public JSON endpoints with `raw_json=1`, limit floor 10, MAX_LIMIT=100, `format_posts()` output.
 
