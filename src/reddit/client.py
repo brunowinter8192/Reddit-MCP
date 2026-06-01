@@ -64,3 +64,15 @@ def build_auth_headers(token: str) -> dict:
         "Authorization": f"Bearer {token}",
         "User-Agent": USER_AGENT,
     }
+
+
+# Cap query at 3 keywords; retry with fewer on 0 results; return (results, kw_level=0 if empty)
+def keyword_fallback(query: str, fetch_fn) -> tuple[list, int]:
+    keywords = query.split()[:3]
+    if not keywords:
+        return [], 0
+    for k in range(len(keywords), 0, -1):
+        results = fetch_fn(" ".join(keywords[:k]))
+        if results:
+            return results, k
+    return [], 1

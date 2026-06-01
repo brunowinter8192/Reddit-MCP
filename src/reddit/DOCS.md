@@ -41,9 +41,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### client.py (66 LOC)
+### client.py (78 LOC)
 
-**Purpose:** Shared constants and OAuth auth utilities. Provides `API_BASE`, `MAX_LIMIT`, `COMMENTS_MAX_LIMIT`, `INBOX_MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules.
+**Purpose:** Shared constants, OAuth auth utilities, and query helpers. Provides `API_BASE`, `MAX_LIMIT`, `COMMENTS_MAX_LIMIT`, `INBOX_MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules; provides `keyword_fallback()` to `search_subreddits.py` and `index_subreddits.py`.
 **Reads:** browser session via `browser.py`; Reddit cookies for token extraction.
 **Writes:** nothing.
 **Called by:** all 14 workflow modules (`search_posts.py`, `index_subreddits.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
@@ -71,18 +71,18 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (328 LOC)
+### index_subreddits.py (337 LOC)
 
-**Purpose:** Fan-out post search across N subreddits → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step.
-**Reads:** `oauth.reddit.com/r/{sub}/search` (OAuth Bearer, 1 call/sub); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/` (post_id from stem split on `__`).
-**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`).
+**Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token mint.
+**Reads:** `oauth.reddit.com/r/{sub}/search` (OAuth Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/` (post_id from stem split on `__`).
+**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`); logs per-sub (`keyword_level`, `posts_found`) and per-post (`comments_fetched`, `top10`, `md_bytes`) metrics to `src/logs/reddit_mcp.log`.
 **Called by:** `cli.py`
 **Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `src.reddit.client` for OAuth headed-Chrome token)
-**New functions (2026-05-29):** `_mint_token`, `fetch_all_comments`, `fetch_post_comments_md`, `collect_comments`, `walk_comments`, `render_comments_md`
 
 **Gotchas:**
 - `os.environ['REDDIT_HEADED']='1'` set at **module load**. Any import of this module triggers headed Chrome on first workflow call. Headless mode silently fails — Reddit blocks JS, `token_v2` never set (see `decisions/OldThemes/reddit_oauth_headed_auth/`).
 - `asyncio.run(_mint_token())` is incompatible with callers already inside an async event loop.
+- `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
 
 ---
 
@@ -156,9 +156,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### search_subreddits.py (63 LOC)
+### search_subreddits.py (74 LOC)
 
-**Purpose:** Searches for subreddit communities by topic (name, title, description).
+**Purpose:** Searches for subreddit communities by topic (name, title, description). Uses `keyword_fallback()` from `client.py`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard.
 **Reads:** `www.reddit.com/subreddits/search.json` (GET).
 **Writes:** nothing (returns `list[TextContent]`).
 **Called by:** `cli.py`

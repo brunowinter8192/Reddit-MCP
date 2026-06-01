@@ -18,6 +18,7 @@ from src.reddit.client import (
     build_auth_headers,
     get_authenticated_tab,
     get_token_v2,
+    keyword_fallback,
 )
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG")
@@ -31,6 +32,8 @@ LIMIT       = 5
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
 def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> list[TextContent]:
+    if not query.split()[:3]:
+        return [TextContent(type="text", text="Empty query — provide 1-3 keywords.")]
     logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -91,11 +94,13 @@ async def _mint_token() -> str:
     return await get_token_v2(tab)
 
 
-# Fetch top-5-by-relevance from each sub; 1s sleep between calls; return raw post list
+# Fetch top-5-by-relevance from each sub with keyword fallback; 1s sleep between calls; return raw post list
 def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:
     seen: dict[str, dict] = {}
     for sub in subreddits:
-        raw = fetch_sub_posts(sub, query, headers)
+        def _fetch(kw_query: str, _sub=sub) -> list:
+            return fetch_sub_posts(_sub, kw_query, headers)
+        raw, kw_level = keyword_fallback(query, _fetch)
         for post in raw:
             pid = post.get("id", "")
             if pid and pid not in seen:
@@ -104,7 +109,7 @@ def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dic
                     selftext = ""
                 post["selftext"] = selftext
                 seen[pid] = post
-        logging.info(f"index_subreddits: r/{sub}: {len(raw)} returned, {len(seen)} unique IDs so far")
+        logging.info(f"index_subreddits: r/{sub}: keyword_level={kw_level}, posts_found={len(raw)}, unique_so_far={len(seen)}")
         time.sleep(1)
     return list(seen.values())
 
@@ -195,6 +200,7 @@ def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
         resp = requests.get(url, headers=headers, params=params, timeout=30)
         resp.raise_for_status()
         comments = collect_comments(resp.json())
+        logging.info(f"index_subreddits: r/{sub}/{post_id}: comments_fetched={len(comments)}, top10={min(10, len(comments))}")
         return render_comments_md(comments)
     except Exception as exc:
         logging.warning(f"index_subreddits: r/{sub}/{post_id} comments failed: {exc}")
@@ -286,11 +292,14 @@ def build_markdown(post: dict) -> str:
     return "\n".join(lines)
 
 
-# Write per-post MDs directly into RAG_DOC_DIR
+# Write per-post MDs directly into RAG_DOC_DIR; log MD byte-size per post
 def write_new_posts(posts: list[dict]) -> None:
     for post in posts:
-        fname = f"{post.get('subreddit', 'unknown')}__{post.get('id', 'unknown')}.md"
-        (RAG_DOC_DIR / fname).write_text(build_markdown(post), encoding="utf-8")
+        sub  = post.get("subreddit", "unknown")
+        pid  = post.get("id", "unknown")
+        md   = build_markdown(post)
+        logging.info(f"index_subreddits: r/{sub}/{pid}: md_bytes={len(md.encode('utf-8'))}")
+        (RAG_DOC_DIR / f"{sub}__{pid}.md").write_text(md, encoding="utf-8")
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 

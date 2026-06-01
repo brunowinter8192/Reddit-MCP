@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # INFRASTRUCTURE
+import logging
 import os
 import sys
 
@@ -7,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import argparse
 import asyncio
+from pathlib import Path
 
 from src.reddit.search_posts import search_posts_workflow
 from src.reddit.index_subreddits import index_subreddits_workflow
@@ -28,6 +30,13 @@ from src.reddit.get_inbox import get_inbox_workflow
 
 # Build argument parser, dispatch subcommand, print result
 def main():
+    log_dir = Path(__file__).parent / "src" / "logs"
+    log_dir.mkdir(parents=True, exist_ok=True)
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s",
+        handlers=[logging.FileHandler(log_dir / "reddit_mcp.log")],
+    )
     parser = argparse.ArgumentParser(
         prog="cli.py",
         description="Reddit CLI — 14 tools for searching, browsing, and interacting with Reddit."
