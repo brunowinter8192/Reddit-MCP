@@ -6,16 +6,27 @@ from mcp.types import TextContent
 from src.reddit.auth import get_headers
 from src.reddit.formatting import time_ago
 # From client.py: Shared read-only API constants
-from src.reddit.client import API_BASE, MAX_LIMIT
+from src.reddit.client import API_BASE, MAX_LIMIT, keyword_fallback
 
 
 # ORCHESTRATOR
 def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> list[TextContent]:
     logging.info(f"search_subreddits: query={query}, sort_by={sort_by}, limit={limit}")
     limit = max(limit, 5)
-    raw_data = fetch_subreddit_search(query, sort_by, min(limit, MAX_LIMIT))
-    formatted = format_subreddits(raw_data)
-    return [TextContent(type="text", text=formatted)]
+    capped_limit = min(limit, MAX_LIMIT)
+
+    def _fetch(kw_query: str) -> list:
+        raw = fetch_subreddit_search(kw_query, sort_by, capped_limit)
+        return raw.get("data", {}).get("children", [])
+
+    children, kw_level = keyword_fallback(query, _fetch)
+    if kw_level == 0:
+        return [TextContent(type="text", text="Empty query — provide 1-3 keywords.")]
+    if not children:
+        keywords = query.split()[:3]
+        return [TextContent(type="text", text=f"No subreddits found for '{keywords[0]}'.")]
+    logging.info(f"search_subreddits: keyword_level={kw_level}, found={len(children)}")
+    return [TextContent(type="text", text=format_subreddits({"data": {"children": children}}))]
 
 
 # FUNCTIONS
@@ -49,8 +60,8 @@ def format_subreddits(raw_data: dict) -> str:
         lines.append("---")
         lines.append(f"Name: r/{s.get('display_name', 'N/A')}")
         lines.append(f"Title: {s.get('title', 'N/A')}")
-        lines.append(f"Subscribers: {s.get('subscribers', 0):,}")
-        lines.append(f"Created: {time_ago(s.get('created_utc', 0))}")
+        lines.append(f"Subscribers: {s.get('subscribers') or 0:,}")
+        lines.append(f"Created: {time_ago(s.get('created_utc') or 0)}")
         nsfw = " [NSFW]" if s.get("over18") else ""
         lines.append(f"Type: {s.get('subreddit_type', 'public')}{nsfw}")
 
