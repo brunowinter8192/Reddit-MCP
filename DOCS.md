@@ -4,7 +4,7 @@ Reddit API integration for searching, browsing, and interacting with Reddit. Imp
 
 ## Entry Point
 
-- `cli.py` (223 LOC) — argparse dispatcher for 14 subcommands; imports workflow functions from `src.reddit.*`, prints `result[0].text`
+- `cli.py` (226 LOC) — argparse dispatcher for 14 subcommands; imports workflow functions from `src.reddit.*`, prints `result[0].text`; configures logging to `src/logs/reddit_mcp.log`
 - Wrapper: `~/.local/bin/reddit-cli` calls `cli.py`
 - Legacy: workflow functions return `list[TextContent]` (mcp.types) for compatibility; `cli.py` extracts `result[0].text`
 
