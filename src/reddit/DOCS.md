@@ -164,6 +164,9 @@ from src.reddit.<module> import <name>_workflow
 **Called by:** `cli.py`
 **Calls out:** `requests`, `mcp.types`
 
+**Gotchas:**
+- `s.get('subscribers') or 0` / `s.get('created_utc') or 0` — Reddit returns `null` (not absent) for private/quarantine/u_-subs. `.get(key, default)` does NOT apply the default when the key exists with `None` value; `or 0` handles both absent and null.
+
 ---
 
 ### reply_to_post.py (76 LOC)

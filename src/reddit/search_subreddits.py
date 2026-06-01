@@ -60,8 +60,8 @@ def format_subreddits(raw_data: dict) -> str:
         lines.append("---")
         lines.append(f"Name: r/{s.get('display_name', 'N/A')}")
         lines.append(f"Title: {s.get('title', 'N/A')}")
-        lines.append(f"Subscribers: {s.get('subscribers', 0):,}")
-        lines.append(f"Created: {time_ago(s.get('created_utc', 0))}")
+        lines.append(f"Subscribers: {s.get('subscribers') or 0:,}")
+        lines.append(f"Created: {time_ago(s.get('created_utc') or 0)}")
         nsfw = " [NSFW]" if s.get("over18") else ""
         lines.append(f"Type: {s.get('subreddit_type', 'public')}{nsfw}")
 

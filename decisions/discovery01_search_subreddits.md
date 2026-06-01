@@ -6,6 +6,8 @@ Single endpoint: `www.reddit.com/subreddits/search.json`, limit floor=5, sort=re
 
 **Keyword cap + fallback (drilldown production pass):** `search_subreddits_workflow()` calls `keyword_fallback()` (from `client.py`) with a closure over `fetch_subreddit_search()`. Query is split and capped at 3 keywords (`query.split()[:3]`). Empty query returns "Empty query — provide 1-3 keywords." before any API call. Fallback loop tries 3→2→1 keywords; drops from back; first keyword always retained. Triggers only on 0 results — first non-zero result wins and breaks immediately. `keyword_level` is logged at INFO.
 
+**None-guard (drilldown production pass):** `format_subreddits()` uses `s.get('subscribers') or 0` and `s.get('created_utc') or 0` — guards against Reddit returning `null` for private/quarantine/u_-subs where `.get(key, default)` returns `None` (key present, value null; default does not apply). Without the guard, `f"{None:,}"` and `time.time() - None` both raise `TypeError`.
+
 Two-endpoint architecture (SOLL below) is still pending migration.
 
 ## Evidenz
