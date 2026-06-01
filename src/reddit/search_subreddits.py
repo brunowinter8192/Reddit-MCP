@@ -3,10 +3,9 @@ import logging
 import requests
 from mcp.types import TextContent
 
-from src.reddit.auth import get_headers
 from src.reddit.formatting import time_ago
-# From client.py: Shared read-only API constants
-from src.reddit.client import API_BASE, MAX_LIMIT, keyword_fallback
+# From client.py: OAuth base, limit cap, cached auth headers, keyword fallback
+from src.reddit.client import OAUTH_BASE, MAX_LIMIT, get_read_headers, keyword_fallback
 
 
 # ORCHESTRATOR
@@ -31,9 +30,9 @@ def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: in
 
 # FUNCTIONS
 
-# Fetch subreddit search results
+# Fetch subreddit search results via OAuth
 def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
-    url = f"{API_BASE}/subreddits/search.json"
+    url = f"{OAUTH_BASE}/subreddits/search"
     logging.info(f"GET {url}")
     params = {
         "q": query,
@@ -41,7 +40,7 @@ def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
         "limit": limit,
         "raw_json": 1
     }
-    response = requests.get(url, headers=get_headers(), params=params)
+    response = requests.get(url, headers=get_read_headers(), params=params)
     response.raise_for_status()
     return response.json()
 
