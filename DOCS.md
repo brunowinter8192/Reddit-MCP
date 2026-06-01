@@ -89,8 +89,6 @@ Reddit/
 │   ├── write02_write_operations.md
 │   ├── formatting01_output.md
 │   └── delivery01_mcp_tools.md
-├── sources/
-│   └── sources.md
 ├── skills/                         → Plugin skill definitions (Claude Code convention)
 │   └── reddit-search/
 ├── src/
