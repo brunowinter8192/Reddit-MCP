@@ -6,8 +6,6 @@ import subprocess
 import time
 from pathlib import Path
 
-os.environ['REDDIT_HEADED'] = '1'  # headed required — headless blocks token_v2 (see OldThemes/reddit_oauth_headed_auth)
-
 import requests
 from mcp.types import TextContent
 

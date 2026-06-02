@@ -58,9 +58,9 @@ User confirmed: Chrome windows appeared in the foreground despite `open -gj` + o
 
 No window, no focus steal (headless has no UI surface). Token mints. Startup faster (~3s total vs 6s+ headed). Cleanup identical to current production path (`browser.stop()`). No extra plumbing (`_setup_ws_address`, CDP port poll, `new_tab` dance) needed — standard `Chrome(options)` + `start()` flow.
 
-**Port to `src/browser.py`:**
-- Remove `options.headless = not os.environ.get("REDDIT_HEADED")`
-- Add `options.add_argument("--headless=new")` when `REDDIT_HEADED` is not set
-- Add stealth UA arg when headless
-- `REDDIT_HEADED` path unchanged (still used for initial login session setup)
-- Ready to port — pending user green-light
+**Ported and validated (2026-06-02):**
+- `src/reddit/browser.py` `build_options()`: `options.headless = not REDDIT_HEADED` removed; replaced with `options.add_argument("--headless=new")` + `STEALTH_UA` arg when not headed.
+- `src/reddit/index_subreddits.py`: `os.environ['REDDIT_HEADED'] = '1'` removed (was required only because old headless was broken).
+- Production-path validation: `get_read_token()` via `src/reddit/client.py` with cold cache → token minted, `length=1306`, `prefix=eyJhbGciOiJS`, Chrome process confirmed `--headless=new` in args, no window, clean exit.
+
+**Superseded finding:** `decisions/OldThemes/reddit_oauth_headed_auth/2026-05-29_headless_detection_token_blocker.md` — "Headed required / headless blocks token_v2" — was true for OLD `--headless` only. `--headless=new` with stealth UA is not detected by Reddit's JS-blocking mechanism.
