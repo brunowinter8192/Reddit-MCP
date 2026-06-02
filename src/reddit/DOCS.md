@@ -44,16 +44,6 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### formatting.py (18 LOC)
-
-**Purpose:** `time_ago()` — converts Unix timestamps to relative strings (m/h/d/mo/y ago).
-**Reads:** nothing.
-**Writes:** nothing (returns str).
-**Called by:** `search_subreddits.py`
-**Calls out:** none (stdlib only)
-
----
-
 ### index_subreddits.py (324 LOC)
 
 **Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token acquisition.
@@ -67,16 +57,16 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### search_subreddits.py (73 LOC)
+### search_subreddits.py (59 LOC)
 
-**Purpose:** Searches for subreddit communities by topic via `oauth.reddit.com/subreddits/search`. Uses `keyword_fallback()`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard.
+**Purpose:** Searches for subreddit communities by topic via `oauth.reddit.com/subreddits/search`. Uses `keyword_fallback()`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard. Output: one line per sub `r/<name> (<subscribers>)`.
 **Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).
 **Writes:** nothing (returns `list[TextContent]`).
 **Called by:** `cli.py`
 **Calls out:** `requests`, `mcp.types`
 
 **Gotchas:**
-- `s.get('subscribers') or 0` / `s.get('created_utc') or 0` — Reddit returns `null` (not absent) for private/quarantine/u_-subs. `.get(key, default)` does NOT apply default when key exists with `None`; `or 0` handles both cases.
+- `s.get('subscribers') or 0` — Reddit returns `null` for private/quarantine/u_-subs; `or 0` handles key-present-but-None case that `.get(key, default)` misses.
 
 ---
 
