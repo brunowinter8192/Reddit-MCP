@@ -29,16 +29,38 @@ Wiring B avoids both problems: no pydoll process management, clean CDP shutdown.
 
 `open -gj` exits immediately; Chrome detaches and runs independently. CDP poll (`/json/version`) confirms readiness before pydoll attaches — no race condition in the final script. `browser.stop()` terminates Chrome cleanly via `Browser.close` CDP command. `_browser_process_manager._process` is `None` (no Popen stored), so `stop_process()` is a no-op. Fallback pkill on the debug port is coded but was not needed.
 
-## Ready to Port to `src/browser.py`?
+## Wiring B Superseded — open -gj Fails
 
-**Yes, with one decision point:**
+User confirmed: Chrome windows appeared in the foreground despite `open -gj` + off-screen position. macOS Chrome activates itself on startup regardless of LaunchServices flags. Wiring B is not viable.
 
-The port to `src/browser.py` replaces the `Chrome(build_options())` + `_browser.start()` path with:
-1. `kill_stale_chrome()` (already exists)
-2. `subprocess.Popen(['open', '-g', '-j', '-a', 'Google Chrome', '--args', ...flags])` + `wait_for_cdp(PORT)`
-3. `browser = Chrome(build_options(), connection_port=PORT)`
-4. `await browser._setup_ws_address(ws_url)` + `tab = await browser.new_tab(url=FEED_URL)`
+---
 
-**Open question**: user must confirm no window or focus steal was observed during the 5s window before the port to `src/` is approved.
+## Phase 2: --headless=new Test
 
-`_setup_ws_address()` is a protected method — acceptable for an internal helper module, not a concern for `src/` code.
+**Hypothesis:** `--headless=new` (Chrome's new headless mode, introduced ~116) runs the full Blink+V8 engine with real JS — unlike old `--headless` (no-JS shell). The earlier no-token finding was on old headless only. Reddit may not block new headless if the UA string and webdriver flag are masked.
+
+**Script:** `dev/bg_chrome_probe/02_headless_new.py`
+
+**Flags tested:**
+- `--headless=new` — full engine, no window (added via `add_argument`, NOT via `options.headless=True` which adds old flag)
+- `--disable-blink-features=AutomationControlled` — hides `navigator.webdriver`
+- `--user-agent=Mozilla/5.0 (Macintosh; ...) Chrome/136.0.0.0 Safari/537.36` — replaces `HeadlessChrome` UA string
+- `--use-gl=swiftshader`, `--disable-reading-from-canvas`, `--disable-features=AudioServiceOutOfProcess`
+- Session dir reused (`~/.reddit-mcp/session/`) — login cookies present
+
+**Run (2026-06-02):**
+- Chrome started on port 9257 in 1s, initial tab attached immediately (standard pydoll `start()` flow)
+- `Navigation complete: https://www.reddit.com/` in ~2s
+- **`token_v2` obtained — length=1306, prefix=`eyJhbGciOiJS` (JWT, valid)**
+- `browser.stop()` → SIGTERM on pid=82349, both WS connections closed 1000/OK, process clean
+
+## Conclusion: --headless=new is the Fix
+
+No window, no focus steal (headless has no UI surface). Token mints. Startup faster (~3s total vs 6s+ headed). Cleanup identical to current production path (`browser.stop()`). No extra plumbing (`_setup_ws_address`, CDP port poll, `new_tab` dance) needed — standard `Chrome(options)` + `start()` flow.
+
+**Port to `src/browser.py`:**
+- Remove `options.headless = not os.environ.get("REDDIT_HEADED")`
+- Add `options.add_argument("--headless=new")` when `REDDIT_HEADED` is not set
+- Add stealth UA arg when headless
+- `REDDIT_HEADED` path unchanged (still used for initial login session setup)
+- Ready to port — pending user green-light

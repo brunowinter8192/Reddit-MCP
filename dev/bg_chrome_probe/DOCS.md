@@ -23,17 +23,25 @@ Production status quo: `browser.py` uses `Chrome(build_options())` + `await _bro
 | Hypothesis | Status | Evidence |
 |---|---|---|
 | Wiring A: inject `process_creator` into pydoll | Excluded | `Chrome.__init__` hardcodes `BrowserProcessManager()`, no injection path without monkey-patch; `open` exit breaks Popen tracking |
-| Wiring B: launch Chrome via `open -gj`, attach via `browser.connect()` | Partially excluded | `connect()` does `tabs[0]` → IndexError when Chrome has no initial page targets (race with `-j` flag) |
-| Wiring B': `_setup_ws_address()` + `browser.new_tab()` | **Confirmed** | Token minted, clean shutdown, no process leak |
+| Wiring B: `open -gj` + `_setup_ws_address()` + `new_tab()` | Excluded — focus steal | Token minted but user confirmed Chrome windows appeared in foreground; macOS Chrome self-activates regardless of LaunchServices flags |
+| `--headless=new` + stealth flags | **Confirmed** | Token minted (length=1306, JWT), no window (headless), clean shutdown, standard pydoll `start()` flow |
 
 ## Scripts
 
 ### `01_bg_launch.py`
 
-Standalone probe: launch Chrome via `open -g -j` (background, hidden) with off-screen position args, poll CDP readiness, attach via `_setup_ws_address()`, open Reddit via `new_tab()`, extract `token_v2`, hold 5s for human observation, close.
+Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen position, poll CDP, attach via `_setup_ws_address()` + `new_tab()`, 5s observation window. Token minted but focus steal observed — approach discarded.
 
 ```bash
 /Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/01_bg_launch.py
+```
+
+### `02_headless_new.py`
+
+**Current solution probe:** `--headless=new` + stealth flags + session reuse. Standard pydoll `Chrome(options)` + `start()` flow — no extra plumbing. Confirms token_v2 minted in new headless mode.
+
+```bash
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/02_headless_new.py
 ```
 
 Expected output: `✓ token_v2 obtained — length=1306, prefix=eyJhbGciOiJS...` + `RESULT: SUCCESS`.
