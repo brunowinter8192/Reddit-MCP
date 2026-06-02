@@ -1,5 +1,5 @@
 {
-  "collection": "Reddit-docs",
+  "collection": "reddit-cli-docs",
   "include": [
     "DOCS.md",
     "decisions/*.md",
