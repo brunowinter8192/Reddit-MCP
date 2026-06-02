@@ -21,13 +21,16 @@ from src.reddit.<module> import <name>_workflow
 
 ## Modules
 
-### browser.py (110 LOC)
+### browser.py (120 LOC)
 
 **Purpose:** Manages a persistent pydoll Chrome session for Reddit login; handles login persistence and anti-detection configuration.
-**Reads:** `REDDIT_HEADED` env var (show browser window when set); session files in `~/.reddit-mcp/session/`.
+**Reads:** `REDDIT_HEADED` env var (headed window for manual login setup when set); session files in `~/.reddit-mcp/session/`.
 **Writes:** session data to `~/.reddit-mcp/session/`.
 **Called by:** `client.py`
 **Calls out:** `pydoll`
+
+**Gotcha — headless mode requires `--headless=new`, NOT `options.headless = True`:**
+`options.headless = True` adds old `--headless` (no-JS shell) — Reddit detects it and never sets `token_v2`. `--headless=new` (Chrome ≥112) runs the full Blink+V8 engine: real JS, real cookies, no window. UA override (`STEALTH_UA`) is also required — `--headless=new` sends `HeadlessChrome` in UA string without it, which Reddit uses as secondary detection. When `REDDIT_HEADED` is set neither flag is added (manual login setup only).
 
 ---
 
@@ -51,7 +54,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (327 LOC)
+### index_subreddits.py (324 LOC)
 
 **Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token acquisition.
 **Reads:** `oauth.reddit.com/r/{sub}/search` (cached Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/`.
@@ -60,7 +63,6 @@ from src.reddit.<module> import <name>_workflow
 **Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `client.py` on token cache miss)
 
 **Gotchas:**
-- `os.environ['REDDIT_HEADED']='1'` set at **module load**. Any import triggers headed Chrome on first token cache miss. Headless mode silently fails — Reddit blocks JS, `token_v2` never set (see `decisions/OldThemes/reddit_oauth_headed_auth/`).
 - `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
 
 ---

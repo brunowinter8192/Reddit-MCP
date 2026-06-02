@@ -2,7 +2,7 @@
 
 ## Status Quo (IST)
 
-Write operations (reply, delete, inbox) require authentication. The implementation uses pydoll to launch Chrome with a persistent session stored at `~/.reddit-mcp/session/`. A single global `_browser` / `_tab` instance is held in `browser.py`. Chrome starts headless by default; `REDDIT_HEADED` env var triggers headed mode for manual login. Anti-detection arguments are set (`--disable-blink-features=AutomationControlled`, `--use-gl=swiftshader`, etc.). Login state is verified on each write call by navigating to `reddit.com/` and checking the current URL against `LOGIN_REDIRECT_MARKERS`. If not logged in, the browser opens `reddit.com/login` and polls for up to `LOGIN_TIMEOUT=120s`. Stale Chrome processes using the same session dir are killed on server start via `pkill`.
+pydoll launches Chrome (standard `subprocess.Popen` via pydoll, no custom launcher) with a persistent session at `~/.reddit-mcp/session/`. Single global `_browser` / `_tab` in `browser.py`. Default mode: `--headless=new` (Chrome ≥112; full Blink+V8, real JS, no window) + `STEALTH_UA` override (`Mozilla/5.0 … Chrome/136.0.0.0 Safari/537.36`) to replace `HeadlessChrome` UA string that Reddit detects. `REDDIT_HEADED` env var skips headless for manual login setup only (no headless flags added). Anti-detection: `--disable-blink-features=AutomationControlled`, `--use-gl=swiftshader`, `--disable-reading-from-canvas`, `webrtc_leak_protection`. Login state verified by URL check against `LOGIN_REDIRECT_MARKERS`; polls `reddit.com/login` up to `LOGIN_TIMEOUT=120s` if not logged in. Stale Chrome processes killed via `pkill` on `user-data-dir` path.
 
 ## Evidenz
 

@@ -9,6 +9,12 @@ from pydoll.browser import Chrome
 from pydoll.browser.options import ChromiumOptions
 
 SESSION_DIR = str(Path.home() / ".reddit-mcp" / "session")
+# Realistic macOS Chrome UA — replaces "HeadlessChrome" string that Reddit detects
+STEALTH_UA = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/136.0.0.0 Safari/537.36"
+)
 LOGIN_URL = "https://www.reddit.com/login"
 FEED_URL = "https://www.reddit.com/"
 LOGIN_REDIRECT_MARKERS = ["login", "register", "account/login"]
@@ -24,7 +30,11 @@ _tab = None
 # Build Chrome options with session persistence and anti-detection
 def build_options() -> ChromiumOptions:
     options = ChromiumOptions()
-    options.headless = not os.environ.get("REDDIT_HEADED")
+    if not os.environ.get("REDDIT_HEADED"):
+        # --headless=new: full Blink+V8 engine, real JS, no window, no focus steal
+        # --headless (old) served a no-JS shell — Reddit blocked token_v2 via that path
+        options.add_argument("--headless=new")
+        options.add_argument(f"--user-agent={STEALTH_UA}")
     options.add_argument(f"--user-data-dir={SESSION_DIR}")
     options.block_popups = True
     options.block_notifications = True
