@@ -89,7 +89,7 @@ get_read_token():
 
 ### Measured TTL
 
-To be filled in Phase B when live mint runs. If TTL is surprisingly short (minutes), note explicitly in `decisions/auth03_oauth_token.md` — short TTL would reduce cache utility and might require background refresh design instead.
+**86400s = exactly 24h** (measured 2026-06-02: live mint via headed Chrome, JWT decoded, `exp - iat = 86400`). Not short — 24h TTL makes disk caching unambiguously beneficial. Safety margin of 300s is conservative relative to the TTL.
 
 ## Decision-File Plan
 

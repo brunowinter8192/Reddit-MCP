@@ -2,7 +2,7 @@
 
 ## Role
 
-Reddit API integration layer. Provides 14 workflow functions (read + write) called by `cli.py`. Read workflows use public `www.reddit.com/*.json` endpoints with User-Agent auth; write workflows use `oauth.reddit.com` with a Bearer token extracted from a persistent pydoll browser session. Touch this package to change request logic, auth, output formatting, or add/remove subcommands.
+Reddit API integration layer. Provides 2 workflow functions called by `cli.py`: `search_subreddits_workflow` and `index_subreddits_workflow`. Both use `oauth.reddit.com` with a cached Bearer token (`get_read_headers()` in `client.py`). `www.reddit.com` is IP-blocked; UA-only auth is dead. Touch this package to change OAuth logic, token caching, output formatting, or drilldown pipe behavior.
 
 ## Public Interface
 
@@ -13,23 +13,13 @@ from src.reddit.<module> import <name>_workflow
 
 ## Flow
 
-**Read (e.g. search_posts):**
-`cli.py` → `search_posts_workflow(query, …)` → `get_headers()` (auth.py) + `requests.get` → `format_posts()` (formatting.py) → `list[TextContent]` → `cli.py` prints `result[0].text`
+**search_subreddits:**
+`cli.py` → `search_subreddits_workflow(query, …)` → `keyword_fallback()` → `fetch_subreddit_search()` → `get_read_headers()` (client.py, cached token) → `oauth.reddit.com/subreddits/search` → `format_subreddits()` → `list[TextContent]`
 
-**Write (e.g. reply_to_post):**
-`cli.py` → `asyncio.run(reply_to_post_workflow(…))` → `get_authenticated_tab()` (browser.py via client.py) → `get_token_v2()` → `requests.post` to `oauth.reddit.com` → `list[TextContent]`
+**index_subreddits:**
+`cli.py` → `index_subreddits_workflow(query, subs, …)` → `get_read_headers()` (client.py, cached token) → per-sub `fetch_sub_posts()` with `keyword_fallback()` → dedup → `fetch_all_comments()` → `write_new_posts()` → `run_index()` → `list[TextContent]`
 
 ## Modules
-
-### auth.py (17 LOC)
-
-**Purpose:** Builds the User-Agent header dict for read-only Reddit API requests.
-**Reads:** `REDDIT_USER_AGENT` env var (optional); falls back to `MCP-Reddit/1.0 (Read-Only)`.
-**Writes:** nothing.
-**Called by:** `search_posts.py`, `index_subreddits.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`
-**Calls out:** none (stdlib only)
-
----
 
 ### browser.py (110 LOC)
 
@@ -41,196 +31,59 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### client.py (78 LOC)
+### client.py (87 LOC)
 
-**Purpose:** Shared constants, OAuth auth utilities, and query helpers. Provides `API_BASE`, `MAX_LIMIT`, `COMMENTS_MAX_LIMIT`, `INBOX_MAX_LIMIT`, `OAUTH_BASE`, `ALLOWED_SUBREDDITS` to workflow modules; provides `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()` to write modules; provides `keyword_fallback()` to `search_subreddits.py` and `index_subreddits.py`.
-**Reads:** browser session via `browser.py`; Reddit cookies for token extraction.
-**Writes:** nothing.
-**Called by:** all 14 workflow modules (`search_posts.py`, `index_subreddits.py`, `get_post_comments.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `search_subreddits.py`, `reply_to_post.py`, `reply_to_comment.py`, `delete_comment.py`, `get_inbox.py`)
+**Purpose:** Shared constants, cached OAuth token, and query helpers. Provides `OAUTH_BASE`, `MAX_LIMIT` to workflow modules; provides `get_read_token()`, `get_read_headers()` (disk-cached Bearer, JWT exp check, 300s margin), `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()`, `keyword_fallback()`.
+**Reads:** `~/.reddit-mcp/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
+**Writes:** `~/.reddit-mcp/token_cache.json` on fresh mint.
+**Called by:** `search_subreddits.py`, `index_subreddits.py`
 **Calls out:** none (stdlib only; browser.py is an internal dependency)
 
 ---
 
-### formatting.py (131 LOC)
+### formatting.py (18 LOC)
 
-**Purpose:** Shared output formatters for posts, comments, messages, and relative timestamps. Includes crosspost deduplication.
-**Reads:** raw API response dicts.
-**Writes:** nothing (returns formatted strings).
-**Called by:** `search_posts.py`, `get_hot_posts.py`, `get_top_posts.py`, `get_new_posts.py`, `get_rising_posts.py`, `get_user_posts.py`, `get_user_comments.py`, `get_post_comments.py`, `search_subreddits.py`, `get_inbox.py`
+**Purpose:** `time_ago()` — converts Unix timestamps to relative strings (m/h/d/mo/y ago).
+**Reads:** nothing.
+**Writes:** nothing (returns str).
+**Called by:** `search_subreddits.py`
 **Calls out:** none (stdlib only)
 
 ---
 
-### search_posts.py (43 LOC)
+### index_subreddits.py (327 LOC)
 
-**Purpose:** Global Reddit post search across all subreddits.
-**Reads:** `www.reddit.com/search.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
+**Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token acquisition.
+**Reads:** `oauth.reddit.com/r/{sub}/search` (cached Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/`.
+**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`); logs per-sub (`keyword_level`, `posts_found`) and per-post (`comments_fetched`, `top10`, `md_bytes`) to `src/logs/reddit_mcp.log`.
 **Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### index_subreddits.py (337 LOC)
-
-**Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token mint.
-**Reads:** `oauth.reddit.com/r/{sub}/search` (OAuth Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/` (post_id from stem split on `__`).
-**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`); logs per-sub (`keyword_level`, `posts_found`) and per-post (`comments_fetched`, `top10`, `md_bytes`) metrics to `src/logs/reddit_mcp.log`.
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `src.reddit.client` for OAuth headed-Chrome token)
+**Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `client.py` on token cache miss)
 
 **Gotchas:**
-- `os.environ['REDDIT_HEADED']='1'` set at **module load**. Any import of this module triggers headed Chrome on first workflow call. Headless mode silently fails — Reddit blocks JS, `token_v2` never set (see `decisions/OldThemes/reddit_oauth_headed_auth/`).
-- `asyncio.run(_mint_token())` is incompatible with callers already inside an async event loop.
+- `os.environ['REDDIT_HEADED']='1'` set at **module load**. Any import triggers headed Chrome on first token cache miss. Headless mode silently fails — Reddit blocks JS, `token_v2` never set (see `decisions/OldThemes/reddit_oauth_headed_auth/`).
 - `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
 
 ---
 
-### get_post_comments.py (154 LOC)
+### search_subreddits.py (73 LOC)
 
-**Purpose:** Retrieves post details and comment tree; supports focus mode for a single comment subtree.
-**Reads:** `www.reddit.com/r/{sub}/comments/{id}.json` (GET). Optional `comment_id` for focus mode; `context` (0-8) for parent depth.
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_hot_posts.py (30 LOC)
-
-**Purpose:** Fetches currently trending posts from a subreddit.
-**Reads:** `www.reddit.com/r/{subreddit}/hot.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_top_posts.py (30 LOC)
-
-**Purpose:** Fetches highest-scoring posts from a subreddit over a time window.
-**Reads:** `www.reddit.com/r/{subreddit}/top.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_rising_posts.py (30 LOC)
-
-**Purpose:** Fetches posts gaining early traction in a subreddit.
-**Reads:** `www.reddit.com/r/{subreddit}/rising.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_new_posts.py (30 LOC)
-
-**Purpose:** Fetches most recent posts from a subreddit (chronological).
-**Reads:** `www.reddit.com/r/{subreddit}/new.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_user_posts.py (30 LOC)
-
-**Purpose:** Fetches all submitted posts by a specific Reddit user.
-**Reads:** `www.reddit.com/user/{username}/submitted.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_user_comments.py (30 LOC)
-
-**Purpose:** Fetches all comments by a specific Reddit user.
-**Reads:** `www.reddit.com/user/{username}/comments.json` (GET).
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### search_subreddits.py (74 LOC)
-
-**Purpose:** Searches for subreddit communities by topic (name, title, description). Uses `keyword_fallback()` from `client.py`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard.
-**Reads:** `www.reddit.com/subreddits/search.json` (GET).
+**Purpose:** Searches for subreddit communities by topic via `oauth.reddit.com/subreddits/search`. Uses `keyword_fallback()`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard.
+**Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).
 **Writes:** nothing (returns `list[TextContent]`).
 **Called by:** `cli.py`
 **Calls out:** `requests`, `mcp.types`
 
 **Gotchas:**
-- `s.get('subscribers') or 0` / `s.get('created_utc') or 0` — Reddit returns `null` (not absent) for private/quarantine/u_-subs. `.get(key, default)` does NOT apply the default when the key exists with `None` value; `or 0` handles both absent and null.
-
----
-
-### reply_to_post.py (76 LOC)
-
-**Purpose:** Posts a top-level comment on a Reddit post via OAuth API; dry-run default (confirm=False).
-**Reads:** ALLOWED_SUBREDDITS allowlist from `client.py`; bearer token from browser session.
-**Writes:** POST to `oauth.reddit.com/api/comment`.
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### reply_to_comment.py (76 LOC)
-
-**Purpose:** Replies to an existing Reddit comment via OAuth API; dry-run default (confirm=False).
-**Reads:** ALLOWED_SUBREDDITS allowlist from `client.py`; bearer token from browser session.
-**Writes:** POST to `oauth.reddit.com/api/comment` (thing_id prefix `t1_`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### delete_comment.py (32 LOC)
-
-**Purpose:** Deletes own Reddit comment via OAuth API.
-**Reads:** bearer token from browser session.
-**Writes:** POST to `oauth.reddit.com/api/del`.
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
-
----
-
-### get_inbox.py (33 LOC)
-
-**Purpose:** Fetches Reddit inbox messages (replies, DMs, mentions) via OAuth API.
-**Reads:** `oauth.reddit.com/message/{where}` (GET); bearer token from browser session.
-**Writes:** nothing (returns `list[TextContent]`).
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
+- `s.get('subscribers') or 0` / `s.get('created_utc') or 0` — Reddit returns `null` (not absent) for private/quarantine/u_-subs. `.get(key, default)` does NOT apply default when key exists with `None`; `or 0` handles both cases.
 
 ---
 
 ## API Endpoints
 
-### Read (no OAuth, via `https://www.reddit.com`)
+### OAuth (Bearer via `https://oauth.reddit.com`, cached token from `client.py`)
 
 | CLI Command | HTTP Method | Endpoint | Module |
-|-------------|-------------|----------|--------|
-| search_posts | GET | `/search.json` | search_posts.py |
-| index_subreddits | GET | `/r/{subreddit}/search.json` (one call per sub) | index_subreddits.py |
-| get_post_comments | GET | `/r/{subreddit}/comments/{post_id}.json` | get_post_comments.py |
-| get_hot_posts | GET | `/r/{subreddit}/hot.json` | get_hot_posts.py |
-| get_top_posts | GET | `/r/{subreddit}/top.json` | get_top_posts.py |
-| get_rising_posts | GET | `/r/{subreddit}/rising.json` | get_rising_posts.py |
-| get_new_posts | GET | `/r/{subreddit}/new.json` | get_new_posts.py |
-| get_user_posts | GET | `/user/{username}/submitted.json` | get_user_posts.py |
-| get_user_comments | GET | `/user/{username}/comments.json` | get_user_comments.py |
-| search_subreddits | GET | `/subreddits/search.json` | search_subreddits.py |
-
-### Write (OAuth Bearer via `https://oauth.reddit.com`, browser session auth)
-
-| CLI Command | HTTP Method | Endpoint | Module |
-|-------------|-------------|----------|--------|
-| reply_to_post | POST | `/api/comment` | reply_to_post.py |
-| reply_to_comment | POST | `/api/comment` | reply_to_comment.py |
-| delete_comment | POST | `/api/del` | delete_comment.py |
-| get_inbox | GET | `/message/{where}` | get_inbox.py |
+|---|---|---|---|
+| search_subreddits | GET | `/subreddits/search` | search_subreddits.py |
+| index_subreddits | GET | `/r/{sub}/search` (per sub) | index_subreddits.py |
+| index_subreddits | GET | `/r/{sub}/comments/{id}` (per post) | index_subreddits.py |
