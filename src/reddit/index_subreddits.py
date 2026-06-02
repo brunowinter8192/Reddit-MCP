@@ -1,5 +1,4 @@
 # INFRASTRUCTURE
-import asyncio
 import logging
 import os
 import re
@@ -12,12 +11,10 @@ os.environ['REDDIT_HEADED'] = '1'  # headed required — headless blocks token_v
 import requests
 from mcp.types import TextContent
 
-# From client.py: OAuth read path (headed Chrome → token_v2 → oauth.reddit.com)
+# From client.py: OAuth read path with token cache
 from src.reddit.client import (
     OAUTH_BASE,
-    build_auth_headers,
-    get_authenticated_tab,
-    get_token_v2,
+    get_read_headers,
     keyword_fallback,
 )
 
@@ -39,8 +36,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
 
     t_index_start = time.time()
 
-    token = asyncio.run(_mint_token())
-    headers = build_auth_headers(token)
+    headers = get_read_headers()
 
     raw_posts = fetch_all_subs(query, subreddits, headers)
     existing_post_ids, existing_title_hashes = read_existing_state()
@@ -87,12 +83,6 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
 
 
 # FUNCTIONS
-
-# Mint OAuth Bearer token via headed Chrome browser session
-async def _mint_token() -> str:
-    tab = await get_authenticated_tab()
-    return await get_token_v2(tab)
-
 
 # Fetch top-5-by-relevance from each sub with keyword fallback; 1s sleep between calls; return raw post list
 def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:

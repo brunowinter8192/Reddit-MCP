@@ -1,22 +1,21 @@
-# MCP Tools
+# CLI Tools
 
 ## Status Quo (IST)
 
-`server.py` exposes 14 tools via FastMCP (`FastMCP("Reddit")`). Tool docstrings are one-sentence lean descriptions (detailed parameter docs live in SKILL.md). All sync tools return `list[TextContent]`. Write tools are `async` (require browser session). Tool parameters use `Literal` types for enum-like choices. Default limits are 25 for most listing tools, 50 for `get_post_comments`. The server is started via `mcp-start.sh` which manages venv setup and dependency sync via `.venv/.requirements.sha` diff.
+`cli.py` exposes 2 subcommands: `search_subreddits` and `index_subreddits`. No `server.py` exists — this is a pure CLI tool wrapped by `~/.local/bin/reddit-cli`. Both subcommands are sync (no async at the CLI layer — OAuth token acquisition is async internally but surfaced via `get_read_headers()` which calls `asyncio.run()` as needed).
 
 ## Evidenz
 
-No benchmarks run.
+14→2 tool reduction driven by: `www.reddit.com` IP-block (8 read tools dead), explicit user decision to remove write tools (4 tools), collapse to research pipe only.
 
 ## Recommendation (SOLL)
 
-Pending — needs evaluation.
+Keep — 2 tools is the correct scope for the drilldown research pipe. No pagination, no consolidation needed at current usage scale.
 
 ## Offene Fragen
 
-- Should pagination be added for tools that cap at MAX_LIMIT (e.g., `after` cursor parameter)?
-- Is 14 tools the right granularity, or should some listing tools be consolidated with a `feed_type` parameter?
+None.
 
 ## Quellen
 
-None yet.
+None.

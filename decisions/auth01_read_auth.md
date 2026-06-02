@@ -2,21 +2,20 @@
 
 ## Status Quo (IST)
 
-All read operations use a simple User-Agent header only — no API key, no OAuth. `auth.py` reads `REDDIT_USER_AGENT` from environment (default: `MCP-Reddit/1.0 (Read-Only)`) and returns it as a dict. The public Reddit JSON API (`www.reddit.com/*.json`) is used directly without authentication. `requests.get()` calls receive these headers via `get_headers()`.
+All read operations use OAuth Bearer auth (`Authorization: Bearer {token_v2}`). `www.reddit.com` is IP-blocked host-wide (403); the UA-only path is dead. `auth.py` deleted. `search_subreddits` and `index_subreddits` both call `get_read_headers()` from `client.py`, which returns cached Bearer headers (see `decisions/auth03_oauth_token.md` for cache design).
 
 ## Evidenz
 
-No benchmarks run.
+`www.reddit.com` 403 block observed in production — all public JSON endpoints unreachable without OAuth.
 
 ## Recommendation (SOLL)
 
-Pending — needs evaluation.
+Keep — OAuth Bearer via `get_read_headers()` is the correct production path. UA-only anonymous auth is not viable on this host. No further change needed.
 
 ## Offene Fragen
 
-- Does the default User-Agent string trigger rate limiting or CAPTCHAs under load?
-- Would registering a Reddit app (script OAuth) for reads increase rate limits beyond the anonymous tier?
+None — OAuth Bearer resolves both prior open questions (rate limiting, auth tier). Reddit's web session token operates at the logged-in tier.
 
 ## Quellen
 
-None yet.
+None.

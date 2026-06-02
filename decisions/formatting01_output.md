@@ -2,21 +2,26 @@
 
 ## Status Quo (IST)
 
-`formatting.py` provides three formatters: `format_posts()` (post listings), `format_comments()` (user comment listings), `format_messages()` (inbox). Timestamps are formatted as relative strings via `time_ago()` (m/h/d/mo/y ago). Post selftext previewed at 300 chars. Comment body previewed at 300 chars in `format_comments()` and 500 chars in `get_post_comments.py` (full body in focus mode). Message body previewed at 300 chars. `dedup_posts()` groups by (title.lower, author.lower) — keeps highest-scoring post, appends alternative subreddit names as "(also in: r/X)". All output is plain text, newline-separated.
+`formatting.py` provides `time_ago()` only — converts Unix timestamps to relative strings (m/h/d/mo/y ago). Used by `search_subreddits.py` `format_subreddits()` for subreddit creation dates.
+
+`format_subreddits()` lives in `search_subreddits.py` (not in `formatting.py`): formats subreddit name, title, subscribers, creation date, type, and description preview (300 chars). None-guards on `subscribers` and `created_utc` (`or 0`) protect against Reddit returning `null` for private/quarantine/u_-subs.
+
+`index_subreddits.py` has its own formatting (`build_markdown()`, `render_comments_md()`) — does not use `formatting.py`.
+
+All removed tools' formatters (`format_posts()`, `format_comments()`, `format_messages()`, `dedup_posts()`) are deleted.
 
 ## Evidenz
 
-Crosspost dedup research with real examples (same-author multi-sub posts): `dev/formatting/01_crosspost_research.md`. Decision: client-side title+author dedup in `format_posts()` over Reddit `/duplicates/` API (covers self-posts, no N+1 calls).
+None required — trimmed to match surviving code.
 
 ## Recommendation (SOLL)
 
-Pending — needs evaluation.
+Keep — `time_ago()` is the correct minimal shared utility. No further formatting changes needed.
 
 ## Offene Fragen
 
-- Are the truncation lengths (300/500 chars) sufficient for agent consumption, or do they lose important context?
-- Should output include a machine-parseable format option (e.g., JSON) for tool chaining?
+None.
 
 ## Quellen
 
-None yet.
+None.

@@ -1,43 +1,18 @@
 # INFRASTRUCTURE
+import asyncio
+import base64
+import json
+import logging
+import time
+from pathlib import Path
+
 from src.reddit.browser import get_browser_tab, ensure_logged_in
 
-OAUTH_BASE = "https://oauth.reddit.com"
-USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-API_BASE = "https://www.reddit.com"
-MAX_LIMIT = 100
-COMMENTS_MAX_LIMIT = 500
-INBOX_MAX_LIMIT = 100
-
-ALLOWED_SUBREDDITS = {
-    "machinelearning",
-    "artificial",
-    "localllama",
-    "langchain",
-    "webscraping",
-    "scrapy",
-    "selenium",
-    "playwright",
-    "learnmachinelearning",
-    "deeplearning",
-    "datascience",
-    "algotrading",
-    "quantfinance",
-    "rag",
-    "vectordatabase",
-    "postgresql",
-    "python",
-    "learnpython",
-    "django",
-    "fastapi",
-    "selfhosted",
-    "homelab",
-    "ollama",
-    "openai",
-    "claudeai",
-    "chatgpt",
-    "stablediffusion",
-    "claudecode",
-}
+OAUTH_BASE       = "https://oauth.reddit.com"
+USER_AGENT       = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+MAX_LIMIT        = 100
+TOKEN_CACHE_PATH = Path.home() / ".reddit-mcp" / "token_cache.json"
+TOKEN_MARGIN_S   = 300  # re-mint if fewer than 5 min remain
 
 
 # FUNCTIONS
@@ -64,6 +39,40 @@ def build_auth_headers(token: str) -> dict:
         "Authorization": f"Bearer {token}",
         "User-Agent": USER_AGENT,
     }
+
+
+# Return cached Bearer token, minting fresh via headed Chrome if expired or missing
+def get_read_token() -> str:
+    if TOKEN_CACHE_PATH.exists():
+        try:
+            data  = json.loads(TOKEN_CACHE_PATH.read_text())
+            token = data.get("token", "")
+            if token:
+                segment = token.split(".")[1]
+                segment += "=" * (-len(segment) % 4)
+                exp = json.loads(base64.b64decode(segment)).get("exp", 0)
+                if exp - time.time() > TOKEN_MARGIN_S:
+                    logging.info(f"client: token cache hit, exp in {int(exp - time.time())}s")
+                    return token
+                logging.info("client: cached token expired, minting fresh")
+        except Exception as exc:
+            logging.warning(f"client: cache read failed: {exc}, minting fresh")
+    token = asyncio.run(_mint_token())
+    TOKEN_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    TOKEN_CACHE_PATH.write_text(json.dumps({"token": token, "minted_at": time.time()}))
+    logging.info("client: token minted and cached")
+    return token
+
+
+# Return Bearer auth headers using cached token
+def get_read_headers() -> dict:
+    return build_auth_headers(get_read_token())
+
+
+# Mint token via headed Chrome browser session
+async def _mint_token() -> str:
+    tab = await get_authenticated_tab()
+    return await get_token_v2(tab)
 
 
 # Cap query at 3 keywords; retry with fewer on 0 results; return (results, kw_level=0 if empty)

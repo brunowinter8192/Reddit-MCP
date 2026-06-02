@@ -2,10 +2,6 @@
 
 ## Status Quo (IST)
 
-`get_post_comments_workflow` (`src/reddit/get_post_comments.py`) fetches post + comment tree from `www.reddit.com/r/{sub}/comments/{id}.json`. Comments are flattened recursively up to `DEPTH=5`. `MIN_SCORE=3` is hardcoded (not exposed as tool parameter). MAX_LIMIT=500, limit floor=25. Spam filtering is opt-in via `filter_spam` parameter — filters AutoModerator, [deleted], bot-suffixed authors, and distinguished comments. Comment body truncated at 500 chars in standard mode; no truncation in focus mode (`comment_id` specified). Focus mode also supports `context` parameter (up to 8 levels) for viewing a specific comment in context.
-
-**Implementation detail:** the workflow silently skips `kind:"more"` MoreComments stubs (`get_post_comments.py:130` — `if comment.get("kind") != "t1": continue`). For this Tool's UX (top-N readable comments) that's acceptable.
-
 **`index_subreddits` comments stage (implemented 2026-05-29):** per net-new post: `GET oauth.reddit.com/r/{sub}/comments/{post_id}` with `sort=top, limit=1000, raw_json=1` (no depth, Bearer auth), 1s sleep between posts. `walk_comments()` collects all `t1` at any depth (skips `more`-stubs). Top 10 by score selected depth-agnostically via `render_comments_md()`. Rendered as tree-grouped MD block (design-v3): depth-0 picks as `### u/author (score N)` threads; picked depth-1/2 replies nested under their parent via `parent_id` match with `↳`/`↳↳` prefixes and `####`/`#####` headings; picked replies whose parent is not in top-10 rendered in `## Standalone replies` section (with their own picked children also nested). No `/api/morechildren` calls. `build_markdown()` emits only `# title` + optional selftext + comments block — no metadata lines (post_id lives in filename). `read_existing_state()` parses post_id from filename stem split on `__`.
 
 **Per-post logging (drilldown production pass):** `fetch_post_comments_md()` logs `comments_fetched=N, top10=min(10,N)` at INFO after `collect_comments()`. `write_new_posts()` logs `md_bytes=B` per post at INFO after `build_markdown()`. Sink: `src/logs/reddit_mcp.log` (configured in `cli.py` `main()`).
@@ -37,8 +33,6 @@ Direkte `get_post_comments_workflow` CLI (Tool, kein RAG) bleibt unverändert �
 
 ## Offene Fragen
 
-- Is MIN_SCORE=3 the right threshold? Should it be lower for niche subreddits where scores are generally low?
-- Is DEPTH=5 sufficient for most threads, or does it miss important nested discussions?
 - (Comments-Integration in RAG) Content-Hash-Layer für Same-Content/Different-Title-Repost-Comments — deferred, beobachten ob in Production relevant
 - (Comments-Integration in RAG) Top-10-by-Score vs alternative Selection-Strategien (Score-Threshold, Engagement-Weighted, Recency-Mixed) — Production-Eval after first user data. **Empirical baseline now available:** per-post `comments_fetched`, `top10`, `md_bytes` land in `src/logs/reddit_mcp.log` — run analysis against log after accumulating production data to inform truncation and selection-strategy decisions.
 
