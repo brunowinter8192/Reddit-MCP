@@ -54,7 +54,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (325 LOC)
+### index_subreddits.py (324 LOC)
 
 **Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token acquisition.
 **Reads:** `oauth.reddit.com/r/{sub}/search` (cached Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/`.
