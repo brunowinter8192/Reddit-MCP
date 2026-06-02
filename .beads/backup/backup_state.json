@@ -1,13 +1,4 @@
 {
-  "last_dolt_commit": "rveg4rfb3b39skp76vlvl5jrga513g93",
-  "last_event_id": 0,
-  "timestamp": "2026-05-29T20:42:55.730371Z",
-  "counts": {
-    "issues": 34,
-    "events": 45,
-    "comments": 22,
-    "dependencies": 0,
-    "labels": 11,
-    "config": 11
-  }
+  "last_dolt_commit": "25c08uie9d9e0u6v5tion9bd8fdj7cg6",
+  "timestamp": "2026-06-02T01:45:48.061841Z"
 }

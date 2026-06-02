@@ -1,10 +1,10 @@
 {
-  "name": "reddit",
+  "name": "reddit-cli",
   "version": "1.1.0",
   "description": "Reddit research capability - search, browse, and interact with Reddit via CLI",
   "author": {
     "name": "Bruno Winter"
   },
   "keywords": ["reddit", "research", "cli", "social-media"],
-  "skills": ["./skills/reddit-search/"]
+  "skills": ["./skills/reddit-cli-search/"]
 }
