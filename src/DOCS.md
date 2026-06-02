@@ -4,7 +4,7 @@ Package root for the Reddit CLI domain. Contains the `reddit` domain package and
 
 ## Documentation Tree
 
-- [reddit/DOCS.md](reddit/DOCS.md) — Reddit API integration: read tools, write tools, auth, formatting
+- [reddit/DOCS.md](reddit/DOCS.md) — Reddit API: search_subreddits + index_subreddits, OAuth token cache, headless Chrome session
 
 ## __init__.py
 

@@ -3,7 +3,6 @@ import logging
 import requests
 from mcp.types import TextContent
 
-from src.reddit.formatting import time_ago
 # From client.py: OAuth base, limit cap, cached auth headers, keyword fallback
 from src.reddit.client import OAUTH_BASE, MAX_LIMIT, get_read_headers, keyword_fallback
 
@@ -52,22 +51,9 @@ def format_subreddits(raw_data: dict) -> str:
     if not subreddits:
         return "No subreddits found."
 
-    lines = [f"Found {len(subreddits)} subreddits:\n"]
-
+    lines = []
     for item in subreddits:
         s = item.get("data", {})
-        lines.append("---")
-        lines.append(f"Name: r/{s.get('display_name', 'N/A')}")
-        lines.append(f"Title: {s.get('title', 'N/A')}")
-        lines.append(f"Subscribers: {s.get('subscribers') or 0:,}")
-        lines.append(f"Created: {time_ago(s.get('created_utc') or 0)}")
-        nsfw = " [NSFW]" if s.get("over18") else ""
-        lines.append(f"Type: {s.get('subreddit_type', 'public')}{nsfw}")
-
-        description = s.get("public_description", "")
-        if description:
-            preview = description[:300] + "..." if len(description) > 300 else description
-            lines.append(f"Description: {preview}")
-        lines.append("")
+        lines.append(f"r/{s.get('display_name', 'N/A')} ({s.get('subscribers') or 0:,})")
 
     return "\n".join(lines)
