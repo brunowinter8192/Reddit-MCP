@@ -14,7 +14,7 @@ reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + c
 rag-cli search_hybrid "query" reddit-cli-posts              # 3. retrieve
 ```
 
-Run steps 1 → 2 → 3 in order. Skip step 1 when subreddits are already known.
+Run steps 1 → 2 → 3 in order. **Step 1 (`search_subreddits`) is MANDATORY — never skip it, not even when you think you already know the subreddits.** Picking subreddits from memory / training knowledge is NOT a valid basis: exact subreddit names vary subtly, and communities you'd judge as "less relevant" are frequently the most relevant for a specific query. Always discover live first, then pick 3-5 from the actual returned results.
 
 ## search_subreddits — discover communities
 
