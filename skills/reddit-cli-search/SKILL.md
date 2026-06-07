@@ -11,7 +11,7 @@ allowed-tools: Bash
 ```bash
 reddit-cli search_subreddits "topic"                    # 1. discover communities
 reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + comments (background, ~90s)
-rag-cli search_hybrid "query" reddit_posts              # 3. retrieve
+rag-cli search_hybrid "query" reddit-cli-posts              # 3. retrieve
 ```
 
 Run steps 1 → 2 → 3 in order. Skip step 1 when subreddits are already known.
@@ -36,7 +36,7 @@ Returns subreddit names, subscriber counts, and descriptions. Pick 3-5 communiti
 reddit-cli index_subreddits "claude code workflow" ClaudeAI ClaudeCode python
 ```
 
-Fetches the most relevant posts from each subreddit plus their top comments, writes them to the persistent `reddit_posts` collection. **Run in the background — takes ~75-100s.**
+Fetches the most relevant posts from each subreddit plus their top comments, writes them to the persistent `reddit-cli-posts` collection. **Run in the background — takes ~75-100s.**
 
 | arg | type | required | description |
 |---|---|---|---|
@@ -51,7 +51,7 @@ The collection is persistent and grows across runs. Re-running after a new query
 After indexing completes:
 
 ```bash
-rag-cli search_hybrid "claude code workflow tips" reddit_posts
+rag-cli search_hybrid "claude code workflow tips" reddit-cli-posts
 ```
 
 Runs hybrid vector + keyword search over all indexed posts and comments. Use the same or closely related terms as the indexing query.

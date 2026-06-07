@@ -15,10 +15,10 @@ from src.reddit.client import (
     keyword_fallback,
 )
 
-RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG")
-RAG_PYTHON  = RAG_ROOT / "venv" / "bin" / "python"
+RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/rag-cli")
 RAG_CLI     = Path.home() / ".local" / "bin" / "rag-cli"
-RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / "reddit_posts"
+COLLECTION  = "reddit-cli-posts"
+RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 LIMIT       = 5
 
 
@@ -290,19 +290,18 @@ def write_new_posts(posts: list[dict]) -> None:
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 
-# Run workflow.py index-dir (incremental — no --force); return new chunk count from stdout
+# Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout
 def run_index() -> int:
     result = subprocess.run(
-        [str(RAG_PYTHON), "workflow.py", "index-dir",
-         "--input", "data/documents/reddit_posts"],
-        capture_output=True, text=True, cwd=str(RAG_ROOT),
+        [str(RAG_CLI), "index", "--collection", COLLECTION],
+        capture_output=True, text=True,
     )
     if result.returncode != 0:
-        logging.warning(f"index_subreddits: workflow.py non-zero exit: {result.stderr[:300]}")
+        logging.warning(f"index_subreddits: rag-cli index non-zero exit: {result.stderr[:300]}")
     return parse_chunk_count(result.stdout)
 
 
-# Parse chunk count from workflow.py index-dir stdout
+# Parse chunk count from rag-cli index stdout (Done: N files indexed (M chunks))
 def parse_chunk_count(stdout: str) -> int:
     m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
     return int(m.group(1)) if m else 0
@@ -316,7 +315,7 @@ def get_collection_stats() -> tuple[int, int]:
             [str(RAG_CLI), "list_collections"],
             capture_output=True, text=True, cwd=str(RAG_ROOT),
         )
-        m = re.search(r"reddit_posts\s*\((\d+) chunks\)", result.stdout)
+        m = re.search(rf"{re.escape(COLLECTION)}\s*\((\d+) chunks\)", result.stdout)
         total_chunks = int(m.group(1)) if m else 0
     except Exception as exc:
         logging.warning(f"index_subreddits: rag-cli list_collections failed: {exc}")
