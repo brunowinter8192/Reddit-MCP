@@ -38,6 +38,8 @@ reddit-cli index_subreddits "claude code workflow" ClaudeAI ClaudeCode python
 
 Fetches the most relevant posts from each subreddit plus their top comments, writes them to the persistent `reddit-cli-posts` collection. **Run in the background — takes ~75-100s.**
 
+**Do NOT set a separate `sleep` timer to wait for it.** The background command emits its own completion notification when it finishes — that notification IS the signal to read the result. Stacking a `sleep N` poll-timer on top is redundant (the command already announces completion) and produces confusing duplicate notifications. Just dispatch in the background and wait for the command's own done-signal.
+
 | arg | type | required | description |
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
