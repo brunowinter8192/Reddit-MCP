@@ -29,8 +29,6 @@ Details zur Iteration v1→v2→v3 des MD-Formats und zum Pragmatik-Pivot: `deci
 
 Pending — Pragma-Pick für Comments-Integration in `index_subreddits` ist designtechnisch crystallisiert (OldThemes-Referenz oben) aber noch nicht Production-Code. SOLL crystallisiert erst wenn (a) der Production-Code shipped ist AND (b) empirische Eval mit echten Production-Daten zeigt ob Top-10-by-Score / Depth-3-Cap / Tree-Grouping das richtige Setup ist.
 
-Direkte `get_post_comments_workflow` CLI (Tool, kein RAG) bleibt unverändert — `DEPTH=5, MIN_SCORE=3` sind etablierte UX-Konvention, kein Refactor-Druck.
-
 ## Offene Fragen
 
 - (Comments-Integration in RAG) Content-Hash-Layer für Same-Content/Different-Title-Repost-Comments — deferred, beobachten ob in Production relevant

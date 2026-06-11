@@ -8,16 +8,16 @@ Three empirical questions about the Reddit comments API, to inform a comment-ind
 2. **Comment volume per post** — How many comments are fetched in the initial call vs hidden behind more-stubs vs reported by the post's `num_comments` field? Distribution across 35 test posts.
 3. **Structural representation** — How is threading represented in the JSON? What fields are available per comment? What signals depth/parent relationship?
 
-Production code status quo: `src/reddit/get_post_comments.py` silently skips `kind:"more"` stubs (`if comment.get("kind") != "t1": continue`). No expansion calls are made in production.
+Production code status quo: comment fetching now lives in `index_subreddits.py` (`fetch_post_comments_md()` -> `walk_comments()`), which skips `kind:"more"` stubs (`if item.get("kind") != "t1": continue`). No expansion calls are made in production. The original `get_post_comments.py` tool was removed in the 14->2 reduction. See `decisions/retrieval02_comment_tree.md`.
 
 ## Investigation
 
 ### Code Analysis
 
-`src/reddit/get_post_comments.py` read directly:
+`get_post_comments.py` (then-production comments tool, since removed in the 14->2 reduction — comment logic now in `index_subreddits.py`) read directly during this investigation:
 
 - URL: `{API_BASE}/r/{subreddit}/comments/{post_id}.json` where `API_BASE = "https://www.reddit.com"` (from `src/reddit/client.py`)
-- Production params: `DEPTH=5`, `MIN_SCORE=3`, limit floor=25, `COMMENTS_MAX_LIMIT=500`
+- Then-production params (of the removed tool): `DEPTH=5`, `MIN_SCORE=3`, limit floor=25, `COMMENTS_MAX_LIMIT=500`
 - Response shape: `raw_data[0]` = post listing, `raw_data[1]` = comments listing at `["data"]["children"]`
 - `kind == "t1"` → real comment; `data.replies` is a dict if has replies, `""` if leaf
 - `kind == "more"` → MoreComments stub — production skips entirely, stubs are invisible to callers

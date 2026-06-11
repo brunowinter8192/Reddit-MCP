@@ -29,7 +29,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | **Discovery** | `oauth.reddit.com/subreddits/search` (keyword_fallback, 3-kw cap) | limit floor=5, MAX_LIMIT=100 |
 | **Post Search** | `oauth.reddit.com/r/{sub}/search` per sub (keyword_fallback, per-sub independent) | limit=5, sort=relevance, t=all |
 | **Comments** | `oauth.reddit.com/r/{sub}/comments/{id}` per post (top-10 by score, tree-grouped MD) | sort=top, limit=1000 |
-| **Formatting** | `time_ago()` in `formatting.py`; `format_subreddits()` in `search_subreddits.py`; `build_markdown()` + `render_comments_md()` in `index_subreddits.py` | subreddit description≤300 chars |
+| **Formatting** | `format_subreddits()` in `search_subreddits.py`; `build_markdown()` + `render_comments_md()` in `index_subreddits.py` (no metadata/timestamps, design-v3) | subreddit description≤300 chars |
 | **CLI** | argparse, 2 subcommands | wrapped by `~/.local/bin/reddit-cli` |
 
 ## Key Files
@@ -39,7 +39,6 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | `cli.py` | Entry point (2 subcommands) |
 | `src/reddit/browser.py` | Chrome session (token mint only) |
 | `src/reddit/client.py` | Cached OAuth token, shared constants, keyword_fallback |
-| `src/reddit/formatting.py` | time_ago() |
 | `src/reddit/search_subreddits.py` | Discovery |
 | `src/reddit/index_subreddits.py` | Post+comment indexing |
 
@@ -57,7 +56,6 @@ Reddit/
 │   ├── discovery01_search_subreddits.md
 │   ├── retrieval01_post_search.md
 │   ├── retrieval02_comment_tree.md
-│   ├── formatting01_output.md
 │   └── delivery01_mcp_tools.md
 ├── skills/                         → Plugin skill definitions (Claude Code convention)
 │   └── reddit-search/
@@ -72,4 +70,4 @@ Reddit/
 
 ## Dev Research
 
-- `dev/formatting/01_crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title+author dedup in `format_posts()` over Reddit's `/duplicates/` endpoint
+- `dev/formatting/01_crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title-hash dedup in `dedup_f4a()` (`index_subreddits.py`) over Reddit's `/duplicates/` endpoint
