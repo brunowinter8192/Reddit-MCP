@@ -29,7 +29,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | **Discovery** | `oauth.reddit.com/subreddits/search` (keyword_fallback, 3-kw cap) | limit floor=5, MAX_LIMIT=100 |
 | **Post Search** | `oauth.reddit.com/r/{sub}/search` per sub (keyword_fallback, per-sub independent) | limit=5, sort=relevance, t=all |
 | **Comments** | `oauth.reddit.com/r/{sub}/comments/{id}` per post (top-10 by score, tree-grouped MD) | sort=top, limit=1000 |
-| **Formatting** | `format_subreddits()` in `search_subreddits.py`; `build_markdown()` + `render_comments_md()` in `index_subreddits.py` (no metadata/timestamps, design-v3) | subreddit description≤300 chars |
+| **Formatting** | `format_subreddits()` in `search_subreddits.py`; `build_markdown()` + `render_comments_md()` in `render_posts.py` (no metadata/timestamps, design-v3) | subreddit description≤300 chars |
 | **CLI** | argparse, 2 subcommands | wrapped by `~/.local/bin/reddit-cli` |
 
 ## Key Files
@@ -39,8 +39,10 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | `cli.py` | Entry point (2 subcommands) |
 | `src/reddit/browser.py` | Chrome session (token mint only) |
 | `src/reddit/client.py` | Cached OAuth token, shared constants, keyword_fallback |
+| `src/reddit/fetch_posts.py` | Post+comment network I/O |
+| `src/reddit/index_subreddits.py` | Indexing orchestrator + dedup + collection |
+| `src/reddit/render_posts.py` | MD rendering (pure, no I/O) |
 | `src/reddit/search_subreddits.py` | Discovery |
-| `src/reddit/index_subreddits.py` | Post+comment indexing |
 
 ## Project Structure
 
