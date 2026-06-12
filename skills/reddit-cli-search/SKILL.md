@@ -10,11 +10,11 @@ allowed-tools: Bash
 
 ```bash
 reddit-cli search_subreddits "topic"                    # 1. discover communities
-reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + comments (background, ~90s)
+reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + comments
 rag-cli search_hybrid "query" reddit-cli-posts              # 3. retrieve
 ```
 
-Run steps 1 → 2 → 3 in order. **Step 1 (`search_subreddits`) is MANDATORY — never skip it, not even when you think you already know the subreddits.** Picking subreddits from memory / training knowledge is NOT a valid basis: exact subreddit names vary subtly, and communities you'd judge as "less relevant" are frequently the most relevant for a specific query. Always discover live first, then pick 3-5 from the actual returned results.
+Run steps 1 → 2 → 3 in order. **Step 1 (`search_subreddits`) is MANDATORY — never skip it, not even when you think you already know the subreddits.** Always discover live first, then pick 3-5 from the actual returned results.
 
 ## search_subreddits — discover communities
 
@@ -36,17 +36,13 @@ Returns subreddit names, subscriber counts, and descriptions. Pick 3-5 communiti
 reddit-cli index_subreddits "claude code workflow" ClaudeAI ClaudeCode python
 ```
 
-Fetches the most relevant posts from each subreddit plus their top comments, writes them to the persistent `reddit-cli-posts` collection. **Run in the background — takes ~75-100s.**
-
-**Do NOT set a separate `sleep` timer to wait for it.** The background command emits its own completion notification when it finishes — that notification IS the signal to read the result. Stacking a `sleep N` poll-timer on top is redundant (the command already announces completion) and produces confusing duplicate notifications. Just dispatch in the background and wait for the command's own done-signal.
+Fetches the most relevant posts from each subreddit plus their top comments, writes them to the `reddit-cli-posts` collection.
 
 | arg | type | required | description |
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
 | subreddits | list | yes | One or more subreddit names without r/ prefix |
 | --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
-
-The collection is persistent and grows across runs. Re-running after a new query adds only posts not already in the collection.
 
 ## Retrieve — rag-cli search_hybrid
 
