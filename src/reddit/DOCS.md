@@ -17,7 +17,7 @@ from src.reddit.<module> import <name>_workflow
 `cli.py` → `search_subreddits_workflow(query, …)` → `keyword_fallback()` → `fetch_subreddit_search()` → `get_read_headers()` (client.py, cached token) → `oauth.reddit.com/subreddits/search` → `format_subreddits()` → `list[TextContent]`
 
 **index_subreddits:**
-`cli.py` → `index_subreddits_workflow(query, subs, …)` → `get_read_headers()` (client.py, cached token) → per-sub `fetch_sub_posts()` with `keyword_fallback()` → dedup → `fetch_all_comments()` → `write_new_posts()` → `run_index()` → `list[TextContent]`
+`cli.py` → `index_subreddits_workflow(query, subs, …)` → `get_read_headers()` (client.py, cached token) → `fetch_all_subs()` with per-sub `keyword_fallback()` (fetch_posts.py) → dedup → `fetch_all_comments()` (fetch_posts.py) → `write_new_posts()` → `run_index()` → `list[TextContent]`
 
 ## Modules
 
@@ -39,21 +39,41 @@ from src.reddit.<module> import <name>_workflow
 **Purpose:** Shared constants, cached OAuth token, and query helpers. Provides `OAUTH_BASE`, `MAX_LIMIT` to workflow modules; provides `get_read_token()`, `get_read_headers()` (disk-cached Bearer, JWT exp check, 300s margin), `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()`, `keyword_fallback()`.
 **Reads:** `~/.reddit-mcp/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
 **Writes:** `~/.reddit-mcp/token_cache.json` on fresh mint.
-**Called by:** `search_subreddits.py`, `index_subreddits.py`
+**Called by:** `search_subreddits.py`, `index_subreddits.py`, `fetch_posts.py`
 **Calls out:** none (stdlib only; browser.py is an internal dependency)
 
 ---
 
-### index_subreddits.py (324 LOC)
+### fetch_posts.py (104 LOC)
 
-**Purpose:** Fan-out post search across N subreddits with per-sub keyword fallback → cross-batch dedup (post_id from filename + title-hash) + intra-batch F4A → fetch top-10 comments per net-new post → write MDs (title + selftext + tree-grouped comments, no metadata lines) → incremental RAG index. `--skip-index` skips the RAG step. Empty query guard returns error before token acquisition.
-**Reads:** `oauth.reddit.com/r/{sub}/search` (cached Bearer, 1 call/sub, with keyword_fallback retry); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep); existing `*.md` filenames in `RAG/data/documents/reddit_posts/`.
-**Writes:** new `*.md` files to `RAG/data/documents/reddit_posts/`; invokes `workflow.py index-dir` subprocess (unless `--skip-index`); logs per-sub (`keyword_level`, `posts_found`) and per-post (`comments_fetched`, `top10`, `md_bytes`) to `src/logs/reddit_mcp.log`.
-**Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`, `subprocess`, `pydoll` (via `client.py` on token cache miss)
+**Purpose:** OAuth network I/O for post and comment fetching. `fetch_all_subs()` fans out across subreddits with `keyword_fallback()`. `fetch_sub_posts()` hits `oauth.reddit.com/r/{sub}/search`. `fetch_all_comments()` + `fetch_post_comments_md()` fetch and render comment trees per post. `collect_comments()` + `walk_comments()` extract the flat `t1` list from the raw API response. Both `except` blocks narrow to `requests.exceptions.RequestException` — structural bugs (e.g. `KeyError` on changed response shape) fly; transport/HTTP/JSON-decode failures degrade gracefully (logged + return empty).
+**Reads:** `oauth.reddit.com/r/{sub}/search` (1 call/sub, 1s sleep between subs); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep between posts).
+**Writes:** nothing (returns data to caller).
+**Called by:** `index_subreddits.py`
+**Calls out:** `requests`
 
 **Gotchas:**
 - `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
+
+---
+
+### index_subreddits.py (193 LOC)
+
+**Purpose:** Pipeline orchestrator + collection-side logic. `index_subreddits_workflow` coordinates: fetch (via `fetch_posts.py`) → cross-batch dedup (`read_existing_state()` + `filter_against_existing()`) → intra-batch F4A (`dedup_f4a()`) → comment fetch (via `fetch_posts.py`) → write MDs (`write_new_posts()`, renders via `render_posts.py`) → optional RAG index (`run_index()` + `get_collection_stats()`). `build_summary()` is a pure string builder; `run_index()` + `get_collection_stats()` are called in the orchestrator's non-skip branch and passed as arguments. Empty query guard returns error before token acquisition.
+**Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state via `read_existing_state()`).
+**Writes:** new `*.md` files to `RAG/data/documents/reddit-cli-posts/`; invokes `rag-cli index` subprocess (unless `--skip-index`); logs `md_bytes` per post and batch write count to `src/logs/reddit_mcp.log`.
+**Called by:** `cli.py`
+**Calls out:** `mcp.types`, `subprocess`, `pydoll` (via `client.py` on token cache miss)
+
+---
+
+### render_posts.py (60 LOC)
+
+**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` selects top-10 comments by score from the flat list returned by `fetch_posts.py`, groups into depth-0 threads with nested replies (design-v3 tree-grouped format). `build_markdown()` assembles the final per-post MD: `# title` + optional selftext + comments block; no metadata lines (post_id lives in filename).
+**Reads:** nothing.
+**Writes:** nothing (returns strings).
+**Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`)
+**Calls out:** none
 
 ---
 
@@ -77,5 +97,5 @@ from src.reddit.<module> import <name>_workflow
 | CLI Command | HTTP Method | Endpoint | Module |
 |---|---|---|---|
 | search_subreddits | GET | `/subreddits/search` | search_subreddits.py |
-| index_subreddits | GET | `/r/{sub}/search` (per sub) | index_subreddits.py |
-| index_subreddits | GET | `/r/{sub}/comments/{id}` (per post) | index_subreddits.py |
+| index_subreddits | GET | `/r/{sub}/search` (per sub) | fetch_posts.py |
+| index_subreddits | GET | `/r/{sub}/comments/{id}` (per post) | fetch_posts.py |

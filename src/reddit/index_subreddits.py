@@ -5,21 +5,21 @@ import subprocess
 import time
 from pathlib import Path
 
-import requests
 from mcp.types import TextContent
 
 # From client.py: OAuth read path with token cache
-from src.reddit.client import (
-    OAUTH_BASE,
-    get_read_headers,
-    keyword_fallback,
-)
+from src.reddit.client import get_read_headers
+
+# From fetch_posts.py: network I/O — fan-out fetch and comment fetching
+from src.reddit.fetch_posts import fetch_all_comments, fetch_all_subs
+
+# From render_posts.py: pure MD rendering for posts
+from src.reddit.render_posts import build_markdown
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/rag-cli")
 RAG_CLI     = Path.home() / ".local" / "bin" / "rag-cli"
 COLLECTION  = "reddit-cli-posts"
 RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
-LIMIT       = 5
 
 
 # ORCHESTRATOR
@@ -45,75 +45,15 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     write_new_posts(new_posts)
 
     index_duration = round(time.time() - t_index_start, 1)
-    skipped_total = id_drops + hash_drops
-
-    if skip_index:
-        summary = (
-            f"Wrote {len(new_posts)} new post MDs "
-            f"({len(raw_posts) - len(new_posts)} skipped: "
-            f"{id_drops} post_id duplicates, "
-            f"{hash_drops} title-hash duplicates; "
-            f"{f4a_drops} intra-batch F4A crossposts). "
-            f"Indexing skipped (--skip-index).\n\n"
-            f"Run details:\n"
-            f"- Query: {query}\n"
-            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-            f"- Duration: {index_duration}s"
-        )
-    else:
+    new_chunks, total_mds, total_chunks = 0, 0, 0
+    if not skip_index:
         new_chunks = run_index()
         total_mds, total_chunks = get_collection_stats()
-        summary = (
-            f"Indexed {len(new_posts)} new posts "
-            f"({len(raw_posts) - len(new_posts)} skipped: "
-            f"{id_drops} post_id duplicates, "
-            f"{hash_drops} title-hash duplicates against prior collection; "
-            f"{f4a_drops} intra-batch F4A crossposts).\n"
-            f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
-            f"Run details:\n"
-            f"- Query: {query}\n"
-            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-            f"- Indexing duration: {index_duration}s\n"
-            f"- New chunks added this run: {new_chunks}"
-        )
+    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks)
     return [TextContent(type="text", text=summary)]
 
 
 # FUNCTIONS
-
-# Fetch top-5-by-relevance from each sub with keyword fallback; 1s sleep between calls; return raw post list
-def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:
-    seen: dict[str, dict] = {}
-    for sub in subreddits:
-        def _fetch(kw_query: str, _sub=sub) -> list:
-            return fetch_sub_posts(_sub, kw_query, headers)
-        raw, kw_level = keyword_fallback(query, _fetch)
-        for post in raw:
-            pid = post.get("id", "")
-            if pid and pid not in seen:
-                selftext = str(post.get("selftext") or "")
-                if selftext in ("[removed]", "[deleted]"):
-                    selftext = ""
-                post["selftext"] = selftext
-                seen[pid] = post
-        logging.info(f"index_subreddits: r/{sub}: keyword_level={kw_level}, posts_found={len(raw)}, unique_so_far={len(seen)}")
-        time.sleep(1)
-    return list(seen.values())
-
-
-# Fetch /r/<sub>/search sort=relevance limit=5 via OAuth; return raw child data list
-def fetch_sub_posts(sub: str, query: str, headers: dict) -> list[dict]:
-    url    = f"{OAUTH_BASE}/r/{sub}/search"
-    params = {"q": query, "sort": "relevance", "t": "all",
-              "limit": LIMIT, "restrict_sr": "true", "type": "link", "raw_json": 1}
-    try:
-        resp = requests.get(url, headers=headers, params=params, timeout=15)
-        resp.raise_for_status()
-        return [child["data"] for child in resp.json()["data"]["children"]]
-    except Exception as exc:
-        logging.warning(f"index_subreddits: r/{sub} fetch failed: {exc}")
-        return []
-
 
 # Glob existing MDs; parse post_id from filename, title-hash from # heading; return two frozen sets
 def read_existing_state() -> tuple[set[str], set[int]]:
@@ -166,119 +106,6 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Fetch top comments for each post; attach _comments_md; 1s sleep between calls
-def fetch_all_comments(posts: list[dict], headers: dict) -> list[dict]:
-    result = []
-    for i, post in enumerate(posts):
-        sub     = post.get("subreddit", "")
-        post_id = post.get("id", "")
-        comments_md = fetch_post_comments_md(sub, post_id, headers)
-        result.append({**post, "_comments_md": comments_md})
-        if i < len(posts) - 1:
-            time.sleep(1)
-    return result
-
-
-# Fetch comment tree for one post via OAuth; return rendered MD block or ""
-def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
-    url    = f"{OAUTH_BASE}/r/{sub}/comments/{post_id}"
-    params = {"sort": "top", "limit": 1000, "raw_json": 1}
-    try:
-        resp = requests.get(url, headers=headers, params=params, timeout=30)
-        resp.raise_for_status()
-        comments = collect_comments(resp.json())
-        logging.info(f"index_subreddits: r/{sub}/{post_id}: comments_fetched={len(comments)}, top10={min(10, len(comments))}")
-        return render_comments_md(comments)
-    except Exception as exc:
-        logging.warning(f"index_subreddits: r/{sub}/{post_id} comments failed: {exc}")
-        return ""
-
-
-# Extract flat comment list from raw two-element API response
-def collect_comments(raw_data: list) -> list[dict]:
-    children = raw_data[1].get("data", {}).get("children", [])
-    return walk_comments(children)
-
-
-# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body)
-def walk_comments(children: list) -> list[dict]:
-    result = []
-    for item in children:
-        if item.get("kind") != "t1":
-            continue
-        data = item.get("data", {})
-        result.append({
-            "id":        data.get("id", ""),
-            "parent_id": data.get("parent_id", ""),
-            "depth":     data.get("depth", 0),
-            "score":     data.get("score", 0),
-            "author":    data.get("author", "[deleted]"),
-            "body":      data.get("body", ""),
-        })
-        replies = data.get("replies")
-        if replies and isinstance(replies, dict):
-            result.extend(walk_comments(replies.get("data", {}).get("children", [])))
-    return result
-
-
-# Render top-10-by-score comments as tree-grouped MD block (design-v3)
-def render_comments_md(comments: list[dict]) -> str:
-    if not comments:
-        return ""
-
-    top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
-    top10_fullids = {f"t1_{c['id']}" for c in top10}
-
-    depth0_picks = sorted(
-        [c for c in top10 if c["depth"] == 0],
-        key=lambda c: c["score"], reverse=True,
-    )
-    children_of: dict[str, list[dict]] = {}
-    orphans: list[dict] = []
-    for c in top10:
-        if c["depth"] == 0:
-            continue
-        if c["parent_id"] in top10_fullids:
-            children_of.setdefault(c["parent_id"], []).append(c)
-        else:
-            orphans.append(c)
-
-    lines: list[str] = ["## Top Comments (10 score-sorted, tree-grouped)", ""]
-
-    def render_node(c: dict, level: int) -> None:
-        heading = "#" * (3 + min(level, 2))
-        prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
-        lines.append(f"{heading} {prefix}u/{c['author']} (score {c['score']})")
-        lines.append("")
-        lines.append(c["body"].strip())
-        lines.append("")
-        fullid = f"t1_{c['id']}"
-        for child in sorted(children_of.get(fullid, []), key=lambda x: x["score"], reverse=True):
-            render_node(child, level + 1)
-
-    for c in depth0_picks:
-        render_node(c, 0)
-
-    if orphans:
-        lines += ["---", "", "## Standalone replies (parent not in top 10)", ""]
-        for c in sorted(orphans, key=lambda x: x["score"], reverse=True):
-            render_node(c, c["depth"])
-
-    return "\n".join(lines)
-
-
-# Render one post dict as Markdown — title + selftext + comments block (design-v3: no metadata)
-def build_markdown(post: dict) -> str:
-    lines = [f"# {post.get('title', '')}"]
-    selftext = str(post.get("selftext", "")).strip()
-    if selftext:
-        lines += ["", "---", "", selftext]
-    comments_md = post.get("_comments_md", "")
-    if comments_md:
-        lines += ["", "---", "", comments_md]
-    return "\n".join(lines)
-
-
 # Write per-post MDs directly into RAG_DOC_DIR; log MD byte-size per post
 def write_new_posts(posts: list[dict]) -> None:
     for post in posts:
@@ -288,6 +115,49 @@ def write_new_posts(posts: list[dict]) -> None:
         logging.info(f"index_subreddits: r/{sub}/{pid}: md_bytes={len(md.encode('utf-8'))}")
         (RAG_DOC_DIR / f"{sub}__{pid}.md").write_text(md, encoding="utf-8")
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
+
+
+# Pure string builder for run summary; no I/O or side effects
+def build_summary(
+    new_posts: list[dict],
+    raw_posts: list[dict],
+    id_drops: int,
+    hash_drops: int,
+    f4a_drops: int,
+    index_duration: float,
+    skip_index: bool,
+    query: str,
+    subreddits: list[str],
+    new_chunks: int = 0,
+    total_mds: int = 0,
+    total_chunks: int = 0,
+) -> str:
+    if skip_index:
+        return (
+            f"Wrote {len(new_posts)} new post MDs "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates; "
+            f"{f4a_drops} intra-batch F4A crossposts). "
+            f"Indexing skipped (--skip-index).\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Duration: {index_duration}s"
+        )
+    return (
+        f"Indexed {len(new_posts)} new posts "
+        f"({len(raw_posts) - len(new_posts)} skipped: "
+        f"{id_drops} post_id duplicates, "
+        f"{hash_drops} title-hash duplicates against prior collection; "
+        f"{f4a_drops} intra-batch F4A crossposts).\n"
+        f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
+        f"Run details:\n"
+        f"- Query: {query}\n"
+        f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+        f"- Indexing duration: {index_duration}s\n"
+        f"- New chunks added this run: {new_chunks}"
+    )
 
 
 # Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout
