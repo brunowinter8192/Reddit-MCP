@@ -20,7 +20,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 | Component | Implementation | Config |
 |-----------|---------------|--------|
-| **Browser Session** | pydoll Chrome — headed only, used only when token cache is missing or expired | `~/.reddit-mcp/session/`, `REDDIT_HEADED=1` env (set at module load in `index_subreddits.py`) |
+| **Browser Session** | pydoll Chrome — token mint only (when token cache is missing or expired); headless by default | `~/.reddit-mcp/session/`, `REDDIT_HEADED` env (read by `browser.py`; when set, forces a headed window for manual login — default is `--headless=new`) |
 
 ### Pipe
 
