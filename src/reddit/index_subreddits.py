@@ -45,7 +45,11 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     write_new_posts(new_posts)
 
     index_duration = round(time.time() - t_index_start, 1)
-    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits)
+    new_chunks, total_mds, total_chunks = 0, 0, 0
+    if not skip_index:
+        new_chunks = run_index()
+        total_mds, total_chunks = get_collection_stats()
+    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks)
     return [TextContent(type="text", text=summary)]
 
 
@@ -113,7 +117,7 @@ def write_new_posts(posts: list[dict]) -> None:
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 
-# Build run-summary string; calls run_index + get_collection_stats in the non-skip branch
+# Pure string builder for run summary; no I/O or side effects
 def build_summary(
     new_posts: list[dict],
     raw_posts: list[dict],
@@ -124,6 +128,9 @@ def build_summary(
     skip_index: bool,
     query: str,
     subreddits: list[str],
+    new_chunks: int = 0,
+    total_mds: int = 0,
+    total_chunks: int = 0,
 ) -> str:
     if skip_index:
         return (
@@ -138,8 +145,6 @@ def build_summary(
             f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
             f"- Duration: {index_duration}s"
         )
-    new_chunks = run_index()
-    total_mds, total_chunks = get_collection_stats()
     return (
         f"Indexed {len(new_posts)} new posts "
         f"({len(raw_posts) - len(new_posts)} skipped: "
