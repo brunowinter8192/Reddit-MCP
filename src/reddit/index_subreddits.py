@@ -45,37 +45,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     write_new_posts(new_posts)
 
     index_duration = round(time.time() - t_index_start, 1)
-    skipped_total = id_drops + hash_drops
-
-    if skip_index:
-        summary = (
-            f"Wrote {len(new_posts)} new post MDs "
-            f"({len(raw_posts) - len(new_posts)} skipped: "
-            f"{id_drops} post_id duplicates, "
-            f"{hash_drops} title-hash duplicates; "
-            f"{f4a_drops} intra-batch F4A crossposts). "
-            f"Indexing skipped (--skip-index).\n\n"
-            f"Run details:\n"
-            f"- Query: {query}\n"
-            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-            f"- Duration: {index_duration}s"
-        )
-    else:
-        new_chunks = run_index()
-        total_mds, total_chunks = get_collection_stats()
-        summary = (
-            f"Indexed {len(new_posts)} new posts "
-            f"({len(raw_posts) - len(new_posts)} skipped: "
-            f"{id_drops} post_id duplicates, "
-            f"{hash_drops} title-hash duplicates against prior collection; "
-            f"{f4a_drops} intra-batch F4A crossposts).\n"
-            f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
-            f"Run details:\n"
-            f"- Query: {query}\n"
-            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-            f"- Indexing duration: {index_duration}s\n"
-            f"- New chunks added this run: {new_chunks}"
-        )
+    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits)
     return [TextContent(type="text", text=summary)]
 
 
@@ -141,6 +111,48 @@ def write_new_posts(posts: list[dict]) -> None:
         logging.info(f"index_subreddits: r/{sub}/{pid}: md_bytes={len(md.encode('utf-8'))}")
         (RAG_DOC_DIR / f"{sub}__{pid}.md").write_text(md, encoding="utf-8")
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
+
+
+# Build run-summary string; calls run_index + get_collection_stats in the non-skip branch
+def build_summary(
+    new_posts: list[dict],
+    raw_posts: list[dict],
+    id_drops: int,
+    hash_drops: int,
+    f4a_drops: int,
+    index_duration: float,
+    skip_index: bool,
+    query: str,
+    subreddits: list[str],
+) -> str:
+    if skip_index:
+        return (
+            f"Wrote {len(new_posts)} new post MDs "
+            f"({len(raw_posts) - len(new_posts)} skipped: "
+            f"{id_drops} post_id duplicates, "
+            f"{hash_drops} title-hash duplicates; "
+            f"{f4a_drops} intra-batch F4A crossposts). "
+            f"Indexing skipped (--skip-index).\n\n"
+            f"Run details:\n"
+            f"- Query: {query}\n"
+            f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Duration: {index_duration}s"
+        )
+    new_chunks = run_index()
+    total_mds, total_chunks = get_collection_stats()
+    return (
+        f"Indexed {len(new_posts)} new posts "
+        f"({len(raw_posts) - len(new_posts)} skipped: "
+        f"{id_drops} post_id duplicates, "
+        f"{hash_drops} title-hash duplicates against prior collection; "
+        f"{f4a_drops} intra-batch F4A crossposts).\n"
+        f"Collection now: {total_mds} MDs, {total_chunks} chunks total.\n\n"
+        f"Run details:\n"
+        f"- Query: {query}\n"
+        f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+        f"- Indexing duration: {index_duration}s\n"
+        f"- New chunks added this run: {new_chunks}"
+    )
 
 
 # Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout
