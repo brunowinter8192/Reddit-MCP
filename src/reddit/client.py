@@ -6,7 +6,7 @@ import logging
 import time
 from pathlib import Path
 
-from src.reddit.browser import get_browser_tab, ensure_logged_in
+from src.reddit.browser import get_browser_tab, ensure_logged_in, close_browser
 
 OAUTH_BASE       = "https://oauth.reddit.com"
 USER_AGENT       = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
@@ -71,8 +71,11 @@ def get_read_headers() -> dict:
 
 # Mint token via headed Chrome browser session
 async def _mint_token() -> str:
-    tab = await get_authenticated_tab()
-    return await get_token_v2(tab)
+    try:
+        tab = await get_authenticated_tab()
+        return await get_token_v2(tab)
+    finally:
+        await close_browser()
 
 
 # Cap query at 3 keywords; retry with fewer on 0 results; return (results, kw_level=0 if empty)
