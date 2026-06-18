@@ -34,7 +34,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### client.py (87 LOC)
+### client.py (90 LOC)
 
 **Purpose:** Shared constants, cached OAuth token, and query helpers. Provides `OAUTH_BASE`, `MAX_LIMIT` to workflow modules; provides `get_read_token()`, `get_read_headers()` (disk-cached Bearer, JWT exp check, 300s margin), `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()`, `keyword_fallback()`.
 **Reads:** `~/.reddit-mcp/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
