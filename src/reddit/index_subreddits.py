@@ -5,8 +5,6 @@ import subprocess
 import time
 from pathlib import Path
 
-from mcp.types import TextContent
-
 # From client.py: OAuth read path with token cache
 from src.reddit.client import get_read_headers
 
@@ -25,9 +23,9 @@ RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 # ORCHESTRATOR
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
-def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> list[TextContent]:
+def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> str:
     if not query.split()[:3]:
-        return [TextContent(type="text", text="Empty query — provide 1-3 keywords.")]
+        return "Empty query — provide 1-3 keywords."
     logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -50,7 +48,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
         new_chunks = run_index()
         total_mds, total_chunks = get_collection_stats()
     summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks)
-    return [TextContent(type="text", text=summary)]
+    return summary
 
 
 # FUNCTIONS

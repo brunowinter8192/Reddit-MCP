@@ -32,7 +32,7 @@ def main():
     build_parsers(sub)
     args = parser.parse_args()
     result = dispatch(args)
-    print(result[0].text)
+    print(result)
 
 
 # FUNCTIONS

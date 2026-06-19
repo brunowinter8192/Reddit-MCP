@@ -14,10 +14,10 @@ from src.reddit.<module> import <name>_workflow
 ## Flow
 
 **search_subreddits:**
-`cli.py` → `search_subreddits_workflow(query, …)` → `keyword_fallback()` → `fetch_subreddit_search()` → `get_read_headers()` (client.py, cached token) → `oauth.reddit.com/subreddits/search` → `format_subreddits()` → `list[TextContent]`
+`cli.py` → `search_subreddits_workflow(query, …)` → `keyword_fallback()` → `fetch_subreddit_search()` → `get_read_headers()` (client.py, cached token) → `oauth.reddit.com/subreddits/search` → `format_subreddits()` → `str`
 
 **index_subreddits:**
-`cli.py` → `index_subreddits_workflow(query, subs, …)` → `get_read_headers()` (client.py, cached token) → `fetch_all_subs()` with per-sub `keyword_fallback()` (fetch_posts.py) → dedup → `fetch_all_comments()` (fetch_posts.py) → `write_new_posts()` → `run_index()` → `list[TextContent]`
+`cli.py` → `index_subreddits_workflow(query, subs, …)` → `get_read_headers()` (client.py, cached token) → `fetch_all_subs()` with per-sub `keyword_fallback()` (fetch_posts.py) → dedup → `fetch_all_comments()` (fetch_posts.py) → `write_new_posts()` → `run_index()` → `str`
 
 ## Modules
 
@@ -63,7 +63,7 @@ from src.reddit.<module> import <name>_workflow
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state via `read_existing_state()`).
 **Writes:** new `*.md` files to `RAG/data/documents/reddit-cli-posts/`; invokes `rag-cli index` subprocess (unless `--skip-index`); logs `md_bytes` per post and batch write count to `src/logs/reddit_mcp.log`.
 **Called by:** `cli.py`
-**Calls out:** `mcp.types`, `subprocess`, `pydoll` (via `client.py` on token cache miss)
+**Calls out:** `subprocess`, `pydoll` (via `client.py` on token cache miss)
 
 ---
 
@@ -91,9 +91,9 @@ from src.reddit.<module> import <name>_workflow
 
 **Purpose:** Searches for subreddit communities by topic via `oauth.reddit.com/subreddits/search`. Uses `keyword_fallback()`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard. Output: one line per sub `r/<name> (<subscribers>)`.
 **Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).
-**Writes:** nothing (returns `list[TextContent]`).
+**Writes:** nothing (returns `str`).
 **Called by:** `cli.py`
-**Calls out:** `requests`, `mcp.types`
+**Calls out:** `requests`
 
 **Gotchas:**
 - `s.get('subscribers') or 0` — Reddit returns `null` for private/quarantine/u_-subs; `or 0` handles key-present-but-None case that `.get(key, default)` misses.

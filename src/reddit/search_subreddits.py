@@ -1,14 +1,13 @@
 # INFRASTRUCTURE
 import logging
 import requests
-from mcp.types import TextContent
 
 # From client.py: OAuth base, limit cap, cached auth headers, keyword fallback
 from src.reddit.client import OAUTH_BASE, MAX_LIMIT, get_read_headers, keyword_fallback
 
 
 # ORCHESTRATOR
-def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> list[TextContent]:
+def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: int = 25) -> str:
     logging.info(f"search_subreddits: query={query}, sort_by={sort_by}, limit={limit}")
     limit = max(limit, 5)
     capped_limit = min(limit, MAX_LIMIT)
@@ -19,12 +18,12 @@ def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: in
 
     children, kw_level = keyword_fallback(query, _fetch)
     if kw_level == 0:
-        return [TextContent(type="text", text="Empty query — provide 1-3 keywords.")]
+        return "Empty query — provide 1-3 keywords."
     if not children:
         keywords = query.split()[:3]
-        return [TextContent(type="text", text=f"No subreddits found for '{keywords[0]}'.")]
+        return f"No subreddits found for '{keywords[0]}'."
     logging.info(f"search_subreddits: keyword_level={kw_level}, found={len(children)}")
-    return [TextContent(type="text", text=format_subreddits({"data": {"children": children}}))]
+    return format_subreddits({"data": {"children": children}})
 
 
 # FUNCTIONS

@@ -6,7 +6,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 - `cli.py` (66 LOC) — argparse dispatcher for 2 subcommands (`search_subreddits`, `index_subreddits`); configures logging to `src/logs/reddit_mcp.log`
 - Wrapper: `~/.local/bin/reddit-cli` calls `cli.py`
-- Legacy: workflow functions return `list[TextContent]` (mcp.types) for compatibility; `cli.py` extracts `result[0].text`
+- Workflow functions return plain `str`; `cli.py` prints the string directly
 
 ## Pipeline Components
 
