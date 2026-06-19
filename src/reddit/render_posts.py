@@ -19,6 +19,8 @@ def render_comments_md(comments: list[dict]) -> str:
         return False
 
     comments = [c for c in comments if not _is_noise(c)]
+    if not comments:
+        return ""
 
     top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
     top10_fullids = {f"t1_{c['id']}" for c in top10}
