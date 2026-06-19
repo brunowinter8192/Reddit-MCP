@@ -7,6 +7,19 @@ def render_comments_md(comments: list[dict]) -> str:
     if not comments:
         return ""
 
+    def _is_noise(c: dict) -> bool:
+        if c["author"] == "AutoModerator":
+            return True
+        body = (c.get("body") or "").strip()
+        if body in ("[deleted]", "[removed]"):
+            return True
+        body_lower = body.lower()
+        if "i am a bot" in body_lower or "performed automatically" in body_lower:
+            return True
+        return False
+
+    comments = [c for c in comments if not _is_noise(c)]
+
     top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
     top10_fullids = {f"t1_{c['id']}" for c in top10}
 
