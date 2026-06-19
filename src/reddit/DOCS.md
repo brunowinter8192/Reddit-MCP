@@ -67,13 +67,23 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (75 LOC)
+### render_posts.py (76 LOC)
 
-**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` noise-filters the comment pool (drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text) then selects top-10 by score from the filtered pool, groups into depth-0 threads with nested replies (design-v3 tree-grouped format). `build_markdown()` assembles the final per-post MD: `# title` + optional selftext + comments block; no metadata lines (post_id lives in filename).
+**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` noise-filters the comment pool (drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text), selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). `build_markdown()` assembles the final per-post MD: `# title` + optional selftext (also stripped) + comments block; no metadata lines.
 **Reads:** nothing.
 **Writes:** nothing (returns strings).
 **Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`)
-**Calls out:** none
+**Calls out:** `text_cleaning.py` (`strip_reddit_chrome_links`)
+
+---
+
+### text_cleaning.py (35 LOC)
+
+**Purpose:** Shared text-cleaning utilities. `strip_reddit_chrome_links()` strips reddit UI chrome from markdown: removes `[username](reddit.com/user/...)` profile links (zero-content anchors), removes `[Nd ago](reddit.com/r/.../comment/...)` timestamp links, and collapses `[real text](reddit.com/r/.../comment/...)` content-anchor comment-permalink links to anchor text only. External links and reddit post links are untouched.
+**Reads:** nothing.
+**Writes:** nothing (pure string transform).
+**Called by:** `render_posts.py`
+**Calls out:** none (stdlib `re` only)
 
 ---
 

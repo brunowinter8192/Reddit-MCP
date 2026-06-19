@@ -42,6 +42,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | `src/reddit/fetch_posts.py` | Post+comment network I/O |
 | `src/reddit/index_subreddits.py` | Indexing orchestrator + dedup + collection |
 | `src/reddit/render_posts.py` | MD rendering (pure, no I/O) |
+| `src/reddit/text_cleaning.py` | Chrome-link strip (shared by render + corpus reclean) |
 | `src/reddit/search_subreddits.py` | Discovery |
 
 ## Project Structure
