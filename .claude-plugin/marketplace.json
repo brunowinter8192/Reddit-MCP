@@ -10,7 +10,7 @@
         "source": "github",
         "repo": "brunowinter8192/Reddit"
       },
-      "description": "Reddit MCP server - search, browse, and analyze Reddit content (read-only)",
+      "description": "Reddit CLI - subreddit discovery and post/comment indexing for RAG (read-only)",
       "version": "1.0.0"
     }
   ]
