@@ -58,7 +58,7 @@ External pattern is convergent: cookie→Bearer→disk-cache is used by sigcli, 
 ### Implementation
 
 **Location:** new functions `get_read_token()` + `get_read_headers()` in `client.py`.
-**Cache file:** `~/.reddit-mcp/token_cache.json` — consistent with existing `~/.reddit-mcp/session/` dir.
+**Cache file:** `~/.reddit-cli/token_cache.json` — consistent with existing `~/.reddit-cli/session/` dir.
 **Cache content:** `{"token": "eyJ...", "minted_at": <unix>}`
 
 **JWT exp decode — stdlib only, no signature verification:**
@@ -104,4 +104,4 @@ get_read_token():
 - `discovery01_search_subreddits.md` — OAuth + cached Bearer
 - `auth01_read_auth.md` — IST: OAuth Bearer (www.reddit.com blocked); crystallize SOLL
 - `auth03_oauth_token.md` — IST: disk cache + JWT exp + measured TTL; crystallize SOLL
-- `delivery01_mcp_tools.md` — IST: 2 CLI subcommands (no server.py exists)
+- `delivery01_cli_tools.md` — IST: 2 CLI subcommands (no server.py exists)

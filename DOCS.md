@@ -4,7 +4,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 ## Entry Point
 
-- `cli.py` (66 LOC) — argparse dispatcher for 2 subcommands (`search_subreddits`, `index_subreddits`); configures logging to `src/logs/reddit_mcp.log`
+- `cli.py` (66 LOC) — argparse dispatcher for 2 subcommands (`search_subreddits`, `index_subreddits`); configures logging to `src/logs/reddit-cli.log`
 - Wrapper: `~/.local/bin/reddit-cli` calls `cli.py`
 - Workflow functions return plain `str`; `cli.py` prints the string directly
 
@@ -14,13 +14,13 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 | Component | Implementation | Config |
 |-----------|---------------|--------|
-| **Read Auth** | OAuth Bearer via `get_read_headers()` (disk-cached, JWT exp, 300s margin) | `~/.reddit-mcp/token_cache.json`; Chrome mint on miss (24h TTL) |
+| **Read Auth** | OAuth Bearer via `get_read_headers()` (disk-cached, JWT exp, 300s margin) | `~/.reddit-cli/token_cache.json`; Chrome mint on miss (24h TTL) |
 
 ### Browser Session (token mint only)
 
 | Component | Implementation | Config |
 |-----------|---------------|--------|
-| **Browser Session** | pydoll Chrome — token mint only (when token cache is missing or expired); headless by default | `~/.reddit-mcp/session/`, `REDDIT_HEADED` env (read by `browser.py`; when set, forces a headed window for manual login — default is `--headless=new`) |
+| **Browser Session** | pydoll Chrome — token mint only (when token cache is missing or expired); headless by default | `~/.reddit-cli/session/`, `REDDIT_HEADED` env (read by `browser.py`; when set, forces a headed window for manual login — default is `--headless=new`) |
 
 ### Pipe
 
@@ -59,7 +59,7 @@ Reddit/
 │   ├── discovery01_search_subreddits.md
 │   ├── retrieval01_post_search.md
 │   ├── retrieval02_comment_tree.md
-│   └── delivery01_mcp_tools.md
+│   └── delivery01_cli_tools.md
 ├── skills/                         → Plugin skill definitions (Claude Code convention)
 │   └── reddit-search/
 ├── src/

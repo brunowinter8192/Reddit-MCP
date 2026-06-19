@@ -13,7 +13,7 @@ Candidates considered:
 
 The task stated "only entry-point is `cli.py`" — module-level init in a workflow file is only warranted if there are multiple entry points without a common root. There isn't one here.
 
-Log file: `src/logs/reddit_mcp.log` (relative to `cli.py`; created at runtime). FileHandler only — no StreamHandler. Existing `logging.info(...)` and `logging.warning(...)` calls route automatically; no call-site changes needed.
+Log file: `src/logs/reddit-cli.log` (relative to `cli.py`; created at runtime). FileHandler only — no StreamHandler. Existing `logging.info(...)` and `logging.warning(...)` calls route automatically; no call-site changes needed.
 
 ## Per-Post Metrics — Deferred Truncation Eval Enabler
 
@@ -32,4 +32,4 @@ The open question in `decisions/retrieval02_comment_tree.md` — whether Top-10-
 
 `md_bytes` is the best proxy for indexing cost and RAG chunk count per post, without requiring changes to the RAG workflow subprocess. `comments_fetched` vs `top10` shows how often the 10-comment cap is actually binding (high ratio = content-rich posts where more selection headroom might help; low ratio = sparse posts where cap doesn't matter).
 
-After accumulating production data: analyze `src/logs/reddit_mcp.log` → histogram of `md_bytes` and `comments_fetched` → inform whether truncation adds value and whether 10 is the right cap.
+After accumulating production data: analyze `src/logs/reddit-cli.log` → histogram of `md_bytes` and `comments_fetched` → inform whether truncation adds value and whether 10 is the right cap.

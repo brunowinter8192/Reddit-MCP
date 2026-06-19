@@ -46,7 +46,7 @@ User confirmed: Chrome windows appeared in the foreground despite `open -gj` + o
 - `--disable-blink-features=AutomationControlled` — hides `navigator.webdriver`
 - `--user-agent=Mozilla/5.0 (Macintosh; ...) Chrome/136.0.0.0 Safari/537.36` — replaces `HeadlessChrome` UA string
 - `--use-gl=swiftshader`, `--disable-reading-from-canvas`, `--disable-features=AudioServiceOutOfProcess`
-- Session dir reused (`~/.reddit-mcp/session/`) — login cookies present
+- Session dir reused (`~/.reddit-cli/session/`) — login cookies present
 
 **Run (2026-06-02):**
 - Chrome started on port 9257 in 1s, initial tab attached immediately (standard pydoll `start()` flow)

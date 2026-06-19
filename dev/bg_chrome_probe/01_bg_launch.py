@@ -12,7 +12,7 @@ from pydoll.browser.options import ChromiumOptions
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
-SESSION_DIR = str(Path.home() / ".reddit-mcp" / "session")
+SESSION_DIR = str(Path.home() / ".reddit-cli" / "session")
 REDDIT_URL = "https://www.reddit.com/"
 CDP_PORT = 9300
 CHROME_BINARY = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"

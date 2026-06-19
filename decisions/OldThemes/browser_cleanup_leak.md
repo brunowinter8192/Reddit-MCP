@@ -36,7 +36,7 @@ The only cleanup mechanism is `kill_stale_chrome()` (a `pkill` on `user-data-dir
 ## Empirical Repro (before fix)
 
 Setup:
-- Backed up `~/.reddit-mcp/token_cache.json`, removed it to force cold mint.
+- Backed up `~/.reddit-cli/token_cache.json`, removed it to force cold mint.
 - Verified no pre-existing reddit Chrome (`pgrep` → exit 1).
 
 Run:
@@ -47,7 +47,7 @@ reddit-cli search_subreddits "python"   # installed main/buggy CLI
 
 Post-exit check:
 ```bash
-ps aux | grep -i chrome | grep "user-data-dir=.*reddit-mcp/session" | grep -v grep
+ps aux | grep -i chrome | grep "user-data-dir=.*reddit-cli/session" | grep -v grep
 ```
 
 Result: **7 Chrome processes** still running (1 main browser + GPU + network utility + storage utility + 3 renderer helpers). Leak confirmed.
@@ -86,4 +86,4 @@ async def _mint_token() -> str:
 
 Run against worktree code: `/reddit-cli/.venv/bin/python <worktree>/cli.py search_subreddits "python"`
 
-Post-exit `ps aux | grep "user-data-dir=.*reddit-mcp/session"`: **0 processes**. Fix confirmed — browser exits cleanly within the `asyncio.run()` call before the CLI returns to the OS.
+Post-exit `ps aux | grep "user-data-dir=.*reddit-cli/session"`: **0 processes**. Fix confirmed — browser exits cleanly within the `asyncio.run()` call before the CLI returns to the OS.

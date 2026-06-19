@@ -8,7 +8,7 @@ from pathlib import Path
 from pydoll.browser import Chrome
 from pydoll.browser.options import ChromiumOptions
 
-SESSION_DIR = str(Path.home() / ".reddit-mcp" / "session")
+SESSION_DIR = str(Path.home() / ".reddit-cli" / "session")
 # Realistic macOS Chrome UA — replaces "HeadlessChrome" string that Reddit detects
 STEALTH_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "

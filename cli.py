@@ -22,7 +22,7 @@ def main():
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
-        handlers=[logging.FileHandler(log_dir / "reddit_mcp.log")],
+        handlers=[logging.FileHandler(log_dir / "reddit-cli.log")],
     )
     parser = argparse.ArgumentParser(
         prog="cli.py",

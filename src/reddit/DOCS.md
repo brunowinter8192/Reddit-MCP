@@ -24,8 +24,8 @@ from src.reddit.<module> import <name>_workflow
 ### browser.py (120 LOC)
 
 **Purpose:** Manages a persistent pydoll Chrome session for Reddit login; handles login persistence and anti-detection configuration.
-**Reads:** `REDDIT_HEADED` env var (headed window for manual login setup when set); session files in `~/.reddit-mcp/session/`.
-**Writes:** session data to `~/.reddit-mcp/session/`.
+**Reads:** `REDDIT_HEADED` env var (headed window for manual login setup when set); session files in `~/.reddit-cli/session/`.
+**Writes:** session data to `~/.reddit-cli/session/`.
 **Called by:** `client.py`
 **Calls out:** `pydoll`
 
@@ -37,8 +37,8 @@ from src.reddit.<module> import <name>_workflow
 ### client.py (90 LOC)
 
 **Purpose:** Shared constants, cached OAuth token, and query helpers. Provides `OAUTH_BASE`, `MAX_LIMIT` to workflow modules; provides `get_read_token()`, `get_read_headers()` (disk-cached Bearer, JWT exp check, 300s margin), `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()`, `keyword_fallback()`.
-**Reads:** `~/.reddit-mcp/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
-**Writes:** `~/.reddit-mcp/token_cache.json` on fresh mint.
+**Reads:** `~/.reddit-cli/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
+**Writes:** `~/.reddit-cli/token_cache.json` on fresh mint.
 **Called by:** `search_subreddits.py`, `index_subreddits.py`, `fetch_posts.py`
 **Calls out:** none (stdlib only; browser.py is an internal dependency)
 
@@ -61,7 +61,7 @@ from src.reddit.<module> import <name>_workflow
 
 **Purpose:** Pipeline orchestrator + collection-side logic. `index_subreddits_workflow` coordinates: fetch (via `fetch_posts.py`) → cross-batch dedup (`read_existing_state()` + `filter_against_existing()`) → intra-batch F4A (`dedup_f4a()`) → comment fetch (via `fetch_posts.py`) → write MDs (`write_new_posts()`, renders via `render_posts.py`) → optional RAG index (`run_index()` + `get_collection_stats()`). `build_summary()` is a pure string builder; `run_index()` + `get_collection_stats()` are called in the orchestrator's non-skip branch and passed as arguments. Empty query guard returns error before token acquisition.
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state via `read_existing_state()`).
-**Writes:** new `*.md` files to `RAG/data/documents/reddit-cli-posts/`; invokes `rag-cli index` subprocess (unless `--skip-index`); logs `md_bytes` per post and batch write count to `src/logs/reddit_mcp.log`.
+**Writes:** new `*.md` files to `RAG/data/documents/reddit-cli-posts/`; invokes `rag-cli index` subprocess (unless `--skip-index`); logs `md_bytes` per post and batch write count to `src/logs/reddit-cli.log`.
 **Called by:** `cli.py`
 **Calls out:** `subprocess`, `pydoll` (via `client.py` on token cache miss)
 
