@@ -57,7 +57,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (193 LOC)
+### index_subreddits.py (191 LOC)
 
 **Purpose:** Pipeline orchestrator + collection-side logic. `index_subreddits_workflow` coordinates: fetch (via `fetch_posts.py`) → cross-batch dedup (`read_existing_state()` + `filter_against_existing()`) → intra-batch F4A (`dedup_f4a()`) → comment fetch (via `fetch_posts.py`) → write MDs (`write_new_posts()`, renders via `render_posts.py`) → optional RAG index (`run_index()` + `get_collection_stats()`). `build_summary()` is a pure string builder; `run_index()` + `get_collection_stats()` are called in the orchestrator's non-skip branch and passed as arguments. Empty query guard returns error before token acquisition.
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state via `read_existing_state()`).
@@ -87,7 +87,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### search_subreddits.py (59 LOC)
+### search_subreddits.py (58 LOC)
 
 **Purpose:** Searches for subreddit communities by topic via `oauth.reddit.com/subreddits/search`. Uses `keyword_fallback()`: 3-keyword cap, drop-from-back retry on 0 results, empty-query guard. Output: one line per sub `r/<name> (<subscribers>)`.
 **Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).
