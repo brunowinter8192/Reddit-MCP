@@ -1,4 +1,5 @@
 # INFRASTRUCTURE
+from src.reddit.text_cleaning import strip_reddit_chrome_links
 
 # FUNCTIONS
 
@@ -46,7 +47,7 @@ def render_comments_md(comments: list[dict]) -> str:
         prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
         lines.append(f"{heading} {prefix}u/{c['author']} (score {c['score']})")
         lines.append("")
-        lines.append(c["body"].strip())
+        lines.append(strip_reddit_chrome_links(c["body"].strip()))
         lines.append("")
         fullid = f"t1_{c['id']}"
         for child in sorted(children_of.get(fullid, []), key=lambda x: x["score"], reverse=True):
@@ -68,7 +69,7 @@ def build_markdown(post: dict) -> str:
     lines = [f"# {post.get('title', '')}"]
     selftext = str(post.get("selftext", "")).strip()
     if selftext:
-        lines += ["", "---", "", selftext]
+        lines += ["", "---", "", strip_reddit_chrome_links(selftext)]
     comments_md = post.get("_comments_md", "")
     if comments_md:
         lines += ["", "---", "", comments_md]
