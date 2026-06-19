@@ -67,9 +67,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (60 LOC)
+### render_posts.py (75 LOC)
 
-**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` selects top-10 comments by score from the flat list returned by `fetch_posts.py`, groups into depth-0 threads with nested replies (design-v3 tree-grouped format). `build_markdown()` assembles the final per-post MD: `# title` + optional selftext + comments block; no metadata lines (post_id lives in filename).
+**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` noise-filters the comment pool (drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text) then selects top-10 by score from the filtered pool, groups into depth-0 threads with nested replies (design-v3 tree-grouped format). `build_markdown()` assembles the final per-post MD: `# title` + optional selftext + comments block; no metadata lines (post_id lives in filename).
 **Reads:** nothing.
 **Writes:** nothing (returns strings).
 **Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`)
