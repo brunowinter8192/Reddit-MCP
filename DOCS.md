@@ -4,7 +4,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 ## Entry Point
 
-- `cli.py` (66 LOC) — argparse dispatcher for 2 subcommands (`search_subreddits`, `index_subreddits`); configures logging to `src/logs/reddit-cli.log`
+- `cli.py` (75 LOC) — argparse dispatcher for 3 subcommands (`search_subreddits`, `index_subreddits`, `deep`); configures logging to `src/logs/reddit-cli.log`
 - Wrapper: `~/.local/bin/reddit-cli` calls `cli.py`
 - Workflow functions return plain `str`; `cli.py` prints the string directly
 
@@ -30,13 +30,13 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 | **Post Search** | `oauth.reddit.com/r/{sub}/search` per sub (keyword_fallback, per-sub independent) | limit=5, sort=relevance, t=all |
 | **Comments** | `oauth.reddit.com/r/{sub}/comments/{id}` per post (top-10 by score, tree-grouped MD) | sort=top, limit=1000 |
 | **Formatting** | `format_subreddits()` in `search_subreddits.py`; `build_markdown()` + `render_comments_md()` in `render_posts.py` (no metadata/timestamps, design-v3) | subreddit description≤300 chars |
-| **CLI** | argparse, 2 subcommands | wrapped by `~/.local/bin/reddit-cli` |
+| **CLI** | argparse, 3 subcommands | wrapped by `~/.local/bin/reddit-cli` |
 
 ## Key Files
 
 | File | Component |
 |------|-----------|
-| `cli.py` | Entry point (2 subcommands) |
+| `cli.py` | Entry point (3 subcommands) |
 | `src/reddit/browser.py` | Chrome session (token mint only) |
 | `src/reddit/client.py` | Cached OAuth token, shared constants, keyword_fallback |
 | `src/reddit/fetch_posts.py` | Post+comment network I/O |
@@ -49,7 +49,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 ```
 Reddit/
-├── cli.py                          → Entry point (argparse, 2 subcommands)
+├── cli.py                          → Entry point (argparse, 3 subcommands)
 ├── requirements.txt
 ├── README.md                       → Setup & external docs
 ├── decisions/                      → Pipeline decision records
