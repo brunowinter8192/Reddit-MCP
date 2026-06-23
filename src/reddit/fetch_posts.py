@@ -15,12 +15,12 @@ LIMIT = 5
 
 # FUNCTIONS
 
-# Fetch top-5-by-relevance from each sub with keyword fallback; 1s sleep between calls; return raw post list
-def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dict]:
+# Fetch top-N-by-relevance from each sub with keyword fallback; 1s sleep between calls; return raw post list
+def fetch_all_subs(query: str, subreddits: list[str], headers: dict, limit: int = LIMIT) -> list[dict]:
     seen: dict[str, dict] = {}
     for sub in subreddits:
         def _fetch(kw_query: str, _sub=sub) -> list:
-            return fetch_sub_posts(_sub, kw_query, headers)
+            return fetch_sub_posts(_sub, kw_query, headers, limit)
         raw, kw_level = keyword_fallback(query, _fetch)
         for post in raw:
             pid = post.get("id", "")
@@ -35,11 +35,11 @@ def fetch_all_subs(query: str, subreddits: list[str], headers: dict) -> list[dic
     return list(seen.values())
 
 
-# Fetch /r/<sub>/search sort=relevance limit=5 via OAuth; return raw child data list
-def fetch_sub_posts(sub: str, query: str, headers: dict) -> list[dict]:
+# Fetch /r/<sub>/search sort=relevance limit=N via OAuth; return raw child data list
+def fetch_sub_posts(sub: str, query: str, headers: dict, limit: int = LIMIT) -> list[dict]:
     url    = f"{OAUTH_BASE}/r/{sub}/search"
     params = {"q": query, "sort": "relevance", "t": "all",
-              "limit": LIMIT, "restrict_sr": "true", "type": "link", "raw_json": 1}
+              "limit": limit, "restrict_sr": "true", "type": "link", "raw_json": 1}
     try:
         resp = requests.get(url, headers=headers, params=params, timeout=15)
         resp.raise_for_status()

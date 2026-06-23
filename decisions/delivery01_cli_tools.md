@@ -2,7 +2,9 @@
 
 ## Status Quo (IST)
 
-`cli.py` exposes 2 subcommands: `search_subreddits` and `index_subreddits`. No `server.py` exists — this is a pure CLI tool wrapped by `~/.local/bin/reddit-cli`. Both subcommands are sync (no async at the CLI layer — OAuth token acquisition is async internally but surfaced via `get_read_headers()` which calls `asyncio.run()` as needed).
+`cli.py` exposes 3 subcommands: `search_subreddits`, `index_subreddits`, and `deep`. No `server.py` exists — this is a pure CLI tool wrapped by `~/.local/bin/reddit-cli`. All subcommands are sync (no async at the CLI layer — OAuth token acquisition is async internally but surfaced via `get_read_headers()` which calls `asyncio.run()` as needed).
+
+`deep` is a single-subreddit deep-dive: one positional `subreddit` arg (not a list), dispatches `index_subreddits_workflow([subreddit], limit=50)`. Same pipeline as `index_subreddits` — dedup, comment fetch, MD write, optional RAG index. `--skip-index` flag available for parity.
 
 ## Evidenz
 

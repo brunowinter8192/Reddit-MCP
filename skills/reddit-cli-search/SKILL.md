@@ -44,6 +44,20 @@ Fetches the most relevant posts from each subreddit plus their top comments, wri
 | subreddits | list | yes | One or more subreddit names without r/ prefix |
 | --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
 
+## deep — single-subreddit deep-dive
+
+```bash
+reddit-cli deep "rate limiting strategies" learnpython
+```
+
+Fetches the 50 most relevant posts for the query within one subreddit and indexes them into `reddit-cli-posts`. Same pipeline as `index_subreddits` (dedup, comments, RAG index).
+
+| arg | type | required | description |
+|---|---|---|---|
+| query | str | yes | Search terms — most important keyword first |
+| subreddit | str | yes | One subreddit name without r/ prefix |
+| --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
+
 ## Retrieve — rag-cli search_hybrid
 
 After indexing completes:

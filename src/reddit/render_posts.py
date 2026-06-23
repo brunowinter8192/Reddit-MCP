@@ -45,7 +45,7 @@ def render_comments_md(comments: list[dict]) -> str:
     def render_node(c: dict, level: int) -> None:
         heading = "#" * (3 + min(level, 2))
         prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
-        lines.append(f"{heading} {prefix}u/{c['author']} (score {c['score']})")
+        lines.append(f"{heading} {prefix}u/{c['author']}")
         lines.append("")
         lines.append(strip_reddit_chrome_links(c["body"].strip()))
         lines.append("")

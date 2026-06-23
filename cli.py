@@ -47,9 +47,16 @@ def build_parsers(sub):
     p.add_argument("--limit", type=int, default=25)
 
     p = sub.add_parser("index_subreddits",
-                       help="Fan-out search across N subreddits and index results into RAG (background-mode recommended; ~75-100s).")
+                       help="Fan-out search across N subreddits and index results into RAG.")
     p.add_argument("query", help="Search terms")
     p.add_argument("subreddits", nargs='+', help="One or more subreddit names without r/ prefix")
+    p.add_argument("--skip-index", dest="skip_index", action="store_true", default=False,
+                   help="Write MDs but skip RAG indexing (inspect output before committing to index)")
+
+    p = sub.add_parser("deep",
+                       help="Single-subreddit deep-dive: 50 most relevant posts for a query.")
+    p.add_argument("query", help="Search terms")
+    p.add_argument("subreddit", help="One subreddit name without r/ prefix")
     p.add_argument("--skip-index", dest="skip_index", action="store_true", default=False,
                    help="Write MDs but skip RAG indexing (inspect output before committing to index)")
 
@@ -60,6 +67,8 @@ def dispatch(args):
         return search_subreddits_workflow(args.query, args.sort_by, args.limit)
     if args.cmd == "index_subreddits":
         return index_subreddits_workflow(args.query, args.subreddits, skip_index=args.skip_index)
+    if args.cmd == "deep":
+        return index_subreddits_workflow(args.query, [args.subreddit], skip_index=args.skip_index, limit=50)
 
 
 if __name__ == "__main__":

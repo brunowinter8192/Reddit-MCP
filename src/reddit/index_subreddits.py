@@ -23,7 +23,7 @@ RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 # ORCHESTRATOR
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
-def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False) -> str:
+def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False, limit: int = 5) -> str:
     if not query.split()[:3]:
         return "Empty query — provide 1-3 keywords."
     logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
@@ -33,7 +33,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
 
     headers = get_read_headers()
 
-    raw_posts = fetch_all_subs(query, subreddits, headers)
+    raw_posts = fetch_all_subs(query, subreddits, headers, limit)
     existing_post_ids, existing_title_hashes = read_existing_state()
     filtered, id_drops, hash_drops = filter_against_existing(
         raw_posts, existing_post_ids, existing_title_hashes
