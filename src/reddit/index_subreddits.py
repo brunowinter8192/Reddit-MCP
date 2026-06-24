@@ -45,7 +45,16 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     index_duration = round(time.time() - t_index_start, 1)
     new_chunks, total_mds, total_chunks = 0, 0, 0
     if not skip_index:
-        new_chunks = run_index()
+        try:
+            new_chunks = run_index()
+        except RuntimeError as exc:
+            return (
+                f"{exc}\n\n"
+                f"Run details:\n"
+                f"- Query: {query}\n"
+                f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+                f"- Duration: {index_duration}s"
+            )
         total_mds, total_chunks = get_collection_stats()
     summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks)
     return summary
@@ -158,14 +167,22 @@ def build_summary(
     )
 
 
-# Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout
+# Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout; raise RuntimeError on failure
 def run_index() -> int:
     result = subprocess.run(
         [str(RAG_CLI), "index", "--collection", COLLECTION],
         capture_output=True, text=True,
     )
     if result.returncode != 0:
-        logging.warning(f"index_subreddits: rag-cli index non-zero exit: {result.stderr[:300]}")
+        stderr = result.stderr.strip()
+        busy = any(w in stderr.lower() for w in ("busy", "locked", "in use"))
+        reason = "RAG server busy or DB locked" if busy else f"rag-cli index failed (exit {result.returncode})"
+        raise RuntimeError(
+            f"INDEXING BLOCKED — {reason}.\n"
+            f"Posts fetched and staged as MD files (not lost).\n"
+            f"Retry when free: rag-cli index --collection {COLLECTION}\n"
+            f"Details: {stderr[:300]}"
+        )
     return parse_chunk_count(result.stdout)
 
 
