@@ -1,18 +1,18 @@
-# dev/subreddit_discovery/
+# dev/discovery/
 
 ## Problem
 
 The `reddit-cli ask` meta-tool needs a Subreddit-Discovery step before subreddit-restricted search to avoid the noise of global `search_posts`. The production wrapper `src/reddit/search_subreddits.py` calls only `/subreddits/search` (full-text title+description) and returns 0 or crashes for most queries in the 7-query test set. The empirical question: which Reddit API endpoint (or combination) actually delivers usable subreddit candidates for our query types?
 
-No fix in production code — that decision is downstream of this investigation. Reference: `decisions/OldThemes/retrieval01_post_search/2026-05-26_meta_tool_indexing_findings.md`.
+No fix in production code — that decision is downstream of this investigation. Reference: `decisions/OldThemes/retrieval/2026-05-26_meta_tool_indexing_findings.md`.
 
 ## Investigation
 
 ### Code Analysis
 
 - `src/reddit/search_subreddits.py:24` — wraps `GET /subreddits/search.json`, default sort=relevance, limit≤100.
-- `src/reddit/search_subreddits.py:52` — formatter crash: `f"Subscribers: {s.get('subscribers', 0):,}"` raises when `subscribers` is `None` (not absent) — explains CRASH entries in `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md`.
-- Direct-API pattern: `dev/api_limits/inspect_full_post_body.py` shows how to bypass `src/reddit/` formatters (inline constants, raw `requests.get`).
+- `src/reddit/search_subreddits.py:52` — formatter crash: `f"Subscribers: {s.get('subscribers', 0):,}"` raises when `subscribers` is `None` (not absent) — explains CRASH entries in `dev/retrieval/01_payload_limits_reports/2026-05-26_max_payload.md`.
+- Direct-API pattern: `dev/retrieval/inspect_full_post_body.py` shows how to bypass `src/reddit/` formatters (inline constants, raw `requests.get`).
 
 ### External Research
 
@@ -31,7 +31,7 @@ No fix in production code — that decision is downstream of this investigation.
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
 | Umbrella-term-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 | Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
-| Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/discovery01_search_subreddits/subreddit_discovery_2026-05-27.md` |
+| Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md` |
 | Content search via `/r/<sub>/search` inside manually-picked subs delivers usable post-recall after dedup (≥ N unique posts per query) for end-user content needs | Unverified — probe ran; review report | — |
 
 ## Scripts
@@ -45,10 +45,10 @@ Bypasses `src/reddit/search_subreddits.py` formatter to avoid the known None-sub
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/01_probe_endpoint_compare.py
+/path/to/.venv/bin/python dev/discovery/01_probe_endpoint_compare.py
 ```
 
-Writes report to `dev/subreddit_discovery/01_probe_endpoint_compare_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `dev/discovery/01_probe_endpoint_compare_reports/<YYYY-MM-DD>_initial.md`.
 
 ### 02_probe_oberbegriff_top20.py
 
@@ -57,7 +57,7 @@ Single-endpoint probe — `/subreddits/search` only — using a broader umbrella
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/02_probe_oberbegriff_top20.py
+/path/to/.venv/bin/python dev/discovery/02_probe_oberbegriff_top20.py
 ```
 
 Writes report to `02_probe_oberbegriff_top20_reports/<YYYY-MM-DD>_initial.md`.
@@ -69,7 +69,7 @@ Identical to `02_probe_oberbegriff_top20.py` except: no subscriber re-sort. Take
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/03_probe_native_relevance_top20.py
+/path/to/.venv/bin/python dev/discovery/03_probe_native_relevance_top20.py
 ```
 
 Writes report to `03_probe_native_relevance_top20_reports/<YYYY-MM-DD>_initial.md`.
@@ -81,7 +81,7 @@ Reference implementation of the converged discovery architecture (two sequential
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/04_final_two_endpoint_dedup.py
+/path/to/.venv/bin/python dev/discovery/04_final_two_endpoint_dedup.py
 ```
 
 Writes report to `04_final_two_endpoint_dedup_reports/<YYYY-MM-DD>_initial.md`.
@@ -93,7 +93,7 @@ Final pipeline-validation probe — runs content-search inside manually-picked s
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/05_probe_content_search.py
+/path/to/.venv/bin/python dev/discovery/05_probe_content_search.py
 ```
 
 Writes report to `05_probe_content_search_reports/<YYYY-MM-DD>_initial.md`.
@@ -105,7 +105,7 @@ Variant matrix probe to isolate the cause of 0-result anomalies found in Probe 5
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/06_api_anomaly_probe.py
+/path/to/.venv/bin/python dev/discovery/06_api_anomaly_probe.py
 ```
 
 Writes report to `06_api_anomaly_probe_reports/<YYYY-MM-DD>_initial.md`.
@@ -117,7 +117,7 @@ Full post-pool dump for all 7 queries across the manually-picked subs from `pick
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/07_pool_dump_for_eyeball.py
+/path/to/.venv/bin/python dev/discovery/07_pool_dump_for_eyeball.py
 ```
 
 Writes 7 reports to `07_pool_dump_for_eyeball_reports/<query_slug>_<YYYY-MM-DD>.md`. Slugs: `claude`, `fastapi`, `btw`, `context_window`, `machine_learning`, `rust_async_tokio`, `tshirts_socks`.
@@ -129,7 +129,7 @@ Layer-4 validation probe against `eyeball_test_suite.md`. For each of 10 test tu
 Usage (from worktree root):
 
 ```bash
-/path/to/.venv/bin/python dev/subreddit_discovery/08_layer4_top5_per_sub.py
+/path/to/.venv/bin/python dev/discovery/08_layer4_top5_per_sub.py
 ```
 
 Writes 10 reports to `08_layer4_top5_per_sub_reports/tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
@@ -141,7 +141,7 @@ Topic-independent structural garbage filter pipeline applied to the 200 posts fr
 Usage (from worktree root):
 
 ```bash
-python3 dev/subreddit_discovery/09_garbage_filter_probe.py
+python3 dev/discovery/09_garbage_filter_probe.py
 ```
 
 Writes report to `09_garbage_filter_probe_reports/2026-05-27_initial.md`.

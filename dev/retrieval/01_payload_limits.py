@@ -11,7 +11,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 CLI = str(PROJECT_ROOT / "cli.py")
 VENV_PYTHON = sys.executable   # use whatever python runs this script
-REPORT_DIR = Path(__file__).parent / "01_probe_payload_reports"
+REPORT_DIR = Path(__file__).parent / "01_payload_limits_reports"
 
 QUERIES = [
     "claude",
@@ -265,7 +265,7 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
                   "get_user_posts", "get_user_comments", "get_post_comments"]
     lines = [f"# API Payload Probe — {now}", "",
              "## Run Configuration", "",
-             f"- Probe-Skript: `dev/api_limits/01_probe_payload.py`",
+             f"- Probe-Skript: `dev/retrieval/01_payload_limits.py`",
              f"- Run-Date: {now}",
              f"- Queries ({len(QUERIES)}): {', '.join(repr(q) for q in QUERIES)}",
              f"- Subreddits ({len(SUBREDDITS)}): {', '.join(SUBREDDITS)}",

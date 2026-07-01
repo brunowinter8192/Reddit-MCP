@@ -86,7 +86,7 @@ async def headless_new_workflow():
 
 
 def main():
-    print("=== bg_chrome_probe/headless_new: --headless=new stealth test ===\n")
+    print("=== auth/headless_new: --headless=new stealth test ===\n")
     kill_stale_chrome()
     token = asyncio.run(headless_new_workflow())
 

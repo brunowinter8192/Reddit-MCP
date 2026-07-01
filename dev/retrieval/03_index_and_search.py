@@ -24,7 +24,7 @@ RAG_PYTHON = RAG_ROOT / "venv" / "bin" / "python"
 RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 RAG_CLI = Path.home() / ".local" / "bin" / "rag-cli"
 
-REPORT_DIR = Path(__file__).parent / "01_index_and_search_reports"
+REPORT_DIR = Path(__file__).parent / "03_index_and_search_reports"
 
 KEEP_FIELDS = {"id", "subreddit", "title", "selftext", "author", "score",
                "num_comments", "created_utc", "permalink", "url"}

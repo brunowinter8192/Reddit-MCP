@@ -10,7 +10,7 @@ import requests
 HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
-# Mirrors dev/subreddit_discovery/picked_subs.md
+# Mirrors dev/discovery/picked_subs.md
 PICKS = [
     ("claude",           ["ClaudeAI", "ClaudeCode", "Anthropic", "claude"]),
     ("fastapi",          ["FastAPI", "Python", "learnpython"]),
