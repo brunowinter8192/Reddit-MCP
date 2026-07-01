@@ -23,7 +23,3 @@
 None — both prior open questions resolved:
 - **Lifetime:** 24h exactly.
 - **Caching:** disk cache with JWT `exp` decode is the correct approach and is now production.
-
-## Quellen
-
-None.

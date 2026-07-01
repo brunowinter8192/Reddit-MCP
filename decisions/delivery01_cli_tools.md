@@ -9,11 +9,3 @@
 ## Evidenz
 
 14→2 tool reduction driven by: `www.reddit.com` IP-block (8 read tools dead), explicit user decision to remove write tools (4 tools), collapse to research pipe only.
-
-## Offene Fragen
-
-None.
-
-## Quellen
-
-None.
