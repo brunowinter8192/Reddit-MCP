@@ -1,24 +1,24 @@
 # Eyeball Classification Report — Pool-Reduction-Baseline
 
-## Aufgabe
+## Task
 
-Pro Tupel aus `eyeball_test_suite.md`: die 20 Top-5-Posts (4 Subs × 5) aus `08_layer4_top5_per_sub_reports/` gegen L1/L2 klassifiziert. USEFUL / PARTIAL / GARBAGE. Frage am Ende: wie viele dieser 20 würden wir in einer perfekten Welt indexieren.
+Per tuple from `eyeball_test_suite.md`: the 20 top-5 posts (4 subs × 5) from `08_layer4_top5_per_sub_reports/` classified against L1/L2. USEFUL / PARTIAL / GARBAGE. Final question: how many of these 20 would we index in a perfect world.
 
-## Klassifikations-Rubrik
+## Classification Rubric
 
-| Label | Bedeutung |
+| Label | Meaning |
 |---|---|
-| USEFUL | Adressiert das L1/L2 substanziell mit Content (Erklärung, Daten, Case-Study, konkrete Anleitung). Würden wir indexieren. |
-| PARTIAL | Tangential relevant — gleiche Topic-Area aber anderer Winkel, oder substanziell aber nur kleiner Overlap. Indexieren als "additional context" denkbar, aber nicht core. |
-| GARBAGE | Off-topic / Meme / pure Komplain ohne Diagnose / reine Announcement / Image-only / Low-Effort-Frage ohne Antwort. NICHT indexieren. |
+| USEFUL | Substantially addresses L1/L2 with content (explanation, data, case study, concrete instructions). Would index. |
+| PARTIAL | Tangentially relevant — same topic area but different angle, or substantial but only small overlap. Indexing as "additional context" conceivable, but not core. |
+| GARBAGE | Off-topic / meme / pure complaint without diagnosis / pure announcement / image-only / low-effort question without answer. Would NOT index. |
 
-Perfect-World-Index-Count = USEFUL. Konservativ. Wenn man PARTIAL mit reinnimmt: höhere Recall, etwas mehr Noise im Index.
+Perfect-World-Index-Count = USEFUL. Conservative. If PARTIAL is included: higher recall, somewhat more noise in the index.
 
 ---
 
-## Per-Tupel Klassifikation
+## Per-Tuple Classification
 
-### Tupel 1 — "claude code workflow tips"
+### Tuple 1 — "claude code workflow tips"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -29,11 +29,11 @@ Perfect-World-Index-Count = USEFUL. Konservativ. Wenn man PARTIAL mit reinnimmt:
 
 **Counts:** USEFUL=11, PARTIAL=5, GARBAGE=4. **Index-Count (perfect world): 11.**
 
-Beobachtung: bestes Tupel der Suite — die "workflow tips"-Topic ist heavily covered in den Claude-Subs, viele Long-Form-Posts mit echtem Content. Per-Sub-Variation hoch: r/ClaudeAI/r/ClaudeCode sind Gold-Quellen, r/claude liefert nur Off-Topic.
+Observation: best tuple of the suite — the "workflow tips" topic is heavily covered in the Claude subs, many long-form posts with real content. Per-sub variation high: r/ClaudeAI/r/ClaudeCode are gold sources, r/claude delivers only off-topic.
 
 ---
 
-### Tupel 2 — "best claude code skills"
+### Tuple 2 — "best claude code skills"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -44,11 +44,11 @@ Beobachtung: bestes Tupel der Suite — die "workflow tips"-Topic ist heavily co
 
 **Counts:** USEFUL=6, PARTIAL=6, GARBAGE=8. **Index-Count: 6.**
 
-Beobachtung: Skills-Topic ist Hype-driven — viele "Drop your best skills"-Open-Threads (low-content), viele off-topic "I use X model" Posts. Echte Curation-Posts sind selten.
+Observation: the skills topic is hype-driven — many "drop your best skills" open threads (low-content), many off-topic "I use X model" posts. Genuine curation posts are rare.
 
 ---
 
-### Tupel 3 — "claude code LSP"
+### Tuple 3 — "claude code LSP"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -59,11 +59,11 @@ Beobachtung: Skills-Topic ist Hype-driven — viele "Drop your best skills"-Open
 
 **Counts:** USEFUL=3, PARTIAL=3, GARBAGE=14. **Index-Count: 3.**
 
-Beobachtung: Spezifisch-technische L4 — Reddit liefert wenig Treffer. r/ClaudeCode und r/Anthropic R1 sind die echten Hits, der Rest ist Noise (Plugin-Guides, Token-Posts, MCP-Tools). 70% Garbage.
+Observation: specific-technical L4 — Reddit delivers few hits. r/ClaudeCode and r/Anthropic R1 are the real hits, the rest is noise (plugin guides, token posts, MCP tools). 70% garbage.
 
 ---
 
-### Tupel 4 — "claude code token usage audit"
+### Tuple 4 — "claude code token usage audit"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -74,11 +74,11 @@ Beobachtung: Spezifisch-technische L4 — Reddit liefert wenig Treffer. r/Claude
 
 **Counts:** USEFUL=5, PARTIAL=4, GARBAGE=11. **Index-Count: 5.**
 
-Beobachtung: Klares Pattern — r/ClaudeCode dominiert für technische Token/Cost-Analysen. r/Anthropic + r/claude sind hier Noise (off-topic structure-Posts, allgemeine Setups).
+Observation: clear pattern — r/ClaudeCode dominates for technical token/cost analyses. r/Anthropic + r/claude are noise here (off-topic structure posts, general setups).
 
 ---
 
-### Tupel 5 — "claude code cache bug"
+### Tuple 5 — "claude code cache bug"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -89,11 +89,11 @@ Beobachtung: Klares Pattern — r/ClaudeCode dominiert für technische Token/Cos
 
 **Counts:** USEFUL=8, PARTIAL=4, GARBAGE=8. **Index-Count: 8.**
 
-Beobachtung: zweitbestes Tupel. Cache-Bugs sind concrete topic mit echten Forensik-Posts. r/ClaudeCode hat 4/5 USEFUL — der Sub ist Gold für CC-Internals.
+Observation: second-best tuple. Cache bugs are a concrete topic with real forensics posts. r/ClaudeCode has 4/5 USEFUL — the sub is gold for CC internals.
 
 ---
 
-### Tupel 6 — "claude code extra usage billing"
+### Tuple 6 — "claude code extra usage billing"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -104,11 +104,11 @@ Beobachtung: zweitbestes Tupel. Cache-Bugs sind concrete topic mit echten Forens
 
 **Counts:** USEFUL=2, PARTIAL=7, GARBAGE=11. **Index-Count: 2.**
 
-Beobachtung: schlechtester USEFUL-Score. Billing-Probleme erzeugen viele Komplain-Posts ohne Diagnose ("100% usage after first prompt!"). Die wenigen analytischen Posts sind Gold, der Rest ist Frust-Geschrei. PARTIAL-Heavy weil viele "related" Cache-Bug-Posts auftauchen.
+Observation: worst USEFUL score. Billing problems generate many complaint posts without diagnosis ("100% usage after first prompt!"). The few analytical posts are gold, the rest is frustration venting. PARTIAL-heavy because many "related" cache-bug posts turn up.
 
 ---
 
-### Tupel 7 — "claude code cheap model delegate"
+### Tuple 7 — "claude code cheap model delegate"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -119,11 +119,11 @@ Beobachtung: schlechtester USEFUL-Score. Billing-Probleme erzeugen viele Komplai
 
 **Counts:** USEFUL=7, PARTIAL=4, GARBAGE=9. **Index-Count: 7.**
 
-Beobachtung: r/Anthropic ist komplett Garbage für diese L4 — der Sub ist mehr Drama/Model-News, keine technischen Multi-Model-Setups. r/ClaudeAI dominiert mit 4/5 USEFUL.
+Observation: r/Anthropic is completely garbage for this L4 — the sub is more drama/model-news, no technical multi-model setups. r/ClaudeAI dominates with 4/5 USEFUL.
 
 ---
 
-### Tupel 8 — "claude code reverse engineering"
+### Tuple 8 — "claude code reverse engineering"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -134,11 +134,11 @@ Beobachtung: r/Anthropic ist komplett Garbage für diese L4 — der Sub ist mehr
 
 **Counts:** USEFUL=11, PARTIAL=2, GARBAGE=7. **Index-Count: 11.**
 
-Beobachtung: bester Tupel zusammen mit T1. RE ist concrete und well-documented topic. r/Anthropic überraschend stark — 4/5 USEFUL (RE-Guides + Skills für Ghidra). Viele Crosspost-Duplikate in r/claude.
+Observation: best tuple together with T1. RE is a concrete and well-documented topic. r/Anthropic surprisingly strong — 4/5 USEFUL (RE guides + skills for Ghidra). Many crosspost duplicates in r/claude.
 
 ---
 
-### Tupel 9 — "claude code legacy code reverse" (MISS)
+### Tuple 9 — "claude code legacy code reverse" (MISS)
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -149,13 +149,13 @@ Beobachtung: bester Tupel zusammen mit T1. RE ist concrete und well-documented t
 
 **Counts:** USEFUL=1, PARTIAL=4, GARBAGE=15. **Index-Count: 1.**
 
-Beobachtung: schlechtestes Tupel, schon weil Gold-Post nicht gefunden. L4 "legacy code reverse" matcht weder Gold-Post-Title noch Body (Post 11 nutzt "30-year-old files" und "bring back to life", nicht "legacy"). Reddit liefert stattdessen generische "vs"-Vergleiche und Off-Topic-Posts. **Diese Tupel-Daten bestätigen: L4-Formulierung ist der entscheidende Hebel — wenn die Wortwahl nicht trifft, ist 75% des Pools Garbage.**
+Observation: worst tuple, already because the gold post was not found. L4 "legacy code reverse" matches neither the gold post's title nor its body (post 11 uses "30-year-old files" and "bring back to life", not "legacy"). Reddit instead delivers generic "vs" comparisons and off-topic posts. **This tuple's data confirms: L4 wording is the decisive lever — when the word choice does not match, 75% of the pool is garbage.**
 
-Alternative L4 würden vermutlich besser performen: `claude code rebuild old game`, `claude reconstruct unknown language`, `claude code old codebase migration`.
+Alternative L4 would likely perform better: `claude code rebuild old game`, `claude reconstruct unknown language`, `claude code old codebase migration`.
 
 ---
 
-### Tupel 10 — "claude code design judgment"
+### Tuple 10 — "claude code design judgment"
 
 | Sub | R1 | R2 | R3 | R4 | R5 |
 |---|---|---|---|---|---|
@@ -166,13 +166,13 @@ Alternative L4 würden vermutlich besser performen: `claude code rebuild old gam
 
 **Counts:** USEFUL=3, PARTIAL=4, GARBAGE=13. **Index-Count: 3.**
 
-Beobachtung: Meta-Topic (was AI nicht kann) ist underrepresented in Reddit-Discourse — viele "ich vs Claude"-Posts statt Reflexion über Judgment. Die wenigen brauchbaren Posts (Gold-Post + Claude-Design-Erfahrungen) sind isoliert.
+Observation: meta-topic (what AI cannot do) is underrepresented in Reddit discourse — many "me vs Claude" posts instead of reflection on judgment. The few usable posts (gold post + Claude design experiences) are isolated.
 
 ---
 
 ## Summary
 
-| Tupel | L4 | HIT | USEFUL | PARTIAL | GARBAGE | Index-Count (USEFUL) | Index-Count (USEFUL+PARTIAL) |
+| Tuple | L4 | HIT | USEFUL | PARTIAL | GARBAGE | Index-Count (USEFUL) | Index-Count (USEFUL+PARTIAL) |
 |---|---|---|---|---|---|---|---|
 | 1 | claude code workflow tips | ✅ R1 | 11 | 5 | 4 | **11** | 16 |
 | 2 | best claude code skills | ✅ R2 | 6 | 6 | 8 | **6** | 12 |
@@ -186,39 +186,39 @@ Beobachtung: Meta-Topic (was AI nicht kann) ist underrepresented in Reddit-Disco
 | 10 | claude code design judgment | ✅ R1 | 3 | 4 | 13 | **3** | 7 |
 | **Total** | | **9 HIT** | **57** | **43** | **100** | **57 (28.5%)** | **100 (50%)** |
 
-**Spannweite Index-Count:** 1 bis 11 USEFUL Posts pro 20-Post-Pool. **Median: 5.5.** Default-Annahme "Top-10 pro Query" passt zu Mehrheit der Tupel — die Gold-Posts wären drin, die offensichtlichen Garbage-Cases wären draußen.
+**Index-Count range:** 1 to 11 USEFUL posts per 20-post pool. **Median: 5.5.** Default assumption "top-10 per query" fits the majority of tuples — the gold posts would be included, the obvious garbage cases would be excluded.
 
-## Garbage-Patterns (klassifizierbar)
+## Garbage Patterns (classifiable)
 
-Aus den 100 GARBAGE-Posts: ~5 klare wiederkehrende Patterns. Wenn ein Filter diese Pattern abdeckt, würde der Pool stark sauberer:
+From the 100 GARBAGE posts: ~5 clear recurring patterns. If a filter covers these patterns, the pool would become much cleaner:
 
-| Pattern | Anteil am Garbage | Filter-Signal |
+| Pattern | Share of garbage | Filter signal |
 |---|---|---|
-| Off-topic but same-sub (Modell-Comparisons, Plan-Change-News, Anthropic-Drama) | ~30% | Title-Pattern (`\bvs\b`, `vs Codex`, `nerfed`, `mythos`, `cooked`, `dumb`, `dropping`) |
-| Pure complaints without diagnosis | ~20% | `upvote_ratio < 0.75` AND title-contains complaint-words (`broken`, `scam`, `hit limit`, `gone`) |
-| Memes & jokes (image-only posts) | ~15% | Marker `[media: image]` + sehr kurzer Body (< 100 chars) — oder `is_self=False` + Title als Single-Sentence |
-| Tangent topics (different tools, unrelated workflows) | ~20% | Schwer mit Pattern zu fassen — hier wäre semantisches Reranking (Embedding-basiert) der robuste Hebel |
+| Off-topic but same-sub (model comparisons, plan-change news, Anthropic drama) | ~30% | Title pattern (`\bvs\b`, `vs Codex`, `nerfed`, `mythos`, `cooked`, `dumb`, `dropping`) |
+| Pure complaints without diagnosis | ~20% | `upvote_ratio < 0.75` AND title-contains complaint words (`broken`, `scam`, `hit limit`, `gone`) |
+| Memes & jokes (image-only posts) | ~15% | Marker `[media: image]` + very short body (< 100 chars) — or `is_self=False` + title as single sentence |
+| Tangent topics (different tools, unrelated workflows) | ~20% | Hard to capture with a pattern — semantic reranking (embedding-based) would be the robust lever here |
 | Pure announcements (release notes, model launches without analysis) | ~10% | Title startswith `Introducing` OR title contains version pattern (`v\d+\.\d+`, `\d+\.\d+ released`, `dropped`) + score-heavy body |
-| Duplicates / crossposts of gold-posts | ~5% | Title-Hash-Dedup zwischen den 4 Subs (war ja auch eines unserer offenen Themen aus Bead Reddit-e3r) |
+| Duplicates / crossposts of gold posts | ~5% | Title-hash dedup across the 4 subs (was also one of our open questions from Bead Reddit-e3r) |
 
-## Was die Daten über die Pipeline aussagen
+## What the Data Says About the Pipeline
 
-**Reddit-Per-Sub-Relevance ist erstaunlich präzise wenn L4 sauber formuliert ist.** 8/10 Gold-Posts auf Rang 1, der neunte (T2) auf Rang 2. Reddits eigener Algorithmus macht den Hauptjob — wir brauchen primär **kein** Post-Reranking-Heuristik nach Score/Engagement, sondern primär **Filter** für die Garbage-Pattern oben.
+**Reddit per-sub relevance is remarkably precise when L4 is formulated cleanly.** 8/10 gold posts at rank 1, the ninth (T2) at rank 2. Reddit's own algorithm does the main job — we primarily need **no** post-reranking heuristic by score/engagement, but primarily **filters** for the garbage patterns above.
 
-**Die Variation zwischen Subs ist gross und Topic-spezifisch.** Pro Tupel sind 1-2 der 4 Subs Gold-Quellen, die anderen 2-3 sind Noise. r/ClaudeCode ist die zuverlässigste Quelle für CC-Internals (cache/token/LSP). r/ClaudeAI ist breit. r/Anthropic ist hauptsächlich Drama/News (Ausnahme T8 RE). r/claude ist heterogen, oft Crossposts. → Idee: per-Topic Sub-Weights, oder einfach "alle 4 Subs aber Reranking nach upvote_ratio + score" als Recall-Boost.
+**Variation between subs is large and topic-specific.** Per tuple, 1-2 of the 4 subs are gold sources, the other 2-3 are noise. r/ClaudeCode is the most reliable source for CC internals (cache/token/LSP). r/ClaudeAI is broad. r/Anthropic is mostly drama/news (exception T8 RE). r/claude is heterogeneous, often crossposts. → Idea: per-topic sub weights, or simply "all 4 subs but reranking by upvote_ratio + score" as a recall boost.
 
-**MISS-Tupel (T9) zeigt: L4-Wortwahl ist der zentrale Hebel.** Wenn L4 nicht im Title/Body des Gold-Posts vorkommt, findet Reddit ihn nicht. Implikation für Production: User-L4 sollte LLM-vorverarbeitet werden zu 2-3 Wording-Varianten, alle laufen lassen, Union ist der Pool.
+**MISS tuple (T9) shows: L4 word choice is the central lever.** If L4 does not appear in the title/body of the gold post, Reddit does not find it. Implication for production: user L4 should be LLM-preprocessed into 2-3 wording variants, all run, union is the pool.
 
-**Cross-Sub-Duplikate sind real.** T8 hatte 2 Crossposts des Gold-Posts in r/claude (verschiedene post_ids, gleicher Title). Bestätigt die offene Frage aus Bead Reddit-e3r ("Crossposts-Verifikation"). Filter via Title-Hash würde helfen.
+**Cross-sub duplicates are real.** T8 had 2 crossposts of the gold post in r/claude (different post_ids, same title). Confirms the open question from Bead Reddit-e3r ("crosspost verification"). Filter via title-hash would help.
 
-## Empfehlung für die nächste Iteration
+## Recommendation for the Next Iteration
 
-1. **Reduction-Heuristik bauen** die die obigen Garbage-Pattern abdeckt (Title-Regex + upvote_ratio + image-only-detect + announcement-pattern). Implementieren als optionaler Pre-Filter in `08_layer4_top5_per_sub.py` (oder neue Probe), dann gegen die 200-Post-Klassifikation messen: wieviel Garbage drop ich, wieviel USEFUL/PARTIAL behalte ich.
+1. **Build a reduction heuristic** covering the garbage patterns above (title regex + upvote_ratio + image-only-detect + announcement-pattern). Implement as an optional pre-filter in `08_layer4_top5_per_sub.py` (or a new probe), then measure against the 200-post classification: how much garbage is dropped, how much USEFUL/PARTIAL is retained.
 
-2. **L4-Wording-Robustness testen** — pro Tupel die alternative L4 aus der Test-Suite laufen lassen, prüfen ob die Misses recovern (insbesondere T9).
+2. **Test L4 wording robustness** — run the alternative L4 from the test suite per tuple, check whether the misses recover (especially T9).
 
-3. **Crosspost-Dedup** per Title-Hash zusätzlich zum post_id-Dedup einbauen.
+3. **Crosspost dedup** via title-hash in addition to post_id dedup.
 
-4. **Top-N statt Top-5 testen** — vielleicht sind in Rank 6-10 weitere USEFUL-Posts versteckt die der harte Cap bei 5 weggeschnitten hat. Wenn ja, Top-10 oder Top-15 als Production-Default; wenn nein, Top-5 ist genug.
+4. **Test top-N instead of top-5** — maybe rank 6-10 hides further USEFUL posts that the hard cap at 5 cut off. If so, top-10 or top-15 as production default; if not, top-5 is enough.
 
-5. **r/Anthropic für Token/Cache/Billing-Topics rausnehmen oder downweighten** — der Sub liefert für diese Topics fast nur Garbage. Per-Sub-Quote-pro-Topic als Optimierungs-Knob.
+5. **Remove or downweight r/Anthropic for token/cache/billing topics** — the sub delivers almost only garbage for these topics. Per-sub quota per topic as an optimization knob.

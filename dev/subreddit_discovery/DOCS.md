@@ -12,7 +12,7 @@ No fix in production code — that decision is downstream of this investigation.
 
 - `src/reddit/search_subreddits.py:24` — wraps `GET /subreddits/search.json`, default sort=relevance, limit≤100.
 - `src/reddit/search_subreddits.py:52` — formatter crash: `f"Subscribers: {s.get('subscribers', 0):,}"` raises when `subscribers` is `None` (not absent) — explains CRASH entries in `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md`.
-- Direct-API pattern: `dev/api_limits/03_inspect_full_post_body.py` shows how to bypass `src/reddit/` formatters (inline constants, raw `requests.get`).
+- Direct-API pattern: `dev/api_limits/inspect_full_post_body.py` shows how to bypass `src/reddit/` formatters (inline constants, raw `requests.get`).
 
 ### External Research
 

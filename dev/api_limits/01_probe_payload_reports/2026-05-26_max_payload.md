@@ -178,7 +178,7 @@ Crashes: **2/7** queries. Root cause: `f"{s.get('subscribers', 0):,}"` in `forma
 
 Crashing inputs: q='claude', q='context window'
 
-## Implikationen für Meta-Tool Fan-out
+## Implications for Meta-Tool Fan-out
 
 1. **Feed payload**: avg 75.6 posts/call. 5 subreddits × 4 listing tools ≈ 1512 posts pre-dedup (rising capped at 25).
 2. **Search payload**: avg 98.6 posts per `search_posts --limit 100`.

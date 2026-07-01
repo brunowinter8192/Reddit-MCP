@@ -8,7 +8,7 @@ Three probe scripts in `dev/api_limits/`:
 
 - `01_probe_payload.py` — per-tool max payload per call
 - `02_probe_search_dedup.py` — search_posts with all 5 sort modes, dedup-yield analysis
-- `03_inspect_full_post_body.py` — single-post inspection, verifies that the Reddit API delivers the full selftext
+- `inspect_full_post_body.py` — single-post inspection, verifies that the Reddit API delivers the full selftext
 
 One probe script in `dev/meta_tool_probe/`:
 
@@ -18,7 +18,7 @@ One probe script in `dev/meta_tool_probe/`:
 
 The `/search.json` response contains the full `selftext` per post plus ~108 top-level fields. `src/reddit/formatting.py` truncated client-side to 300 characters. For the tested post `1s2ci4f` ("Claude Code can now /dream") 1330 characters were delivered, of which 1030 (77%) are dropped by the formatter. This means: with 5 search_posts calls we get all body content of ~400 posts without a separate deep-dive.
 
-Verified in `dev/api_limits/03_inspect_full_post_body.py`.
+Verified in `dev/api_limits/inspect_full_post_body.py`.
 
 ## Finding 2 — search_posts Multi-Mode Dedup Yield
 
@@ -76,7 +76,7 @@ The critical engineering step for the next session is **subreddit discovery**. T
 
 - `dev/api_limits/01_probe_payload.py` + report
 - `dev/api_limits/02_probe_search_dedup.py` + report
-- `dev/api_limits/03_inspect_full_post_body.py`
+- `dev/api_limits/inspect_full_post_body.py`
 - `dev/api_limits/DOCS.md`
 - `dev/meta_tool_probe/01_index_and_search.py` + report (LIMIT=5 run)
 - `dev/meta_tool_probe/DOCS.md`

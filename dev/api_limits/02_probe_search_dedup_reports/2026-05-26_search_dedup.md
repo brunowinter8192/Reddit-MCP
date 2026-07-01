@@ -161,7 +161,7 @@ Unique per mode: relevance=49 | hot=17 | top=39 | new=17 | comments=43
 | Min union (excl. 0-result) | 311 (query='tshirts socks') |
 | Queries with 0 results in all modes | 0 (none) |
 
-## Implications für Meta-Tool Fan-out
+## Implications for Meta-Tool Fan-out
 
 1. **Avg unique yield per query**: 406.7 posts after dedup across 5 sort modes (18.7% of theoretical 500 are duplicates).
 2. **Mode with highest exclusive contribution**: `relevance` (avg 76.9 posts found only in this mode).

@@ -73,4 +73,4 @@ Reddit/
 
 ## Dev Research
 
-- `dev/formatting/01_crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title-hash dedup in `dedup_f4a()` (`index_subreddits.py`) over Reddit's `/duplicates/` endpoint
+- `decisions/OldThemes/retrieval01_post_search/crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title-hash dedup in `dedup_f4a()` (`index_subreddits.py`) over Reddit's `/duplicates/` endpoint
