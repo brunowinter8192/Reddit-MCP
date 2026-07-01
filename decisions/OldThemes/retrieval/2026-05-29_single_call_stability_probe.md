@@ -6,8 +6,8 @@ Ran a full empirical probe on `r/ClaudeAI/1q3t579` (442 comments, known stub) to
 production decision question: is one `GET /r/{sub}/comments/{post_id}` call sufficient to
 capture the genuine top-10-by-score comments, or can `more`-stubs hide a high-score comment?
 
-Probe: `dev/comments_probe/02_single_call_topn_stability.py`
-Report: `dev/comments_probe/02_single_call_topn_stability_reports/2026-05-29_1q3t579.md`
+Probe: `dev/retrieval/06_single_call_topn_stability.py`
+Report: `dev/retrieval/06_single_call_topn_stability_reports/2026-05-29_1q3t579.md`
 Auth: OAuth Bearer via headed Chrome (`token_v2` cookie — see `reddit_oauth_headed_auth/`).
 
 Three-step methodology:
@@ -76,7 +76,7 @@ score ≤ 3 vs cutoff 17).
 Caveat: this is one post. The margin is generous here (14 points). Production should sort by
 `score` on the initial result set and take top-10 — no expansion needed.
 
-This finding feeds `decisions/retrieval02_comment_tree.md` IST/SOLL. The conclusion:
+This finding feeds `decisions/retrieval.md` IST/SOLL. The conclusion:
 production can safely skip `morechildren` calls for top-10 retrieval. A SOLL update to
 `retrieval02_comment_tree.md` is pending (separate session, requires user green-light for
 src/ change).

@@ -1,6 +1,6 @@
 # Reddit Content Cleaning — Assessment
 
-Process doc for the corpus-cleaning decisions: Task A (comment noise filter) + Task B (chrome-link strip). Crystallized IST → `decisions/retrieval02_comment_tree.md` (comment filter), `decisions/retrieval01_post_search.md` (chrome strip). This file = the investigation + evidence that produced them.
+Process doc for the corpus-cleaning decisions: Task A (comment noise filter) + Task B (chrome-link strip). Crystallized IST → `decisions/retrieval.md` (comment filter), `decisions/retrieval.md` (chrome strip). This file = the investigation + evidence that produced them.
 
 ## Trigger
 
@@ -49,7 +49,7 @@ Code: `_is_noise()` in `render_comments_md` (`render_posts.py`), filters the can
 
 ## Task B — chrome-link strip (DONE)
 
-Code: `strip_reddit_chrome_links()` in `src/reddit/text_cleaning.py`, applied to comment body (`render_comments_md`) + selftext (`build_markdown`). Reclean: `dev/cleanup/A_reclean_corpus.py` (imports the same function, single regex source).
+Code: `strip_reddit_chrome_links()` in `src/reddit/text_cleaning.py`, applied to comment body (`render_comments_md`) + selftext (`build_markdown`). Reclean: `dev/retrieval/A_reclean_corpus.py` (imports the same function, single regex source).
 - Rule: user-link → remove whole; comment-permalink + timestamp anchor (`_CHROME_ANCHOR`: `"just now"`, `"N{s,m,h,d,w,mo,y} ago"`, `"edited"`, `"reply"`, `"permalink"`) → remove whole; comment-permalink + real-text anchor → collapse to anchor text (drop URL, keep text); everything else untouched.
 - **Applied to render (future) AND the existing 115 MDs** (reclean `--apply` + `rag-cli index --collection reddit-cli-posts`). Backup: `reddit-cli-posts_backup`.
 - Reclean result: 5 files changed (26 user removed, 21 ts removed, 4 collapsed); reindex 5 files / 67 chunks re-embedded, 110 skipped (hash-unchanged).

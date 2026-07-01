@@ -1,6 +1,6 @@
 # Reddit CLI
 
-Reddit research pipe: `search_subreddits` (community discovery) + `index_subreddits` (post+comment indexing into RAG). Retrieval via `rag-cli search_hybrid` (RAG project). All reads use OAuth Bearer (cached, see `decisions/auth03_oauth_token.md`). `www.reddit.com` is IP-blocked.
+Reddit research pipe: `search_subreddits` (community discovery) + `index_subreddits` (post+comment indexing into RAG). Retrieval via `rag-cli search_hybrid` (RAG project). All reads use OAuth Bearer (cached, see `decisions/auth.md`). `www.reddit.com` is IP-blocked.
 
 ## Entry Point
 
@@ -73,4 +73,4 @@ Reddit/
 
 ## Dev Research
 
-- `decisions/OldThemes/retrieval01_post_search/crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title-hash dedup in `dedup_f4a()` (`index_subreddits.py`) over Reddit's `/duplicates/` endpoint
+- `decisions/OldThemes/retrieval/crosspost_research.md` — crosspost deduplication research: real-world examples of same post across subreddits, dedup signals (exact title, same author), and rationale for client-side title-hash dedup in `dedup_f4a()` (`index_subreddits.py`) over Reddit's `/duplicates/` endpoint

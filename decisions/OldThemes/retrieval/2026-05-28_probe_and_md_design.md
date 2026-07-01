@@ -4,7 +4,7 @@
 
 After completing the `index_subreddits` production migration (Reddit-6l2, same session), comments indexing is the next pipeline step. Rather than evaluating empirically, after the first probe run a pragmatic decision was made: implement a gut pick, iterate once real production data exists.
 
-## Probe — `dev/comments_probe/01_fetch_inspect.py`
+## Probe — `dev/retrieval/05_fetch_inspect.py`
 
 ### Setup
 
@@ -16,7 +16,7 @@ After completing the `index_subreddits` production migration (Reddit-6l2, same s
 | Params | `sort=confidence, limit=500, depth=10, raw_json=1` |
 | Sleep | 1s between calls |
 | Plus | 1 additional `/api/morechildren` call for stub expansion |
-| Report | `dev/comments_probe/01_fetch_inspect_reports/2026-05-28_claude_subs.md` |
+| Report | `dev/retrieval/05_fetch_inspect_reports/2026-05-28_claude_subs.md` |
 
 ### Findings
 
@@ -177,9 +177,9 @@ Stays clearly within the bg-mode acceptance range (hook `rewrite_reddit_index_ba
 
 ## Source Inventory This Session
 
-- `dev/comments_probe/01_fetch_inspect.py` (491 LOC, one-shot probe for the 35-post empirics)
-- `dev/comments_probe/01_fetch_inspect_reports/2026-05-28_claude_subs.md` (probe report)
-- `dev/comments_probe/DOCS.md` (investigation-module format)
+- `dev/retrieval/05_fetch_inspect.py` (491 LOC, one-shot probe for the 35-post empirics)
+- `dev/retrieval/05_fetch_inspect_reports/2026-05-28_claude_subs.md` (probe report)
+- `dev/retrieval/DOCS.md` (investigation-module format)
 - Sample MDs exclusively in `/tmp/` (not committed, served only the iteration eyeballing)
 
 ## Status After Session
@@ -190,4 +190,4 @@ Design is crystallized, production-worker scope is mentally ready (pipeline posi
 
 - Reddit_reference collection: `Endpoints.md` for `/comments/{article}` and `/api/morechildren` semantics (max 100 children/call, serial-only)
 - `src/reddit/get_post_comments.py` for the existing comment-tree-walk pattern (production tool, remains unchanged)
-- `dev/meta_tool_probe/02_index_5_per_sub.py` for the fetch+MD-write+index template pattern
+- `dev/retrieval/04_index_5_per_sub.py` for the fetch+MD-write+index template pattern

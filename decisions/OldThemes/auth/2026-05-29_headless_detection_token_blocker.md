@@ -69,7 +69,7 @@ The OAuth endpoint accepts the web session Bearer token for public read operatio
 
 ## dev/ scripts used
 
-- `dev/comments_probe/02_single_call_topn_stability.py` — probe that validated the full
+- `dev/retrieval/06_single_call_topn_stability.py` — probe that validated the full
   headed → token → oauth.reddit.com → comment-listing pipeline as part of its execution.
 - Diagnostic one-shot scripts during investigation (not committed — ran in `/tmp/`):
   `token_diag.txt`, `token_diag2.txt`, `token_diag3.txt`, `token_headed.txt` etc.

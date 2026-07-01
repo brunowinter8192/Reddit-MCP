@@ -12,7 +12,7 @@ Wiring B avoids both problems: no pydoll process management, clean CDP shutdown.
 
 ## What the Probe Showed
 
-**Script:** `dev/bg_chrome_probe/bg_launch.py`
+**Script:** `dev/auth/bg_launch.py`
 
 **Run (2026-06-02):**
 - Chrome up on CDP port 9300 after 2s (within the 25s poll timeout)
@@ -39,7 +39,7 @@ User confirmed: Chrome windows appeared in the foreground despite `open -gj` + o
 
 **Hypothesis:** `--headless=new` (Chrome's new headless mode, introduced ~116) runs the full Blink+V8 engine with real JS — unlike old `--headless` (no-JS shell). The earlier no-token finding was on old headless only. Reddit may not block new headless if the UA string and webdriver flag are masked.
 
-**Script:** `dev/bg_chrome_probe/headless_new.py`
+**Script:** `dev/auth/headless_new.py`
 
 **Flags tested:**
 - `--headless=new` — full engine, no window (added via `add_argument`, NOT via `options.headless=True` which adds old flag)
@@ -63,4 +63,4 @@ No window, no focus steal (headless has no UI surface). Token mints. Startup fas
 - `src/reddit/index_subreddits.py`: `os.environ['REDDIT_HEADED'] = '1'` removed (was required only because old headless was broken).
 - Production-path validation: `get_read_token()` via `src/reddit/client.py` with cold cache → token minted, `length=1306`, `prefix=eyJhbGciOiJS`, Chrome process confirmed `--headless=new` in args, no window, clean exit.
 
-**Superseded finding:** `decisions/OldThemes/auth02_browser_session/2026-05-29_headless_detection_token_blocker.md` — "Headed required / headless blocks token_v2" — was true for OLD `--headless` only. `--headless=new` with stealth UA is not detected by Reddit's JS-blocking mechanism.
+**Superseded finding:** `decisions/OldThemes/auth/2026-05-29_headless_detection_token_blocker.md` — "Headed required / headless blocks token_v2" — was true for OLD `--headless` only. `--headless=new` with stealth UA is not detected by Reddit's JS-blocking mechanism.

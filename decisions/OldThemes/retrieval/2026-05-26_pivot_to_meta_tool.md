@@ -100,6 +100,6 @@ For the next eval session (whenever that is): first a dev/ probe implementation 
 
 ## Sources
 
-- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` (first iteration, preceding this pivot)
+- `decisions/OldThemes/retrieval/2026-05-26_initial_scope.md` (first iteration, preceding this pivot)
 - `decisions/eval01_methodology.md (RAG)` — eval methodology we adopt 1:1
 - `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — relevance-by-construction argument

@@ -8,17 +8,17 @@ Forward-looking investigation framing — deferred to a fresh session. Consolida
 - Post fetch: `/r/{sub}/search`, **5 posts/sub** (`limit=5`), single sort mode (`sort=relevance`), `t=all`, `restrict_sr=true`, `type=link`, `raw_json=1`.
 - Comments: per post `/r/{sub}/comments/{id}`, `sort=top limit=1000` -> ~all t1 in one call -> top-10 by score kept.
 
-The 5-posts/sub cap is a deliberate **indexing-cost workaround, NOT an API limit** (user-confirmed). RAG indexing is the bottleneck: ~1.08s/chunk -> ~43 min/query at limit=100 (~2400 chunks); ~9 min even at limit=20. Source: `decisions/OldThemes/retrieval01_post_search/2026-05-26_meta_tool_indexing_findings.md` Finding 3.
+The 5-posts/sub cap is a deliberate **indexing-cost workaround, NOT an API limit** (user-confirmed). RAG indexing is the bottleneck: ~1.08s/chunk -> ~43 min/query at limit=100 (~2400 chunks); ~9 min even at limit=20. Source: `decisions/OldThemes/retrieval/2026-05-26_meta_tool_indexing_findings.md` Finding 3.
 
 ## Levers identified (unused headroom)
 
 | Lever | Headroom | Evidence |
 |---|---|---|
 | More posts/sub | `/r/{sub}/search` allows **100**/call (we use 5) | reference: `www_reddit_com_dev_api.md` (limit default 25, max 100) |
-| Multi-sort fan-out | 5 modes `relevance/hot/top/new/comments` nearly disjoint, ~407 unique/query | `dev/api_limits` Finding 2; 8/10 mode-pairs zero overlap |
+| Multi-sort fan-out | 5 modes `relevance/hot/top/new/comments` nearly disjoint, ~407 unique/query | `dev/retrieval` Finding 2; 8/10 mode-pairs zero overlap |
 | Listing endpoints | `/r/{sub}/{hot,new,top,rising,controversial}` as extra fan-out sources | meta_tool pivot; note `rising` hard-capped at 25 |
 | Pagination | `after`/`before` cursors used NOWHERE; we are hard-capped at the first <=100 call | reference docs (all listings paginate) |
-| Two-endpoint discovery | `/subreddits/search` + `/api/subreddit_autocomplete_v2` (limit max 10), dedup, native order | `decisions/OldThemes/discovery01_search_subreddits/two_endpoint_target_design.md` (documented, NOT migrated) |
+| Two-endpoint discovery | `/subreddits/search` + `/api/subreddit_autocomplete_v2` (limit max 10), dedup, native order | `decisions/OldThemes/discovery/two_endpoint_target_design.md` (documented, NOT migrated) |
 
 ## Core tension
 
@@ -33,8 +33,8 @@ Given the indexing bottleneck, what is the right fetch shape? Candidates: raise 
 
 ## Sources
 
-- `decisions/discovery01_search_subreddits.md`, `decisions/retrieval01_post_search.md`
-- `decisions/OldThemes/discovery01_search_subreddits/subreddit_discovery_2026-05-27.md`
-- `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md`, `.../2026-05-26_meta_tool_indexing_findings.md`
-- `dev/api_limits/`, `dev/subreddit_discovery/`, `dev/meta_tool_probe/`
+- `decisions/discovery.md`, `decisions/retrieval.md`
+- `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md`
+- `decisions/OldThemes/retrieval/2026-05-26_pivot_to_meta_tool.md`, `.../2026-05-26_meta_tool_indexing_findings.md`
+- `dev/retrieval/`, `dev/discovery/`, `dev/retrieval/`
 - `reddit-cli-reference`: `www_reddit_com_dev_api.md` (endpoint args + per-call limits)

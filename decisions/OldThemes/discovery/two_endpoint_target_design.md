@@ -1,6 +1,6 @@
 # Two-Endpoint Discovery — Target Design (not migrated)
 
-Design worked out during the subreddit-discovery probes but NOT yet in production. Current production (`decisions/discovery01_search_subreddits.md` IST) uses a single `/subreddits/search` call. This file preserves the target shape for a later migration decision.
+Design worked out during the subreddit-discovery probes but NOT yet in production. Current production (`decisions/discovery.md` IST) uses a single `/subreddits/search` call. This file preserves the target shape for a later migration decision.
 
 ## Proposed architecture
 
@@ -10,7 +10,7 @@ Caller picks the umbrella term — narrowest term with subreddit communities. Ru
 
 ## Reference implementation
 
-`dev/subreddit_discovery/04_final_two_endpoint_dedup.py` is the working reference. Production migration target: `src/reddit/search_subreddits.py`, after pipeline validation.
+`dev/discovery/04_final_two_endpoint_dedup.py` is the working reference. Production migration target: `src/reddit/search_subreddits.py`, after pipeline validation.
 
 ## Open at design time
 
