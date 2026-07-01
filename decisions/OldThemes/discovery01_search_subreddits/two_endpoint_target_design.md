@@ -6,7 +6,7 @@ Design worked out during the subreddit-discovery probes but NOT yet in productio
 
 Parallel calls to `/subreddits/search` and `/api/subreddit_autocomplete_v2`, dedup by `display_name` (case-insensitive), output top-N with metadata (subscribers, NSFW, description preview, source-of-match). No subscriber re-sort.
 
-Caller picks the umbrella term (Oberbegriff) — narrowest term with subreddit communities. Rule: use the literal query when `r/<query>` exists; broaden only when no community matches the literal query. Tool does no umbrella-term inference.
+Caller picks the umbrella term — narrowest term with subreddit communities. Rule: use the literal query when `r/<query>` exists; broaden only when no community matches the literal query. Tool does no umbrella-term inference.
 
 ## Reference implementation
 

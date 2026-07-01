@@ -29,7 +29,7 @@ No fix in production code — that decision is downstream of this investigation.
 | `/api/subreddit_autocomplete_v2` returns subscriber-ranked top hits — good for picking 3–5 best candidates | Unverified — probe ran; review report | Doc spec: fuzzy match, typo correction, subscriber-ranked |
 | Multi-word topic queries (`context window`, `/btw`) yield empty across all three endpoints | Unverified — probe ran; review report | These are post-topic terms, not community names |
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
-| Oberbegriff-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
+| Umbrella-term-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 | Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
 | Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/discovery01_search_subreddits/subreddit_discovery_2026-05-27.md` |
 | Content search via `/r/<sub>/search` inside manually-picked subs delivers usable post-recall after dedup (≥ N unique posts per query) for end-user content needs | Unverified — probe ran; review report | — |
@@ -52,7 +52,7 @@ Writes report to `dev/subreddit_discovery/01_probe_endpoint_compare_reports/<YYY
 
 ### 02_probe_oberbegriff_top20.py
 
-Single-endpoint probe — `/subreddits/search` only — using Oberbegriff (broader umbrella term) instead of the literal user query as search input. 7 calls (one per query), sorted by subscribers descending, top-20 captured per query. Tests whether umbrella-term discovery cleans up the noise that literal-query discovery produced in probe 1.
+Single-endpoint probe — `/subreddits/search` only — using a broader umbrella term instead of the literal user query as search input. 7 calls (one per query), sorted by subscribers descending, top-20 captured per query. Tests whether umbrella-term discovery cleans up the noise that literal-query discovery produced in probe 1.
 
 Usage (from worktree root):
 
