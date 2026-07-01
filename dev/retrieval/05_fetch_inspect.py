@@ -11,7 +11,7 @@ REDDIT_BASE = "https://www.reddit.com"
 UA = "MCP-Reddit/1.0 (Read-Only)"
 
 POSTS_DIR = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG/data/documents/reddit_posts")
-REPORT_DIR = Path(__file__).parent / "01_fetch_inspect_reports"
+REPORT_DIR = Path(__file__).parent / "05_fetch_inspect_reports"
 
 CLAUDE_SUBS = {"ClaudeAI", "ClaudeCode", "Anthropic", "claude"}
 

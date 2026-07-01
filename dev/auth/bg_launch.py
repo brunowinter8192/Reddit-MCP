@@ -115,7 +115,7 @@ async def bg_launch_workflow(ws_url: str):
 
 
 def main():
-    print("=== bg_chrome_probe: Wiring B — open -gj + browser.connect() ===\n")
+    print("=== auth/bg_launch: Wiring B — open -gj + browser.connect() ===\n")
 
     kill_stale_chrome()
     launch_chrome_background()

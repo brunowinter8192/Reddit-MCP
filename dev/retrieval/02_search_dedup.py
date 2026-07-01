@@ -16,7 +16,7 @@ _venv = PROJECT_ROOT / ".venv" / "bin" / "python"
 if not _venv.exists():
     _venv = PROJECT_ROOT.parent.parent.parent / ".venv" / "bin" / "python"
 VENV_PYTHON = str(_venv) if _venv.exists() else sys.executable
-REPORT_DIR = Path(__file__).parent / "02_probe_search_dedup_reports"
+REPORT_DIR = Path(__file__).parent / "02_search_dedup_reports"
 TMP_DIR = Path("/tmp/api_limits_probe")
 
 QUERIES = [
@@ -198,7 +198,7 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
     lines: list[str] = [
         f"# search_posts Cross-Mode Dedup Probe — {now}", "",
         "## Run Configuration", "",
-        f"- Probe-Skript: `dev/api_limits/02_probe_search_dedup.py`",
+        f"- Probe-Skript: `dev/retrieval/02_search_dedup.py`",
         f"- Run-Date: {now}",
         f"- Queries ({len(QUERIES)}): {', '.join(repr(q) for q in QUERIES)}",
         f"- Sort modes ({len(SORT_MODES)}): {', '.join(SORT_MODES)}",

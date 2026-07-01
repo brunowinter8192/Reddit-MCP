@@ -6,10 +6,10 @@ no regex duplication) via importlib path-load to satisfy dev/ isolation conventi
 
 Usage (from reddit-cli repo root):
   # dry-run (default) — report changes without writing:
-  .venv/bin/python dev/cleanup/A_reclean_corpus.py
+  .venv/bin/python dev/retrieval/A_reclean_corpus.py
 
   # apply — back up corpus dir then overwrite changed files:
-  .venv/bin/python dev/cleanup/A_reclean_corpus.py --apply
+  .venv/bin/python dev/retrieval/A_reclean_corpus.py --apply
 
 Flags:
   --apply       Write changes to disk (backs up corpus dir first)
