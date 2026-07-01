@@ -1,4 +1,4 @@
-# Crosspost Research for Reddit-4ag (SPAM-Deduplizierung)
+# Crosspost Research (Spam Deduplication)
 
 ## Tool Call
 
@@ -55,10 +55,10 @@ From these examples, reliable dedup signals are:
 Reddit API has a dedicated endpoint: **`GET /duplicates/{article}`**
 - Returns all submissions with the same URL
 - `crossposts_only=true` parameter for native crossposts only
-- Standard listing endpoint (paginierbar, max 100)
+- Standard listing endpoint (paginable, max 100)
 - Source: Reddit_Endpoints.md, Chunk 39-40
 
-**Decision:** Client-side dedup in `format_posts()` statt `/duplicates/` Endpoint.
-- Kein N+1 API-Call overhead
-- Deckt Title-basierte Self-Post Duplikate ab (wie Example 1)
-- `/duplicates/` nur URL-basiert, verpasst Self-Posts
+**Decision:** Client-side dedup in `format_posts()` instead of the `/duplicates/` endpoint.
+- No N+1 API-call overhead
+- Covers title-based self-post duplicates (like Example 1)
+- `/duplicates/` is URL-based only, misses self-posts
