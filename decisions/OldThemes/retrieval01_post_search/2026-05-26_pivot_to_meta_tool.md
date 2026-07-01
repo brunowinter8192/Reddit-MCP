@@ -1,105 +1,105 @@
-# Reddit Eval — Pivot zu Meta-Tool + RAG-Eval (2026-05-26, gleiche Session)
+# Reddit Eval — Pivot to Meta-Tool + RAG Eval (2026-05-26, same session)
 
-Anschluss-Iteration an `2026-05-26_initial_scope.md`. Das erste File hat versucht eine Reddit-native Eval-Methodologie zu konstruieren (post_recall@K, target_recall@K, eigenes Schema). Während der Diskussion ist klar geworden, dass das nicht der richtige Ansatz ist. Diese File hält den Pivot fest.
+Follow-up iteration to `2026-05-26_initial_scope.md`. The first file tried to construct a Reddit-native eval methodology (post_recall@K, target_recall@K, own schema). During the discussion it became clear that this is not the right approach. This file records the pivot.
 
-## Was den Pivot ausgelöst hat
+## What Triggered the Pivot
 
-Zwei Erkenntnisse aus der ersten Iteration:
+Two insights from the first iteration:
 
-1. **Reddit-Informationslandschaft ist offen und mehrdeutig.** RAG-Eval funktioniert weil das Universum geschlossen ist (250 Chunks, jede Frage stammt aus genau einem Chunk, strict-construction-Relevanz). Reddit-Universum ist offen — zur selben Frage existieren viele Threads mit unterschiedlichem Informationsgehalt, kein "richtiger" Thread. Strict-construction wird artifiziell.
-2. **Die Tool-Pipeline ist gleichzeitig Eval-Subject und Curation-Mechanismus.** Wenn der Curator mit `search_subreddit` einen Thread findet und der Eval-Anker dann auch `search_subreddit` ist, evaluieren wir das Tool gegen sich selbst — circular. Bei RAG ist das Problem milder weil die Eval-Pipeline (search_hybrid) und die Curator-Tools (manuelles Lesen der MDs) verschieden sind.
+1. **Reddit's information landscape is open and ambiguous.** RAG eval works because the universe is closed (250 chunks, every question stems from exactly one chunk, strict-construction relevance). Reddit's universe is open — the same question exists across many threads with different information content, no "correct" thread. Strict-construction becomes artificial.
+2. **The tool pipeline is simultaneously eval subject and curation mechanism.** If the curator finds a thread with `search_subreddit` and the eval anchor is then also `search_subreddit`, we evaluate the tool against itself — circular. In RAG this problem is milder because the eval pipeline (search_hybrid) and the curator tools (manually reading the MDs) are different.
 
-Plus pragmatisch: Reddit-Threads sind kurz, das Signal verteilt sich über viele Threads, einzelner Tool-Call hat hohe Varianz. Ein einzelner Tool-Test ist nicht repräsentativ für was ein User WIRKLICH braucht (er will Informationen, nicht spezifische Posts).
+Plus pragmatically: Reddit threads are short, the signal is spread across many threads, a single tool call has high variance. A single tool test is not representative of what a user REALLY needs (they want information, not specific posts).
 
-## Neue Richtung — Reddit ist Daten-Akquise, Eval bleibt in RAG
+## New Direction — Reddit Is Data Acquisition, Eval Stays in RAG
 
-User-facing soll EIN Tool sein: `reddit-cli ask "<frage>"`. Intern macht es einen Fan-out auf das existierende Reddit-Toolset und kippt alle Ergebnisse in eine RAG-Collection. Die eigentliche Antwort kommt dann aus einer RAG-Search gegen diese frisch aufgebaute Collection.
+User-facing should be ONE tool: `reddit-cli ask "<question>"`. Internally it does a fan-out over the existing Reddit toolset and dumps all results into a RAG collection. The actual answer then comes from a RAG search against this freshly built collection.
 
-Das bedeutet die Reddit-Eval-Frage ist überflüssig. Wir messen nicht mehr "findet `search_subreddit` Post X bei Rang K". Wir messen "enthält die Top-K-RAG-Antwort den `identifying_quote`?" — und das ist exakt die RAG-Eval-Methodologie (siehe `decisions/eval01_methodology.md (RAG)`), nicht eine neue Reddit-Methodologie.
+This means the Reddit-eval question is moot. We no longer measure "does `search_subreddit` find post X at rank K". We measure "does the top-K RAG answer contain the `identifying_quote`?" — and that is exactly the RAG eval methodology (see `decisions/eval01_methodology.md (RAG)`), not a new Reddit methodology.
 
-## Architektur — Meta-Tool `reddit-cli ask`
+## Architecture — Meta-Tool `reddit-cli ask`
 
-Schichten pro Anfrage:
+Layers per request:
 
-**1. Subreddit-Auswahl.** Drei Stufen, in Reihenfolge: explizit per `--subreddits a,b,c` Flag, sonst Config-Default für eine Domain ("claude" → claudeai/claudecode/anthropic), sonst `search_subreddits <frage> --limit 5` und Top-3 davon nach Subscriber + Aktivität nehmen.
+**1. Subreddit selection.** Three stages, in order: explicit via `--subreddits a,b,c` flag, else config default for a domain ("claude" → claudeai/claudecode/anthropic), else `search_subreddits <question> --limit 5` and take the top-3 by subscriber count + activity.
 
-**2. Fan-out-Fetch.** Pro ausgewähltem Subreddit parallel die vier Listing-Tools: `get_top_posts`, `get_hot_posts`, `get_rising_posts`, `get_new_posts`, jeweils Limit 20. Plus optional `search_subreddit` mit der User-Query als zusätzlicher Branch. Dedup über post_id beim Aggregieren.
+**2. Fan-out fetch.** Per selected subreddit, in parallel, the four listing tools: `get_top_posts`, `get_hot_posts`, `get_rising_posts`, `get_new_posts`, each limit 20. Plus optionally `search_subreddit` with the user query as an additional branch. Dedup by post_id during aggregation.
 
-**3. Post-Filter.** Aus den ~80-100 Posts (3 Subreddits × 4 Listings × 20, mit Dedup ~30-50) die Schwachen rausfiltern: Score-Schwelle (z.B. ≥3), Mindest-Comment-Count (≥5), keine reinen Image/Video-Posts wenn die Query technisch ist (URL-Filter auf `i.redd.it`, `v.redd.it`, `imgur.com`). Übrig bleiben 15-25 ernsthafte Kandidaten.
+**3. Post filter.** From the ~80-100 posts (3 subreddits × 4 listings × 20, with dedup ~30-50), filter out the weak ones: score threshold (e.g. ≥3), minimum comment count (≥5), no pure image/video posts when the query is technical (URL filter on `i.redd.it`, `v.redd.it`, `imgur.com`). What remains: 15-25 serious candidates.
 
-**4. Deep-Dive auf Comments.** Für die gefilterten Posts parallel `get_post_comments` mit `filter_spam=True`, `min_length=80`, Depth-Cap auf 3 (nicht 5 — DEPTH ist aktuell hartcodiert in `get_post_comments.py`, das Meta-Tool muss das umgehen oder die Konstante muss konfigurierbar werden).
+**4. Deep-dive on comments.** For the filtered posts, in parallel `get_post_comments` with `filter_spam=True`, `min_length=80`, depth cap at 3 (not 5 — DEPTH is currently hardcoded in `get_post_comments.py`, the meta-tool must work around this or the constant must become configurable).
 
-**5. Aggregation.** Alles in ein strukturiertes Markdown:
-- Pro Post: Header-Block (subreddit, score, post_id, author, created_utc, URL), dann Body, dann nummerierte Comment-Liste flach (mit "Replying to X" Prefix bei nested Replies).
-- File-Größe geschätzt 50-200 KB Plain-Text je nach Subreddit-Aktivität.
+**5. Aggregation.** Everything into one structured Markdown:
+- Per post: header block (subreddit, score, post_id, author, created_utc, URL), then body, then a flat numbered comment list (with a "Replying to X" prefix for nested replies).
+- File size estimated 50-200 KB plain text depending on subreddit activity.
 
-**6. Index in ephemerer RAG-Collection.** Schreibe das MD in eine `reddit_query_<hash>` Collection (oder dauerhaft `reddit_scratch` die pro Query überschrieben wird). RAG-Indexing erzeugt dense + sparse Embeddings.
+**6. Index into an ephemeral RAG collection.** Write the MD into a `reddit_query_<hash>` collection (or a persistent `reddit_scratch` overwritten per query). RAG indexing produces dense + sparse embeddings.
 
-**7. RAG-Search.** Die ursprüngliche User-Query gegen die frische Collection, Top-K mit Rerank (`search_hybrid` Workflow aus dem RAG-Projekt). Output ist die Liste von Chunks mit Score und Provenance (welcher Reddit-Post, welcher Comment).
+**7. RAG search.** The original user query against the fresh collection, top-K with rerank (`search_hybrid` workflow from the RAG project). Output is the list of chunks with score and provenance (which Reddit post, which comment).
 
-## API-Call-Budget pro Query
+## API-Call Budget per Query
 
-| Schritt | Calls | Time-Anteil |
+| Step | Calls | Time Share |
 |---|---|---|
 | `search_subreddits` (optional) | 1 | <1s |
-| Fan-out 4 Listings × N Subreddits | 4N (z.B. N=3 → 12) | parallel, ~3-5s |
-| `get_post_comments` × M Filter-Survivors | M (z.B. 15-20) | parallel, ~5-8s |
-| **Reddit-API total** | **~30-35 Calls** | **~10-15s wallclock** |
-| Markdown-Aggregation | 0 | <1s |
-| RAG-Indexing (dense + sparse + storage) | — | ~10-25s je nach Größe |
-| RAG-Search mit Rerank | — | ~2-3s |
+| Fan-out 4 listings × N subreddits | 4N (e.g. N=3 → 12) | parallel, ~3-5s |
+| `get_post_comments` × M filter survivors | M (e.g. 15-20) | parallel, ~5-8s |
+| **Reddit-API total** | **~30-35 calls** | **~10-15s wallclock** |
+| Markdown aggregation | 0 | <1s |
+| RAG indexing (dense + sparse + storage) | — | ~10-25s depending on size |
+| RAG search with rerank | — | ~2-3s |
 | **End-to-End** | — | **~25-45s** |
 
-Bei Reddit's ~60 Calls/min Budget mit unserem sauberen User-Agent passt ein Query-Batch komfortabel rein. Parallele Calls über Python `asyncio` (das Pattern ist bereits in `cli.py` etabliert für Write-Workflows). Sequential würde ~30-40s nur für die Reddit-Calls bedeuten — parallel kommt das auf 10-15s runter, was das Reddit-Latenz-Bottleneck praktisch eliminiert.
+At Reddit's ~60 calls/min budget with our clean user agent, a query batch fits comfortably. Parallel calls via Python `asyncio` (the pattern is already established in `cli.py` for write workflows). Sequential would mean ~30-40s for the Reddit calls alone — parallel brings that down to 10-15s, practically eliminating the Reddit-latency bottleneck.
 
-## Latenz-Erwartung (User-facing)
+## Latency Expectation (User-Facing)
 
-**25-45 Sekunden End-to-End**. Das ist die kritische Charakterisierung: das Tool ist NICHT für interaktive Echtzeit-Fragen, es ist für Recherche-Queries wo der User bereit ist 30-60 Sekunden zu warten für eine konsolidierte Antwort. Vergleich zu manueller Reddit-Recherche (User browst selbst 5+ Threads): dort sind 15+ Minuten realistisch. 30-60s ist also massive Time-Savings, nur nicht Sub-Sekunden.
+**25-45 seconds end-to-end**. This is the critical characterization: the tool is NOT for interactive real-time questions, it is for research queries where the user is willing to wait 30-60 seconds for a consolidated answer. Compared to manual Reddit research (user browses 5+ threads themselves): 15+ minutes is realistic there. So 30-60s is massive time savings, just not sub-second.
 
-Implementierungs-Implikation: das Tool gibt während der Latenz Fortschritts-Output ("Subreddits ausgewählt: …", "Fetching 12 listings…", "Deep-diving 18 posts…", "Indexing 142 KB…", "Searching…"), damit der User sieht dass etwas passiert und nicht denkt der Prozess hängt.
+Implementation implication: the tool gives progress output during the latency ("Subreddits selected: …", "Fetching 12 listings…", "Deep-diving 18 posts…", "Indexing 142 KB…", "Searching…"), so the user sees that something is happening and doesn't think the process is hanging.
 
-## Was sich am Reddit-Toolset ändert (oder eben nicht)
+## What Changes (or Doesn't) About the Reddit Toolset
 
-Die existierenden 14 CLI-Workflows bleiben als interne Building-Blocks erhalten. Sie sind die Substrate des Meta-Tools. User-facing bekommt das Projekt aber EIN primäres Tool (`reddit-cli ask`), die anderen 13 bleiben für manuelles Exploration verfügbar aber nicht-promotet im Skill.
+The existing 14 CLI workflows remain as internal building blocks. They are the substrate of the meta-tool. User-facing, the project gets ONE primary tool (`reddit-cli ask`), the other 13 remain available for manual exploration but not promoted in the skill.
 
-Hot/Rising sind nicht mehr "raus" — sie sind Fan-out-Quellen die zur Diversitäts des Indexes beitragen. Ihre nicht-Reproduzierbarkeit ist unproblematisch weil das Meta-Tool die Reproduzierbarkeit auf den RAG-Search-Layer verlagert (gleicher Index → gleiche Query → gleiches Ranking, Index-Drift wird durch zeitnahe Re-Indizierung kontrolliert).
+Hot/Rising are no longer "out" — they are fan-out sources contributing to index diversity. Their non-reproducibility is unproblematic because the meta-tool shifts reproducibility to the RAG-search layer (same index → same query → same ranking, index drift controlled by timely re-indexing).
 
-Drei kleine Code-Anpassungen die später nötig sein werden (nicht diese Session):
-- `DEPTH = 5` in `get_post_comments.py` muss konfigurierbar werden (per arg im Workflow), damit das Meta-Tool DEPTH=3 nutzen kann.
-- `MIN_SCORE = 3` ebenfalls — vielleicht für Meta-Tool höher (5-10).
-- Möglicherweise ein neues internes Modul `src/reddit/orchestration.py` mit dem `ask_workflow()` das das Fan-out + Aggregation orchestriert. Plus ein neuer CLI-Subcommand `ask`. Plus eine Schnittstelle zum RAG-System (vermutlich via `rag-cli` Subprocess-Call oder direkter Import wenn beide Repos lokal sind).
+Three small code adjustments that will be needed later (not this session):
+- `DEPTH = 5` in `get_post_comments.py` must become configurable (per arg in the workflow), so the meta-tool can use DEPTH=3.
+- `MIN_SCORE = 3` likewise — maybe higher (5-10) for the meta-tool.
+- Possibly a new internal module `src/reddit/orchestration.py` with the `ask_workflow()` that orchestrates fan-out + aggregation. Plus a new CLI subcommand `ask`. Plus an interface to the RAG system (probably via `rag-cli` subprocess call or direct import if both repos are local).
 
-## Eval-Methodologie ist erledigt
+## Eval Methodology Is Settled
 
-Wir lehnen uns vollständig an `decisions/eval01_methodology.md (RAG)` an. Konkret:
+We fully align with `decisions/eval01_methodology.md (RAG)`. Concretely:
 
-- **Ground Truth Schema**: identisch zu RAG's `expected_chunks` Schema, nur dass die Source kein PDF sondern eine Reddit-Markdown-Aggregation ist. `expected_chunks: [{document: "reddit_query_<hash>.md", chunk_index: N, identifying_quote: "..."}]`. Reddit-spezifisch: das Aggregations-MD entsteht zur Eval-Run-Time aus der frischen Fan-out-Fetch.
-- **Curation**: Curator stellt eine Frage, lässt das Meta-Tool einmal manuell laufen, identifiziert in der MD welche Chunks die "richtige" Antwort enthalten, notiert die als Ground-Truth. Strict-construction wird wieder anwendbar weil die Source jetzt die VOM CURATOR GEWÄHLTE Fan-out-Sammlung ist, nicht "alle Reddit-Threads über X".
-- **Metriken**: `snippet_recall` (Primär — enthält Top-K den `identifying_quote`?), `Recall@K` chunk-level, `NDCG@K`, `doc_recall` (auf Post-Ebene als Diagnostik: kam der erwartete Post überhaupt aus dem Fan-out raus?).
-- **Drift-Detector**: vor jedem Eval-Run wird die Fan-out-Sammlung neu erzeugt und der `identifying_quote` muss als Substring in den frischen Chunks bestehen. Wenn nicht: entweder Reddit hat den Post/Comment gelöscht/editiert (handhabbar als "Target stale, refresh") oder das Fan-out-Pattern hat sich verändert (handhabbar als "Sample geändert, neue Targets nötig").
+- **Ground-truth schema**: identical to RAG's `expected_chunks` schema, except the source is not a PDF but a Reddit Markdown aggregation. `expected_chunks: [{document: "reddit_query_<hash>.md", chunk_index: N, identifying_quote: "..."}]`. Reddit-specific: the aggregation MD is created at eval-run time from the fresh fan-out fetch.
+- **Curation**: curator poses a question, runs the meta-tool once manually, identifies in the MD which chunks contain the "correct" answer, notes them as ground truth. Strict-construction becomes applicable again because the source is now the fan-out collection CHOSEN BY THE CURATOR, not "all Reddit threads about X".
+- **Metrics**: `snippet_recall` (primary — does top-K contain the `identifying_quote`?), `Recall@K` chunk-level, `NDCG@K`, `doc_recall` (at post level as diagnostic: did the expected post come out of the fan-out at all?).
+- **Drift detector**: before every eval run, the fan-out collection is freshly regenerated and the `identifying_quote` must exist as a substring in the fresh chunks. If not: either Reddit deleted/edited the post/comment (handleable as "target stale, refresh") or the fan-out pattern changed (handleable as "sample changed, new targets needed").
 
-Reddit-spezifische Drift-Quelle die in RAG nicht existiert: **Reddit-Search-Ranking ist nicht deterministisch über lange Zeit**. Heute liefert `get_top_posts month --limit 20` für r/X eine Liste, in 4 Wochen eine andere weil das month-Fenster wandert. Damit unsere Eval-Targets stabil bleiben, müssen wir entweder (a) periodisch re-kuratieren (alle ~2-4 Wochen einen Refresh-Lauf der Ground-Truth), (b) per-target-Time-Anchor festhalten (z.B. "diese Eval-Charge wurde an Datum D kuratiert, Posts älter als D-Δ akzeptieren wir, neuere ignorieren wir beim Eval-Run") oder (c) auf zeit-stabile Targets fokussieren (`get_top_posts --time-filter year` statt `month`).
+Reddit-specific drift source that doesn't exist in RAG: **Reddit search ranking is not deterministic over long time spans**. Today `get_top_posts month --limit 20` for r/X delivers one list, in 4 weeks a different one because the month window moves. To keep our eval targets stable, we must either (a) periodically re-curate (every ~2-4 weeks a refresh run of the ground truth), (b) fix a per-target time anchor (e.g. "this eval batch was curated on date D, we accept posts older than D-Δ, ignore newer ones during the eval run") or (c) focus on time-stable targets (`get_top_posts --time-filter year` instead of `month`).
 
-Aktuelle Tendenz: (a) — periodisches Re-Kurieren, alle 4 Wochen. Aufwendiger aber simpel und ehrlich, kein Eval-Drift-Magic.
+Current tendency: (a) — periodic re-curation, every 4 weeks. More work but simple and honest, no eval-drift magic.
 
-## Offene Implementierungs-Entscheidungen
+## Open Implementation Decisions
 
-Für eine spätere Session, nicht diese:
+For a later session, not this one:
 
-- **Tmp-Collection-Lifecycle.** Pro Query frische Collection oder eine wachsende mit Dedup über post_id. MVP: frisch pro Query, einfach zu reasonen über. Optimierung später wenn Latenz oder Storage-Kosten Sorgen machen.
-- **Aggregations-MD-Format.** Welche Metadaten als Header pro Post, wie Comment-Hierarchie repräsentieren (flat vs indented), wie Comment-IDs preservieren damit der RAG-Search-Output rückverlinkbar ist auf die Original-Reddit-URLs.
-- **RAG-Index-Parameter für Reddit-Content.** Chunk-Size und Overlap müssen anders sein als für Wissenschaftspaper. Reddit-Comments sind oft <500 Chars, akademische Paper haben dichten Fließtext. Vorschlag: Chunk-Size 384, Overlap 64. Aber das ist evidence-gated, brauchen einen kleinen Sweep wenn das Meta-Tool steht.
-- **Rerank ja/nein für Reddit-Content.** Der Rerank-Layer ist für akademische Domäne kalibriert. Bei Reddit könnte er anders performen. MVP: erstmal mit Rerank wie für andere Collections, Eval zeigt ob das hilft.
-- **Output-Format.** Was sieht der User am Ende? Liste der Top-K-Chunks mit Permalink-zurück-zu-Reddit (deterministic, RAG-Search-Output direkt), oder eine Sonnet-synthetisierte Zusammenfassung mit Zitaten? MVP wäre (1) deterministisch — saubere Eval-Anbindung, einfach zu debuggen, Sonnet-Layer obendrauf kann später kommen wenn der Bedarf da ist.
+- **Tmp-collection lifecycle.** Fresh collection per query or one growing collection with dedup by post_id. MVP: fresh per query, simple to reason about. Optimization later if latency or storage costs become a concern.
+- **Aggregation-MD format.** Which metadata as header per post, how to represent comment hierarchy (flat vs indented), how to preserve comment IDs so the RAG-search output can be linked back to the original Reddit URLs.
+- **RAG-index parameters for Reddit content.** Chunk size and overlap must differ from academic papers. Reddit comments are often <500 chars, academic papers have dense running text. Proposal: chunk size 384, overlap 64. But this is evidence-gated, needs a small sweep once the meta-tool is standing.
+- **Rerank yes/no for Reddit content.** The rerank layer is calibrated for the academic domain. It might perform differently on Reddit. MVP: start with rerank like other collections, eval shows whether it helps.
+- **Output format.** What does the user see at the end? List of top-K chunks with permalink back to Reddit (deterministic, direct RAG-search output), or a Sonnet-synthesized summary with citations? MVP would be (1) deterministic — clean eval integration, easy to debug, a Sonnet layer on top can come later if the need arises.
 
-## Was diese Session damit erledigt hat
+## What This Session Settled
 
-OldThemes-Iteration zur Eval-Suite ist abgeschlossen. Die Direction steht. Implementation wird eine eigene Session (oder mehrere) — dev/ Probe-Pattern wahrscheinlich der richtige Einstieg, src/ wird erst angefasst wenn das dev/ Probe-Tool empirisch zeigt dass es funktioniert.
+The OldThemes iteration on the eval suite is concluded. The direction stands. Implementation will be its own session (or several) — the dev/ probe pattern is likely the right entry point, src/ is touched only once the dev/ probe tool empirically shows it works.
 
-Für die nächste Eval-Session (wann auch immer): erstmal eine dev/-Probe-Implementation des `ask`-Workflows (Fan-out + Aggregation), mit Hardcoded-Subreddit-Set für einen Test-Domain (z.B. Claude/AI-Tools), gegen die Beispiel-Frage `"Was macht /btw command in Claude Code?"` aus der ersten Iteration. Wenn die Aggregation den Original-Target-Post (`1tfjja8` mit dem identifying_quote zum `/btw`) einsammelt, ist das Architektur-Konzept validiert. Dann RAG-Indexing-Layer dran, dann erst die größere Eval-Suite mit 10-20 kuratierte Queries.
+For the next eval session (whenever that is): first a dev/ probe implementation of the `ask` workflow (fan-out + aggregation), with a hardcoded subreddit set for a test domain (e.g. Claude/AI tools), against the example question `"What does /btw command do in Claude Code?"` from the first iteration. If the aggregation collects the original target post (`1tfjja8` with the identifying_quote about `/btw`), the architecture concept is validated. Then the RAG-indexing layer, then the larger eval suite with 10-20 curated queries.
 
-## Quellen
+## Sources
 
-- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` (erste Iteration, vorausgehend zu diesem Pivot)
-- `decisions/eval01_methodology.md (RAG)` — Eval-Methodologie die wir 1:1 übernehmen
-- `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — Relevance-by-construction Argumentation
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` (first iteration, preceding this pivot)
+- `decisions/eval01_methodology.md (RAG)` — eval methodology we adopt 1:1
+- `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — relevance-by-construction argument

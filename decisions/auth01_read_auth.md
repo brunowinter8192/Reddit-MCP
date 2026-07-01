@@ -11,7 +11,3 @@ All read operations use OAuth Bearer auth (`Authorization: Bearer {token_v2}`). 
 ## Offene Fragen
 
 None — OAuth Bearer resolves both prior open questions (rate limiting, auth tier). Reddit's web session token operates at the logged-in tier.
-
-## Quellen
-
-None.

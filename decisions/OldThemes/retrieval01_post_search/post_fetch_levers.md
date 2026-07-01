@@ -18,7 +18,7 @@ The 5-posts/sub cap is a deliberate **indexing-cost workaround, NOT an API limit
 | Multi-sort fan-out | 5 modes `relevance/hot/top/new/comments` nearly disjoint, ~407 unique/query | `dev/api_limits` Befund 2; 8/10 mode-pairs zero overlap |
 | Listing endpoints | `/r/{sub}/{hot,new,top,rising,controversial}` as extra fan-out sources | meta_tool pivot; note `rising` hard-capped at 25 |
 | Pagination | `after`/`before` cursors used NOWHERE; we are hard-capped at the first <=100 call | reference docs (all listings paginate) |
-| Two-endpoint discovery | `/subreddits/search` + `/api/subreddit_autocomplete_v2` (limit max 10), dedup, native order | `decisions/discovery01_search_subreddits.md` SOLL (documented, NOT migrated) |
+| Two-endpoint discovery | `/subreddits/search` + `/api/subreddit_autocomplete_v2` (limit max 10), dedup, native order | `decisions/OldThemes/discovery01_search_subreddits/two_endpoint_target_design.md` (documented, NOT migrated) |
 
 ## Core tension
 

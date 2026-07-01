@@ -6,15 +6,7 @@ pydoll launches Chrome (standard `subprocess.Popen` via pydoll, no custom launch
 
 Browser lifetime: Chrome is **stopped immediately after the token is minted** via a `try/finally` in `_mint_token()` (`client.py`) that calls `close_browser()` (`_browser.stop()` → CDP `Browser.close` + SIGTERM). This runs on both success and exception paths. Stale Chrome processes from crash/SIGKILL scenarios (where `finally` could not run) are killed via `pkill` on `user-data-dir` path at the next `get_browser_tab()` call.
 
-## Evidenz
-
-No benchmarks run.
-
 ## Offene Fragen
 
 - Is pydoll stable enough for long-running MCP server sessions, or does the browser process degrade over time?
 - Would a Reddit OAuth app (script/installed) with refresh tokens eliminate the need for a browser session entirely?
-
-## Quellen
-
-None yet.
