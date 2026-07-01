@@ -21,7 +21,7 @@ PICKS = [
     ("tshirts socks",    ["streetwear", "malefashionadvice", "femalefashionadvice", "fashion"]),
 ]
 
-REPORT_DIR  = Path(__file__).parent / "07_pool_dump_for_eyeball_reports"
+REPORT_DIR  = Path(__file__).parent / "md"
 TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)  # 25
 
 GH_PATTERN  = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)
@@ -171,7 +171,7 @@ def derive_media_marker(post: dict) -> str | None:
 # Write one MD report for a single query's post pool (per-post block format, body-only posts)
 def write_query_report(qr: dict, run_ts: datetime) -> None:
     date_str = run_ts.strftime("%Y-%m-%d")
-    path = REPORT_DIR / f"{qr['slug']}_{date_str}.md"
+    path = REPORT_DIR / f"07_{qr['slug']}_{date_str}.md"
 
     n_raw       = qr["n_raw"]
     n_with_body = qr["n_with_body"]

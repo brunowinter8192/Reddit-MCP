@@ -2,7 +2,7 @@
 
 ## Task
 
-Per tuple from `eyeball_test_suite.md`: the 20 top-5 posts (4 subs × 5) from `08_layer4_top5_per_sub_reports/` classified against L1/L2. USEFUL / PARTIAL / GARBAGE. Final question: how many of these 20 would we index in a perfect world.
+Per tuple from `eyeball_test_suite.md`: the 20 top-5 posts (4 subs × 5) from `md/08_` classified against L1/L2. USEFUL / PARTIAL / GARBAGE. Final question: how many of these 20 would we index in a perfect world.
 
 ## Classification Rubric
 

@@ -24,7 +24,7 @@ RAG_PYTHON = RAG_ROOT / "venv" / "bin" / "python"
 RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 RAG_CLI = Path.home() / ".local" / "bin" / "rag-cli"
 
-REPORT_DIR = Path(__file__).parent / "03_index_and_search_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 KEEP_FIELDS = {"id", "subreddit", "title", "selftext", "author", "score",
                "num_comments", "created_utc", "permalink", "url"}
@@ -77,7 +77,7 @@ def main() -> None:
     _t("Stage 4 search", time.time() - t0)
 
     query_slug = re.sub(r"[^\w]", "_", QUERY)[:40]
-    report_path = REPORT_DIR / f"{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
+    report_path = REPORT_DIR / f"03_{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
 
     _t("Stage 5 report")
     t0 = time.time()

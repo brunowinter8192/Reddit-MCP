@@ -4,9 +4,9 @@
 import re
 from pathlib import Path
 
-MD_DIR      = Path(__file__).parent / "08_layer4_top5_per_sub_reports"
-REPORT_DIR  = Path(__file__).parent / "09_garbage_filter_probe_reports"
-REPORT_PATH = REPORT_DIR / "2026-05-27_initial.md"
+MD_DIR      = Path(__file__).parent / "md"
+REPORT_DIR  = Path(__file__).parent / "md"
+REPORT_PATH = REPORT_DIR / "09_2026-05-27_initial.md"
 
 NO_BODY_MARKER = "(no body \u2014 link/image post)"
 
@@ -147,7 +147,7 @@ def main() -> None:
 # Read all 10 tupel MDs; return list of 200 post dicts with gt_label attached
 def parse_all_mds() -> list[dict]:
     posts = []
-    for path in sorted(MD_DIR.glob("tupel_*.md")):
+    for path in sorted(MD_DIR.glob("08_tupel_*.md")):
         posts.extend(parse_md_file(path))
     return posts
 

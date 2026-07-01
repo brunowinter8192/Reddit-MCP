@@ -19,7 +19,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Sequential probe of 10 read-only reddit-cli tools across a curated input stack (7 queries × 5 subreddits × 3 users × 3 posts × 4 comment-filter variants ≈ 66 calls). Captures returned-count, output-size, latency, and crashes per call. Sleeps 1s between calls as rate-limit cushion.
 
 **Reads:** Module-level constants (`QUERIES`, `SUBREDDITS`, `USERS`, `POSTS`, `COMMENT_FILTER_VARIANTS`); reddit-cli output via subprocess.
-**Writes:** Timestamped report MD to `01_payload_limits_reports/<YYYY-MM-DD>_max_payload.md` (committed).
+**Writes:** Timestamped report MD to `md/01_<YYYY-MM-DD>_max_payload.md` (committed).
 **Called by:** Manual invocation only.
 **Calls out:** `re`, `statistics`, `subprocess`, `sys`, `time`, `datetime`, `pathlib` — all stdlib, no external dependencies.
 
@@ -30,7 +30,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Quantifies unique-post yield when running `search_posts` across all 5 sort modes (`relevance`, `hot`, `top`, `new`, `comments`) at `--limit 100` per query. 7 queries × 5 modes = 35 calls. Computes per-query union, pairwise mode overlaps (10 pairs via C(5,2)), exclusive contribution per mode, and cross-query aggregates. Informs fan-out sizing for the `reddit-cli ask` meta-tool.
 
 **Reads:** Module-level constants (`QUERIES`, `SORT_MODES`, `LIMIT`); `search_posts` CLI output via subprocess.
-**Writes:** Per-call raw output to `/tmp/api_limits_probe/02_<query-id>__<mode>.txt` (NOT committed); timestamped report MD to `02_search_dedup_reports/<YYYY-MM-DD>_search_dedup.md` (IS committed).
+**Writes:** Per-call raw output to `/tmp/api_limits_probe/02_<query-id>__<mode>.txt` (NOT committed); timestamped report MD to `md/02_<YYYY-MM-DD>_search_dedup.md` (IS committed).
 **Called by:** Manual invocation only.
 **Calls out:** `itertools`, `re`, `statistics`, `subprocess`, `sys`, `time`, `datetime`, `pathlib` — all stdlib, no external dependencies.
 
@@ -52,7 +52,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Five-stage end-to-end probe for one query across all 5 `search_posts` sort modes. Fetches posts directly from Reddit's `/search.json`, strips to 10 fields, writes per-post Markdown, indexes into a temporary RAG collection via `workflow.py index-dir --force`, runs `rag-cli search_hybrid`, and writes a structured report. `LIMIT` constant controls posts per sort mode (set low for timing characterisation, high for recall evaluation). Emits `[TIMING]` lines to stdout before/after each stage.
 
 **Reads:** `QUERY`, `SORT_MODES`, `LIMIT` module-level constants; Reddit `/search.json` API via `requests`; `workflow.py` stdout for chunk count; `rag-cli search_hybrid` stdout for search results.
-**Writes:** Per-post MDs to `/tmp/reddit_meta_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_meta_probe/` (NOT committed, ephemeral); report MD to `03_index_and_search_reports/<YYYY-MM-DD>_<query-slug>.md` (IS committed).
+**Writes:** Per-post MDs to `/tmp/reddit_meta_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_meta_probe/` (NOT committed, ephemeral); report MD to `md/03_<YYYY-MM-DD>_<query-slug>.md` (IS committed).
 **Called by:** Manual invocation only. Must be run with the Reddit project's `.venv` Python (has `requests`).
 **Calls out:** `requests` (external, Reddit project `.venv`); `workflow.py index-dir` via subprocess (RAG project); `rag-cli` via subprocess (RAG project).
 
@@ -63,7 +63,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Five-stage end-to-end probe for one L4-query across 4 hardcoded subreddits (`ClaudeAI`, `ClaudeCode`, `Anthropic`, `claude`), limit=5 per sub. Measures per-stage wall-clock timing for the production-direction pipeline: per-sub fetch (`/r/<sub>/search.json sort=relevance`) → F4A title-hash crosspost dedup (keep highest-score on collision) → per-post Markdown → index into persistent `reddit_posts` RAG collection → `rag-cli search_hybrid` smoke → report. Hardcoded to Tupel 1 of `dev/discovery/eyeball_test_suite.md` (query: `claude code workflow tips`, gold post `1oivjvm`).
 
 **Reads:** `QUERY`, `SUBS`, `LIMIT`, `COLLECTION`, `GOLD_POST_ID` module-level constants; Reddit `/r/<sub>/search.json` API via `requests`; `workflow.py` stdout for chunk count; `rag-cli search_hybrid` stdout for search results.
-**Writes:** Per-post MDs to `/tmp/reddit_posts_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_posts/` (NOT committed, collection is persistent and re-purged each run); report MD to `04_index_5_per_sub_reports/<YYYY-MM-DD>_<query-slug>.md` (IS committed).
+**Writes:** Per-post MDs to `/tmp/reddit_posts_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_posts/` (NOT committed, collection is persistent and re-purged each run); report MD to `md/04_<YYYY-MM-DD>_<query-slug>.md` (IS committed).
 **Called by:** Manual invocation only. Must be run with the Reddit project's `.venv` Python (has `requests`).
 **Calls out:** `requests` (external, Reddit project `.venv`); `workflow.py index-dir` via subprocess (RAG project); `rag-cli` via subprocess (RAG project).
 
@@ -74,7 +74,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Empirical probe: fetches comment trees for 35 claude-sub posts, walks trees for t1/more stats, expands one more-stub via `/api/morechildren`, dumps structural field example, writes report MD. Answers call-pattern, comment-volume, and structural-representation questions for the comment-indexing design — see `decisions/retrieval.md`.
 
 **Reads:** Module-level constants; Reddit `/r/{sub}/comments/{post_id}.json` API via `requests`.
-**Writes:** Timestamped report MD to `05_fetch_inspect_reports/<YYYY-MM-DD>_claude_subs.md` (committed).
+**Writes:** Timestamped report MD to `md/05_<YYYY-MM-DD>_claude_subs.md` (committed).
 **Called by:** Manual invocation only.
 **Calls out:** `requests` (external).
 
@@ -85,7 +85,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 **Purpose:** Top-N stability probe on a single high-comment-count post (`r/ClaudeAI/1q3t579`, 442 comments). Measures whether one API call captures the genuine top-10-by-score comments, or whether `more`-stubs can hide a high-score comment. Three steps: (1) single call with `sort=top, limit=1000`, (2) recursive morechildren expansion of all stubs until 0 remain, (3) sort complete set by score → true top 10 with initial/loaded labels + global safety margin of highest-scored loaded comment vs rank-10 cutoff. Uses OAuth Bearer auth (headed Chrome required — see `decisions/OldThemes/auth/oauth_read_migration.md`).
 
 **Reads:** Module-level constants; Reddit OAuth `/r/{sub}/comments/{post_id}` API via `requests`; mints a Bearer token via headed-Chrome session.
-**Writes:** Report MD to `06_single_call_topn_stability_reports/2026-05-29_1q3t579.md` (committed).
+**Writes:** Report MD to `md/06_2026-05-29_1q3t579.md` (committed).
 **Called by:** Manual invocation only. Requires headed Chrome (`REDDIT_HEADED=1` set inside script).
 **Calls out:** `requests` (external); browser-session mint path (`src/reddit/browser.py` equivalent probe-local logic).
 
@@ -144,19 +144,19 @@ None for 01-06 — all parameters are module-level constants (edit the constants
 
 ## Expected Output
 
-**01_payload_limits.py:** Console per-tool progress; `01_payload_limits_reports/<YYYY-MM-DD>_max_payload.md` with summary table per tool, per-call detail, verified findings, fan-out implications.
+**01_payload_limits.py:** Console per-tool progress; `md/01_<YYYY-MM-DD>_max_payload.md` with summary table per tool, per-call detail, verified findings, fan-out implications.
 
-**02_search_dedup.py:** Console per-query progress; `02_search_dedup_reports/<YYYY-MM-DD>_search_dedup.md` with summary table per query, cross-mode overlap tables, exclusive-contribution aggregates, fan-out implications.
+**02_search_dedup.py:** Console per-query progress; `md/02_<YYYY-MM-DD>_search_dedup.md` with summary table per query, cross-mode overlap tables, exclusive-contribution aggregates, fan-out implications.
 
 **inspect_full_post_body.py:** stdout only — POST SELECTION, ALL TOP-LEVEL FIELDS (108 fields), SELFTEXT FULL CONTENT, SIZE BREAKDOWN, truncation-comparison block. No report file.
 
-**03_index_and_search.py:** Console `[TIMING]` lines per stage; `03_index_and_search_reports/<YYYY-MM-DD>_<query-slug>.md` with run config, fetch stats, indexing stats, RAG search top-12, distinct post coverage, observations.
+**03_index_and_search.py:** Console `[TIMING]` lines per stage; `md/03_<YYYY-MM-DD>_<query-slug>.md` with run config, fetch stats, indexing stats, RAG search top-12, distinct post coverage, observations.
 
-**04_index_5_per_sub.py:** Console `[TIMING]` lines per stage; `04_index_5_per_sub_reports/<YYYY-MM-DD>_<query-slug>.md` with stage-timings table, fetch/dedup stats, indexing stats, gold-post check, RAG search top-12, observations.
+**04_index_5_per_sub.py:** Console `[TIMING]` lines per stage; `md/04_<YYYY-MM-DD>_<query-slug>.md` with stage-timings table, fetch/dedup stats, indexing stats, gold-post check, RAG search top-12, observations.
 
-**05_fetch_inspect.py:** `05_fetch_inspect_reports/<YYYY-MM-DD>_claude_subs.md` — t1/more coverage stats across 35 posts, depth distribution, structural field example, expansion-call result.
+**05_fetch_inspect.py:** `md/05_<YYYY-MM-DD>_claude_subs.md` — t1/more coverage stats across 35 posts, depth distribution, structural field example, expansion-call result.
 
-**06_single_call_topn_stability.py:** `06_single_call_topn_stability_reports/2026-05-29_1q3t579.md` — true top-10 by score with initial/loaded labels, safety margin of highest-scored loaded comment vs rank-10 cutoff.
+**06_single_call_topn_stability.py:** `md/06_2026-05-29_1q3t579.md` — true top-10 by score with initial/loaded labels, safety margin of highest-scored loaded comment vs rank-10 cutoff.
 
 **A_reclean_corpus.py:** Console-only change report (dry-run) or in-place overwrite + backup confirmation (`--apply`).
 
@@ -184,4 +184,4 @@ Indexing is the bottleneck: 128.3s for 20 posts / 119 chunks (avg 6.0 chunks/pos
 
 ### Comments probe
 
-29/35 posts reach ≥95% coverage with a single `limit=500, depth=10` call; 6/35 posts contain more-stubs (17.1%), min coverage 50%, median 97.7%. 71.6% of all 3329 comments sit at depth 0-1 (strongly shallow distribution). Single-call top-10-by-score is stable: all 10 true top-10 comments present in the initial call for `r/ClaudeAI/1q3t579`; highest-scored stub-hidden comment ranks #31 (score 3 vs rank-10 cutoff 17, safety margin 14). Full detail: `06_single_call_topn_stability_reports/2026-05-29_1q3t579.md`.
+29/35 posts reach ≥95% coverage with a single `limit=500, depth=10` call; 6/35 posts contain more-stubs (17.1%), min coverage 50%, median 97.7%. 71.6% of all 3329 comments sit at depth 0-1 (strongly shallow distribution). Single-call top-10-by-score is stable: all 10 true top-10 comments present in the initial call for `r/ClaudeAI/1q3t579`; highest-scored stub-hidden comment ranks #31 (score 3 vs rank-10 cutoff 17, safety margin 14). Full detail: `md/06_2026-05-29_1q3t579.md`.

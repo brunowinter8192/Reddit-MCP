@@ -16,7 +16,7 @@ After completing the `index_subreddits` production migration (Reddit-6l2, same s
 | Params | `sort=confidence, limit=500, depth=10, raw_json=1` |
 | Sleep | 1s between calls |
 | Plus | 1 additional `/api/morechildren` call for stub expansion |
-| Report | `dev/retrieval/05_fetch_inspect_reports/2026-05-28_claude_subs.md` |
+| Report | `dev/retrieval/md/05_2026-05-28_claude_subs.md` |
 
 ### Findings
 
@@ -178,7 +178,7 @@ Stays clearly within the bg-mode acceptance range (hook `rewrite_reddit_index_ba
 ## Source Inventory This Session
 
 - `dev/retrieval/05_fetch_inspect.py` (491 LOC, one-shot probe for the 35-post empirics)
-- `dev/retrieval/05_fetch_inspect_reports/2026-05-28_claude_subs.md` (probe report)
+- `dev/retrieval/md/05_2026-05-28_claude_subs.md` (probe report)
 - `dev/retrieval/DOCS.md` (investigation-module format)
 - Sample MDs exclusively in `/tmp/` (not committed, served only the iteration eyeballing)
 

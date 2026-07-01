@@ -19,7 +19,7 @@ QUERIES = [
     ("tshirts socks",    ["tshirts socks", "tshirts", "socks"]),
 ]
 
-REPORT_DIR = Path(__file__).parent / "01_probe_endpoint_compare_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 EP_SEARCH       = "/subreddits/search"
 EP_NAMES        = "/api/search_reddit_names"
@@ -37,7 +37,7 @@ def main() -> None:
     run_ts = datetime.now()
     print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
     results = run_all_calls()
-    report_path = REPORT_DIR / f"{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = REPORT_DIR / f"01_{run_ts.strftime('%Y-%m-%d')}_initial.md"
     write_report(results, run_ts, report_path)
     n_ok = sum(1 for r in results if r["http_status"] == 200)
     print(f"[DONE] {len(results)} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)

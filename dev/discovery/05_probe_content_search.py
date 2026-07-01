@@ -20,7 +20,7 @@ PICKS = [
     ("tshirts socks",    ["streetwear", "malefashionadvice", "femalefashionadvice", "fashion"]),
 ]
 
-REPORT_DIR  = Path(__file__).parent / "05_probe_content_search_reports"
+REPORT_DIR  = Path(__file__).parent / "md"
 BODY_PREVIEW = 200
 TOP_N_SCORE  = 10
 TOTAL_CALLS  = sum(len(subs) for _, subs in PICKS)
@@ -34,7 +34,7 @@ def main() -> None:
     run_ts = datetime.now()
     print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
     query_results = run_all_queries()
-    report_path = REPORT_DIR / f"{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = REPORT_DIR / f"05_{run_ts.strftime('%Y-%m-%d')}_initial.md"
     write_report(query_results, run_ts, report_path)
     n_ok = sum(s["http_status"] == 200 for qr in query_results for s in qr["sub_stats"])
     print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)

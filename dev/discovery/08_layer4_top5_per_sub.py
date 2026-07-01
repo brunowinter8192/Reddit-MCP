@@ -25,7 +25,7 @@ TUPLES = [
 ]
 SUBS = ["ClaudeAI", "ClaudeCode", "Anthropic", "claude"]
 
-REPORT_DIR  = Path(__file__).parent / "08_layer4_top5_per_sub_reports"
+REPORT_DIR  = Path(__file__).parent / "md"
 TOTAL_CALLS = len(TUPLES) * len(SUBS)  # 40
 
 GH_PATTERN = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)
@@ -156,7 +156,7 @@ def derive_media_marker(post: dict) -> str | None:
 def write_tuple_report(tr: dict, run_ts: datetime) -> None:
     tupel    = tr["tuple"]
     date_str = run_ts.strftime("%Y-%m-%d")
-    path     = REPORT_DIR / f"tupel_{tupel['id']}_{query_slug(tupel['query'])}_{date_str}.md"
+    path     = REPORT_DIR / f"08_tupel_{tupel['id']}_{query_slug(tupel['query'])}_{date_str}.md"
 
     gold_post_id = tupel["gold_post_id"]
     gold_sub     = tupel["gold_sub"]

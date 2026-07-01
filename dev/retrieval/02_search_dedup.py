@@ -16,7 +16,7 @@ _venv = PROJECT_ROOT / ".venv" / "bin" / "python"
 if not _venv.exists():
     _venv = PROJECT_ROOT.parent.parent.parent / ".venv" / "bin" / "python"
 VENV_PYTHON = str(_venv) if _venv.exists() else sys.executable
-REPORT_DIR = Path(__file__).parent / "02_search_dedup_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 TMP_DIR = Path("/tmp/api_limits_probe")
 
 QUERIES = [
@@ -43,7 +43,7 @@ def main() -> None:
     print(f"Probe start: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
     results = probe_all_queries()
     agg = aggregate_results(results)
-    report_path = REPORT_DIR / f"{datetime.now().strftime('%Y-%m-%d')}_search_dedup.md"
+    report_path = REPORT_DIR / f"02_{datetime.now().strftime('%Y-%m-%d')}_search_dedup.md"
     write_report(results, agg, report_path)
     print(f"\nReport: {report_path}", flush=True)
 
