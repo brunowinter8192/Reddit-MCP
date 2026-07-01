@@ -1,104 +1,104 @@
 # Subreddit Discovery — Iteration Trail (2026-05-27)
 
-## Was diese Phase gemacht hat
+## What This Phase Did
 
-Drei Probe-Iterationen zur Subreddit-Discovery-Frage, ausgelöst durch das Pivot zum Meta-Tool und den Bedarf an Subreddit-Restricted Search statt globalem `search_posts`. Empirische Validierung welche Reddit-API-Endpoints für Discovery funktionieren und wie das Output-Ranking sein sollte.
+Three probe iterations on the subreddit-discovery question, triggered by the pivot to the meta-tool and the need for subreddit-restricted search instead of global `search_posts`. Empirical validation of which Reddit API endpoints work for discovery and how the output ranking should look.
 
 ## Probe 1 — Endpoint Comparison
 
-Setup: 3 Endpoints × 16 Search-Strings (7 Queries + Term-Splits für Multi-Word) = 48 API-Calls. Alle 48 × HTTP 200. Endpoints:
-- `/subreddits/search` (full-text match auf title+description)
-- `/api/search_reddit_names` (name-prefix match, gibt nur Name-Strings zurück)
+Setup: 3 endpoints × 16 search strings (7 queries + term-splits for multi-word) = 48 API calls. All 48 × HTTP 200. Endpoints:
+- `/subreddits/search` (full-text match on title+description)
+- `/api/search_reddit_names` (name-prefix match, returns only name strings)
 - `/api/subreddit_autocomplete_v2` (fuzzy/typeahead, subscriber-boosted)
 
 Findings:
-- `/subreddits/search` liefert das höchste Volumen: bis zu 100 Ergebnisse für `claude`, `machine learning`, `rust`; `fastapi` nur 36 (weniger Communities mit FastAPI im Namen/Description).
-- `/api/search_reddit_names` ist funktional ein Subset von `/subreddits/search`: für `claude` überlappen alle 10 zurückgegebenen Namen zu 100% mit den `/subreddits/search`-Ergebnissen; für `machine learning` 9/9, für `fastapi` 2/2 (FastAPI, FastAPIShare). Kein einzigartiger Discovery-Beitrag für gut-getroffene Queries.
-- `/api/subreddit_autocomplete_v2` liefert full metadata (subscribers, description) und überlappt bei single-word queries stark mit `/subreddits/search` (`claude`: 10/10 Overlap). Residual-Nutzen als Safety-Net für name-prefix hits, die `/subreddits/search` description-matching möglicherweise verpasst.
-- Literal Multi-Word-Queries (`rust async tokio`) liefern kaum Ergebnisse: `/subreddits/search` → 2, names → 1, autocomplete → 1. Term-Splits (`rust` → 100, `tokio` → 54) sind notwendig.
-- `/api/search_reddit_names` hat keinen Subscriber/Description-Output: für das Meta-Tool nutzlos als primäres Endpoint.
+- `/subreddits/search` delivers the highest volume: up to 100 results for `claude`, `machine learning`, `rust`; `fastapi` only 36 (fewer communities with FastAPI in name/description).
+- `/api/search_reddit_names` is functionally a subset of `/subreddits/search`: for `claude` all 10 returned names overlap 100% with the `/subreddits/search` results; for `machine learning` 9/9, for `fastapi` 2/2 (FastAPI, FastAPIShare). No unique discovery contribution for well-matched queries.
+- `/api/subreddit_autocomplete_v2` delivers full metadata (subscribers, description) and overlaps strongly with `/subreddits/search` for single-word queries (`claude`: 10/10 overlap). Residual value as a safety net for name-prefix hits that `/subreddits/search` description-matching may miss.
+- Literal multi-word queries (`rust async tokio`) return almost no results: `/subreddits/search` → 2, names → 1, autocomplete → 1. Term-splits (`rust` → 100, `tokio` → 54) are necessary.
+- `/api/search_reddit_names` has no subscriber/description output: useless as a primary endpoint for the meta-tool.
 
-Referenz: `dev/subreddit_discovery/01_probe_endpoint_compare.py` + `01_probe_endpoint_compare_reports/2026-05-27_initial.md`.
+Reference: `dev/subreddit_discovery/01_probe_endpoint_compare.py` + `01_probe_endpoint_compare_reports/2026-05-27_initial.md`.
 
-## Probe 2 — Oberbegriff + Subscriber Re-Sort
+## Probe 2 — Umbrella Term + Subscriber Re-Sort
 
-Setup: 7 Calls, je 1 Call auf `/subreddits/search`, Oberbegriff als Query-String (z.B. `claude` → `agentic AI`), top-100 Resultate nach `subscribers` absteigend sortiert, top-20 ausgegeben.
+Setup: 7 calls, 1 call each on `/subreddits/search`, umbrella term as query string (e.g. `claude` → `agentic AI`), top-100 results sorted descending by `subscribers`, top-20 output.
 
 Findings:
-- Subscriber Re-Sort DESTROYS Signal/Noise: Mega-Subs übernehmen top-10 komplett.
-  - `fastapi` × `python`: top-10 = r/funny (67M), r/todayilearned (41M), r/pics (33M), r/videos (26M), r/programming, r/ProgrammerHumor, r/learnprogramming, r/raspberry_pi, r/MachineLearning, r/datascience. r/Python erst auf Rang 14 (1.48M), r/learnpython auf Rang 15, r/FastAPI nicht in top-20.
-  - `machine learning` × `machine learning`: r/MachineLearning erst auf Rang 15 (3M subs) — hinter r/science (34M), r/Showerthoughts (34M), r/nba (17M), r/buildapc, r/apple, r/ProgrammerHumor. 0/10 ML-spezifisch in top-10.
-  - `rust async tokio` × `rust`: r/rust (Programmiersprache, 405k subs) fehlt komplett in top-20 — von r/gaming (47M), r/mildlyinteresting (25M), r/cars (7M) und Rust-Game-Subs dominiert. r/playrust (Rust-Game, 701k) auf Rang 19.
-  - `claude` × `agentic AI`: r/ClaudeAI auf Rang 10 (877k), aber umgeben von r/Futurology (21M), r/technology (20M), r/ChatGPT (11M), r/developersIndia (1.5M), r/cybersecurity (1.4M).
-- Subscriber Re-Sort REJECTED. Stattdessen: natives API-Order beibehalten.
+- Subscriber re-sort DESTROYS signal/noise: mega-subs take over the top-10 entirely.
+  - `fastapi` × `python`: top-10 = r/funny (67M), r/todayilearned (41M), r/pics (33M), r/videos (26M), r/programming, r/ProgrammerHumor, r/learnprogramming, r/raspberry_pi, r/MachineLearning, r/datascience. r/Python only at rank 14 (1.48M), r/learnpython at rank 15, r/FastAPI not in top-20.
+  - `machine learning` × `machine learning`: r/MachineLearning only at rank 15 (3M subs) — behind r/science (34M), r/Showerthoughts (34M), r/nba (17M), r/buildapc, r/apple, r/ProgrammerHumor. 0/10 ML-specific in top-10.
+  - `rust async tokio` × `rust`: r/rust (programming language, 405k subs) missing entirely from top-20 — dominated by r/gaming (47M), r/mildlyinteresting (25M), r/cars (7M) and Rust-game subs. r/playrust (Rust game, 701k) at rank 19.
+  - `claude` × `agentic AI`: r/ClaudeAI at rank 10 (877k), but surrounded by r/Futurology (21M), r/technology (20M), r/ChatGPT (11M), r/developersIndia (1.5M), r/cybersecurity (1.4M).
+- Subscriber re-sort REJECTED. Instead: keep native API order.
 
-Referenz: `dev/subreddit_discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`.
+Reference: `dev/subreddit_discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`.
 
-## Probe 3 — Oberbegriff + Native Relevance Order
+## Probe 3 — Umbrella Term + Native Relevance Order
 
-Setup: identisch zu Probe 2, aber KEIN Re-Sort — erste 20 Ergebnisse in Reddit-nativer Reihenfolge.
+Setup: identical to Probe 2, but NO re-sort — first 20 results in Reddit-native order.
 
-Findings nach Query:
-- `/btw` × `claude`: 8/10 direkt Claude-relevant in top-10 (r/claude #1, r/ClaudeAI #2, r/ClaudeCode #3, r/claudexplorers #4, r/Anthropic #5, r/ClaudeHomies #6, r/ClaudeCowork #7, r/ClaudeAIJailbreak #10). Noise: r/fireemblem #8, r/vibecoding #9. **Signal: HOCH.**
-- `context window` × `LLM`: 8/10 LLM-spezifisch in top-10 (r/LLM #1, r/LocalLLM #2, r/LocalLLaMA #4, r/LLMDevs #5). Noise: r/PrivateLLM #3 (1189 subs, no description), r/SEO_LLM #6, r/llm_memory #7. **Signal: HOCH.**
-- `machine learning` × `machine learning`: 9/10 ML-spezifisch in top-10 (r/MachineLearning #1, r/MachineLearningJobs #2, r/learnmachinelearning #3, r/MLQuestions #4, r/deeplearning #5, r/MachineLearningAndAI #6, r/ResearchML #7, r/datascience #9, r/FunMachineLearning #10). Noise: r/Futurology #8. **Signal: HOCH.**
-- `tshirts socks` × `fashion`: 8/10 fashion-spezifisch (r/fashion #1, r/FashionReps #2, r/femalefashionadvice #4, r/malefashionadvice #5, r/IndianFashionAddicts #6, r/BollywoodFashion #7, r/streetwear #9, r/AltFashion #10). Noise: r/IndianFashion #3 (regional), r/DestinyFashion #8 (Destiny-Game). **Signal: HOCH.**
-- `rust async tokio` × `rust`: r/rust (Programmiersprache) #1 (405k). Homonym-Noise persistiert: r/RustConsole (game) #2, r/RustPc (game) #3, r/playrust (game) #4 neben r/learnrust #5, r/rust_gamedev #6. Ca. 3/10 Programmiersprache, 5/10 Rust-Game, 2/10 Other. **Signal: MITTEL — Homonym-Noise unvermeidbar mit Oberbegriff `rust`.**
-- `claude` × `agentic AI`: Oberbegriff zu spezifisch/falsch → top-10 = agentic AI Micro-Communities (r/agenticAI 5772 subs, r/Agentic_AI_For_Devs 3084 subs). r/ClaudeAI nicht in top-10. **Oberbegriff-Bug: `agentic AI` liefert Nischen-AI-Agent-Communities, nicht Claude-Communities.**
-- `fastapi` × `python`: r/Python #1, r/learnpython #4 — aber r/FastAPI nicht in top-20. r/snakes #8, r/unexpectedMontyPython #10. **Oberbegriff-Bug: `python` bringt Python-Communities, aber nicht das FastAPI-Sub selbst.**
+Findings by query:
+- `/btw` × `claude`: 8/10 directly Claude-relevant in top-10 (r/claude #1, r/ClaudeAI #2, r/ClaudeCode #3, r/claudexplorers #4, r/Anthropic #5, r/ClaudeHomies #6, r/ClaudeCowork #7, r/ClaudeAIJailbreak #10). Noise: r/fireemblem #8, r/vibecoding #9. **Signal: HIGH.**
+- `context window` × `LLM`: 8/10 LLM-specific in top-10 (r/LLM #1, r/LocalLLM #2, r/LocalLLaMA #4, r/LLMDevs #5). Noise: r/PrivateLLM #3 (1189 subs, no description), r/SEO_LLM #6, r/llm_memory #7. **Signal: HIGH.**
+- `machine learning` × `machine learning`: 9/10 ML-specific in top-10 (r/MachineLearning #1, r/MachineLearningJobs #2, r/learnmachinelearning #3, r/MLQuestions #4, r/deeplearning #5, r/MachineLearningAndAI #6, r/ResearchML #7, r/datascience #9, r/FunMachineLearning #10). Noise: r/Futurology #8. **Signal: HIGH.**
+- `tshirts socks` × `fashion`: 8/10 fashion-specific (r/fashion #1, r/FashionReps #2, r/femalefashionadvice #4, r/malefashionadvice #5, r/IndianFashionAddicts #6, r/BollywoodFashion #7, r/streetwear #9, r/AltFashion #10). Noise: r/IndianFashion #3 (regional), r/DestinyFashion #8 (Destiny game). **Signal: HIGH.**
+- `rust async tokio` × `rust`: r/rust (programming language) #1 (405k). Homonym noise persists: r/RustConsole (game) #2, r/RustPc (game) #3, r/playrust (game) #4 alongside r/learnrust #5, r/rust_gamedev #6. Roughly 3/10 programming language, 5/10 Rust game, 2/10 other. **Signal: MEDIUM — homonym noise unavoidable with umbrella term `rust`.**
+- `claude` × `agentic AI`: umbrella term too specific/wrong → top-10 = agentic AI micro-communities (r/agenticAI 5772 subs, r/Agentic_AI_For_Devs 3084 subs). r/ClaudeAI not in top-10. **Umbrella-term bug: `agentic AI` delivers niche AI-agent communities, not Claude communities.**
+- `fastapi` × `python`: r/Python #1, r/learnpython #4 — but r/FastAPI not in top-20. r/snakes #8, r/unexpectedMontyPython #10. **Umbrella-term bug: `python` brings Python communities, but not the FastAPI sub itself.**
 
-Conclusion: Native Order WINS für Queries wo Oberbegriff = Literal (machine learning, /btw → claude) oder Oberbegriff breit genug ist (LLM, fashion). Oberbegriff-Bug entsteht wenn der Oberbegriff zu weit vom Literal-Query entfernt ist — `claude` als Oberbegriff für `claude` hätte r/claude/#1 geliefert.
+Conclusion: native order WINS for queries where umbrella term = literal (machine learning, /btw → claude) or the umbrella term is broad enough (LLM, fashion). Umbrella-term bug occurs when the umbrella term is too far from the literal query — `claude` as umbrella term for `claude` would have delivered r/claude at #1.
 
-Referenz: `dev/subreddit_discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`.
+Reference: `dev/subreddit_discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`.
 
-## Architektur-Konklusion
+## Architecture Conclusion
 
-**Zwei Endpoints, kein Subscriber-Re-Sort:**
-1. `GET /subreddits/search?q={oberbegriff}&limit=100&raw_json=1` → topic_results in native Reddit-Reihenfolge
-2. `GET /api/subreddit_autocomplete_v2?query={oberbegriff[:25]}&limit=10&include_profiles=false&include_over_18=true` → name_results als Safety-Net
-3. Dedup by `display_name.lower()`: topic_results in native order zuerst; name_results-unique-additions anhängen
-4. Ersten N (default 10) ausgeben
-5. Source-Tag pro Item: "topic" | "name" | "both"
+**Two endpoints, no subscriber re-sort:**
+1. `GET /subreddits/search?q={umbrella_term}&limit=100&raw_json=1` → topic_results in native Reddit order
+2. `GET /api/subreddit_autocomplete_v2?query={umbrella_term[:25]}&limit=10&include_profiles=false&include_over_18=true` → name_results as safety net
+3. Dedup by `display_name.lower()`: topic_results in native order first; name_results-unique additions appended
+4. Output first N (default 10)
+5. Source tag per item: "topic" | "name" | "both"
 
-`/api/search_reddit_names` DROPPED — kein Subscriber/Description-Metadata, results sind Subset von `/subreddits/search`.
+`/api/search_reddit_names` DROPPED — no subscriber/description metadata, results are a subset of `/subreddits/search`.
 
-**Oberbegriff-Strategie:** Caller-LLM wählt den engsten Begriff, für den subreddit-Communities existieren. Wenn `r/X` für die Query existiert: `X` selbst als Oberbegriff (nicht broadenen). Nur broadenen wenn kein Community-Name auf die Query mappt (`/btw` → `claude`, `context window` → `LLM`, `tshirts socks` → `fashion`).
+**Umbrella-term strategy:** caller-LLM picks the narrowest term for which subreddit communities exist. If `r/X` exists for the query: use `X` itself as the umbrella term (do not broaden). Only broaden when no community name maps to the query (`/btw` → `claude`, `context window` → `LLM`, `tshirts socks` → `fashion`).
 
-Corrected QUERIES_OBERBEGRIFF für Probe 4:
+Corrected QUERIES_UMBRELLA_TERM for Probe 4:
 ```
-claude           → "claude"          (literal — r/claude existiert)
-fastapi          → "fastapi"         (literal — r/FastAPI existiert)
-/btw             → "claude"          (broaden — kein r/btw)
-context window   → "LLM"            (broaden — kein r/context_window)
+claude           → "claude"          (literal — r/claude exists)
+fastapi          → "fastapi"         (literal — r/FastAPI exists)
+/btw             → "claude"          (broaden — no r/btw)
+context window   → "LLM"            (broaden — no r/context_window)
 machine learning → "machine learning" (literal)
-rust async tokio → "rust"           (broaden — full phrase zu spezifisch; Homonym-Noise akzeptiert)
-tshirts socks    → "fashion"        (broaden — Multi-Concept-Query)
+rust async tokio → "rust"           (broaden — full phrase too specific; homonym noise accepted)
+tshirts socks    → "fashion"        (broaden — multi-concept query)
 ```
 
-Implementation Status: dev-only — `dev/subreddit_discovery/04_final_two_endpoint_dedup.py`. Production Migration nach Pipeline-Validierung (Subreddit-Discovery + Sub-Scoped Content-Search end-to-end).
+Implementation status: dev-only — `dev/subreddit_discovery/04_final_two_endpoint_dedup.py`. Production migration after pipeline validation (subreddit discovery + sub-scoped content search end-to-end).
 
-## Offene Fragen / Nächste Iteration
+## Open Questions / Next Iteration
 
-- Content-Search inside picked subs: wie viele Posts per Query nach Dedup? Liefert die Pipeline ≥10 nützliche Posts per Query end-to-end? — Probe 4 beantwortet das.
-- Homonym-Handling für `rust`: sollte das Tool-Description spezifischere Oberbegriffe vorschlagen ("rust programming" statt "rust")? — Entscheidung nach Probe-4-Daten.
-- `n_unique_to_name` aus Probe 4 zeigt ob autocomplete_v2 tatsächlich unique Safety-Net-Additions liefert oder ob `/subreddits/search` top-100 bereits alles abdeckt.
+- Content search inside picked subs: how many posts per query after dedup? Does the pipeline deliver ≥10 useful posts per query end-to-end? — Probe 4 answers this.
+- Homonym handling for `rust`: should the tool description suggest more specific umbrella terms ("rust programming" instead of "rust")? — decision after Probe 4 data.
+- `n_unique_to_name` from Probe 4 shows whether autocomplete_v2 actually delivers unique safety-net additions or whether `/subreddits/search` top-100 already covers everything.
 
-## Quellen
+## Sources
 
 - `dev/subreddit_discovery/01_probe_endpoint_compare.py` + `01_probe_endpoint_compare_reports/2026-05-27_initial.md`
 - `dev/subreddit_discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`
 - `dev/subreddit_discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`
-- `Reddit_reference: Endpoints.md` (API-Dokumentation der drei Discovery-Endpoints)
+- `Reddit_reference: Endpoints.md` (API documentation for the three discovery endpoints)
 
 ## Probe 5 — Content Search Pipeline Validation
 
-Setup: Content-Search innerhalb der von Probe 4 gepickten Subs. Endpoint: `GET /r/<sub>/search.json?q=<query>&restrict_sr=true&sort=relevance&limit=100`. 25 API-Calls total (4+3+3+4+4+3+4 Subs über 7 Queries), alle 25 × HTTP 200.
+Setup: content search inside the subs picked by Probe 4. Endpoint: `GET /r/<sub>/search.json?q=<query>&restrict_sr=true&sort=relevance&limit=100`. 25 API calls total (4+3+3+4+4+3+4 subs across 7 queries), all 25 × HTTP 200.
 
-**Dedup-Ratio 1.00 in allen 7 Queries.** Post-IDs überschneiden sich nie zwischen Subs derselben Query — `restrict_sr=true` scopet die Suche aufs jeweilige Subreddit, sodass ein Post nur in seiner eigenen Sub erscheint.
+**Dedup ratio 1.00 across all 7 queries.** Post IDs never overlap between subs of the same query — `restrict_sr=true` scopes the search to the respective subreddit, so a post only appears in its own sub.
 
-**Wichtiger Caveat:** Dedup-Ratio 1.00 berücksichtigt keine Crossposts. Reddit's post_id ist unique pro Sub-Post — derselbe Inhalt cross-posted in zwei Subs erscheint mit zwei verschiedenen post_ids. Unsere Dedup-Logik erkennt das nicht als Duplikat. Manual Verification nötig: identische Title-Strings über Sub-Listen suchen. → Open Question.
+**Important caveat:** dedup ratio 1.00 does not account for crossposts. Reddit's post_id is unique per sub-post — the same content crossposted into two subs appears with two different post_ids. Our dedup logic does not detect this as a duplicate. Manual verification needed: search identical title strings across sub lists. → Open Question.
 
-**Per-Query Yield (unique posts nach Dedup):**
+**Per-query yield (unique posts after dedup):**
 
 | Query | Subs | Unique Posts |
 |---|---|---|
@@ -112,48 +112,48 @@ Setup: Content-Search innerhalb der von Probe 4 gepickten Subs. Endpoint: `GET /
 
 Range: 81–400.
 
-**Cap-Hit-Pattern:** Wenn Query thematisch zur Sub passt, trifft Reddit's 100-Post-Cap — Sub hat mehr Posts als mit `limit=100` sichtbar.
-- `claude`: alle 4 Subs gecappt (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude)
-- `fastapi`: alle 3 Subs gecappt (r/FastAPI, r/Python, r/learnpython)
-- `/btw`: r/ClaudeCode gecappt; r/ClaudeAI → 0, r/Anthropic → 52
-- `context window`: r/LocalLLaMA + r/LLMDevs gecappt; r/LLM → 90, r/MachineLearning → 0
-- `machine learning`: alle 4 Subs gecappt
-- `rust async tokio`: r/rust gecappt; r/learnrust → 0, r/rust_gamedev → 20
-- `tshirts socks`: keine Sub gecappt (r/streetwear 12, r/malefashionadvice 56, r/femalefashionadvice 13, r/fashion 0)
+**Cap-hit pattern:** when a query fits a sub thematically, it hits Reddit's 100-post cap — the sub has more posts than visible with `limit=100`.
+- `claude`: all 4 subs capped (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude)
+- `fastapi`: all 3 subs capped (r/FastAPI, r/Python, r/learnpython)
+- `/btw`: r/ClaudeCode capped; r/ClaudeAI → 0, r/Anthropic → 52
+- `context window`: r/LocalLLaMA + r/LLMDevs capped; r/LLM → 90, r/MachineLearning → 0
+- `machine learning`: all 4 subs capped
+- `rust async tokio`: r/rust capped; r/learnrust → 0, r/rust_gamedev → 20
+- `tshirts socks`: no sub capped (r/streetwear 12, r/malefashionadvice 56, r/femalefashionadvice 13, r/fashion 0)
 
-**Score-Sort als Final-Ranking-Heuristik funktioniert auf Stichprobenniveau.** Top-1-Posts sind on-topic:
-- `claude` → r/ClaudeAI, Score 13203 ("Taught Claude to talk like a caveman to use 75% less tokens")
-- `fastapi` → r/Python, Score 845 (SQLModel-Announcement von FastAPI-Autor)
-- `machine learning` → r/MachineLearning, Score 4726 ("[D] Types of Machine Learning Papers")
+**Score-sort as final ranking heuristic works at spot-check level.** Top-1 posts are on-topic:
+- `claude` → r/ClaudeAI, score 13203 ("Taught Claude to talk like a caveman to use 75% less tokens")
+- `fastapi` → r/Python, score 845 (SQLModel announcement by FastAPI author)
+- `machine learning` → r/MachineLearning, score 4726 ("[D] Types of Machine Learning Papers")
 
-**Anomalien — 0-Result-Subs (factual, keine Interpretation):**
-- `/btw` × r/ClaudeAI → 0 (r/ClaudeCode lieferte 100)
-- `context window` × r/MachineLearning → 0 (r/LocalLLaMA / r/LLMDevs lieferten viel)
-- `rust async tokio` × r/learnrust → 0 (r/rust lieferte 100)
-- `tshirts socks` × r/fashion → 0 (r/streetwear lieferte viel)
+**Anomalies — 0-result subs (factual, not interpretation):**
+- `/btw` × r/ClaudeAI → 0 (r/ClaudeCode delivered 100)
+- `context window` × r/MachineLearning → 0 (r/LocalLLaMA / r/LLMDevs delivered plenty)
+- `rust async tokio` × r/learnrust → 0 (r/rust delivered 100)
+- `tshirts socks` × r/fashion → 0 (r/streetwear delivered plenty)
 
-Ursache unklar — Reddit's Sub-Scoped Search-Verhalten für bestimmte Query-Strings (z.B. `/`-Präfix, Multi-Word-Phrasen) ist opaque. Investigation per `curl` mit Variant-Query-Strings nötig. → Open Question.
+Cause unclear — Reddit's sub-scoped search behavior for certain query strings (e.g. `/`-prefix, multi-word phrases) is opaque. Investigation via `curl` with variant query strings needed. → Open Question.
 
-Referenz: `dev/subreddit_discovery/05_probe_content_search.py` + `05_probe_content_search_reports/2026-05-27_initial.md`.
+Reference: `dev/subreddit_discovery/05_probe_content_search.py` + `05_probe_content_search_reports/2026-05-27_initial.md`.
 
-## Open Questions für Production
+## Open Questions for Production
 
-Offene Fragen, die vor der Prod-Migration in der nächsten Session geklärt werden müssen:
+Open questions that must be clarified before production migration in the next session:
 
-- **Crossposts-Verifikation.** Dedup-Ratio 1.00 aus Probe 5 berücksichtigt keine Crossposts (gleicher Inhalt, verschiedene post_ids). Manuelle Probe: identische Title-Strings über die Sub-Listen suchen, schauen ob Crossposts in unseren Picks Doppel-Inhalte produzieren. Falls ja, Title-basierte oder Content-Hash-basierte Dedup zusätzlich nötig.
-- **Reddit Search-Tokenizer-Verhalten.** Warum r/ClaudeAI 0 Posts für `/btw` liefert, r/MachineLearning 0 für `context window`, r/learnrust 0 für `rust async tokio`, r/fashion 0 für `tshirts socks` — alles thematisch passende Sub-Query-Kombinationen. Vermutete Ursachen: Slash-Tokenizer, Multi-Word-Phrasen-Handling, Sub-spezifische Search-Settings (Mods können Search-Indexing einschränken?), Index-Update-Delay. Investigation per `curl` mit Variant-Query-Strings nötig.
-- **Post-Selection-Strategie vor Indexing.** 400 Posts pro Query × 1s pro Chunk = ~1h Indexing-Zeit, davon ~90% Müll (low-score posts, off-topic im Cap-Hit-Tail). Auswahl der zu indexierenden Posts ist die zentrale Production-Frage. Optionen: hartes Score-Threshold (z.B. ≥ Median), Top-N nach Score, Top-N nach combined-metric (Score × num_comments × upvote_ratio), oder Hybrid mit minimum-engagement-Floor.
-- **Persistent DB Policy.** User-Entscheidung: Daten bleiben persistent in der RAG-DB. Vorteil: Re-Use bei thematisch wiederkehrenden Queries — keine 1h Wartezeit nochmal. Purge-Schedule: alle paar Wochen. Konkrete Schedule + Trigger noch zu definieren (Cron? Size-Cap? Last-Access-Timestamp?).
-- **Dedup gegen schon-indizierte Posts.** Bei persistenter DB: post_id-Check vor jedem Re-Index. Crossposts (s.o.) erschweren das — gleicher Inhalt mit zwei post_ids würde durch post_id-Check rutschen und doppelt indiziert werden. Title-Hash oder Content-Hash als zusätzlicher Dedup-Layer denkbar.
-- **Quality-vs-Latency-Tradeoff.** Reddit-CLI als Production-Pipe hat zwei Modi: (a) viele Posts, hoher Recall, lange Latenz (~1h pro frischer Query), (b) wenige Posts, scharfe Filter, niedrige Latenz (~Minuten). Beide haben Use-Cases — User entscheidet welcher Modus default ist (oder ob beide als CLI-Flag exposed).
-- **Score-vs-Combined-Ranking.** `score` allein ist naiv (alte Posts haben Kumul-Vorteil). Alternativen: `score × num_comments` (Engagement-Indikator), `score × upvote_ratio` (Quality-Indikator), `score / age_days` (recency-normalized). Empirische Validierung über die Top-10-Listen aus Probe 5 + manuelles Sichten welches Ranking die meisten on-topic Posts liefert.
-- **"10 Posts am Ende" Constraint.** User-Ziel: am Ende der Pipeline 10 Posts pro Query. Bei 4 Subs × 100 Posts = 400 → 10 ist ein Reduction-Faktor 40. Die Post-Selection-Strategie muss diesen Faktor schaffen ohne zu viel Signal zu verlieren.
+- **Crosspost verification.** Dedup ratio 1.00 from Probe 5 does not account for crossposts (same content, different post_ids). Manual probe: search identical title strings across the sub lists, check whether crossposts in our picks produce duplicate content. If so, title-based or content-hash-based dedup is additionally needed.
+- **Reddit search-tokenizer behavior.** Why r/ClaudeAI returns 0 posts for `/btw`, r/MachineLearning 0 for `context window`, r/learnrust 0 for `rust async tokio`, r/fashion 0 for `tshirts socks` — all thematically matching sub-query combinations. Suspected causes: slash tokenizer, multi-word phrase handling, sub-specific search settings (can mods restrict search indexing?), index-update delay. Investigation via `curl` with variant query strings needed.
+- **Post-selection strategy before indexing.** 400 posts per query × 1s per chunk = ~1h indexing time, of which ~90% is garbage (low-score posts, off-topic in the cap-hit tail). Selecting which posts to index is the central production question. Options: hard score threshold (e.g. ≥ median), top-N by score, top-N by combined metric (score × num_comments × upvote_ratio), or hybrid with minimum-engagement floor.
+- **Persistent DB policy.** User decision: data stays persistent in the RAG DB. Advantage: reuse for thematically recurring queries — no 1h wait again. Purge schedule: every few weeks. Concrete schedule + trigger still to be defined (cron? size cap? last-access timestamp?).
+- **Dedup against already-indexed posts.** With a persistent DB: post_id check before every re-index. Crossposts (see above) complicate this — same content with two post_ids would slip through the post_id check and be indexed twice. Title-hash or content-hash as an additional dedup layer conceivable.
+- **Quality-vs-latency tradeoff.** Reddit-CLI as a production pipe has two modes: (a) many posts, high recall, long latency (~1h per fresh query), (b) few posts, sharp filters, low latency (~minutes). Both have use cases — user decides which mode is default (or whether both are exposed as a CLI flag).
+- **Score-vs-combined ranking.** `score` alone is naive (old posts have a cumulative advantage). Alternatives: `score × num_comments` (engagement indicator), `score × upvote_ratio` (quality indicator), `score / age_days` (recency-normalized). Empirical validation over the top-10 lists from Probe 5 + manual review of which ranking delivers the most on-topic posts.
+- **"10 posts at the end" constraint.** User goal: 10 posts per query at the end of the pipeline. With 4 subs × 100 posts = 400 → 10 is a reduction factor of 40. The post-selection strategy must achieve this factor without losing too much signal.
 
 ## API Anomaly Investigation — Probe 6 (2026-05-27)
 
 ### Setup
 
-4 Anomaly-Cases (Sub × Query-Kombinationen, die in Probe 5 0 Posts lieferten) × 7 Param/UA-Varianten = 28 Calls + 1 Control = 29 Calls total. Ziel: isolieren welcher Param oder UA-Change die 0-Results verursacht.
+4 anomaly cases (sub × query combinations that returned 0 posts in Probe 5) × 7 param/UA variants = 28 calls + 1 control = 29 calls total. Goal: isolate which param or UA change causes the 0-results.
 
 | Case | Sub | Query |
 |---|---|---|
@@ -162,15 +162,15 @@ Offene Fragen, die vor der Prod-Migration in der nächsten Session geklärt werd
 | 3 | r/learnrust | `rust async tokio` |
 | 4 | r/fashion | `tshirts socks` |
 
-Varianten-Matrix (Achsen: Params und UA):
+Variant matrix (axes: params and UA):
 
 | Variant | Params | UA |
 |---|---|---|
-| V1 | Baseline (q, sort=relevance, t=all, limit=100, restrict_sr=true, type=link, raw_json=1) | Bland `MCP-Reddit/1.0` |
-| V2 | V1 minus `type=link` | Bland |
-| V3 | V1 minus `restrict_sr=true` | Bland |
-| V4 | V1 minus `type` + `restrict_sr` | Bland |
-| V5 | V1 + Query-Mutation (slash-strip / quote / term-split / single-term) | Bland |
+| V1 | Baseline (q, sort=relevance, t=all, limit=100, restrict_sr=true, type=link, raw_json=1) | Plain `MCP-Reddit/1.0` |
+| V2 | V1 minus `type=link` | Plain |
+| V3 | V1 minus `restrict_sr=true` | Plain |
+| V4 | V1 minus `type` + `restrict_sr` | Plain |
+| V5 | V1 + query mutation (slash-strip / quote / term-split / single-term) | Plain |
 | V6 | V1 | Browser Chrome/120 |
 | V7 | V4 | Browser Chrome/120 |
 
@@ -186,75 +186,75 @@ Varianten-Matrix (Achsen: Params und UA):
 
 ### Findings — Interpretation
 
-**Cases 1–3: Transient Anomalien.** V1-Baseline liefert heute 100 Posts — die Probe-5 0-Results waren Reddit-Search-Index-Zustand oder Tageszeit-Variation. Kein spezifischer Param oder UA ist schuld. Kein Production-Fix nötig. Mechanismus: Reddit's Sub-Scoped Search-Index ist eventually-consistent — Posts können zum Probe-5-Zeitpunkt existiert haben, aber noch nicht im AND-Index des Subs erfasst gewesen sein; bis Probe 6 hatte der Index aufgeholt. Production-Implikation: 0-Results aus Sub-Scoped-Search sind nicht permanent; ein Retry zu späterer Zeit kann andere Ergebnisse liefern.
+**Cases 1–3: transient anomalies.** V1 baseline delivers 100 posts today — the Probe-5 0-results were Reddit search-index state or time-of-day variation. No specific param or UA is at fault. No production fix needed. Mechanism: Reddit's sub-scoped search index is eventually-consistent — posts may have existed at the time of Probe 5 but not yet be reflected in the sub's AND-index; by Probe 6 the index had caught up. Production implication: 0-results from sub-scoped search are not permanent; a retry at a later time can deliver different results.
 
-**Case 4 (`r/fashion` × `tshirts socks`): Variant-Matrix-Daten.** Isolationsdiagnose:
-- V2 (drop `type=link`, behalte `restrict_sr=true`) → **0**: `type=link` ist NICHT der Diskriminator.
-- V3 (drop `restrict_sr=true`, behalte `type=link`) → **100**: `restrict_sr` ist der Diskriminator für 0-vs-100.
-- V6 (Browser-UA + V1-Params) → **0**: UA ist NICHT der Diskriminator.
-- V5 (Single-Term `tshirts`, behalte `restrict_sr=true`) → **100**: Single-Term funktioniert innerhalb `restrict_sr=true` Scope.
+**Case 4 (`r/fashion` × `tshirts socks`): variant-matrix data.** Isolation diagnosis:
+- V2 (drop `type=link`, keep `restrict_sr=true`) → **0**: `type=link` is NOT the discriminator.
+- V3 (drop `restrict_sr=true`, keep `type=link`) → **100**: `restrict_sr` is the discriminator for 0-vs-100.
+- V6 (browser UA + V1 params) → **0**: UA is NOT the discriminator.
+- V5 (single term `tshirts`, keep `restrict_sr=true`) → **100**: single term works within `restrict_sr=true` scope.
 
-**Aber: Variant-Matrix kann zwischen API-Bug und ehrlichem Empty-Result nicht diskriminieren.** Beide Hypothesen sagen V2=0, V3=100, V5=100 vorher — das Variant-Matrix-Muster ist zur Kausalaussage nicht hinreichend.
+**But: the variant matrix cannot discriminate between an API bug and a genuine empty result.** Both hypotheses predict V2=0, V3=100, V5=100 — the variant-matrix pattern is insufficient for a causal claim.
 
-**Cross-Evidence aus Probe 5 entscheidet.** Für dieselbe Query `tshirts socks` mit identischen V1-Params:
-- r/streetwear: 12 Posts
-- r/malefashionadvice: 56 Posts
-- r/femalefashionadvice: 13 Posts
-- r/fashion: 0 Posts
+**Cross-evidence from Probe 5 decides.** For the same query `tshirts socks` with identical V1 params:
+- r/streetwear: 12 posts
+- r/malefashionadvice: 56 posts
+- r/femalefashionadvice: 13 posts
+- r/fashion: 0 posts
 
-Drei Geschwister-Subs mit denselben V1-Params liefern Non-Zero-Counts. Das falsifiziert die Lesart "restrict_sr=true ist kausal für 0" — Sub-Scoped AND-Search funktioniert korrekt für Multi-Word-Queries. r/fashion enthält schlicht keine Posts, die beide Terms `tshirts` AND `socks` tragen. Kein API-Bug, sondern sparser r/fashion-Korpus für diese spezifische Term-Kombination.
+Three sibling subs with the same V1 params deliver non-zero counts. This falsifies the reading "restrict_sr=true is causal for 0" — sub-scoped AND-search works correctly for multi-word queries. r/fashion simply contains no posts carrying both terms `tshirts` AND `socks`. Not an API bug, but a sparse r/fashion corpus for this specific term combination.
 
-`restrict_sr` ist der technische Diskriminator (V3 ohne restrict_sr = Reddit-wide, liefert 100), aber nicht die Ursache für das 0-Result; die Ursache ist das Sub-Korpus.
+`restrict_sr` is the technical discriminator (V3 without restrict_sr = Reddit-wide, delivers 100), but not the cause of the 0-result; the cause is the sub corpus.
 
-### Implikation für Production-Migration
+### Implication for Production Migration
 
-Es gibt **keinen Bug zu fixen.** r/fashion liefert legitim 0 für `tshirts socks` — Sub-Scoped AND-Search verhält sich korrekt.
+There is **no bug to fix.** r/fashion legitimately returns 0 for `tshirts socks` — sub-scoped AND-search behaves correctly.
 
-Die offene Frage ist eine **UX-Strategy-Choice:** akzeptieren wir 0-Results als legitimes "no sub-content matches", oder bauen wir Graceful-Degradation?
+The open question is a **UX strategy choice:** do we accept 0-results as a legitimate "no sub-content matches", or do we build graceful degradation?
 
-**Option A — Kein Fallback:** 0-Result wird direkt zurückgegeben. Korrekt, ehrlich, kein Query-Drift. Nachteil: User sieht 0 Posts für thematisch naheliegende Queries, wenn der Sub-Korpus zu spärlich ist.
+**Option A — No fallback:** 0-result is returned directly. Correct, honest, no query drift. Downside: user sees 0 posts for thematically plausible queries when the sub corpus is too sparse.
 
-**Option B — Multi-Stage Recall-Expansion (optional):** Falls `restrict_sr=true` + volle Multi-Word-Query → 0, Retry mit dem dominanten Einzel-Term (z.B. `tshirts socks` → `tshirts`). Falls immer noch 0, leere Liste zurückgeben. `restrict_sr` NICHT droppen (würde auf Reddit-Wide-Search umschalten, Sub-Scope-Zweck zerstört). Diese Option erhöht Recall für spärliche Subs, führt aber zu leicht anderen Ergebnis-Semantiken (Einzel-Term ist breiter als AND der Terms).
+**Option B — Multi-stage recall expansion (optional):** if `restrict_sr=true` + full multi-word query → 0, retry with the dominant single term (e.g. `tshirts socks` → `tshirts`). If still 0, return an empty list. `restrict_sr` NOT dropped (would switch to Reddit-wide search, destroying the sub-scope purpose). This option increases recall for sparse subs, but leads to slightly different result semantics (single term is broader than the AND of the terms).
 
-Empfehlung: Option B als opt-in Flag (`fallback_single_term=True`), default off. Implementierung in `src/reddit/search_subreddits.py` Content-Search-Pfad. Entscheidung liegt beim User.
+Recommendation: option B as an opt-in flag (`fallback_single_term=True`), default off. Implementation in the `src/reddit/search_subreddits.py` content-search path. Decision rests with the user.
 
-`type=link` und UA bleiben in beiden Optionen unverändert.
+`type=link` and UA remain unchanged in both options.
 
-Referenz: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/subreddit_discovery/05_probe_content_search_reports/2026-05-27_initial.md` (Cross-Evidence).
+Reference: `dev/subreddit_discovery/06_api_anomaly_probe.py` + `dev/subreddit_discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/subreddit_discovery/05_probe_content_search_reports/2026-05-27_initial.md` (cross-evidence).
 
 ## Eyeball Methodology — 4-Layer Information-Need Model
 
-Methodischer Reset nach Probe 7: die ursprünglichen Test-Queries (`claude`, `fastapi`, `/btw`, `context window`, `machine learning`, `rust async tokio`, `tshirts socks`) sind **Discovery-Queries** (Layer 3 — "in welchen Subs findet die Community sich"), aber wir hatten sie als **Content-Queries** (Layer 4 — "welche Posts beantworten meine konkrete Frage") missbraucht. Das ist methodisch fehlerhaft weil Layer 3 breit-tag-artig ist und Layer 4 spezifisch-frage-artig — kein Mensch tippt "claude" in Reddit's Search-Box wenn er eine konkrete Frage hat.
+Methodological reset after Probe 7: the original test queries (`claude`, `fastapi`, `/btw`, `context window`, `machine learning`, `rust async tokio`, `tshirts socks`) are **discovery queries** (Layer 3 — "in which subs does the community find itself"), but we had misused them as **content queries** (Layer 4 — "which posts answer my concrete question"). This is methodologically flawed because Layer 3 is broad-tag-like and Layer 4 is specific-question-like — no one types "claude" into Reddit's search box when they have a concrete question.
 
-Konsequenz: das 4-Layer-Modell für jede User-Information-Need:
+Consequence: the 4-layer model for every user information need:
 
-| Layer | Inhalt | Beispiel |
+| Layer | Content | Example |
 |---|---|---|
-| L1 | Konkretes Problem des Users | "Mein Frontend sieht scheiße aus" |
-| L2 | Frage die der User beantwortet haben will | "Gibt es CC-Möglichkeiten die ich nicht nutze als Frontend-Dev?" |
-| L3 | Sub-Discovery-Query (trivial — Tool 1) | "claude" |
-| L4 | Intra-Sub-Search-Query (was in die Search-Box getippt wird) | "frontend design" |
+| L1 | Concrete problem of the user | "My frontend looks like crap" |
+| L2 | Question the user wants answered | "Are there CC capabilities I'm not using as a frontend dev?" |
+| L3 | Sub-discovery query (trivial — Tool 1) | "claude" |
+| L4 | Intra-sub search query (what is typed into the search box) | "frontend design" |
 
-L3 wurde in Probes 1–4 validiert. L4 ist der eigentliche Engpass — und Reddit's Sub-Scoped Search funktioniert für L4 viel besser als zuerst gedacht (siehe Probe 8 Findings).
+L3 was validated in Probes 1–4. L4 is the actual bottleneck — and Reddit's sub-scoped search works much better for L4 than initially thought (see Probe 8 findings).
 
-## Probe 7 Iterations — Pool-Dump für Eyeballing
+## Probe 7 Iterations — Pool Dump for Eyeballing
 
-Drei In-Place-Iterationen am gleichen Skript `dev/subreddit_discovery/07_pool_dump_for_eyeball.py`:
+Three in-place iterations on the same script `dev/subreddit_discovery/07_pool_dump_for_eyeball.py`:
 
-1. **v1** — Pool-Dump für 7 Discovery-Test-Queries × 3-4 Subs (aus `picked_subs.md`). Sort=relevance, top-100 pro Sub. Output: 1 MD pro Query mit Metadata-Tabelle + Top-Score-Liste. **Problem**: Body nur 300-Char-Preview, Score-DESC-Sortierung verlor Reddit's Per-Sub-Relevance-Rank.
-2. **v2** — Body-Filter: Posts mit leerem selftext werden gedropt (Embedding nicht möglich). Per-Sub-Contribution-Tabelle bekommt extra Spalte `With body`. Drop-Raten: claude 20%, fastapi 3%, machine learning 20% — bestätigt dass programmer-subs text-lastiger sind als meme-heavy subs.
-3. **v3** — Per-Post-Block-Output mit vollem Selftext (Reddit API liefert ihn vollständig, war in Probe 3 `dev/api_limits/` validiert). Filter-Metadaten schlank: score / comments / upvote_ratio / age / sub.
-4. **v4** — Marker-Schema `[gh: N]` für GitHub-URLs im Selftext, `[media: image|video|link|self+attached]` für attached media. Sichtbarkeit für Filter-Entscheidungen, NICHT auto-filter. Begründung: Posts mit GH-Link + sparsen Selftext (z.B. Tool-Releases mit Demo-Video) sind Gold, dürfen nicht durch No-Body-Filter sterben; und Self-Posts mit attached Image (z.B. die "Iran Thinking"-Screenshot-Posts wo Selftext nur "vibes shifted" ist) sollen explizit erkennbar bleiben.
+1. **v1** — pool dump for 7 discovery test queries × 3-4 subs (from `picked_subs.md`). Sort=relevance, top-100 per sub. Output: 1 MD per query with metadata table + top-score list. **Problem**: body only a 300-char preview, score-DESC sort lost Reddit's per-sub relevance rank.
+2. **v2** — body filter: posts with empty selftext are dropped (embedding not possible). Per-sub contribution table gets an extra column `With body`. Drop rates: claude 20%, fastapi 3%, machine learning 20% — confirms that programmer subs are more text-heavy than meme-heavy subs.
+3. **v3** — per-post block output with full selftext (Reddit API delivers it in full, validated in Probe 3 `dev/api_limits/`). Filter metadata slim: score / comments / upvote_ratio / age / sub.
+4. **v4** — marker scheme `[gh: N]` for GitHub URLs in selftext, `[media: image|video|link|self+attached]` for attached media. Visibility for filter decisions, NOT auto-filter. Rationale: posts with a GH link + sparse selftext (e.g. tool releases with a demo video) are gold and must not die from a no-body filter; and self-posts with an attached image (e.g. the "Iran Thinking" screenshot posts where selftext is just "vibes shifted") should remain explicitly recognizable.
 
-Iterationen wurden nicht versioniert — gleiche Datei `07_…py`, neue Runs überschreiben die 7 Pool-MDs. Git-History trägt die Diffs.
+Iterations were not versioned — same file `07_…py`, new runs overwrite the 7 pool MDs. Git history carries the diffs.
 
 ## Probe 8 — Layer-4 Validation Findings
 
-Eyeball-Test-Suite `dev/subreddit_discovery/eyeball_test_suite.md` formuliert: 10 Tupel aus Bottom-Up-Eyeballing des claude.md Pools, jedes mit L1/L2/L3/L4 + Gold-Post. Probe 8 (`08_layer4_top5_per_sub.py`) läuft pro Tupel L4 gegen die 4 discovered Subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) mit sort=relevance, limit=5 → 40 API-Calls, 10 MD-Reports.
+Eyeball test suite `dev/subreddit_discovery/eyeball_test_suite.md` formulates: 10 tuples from bottom-up eyeballing of the claude.md pool, each with L1/L2/L3/L4 + gold post. Probe 8 (`08_layer4_top5_per_sub.py`) runs per tuple L4 against the 4 discovered subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with sort=relevance, limit=5 → 40 API calls, 10 MD reports.
 
-**Überraschend starkes Ergebnis: 9/10 Tupel HIT, 8 davon auf Rank 1 im primären Sub.**
+**Surprisingly strong result: 9/10 tuples HIT, 8 of them at rank 1 in the primary sub.**
 
-| Tupel | L4-Query | Status |
+| Tuple | L4 Query | Status |
 |---|---|---|
 | 1 | claude code workflow tips | HIT Rank 1 r/ClaudeAI |
 | 2 | best claude code skills | HIT Rank 2 r/claude |
@@ -267,45 +267,45 @@ Eyeball-Test-Suite `dev/subreddit_discovery/eyeball_test_suite.md` formuliert: 1
 | 9 | claude code legacy code reverse | **MISS** |
 | 10 | claude code design judgment | HIT Rank 1 r/ClaudeAI |
 
-**Implikation**: Reddit's Per-Sub-Relevance-Algorithmus ist für gut formulierte L4-Queries erstaunlich präzise. Wir brauchen **kein Reranking** nach Score/Engagement — Reddit hat die Sortier-Arbeit schon gemacht. Der eigentliche Engineering-Hebel liegt nicht im Reranking sondern im **L4-Formulierungs-Qualität** und der **Pool-Reduction** (was sind die 5 Garbage-Posts neben dem 1 Gold-Post in den Top-5).
+**Implication**: Reddit's per-sub relevance algorithm is surprisingly precise for well-formulated L4 queries. We need **no reranking** by score/engagement — Reddit has already done the sorting work. The real engineering lever is not reranking but **L4 wording quality** and **pool reduction** (which are the 5 garbage posts next to the 1 gold post in the top-5).
 
-**T9-MISS-Diagnose**: L4 `claude code legacy code reverse` matched weder Title noch Body des Gold-Posts (Post 11 — 1992 MUD Resurrection, Wortwahl: "30-year-old files", "bring back to life", "reconstructed"). Reddit's Search ist Wort-Match-getrieben — wenn L4-Wording nicht trifft, kein Treffer. Production-Implikation: User-L4 sollte LLM-vorverarbeitet werden zu 2-3 Wording-Varianten, alle laufen, Union ist der Pool.
+**T9-MISS diagnosis**: L4 `claude code legacy code reverse` matched neither title nor body of the gold post (post 11 — 1992 MUD resurrection, wording: "30-year-old files", "bring back to life", "reconstructed"). Reddit's search is word-match-driven — if L4 wording doesn't hit, no match. Production implication: user L4 should be LLM-preprocessed into 2-3 wording variants, all run, union is the pool.
 
-## Eyeball Classification — Pool-Qualität (Probe 8 Output)
+## Eyeball Classification — Pool Quality (Probe 8 Output)
 
-Manuelle Klassifikation der 200 Posts (10 Tupel × 20) gegen die L1/L2 in `dev/subreddit_discovery/eyeball_classification_report.md`. Labels USEFUL / PARTIAL / GARBAGE. Resultat:
+Manual classification of the 200 posts (10 tuples × 20) against L1/L2 in `dev/subreddit_discovery/eyeball_classification_report.md`. Labels USEFUL / PARTIAL / GARBAGE. Result:
 
-- **57 USEFUL (28.5%)** — substantieller Content, würden wir indexieren
-- **43 PARTIAL (21.5%)** — tangential relevant, Indexierung als Recall-Boost möglich aber nicht core
-- **100 GARBAGE (50%)** — würden Noise im Index erzeugen
+- **57 USEFUL (28.5%)** — substantial content, would be indexed
+- **43 PARTIAL (21.5%)** — tangentially relevant, indexing possible as recall boost but not core
+- **100 GARBAGE (50%)** — would produce noise in the index
 
-Pro-Tupel-Spannweite USEFUL: 1 bis 11 (Median 5.5). Best: T1 (workflow tips), T8 (reverse engineering) jeweils 11 USEFUL. Worst: T9 MISS (1 USEFUL), T6 (extra usage billing, 2 USEFUL — Billing-Posts sind zu großen Anteilen Pure-Complaints).
+Per-tuple USEFUL range: 1 to 11 (median 5.5). Best: T1 (workflow tips), T8 (reverse engineering) each 11 USEFUL. Worst: T9 MISS (1 USEFUL), T6 (extra usage billing, 2 USEFUL — billing posts are mostly pure complaints).
 
-**Garbage-Pattern-Klassifikation** (aus den 100 GARBAGE-Posts):
+**Garbage-pattern classification** (of the 100 GARBAGE posts):
 
-| Pattern | Anteil | Strukturell erkennbar? |
+| Pattern | Share | Structurally Detectable? |
 |---|---|---|
-| Off-topic aber thematisch-nah (Modell-Comparisons, Anthropic-Drama, Plan-Change-News) | ~40% | NEIN — Topic-Match-Problem |
-| Pure Complaints ohne Diagnose | ~20% | JA — niedrige upvote_ratio |
-| Memes / Image-only / kein Body | ~15% | JA — `is_self=False AND post_hint=image AND len(selftext)<200` |
-| Tangent topics | ~20% | NEIN — semantisch |
-| Pure Announcements ("Introducing Opus 4.7") | ~10% | TEILS — Title-Regex |
-| Crosspost-Duplikate desselben Posts | ~5% | JA — Title-Hash |
+| Off-topic but thematically close (model comparisons, Anthropic drama, plan-change news) | ~40% | NO — topic-match problem |
+| Pure complaints without diagnosis | ~20% | YES — low upvote_ratio |
+| Memes / image-only / no body | ~15% | YES — `is_self=False AND post_hint=image AND len(selftext)<200` |
+| Tangent topics | ~20% | NO — semantic |
+| Pure announcements ("Introducing Opus 4.7") | ~10% | PARTIALLY — title regex |
+| Crosspost duplicates of the same post | ~5% | YES — title hash |
 
-→ Etwa 40-50% des Garbages hat topic-unabhängige strukturelle Marker. Der Rest (40%) ist Topic-Match-Problem und braucht semantisches Reranking oder LLM-Judging.
+→ About 40-50% of garbage has topic-independent structural markers. The rest (40%) is a topic-match problem requiring semantic reranking or LLM judging.
 
 ## Probe 9 — Structural Garbage Filter — Negative Result
 
-`09_garbage_filter_probe.py` implementiert 8 strukturelle Filter (F1A no-body / F2A upvote_ratio<0.70 / F2B score<5 AND comments<5 / F3A `^Introducing` / F3B version-release-Pattern / F3C Drama-Wörter / F3D Question-ohne-Antwort / F4A Title-Hash-Crosspost-Dedup). Operiert lokal auf den 200 Probe-8-Posts, keine API-Calls.
+`09_garbage_filter_probe.py` implements 8 structural filters (F1A no-body / F2A upvote_ratio<0.70 / F2B score<5 AND comments<5 / F3A `^Introducing` / F3B version-release pattern / F3C drama words / F3D question-without-answer / F4A title-hash crosspost dedup). Operates locally on the 200 Probe-8 posts, no API calls.
 
-**Ergebnis: enttäuschend.**
+**Result: disappointing.**
 
-- 78 von 200 gedropt → 122 überleben
-- **Garbage Recall: 48%** (48 von 100 Garbage erwischt) — die Hälfte rutscht durch
-- **Useful Recall: 68%** (39 von 57 Useful überleben) — wir verlieren 18 wertvolle Posts
-- Filter Precision: 55% (43 TP / 78 dropped)
+- 78 of 200 dropped → 122 survive
+- **Garbage recall: 48%** (48 of 100 garbage caught) — half slips through
+- **Useful recall: 68%** (39 of 57 useful survive) — we lose 18 valuable posts
+- Filter precision: 55% (43 TP / 78 dropped)
 
-**Pro-Filter-Performance:**
+**Per-filter performance:**
 
 | Filter | Drops | TP | FP | Precision |
 |---|---|---|---|---|
@@ -314,34 +314,34 @@ Pro-Tupel-Spannweite USEFUL: 1 bis 11 (Median 5.5). Best: T1 (workflow tips), T8
 | F2B (score<5 AND comments<5) | 14 | 7 | 7 | 50% |
 | F3A (`^Introducing`) | 2 | 2 | 0 | **100%** |
 | F3B (version-release) | 2 | 2 | 0 | **100%** |
-| F3C (Drama-Wörter) | 14 | 6 | 8 | 43% |
-| F3D (Question-pattern) | 0 | 0 | 0 | — |
-| F4A (Title-Hash-Dedup) | 6 | 1 | 5 | 17% |
+| F3C (drama words) | 14 | 6 | 8 | 43% |
+| F3D (question pattern) | 0 | 0 | 0 | — |
+| F4A (title-hash dedup) | 6 | 1 | 5 | 17% |
 
-**Konkrete Bugs in Filter-Design:**
+**Concrete bugs in filter design:**
 
-1. **F3C `silently`-Pattern killt die wichtigsten Gold-Posts.** Drama-Regex enthielt "silently" weil "Anthropic silently nerfed Claude" Garbage ist. ABER: technische PSAs benutzen "silently" als Beschreibungs-Term — "PSA: Cache bugs that can **silently** 10-20x your costs" (T5 Gold), "HERMES.md **silently** routes billing" (T6 Gold), "Max effort thinking **silently** broken" (T5 R4). Der Filter killt die wertvollsten technischen Posts während er die Drama-Posts nur teilweise trifft.
+1. **F3C `silently` pattern kills the most important gold posts.** The drama regex contained "silently" because "Anthropic silently nerfed Claude" is garbage. BUT: technical PSAs use "silently" as a descriptive term — "PSA: Cache bugs that can **silently** 10-20x your costs" (T5 gold), "HERMES.md **silently** routes billing" (T6 gold), "Max effort thinking **silently** broken" (T5 R4). The filter kills the most valuable technical posts while only partially catching the drama posts.
 
-2. **F2A hat einen Sub-Bias.** r/Anthropic hat niedrigere Upvote-Ratio-Baseline (vermutlich kleineres Engagement-Volumen → einzelne Downvotes wiegen schwerer). T8 verlor 4 USEFUL r/Anthropic-Posts an F2A/F2B obwohl die Posts inhaltlich Gold waren.
+2. **F2A has a sub bias.** r/Anthropic has a lower upvote-ratio baseline (presumably smaller engagement volume → individual downvotes weigh more). T8 lost 4 USEFUL r/Anthropic posts to F2A/F2B even though the posts were content-wise gold.
 
-3. **F4A "False Positives" sind eigentlich korrekt.** Dedup kickt Crossposts mit niedrigerem Score. Beide Crossposts waren als USEFUL gelabeled (weil als Einzelposts beide gut sind), aber für die Indexierung WOLLEN wir nicht den gleichen Content zweimal embedden. Die FP-Zählung ist hier methodisch irreführend — F4A funktioniert wie beabsichtigt.
+3. **F4A "false positives" are actually correct.** Dedup kicks out crossposts with a lower score. Both crossposts were labeled USEFUL (because as standalone posts both are good), but for indexing we do NOT want to embed the same content twice. The FP count here is methodologically misleading — F4A works as intended.
 
-4. **T2 (best claude code skills) — 0/7 Garbage erwischt.** Der gesamte Garbage in T2 ist topic-related (Off-Topic-Workflows, falsche Vergleiche). Strukturell nicht erkennbar.
+4. **T2 (best claude code skills) — 0/7 garbage caught.** All garbage in T2 is topic-related (off-topic workflows, wrong comparisons). Not structurally detectable.
 
-**Lehre — algorithmische Content-Filterung ist Sackgasse.** Selbst mit Bug-Fixes (F3C scope reduzieren, F2A Threshold senken, F4A als korrekt akzeptieren) würden wir Useful-Recall vielleicht auf 80% heben — aber Garbage-Recall bleibt bei ~50% weil die topic-abhängigen 40% strukturell nicht fassbar sind. Weiteres Threshold-Tuning ist Rabbit-Hole. Strategie-Wechsel: keine algorithmische Content-Filterung, stattdessen auf die Recall-Stärke von Reddit's Native-Relevance vertrauen und nur das eindeutig redundante (Crossposts) deduplizieren.
+**Lesson — algorithmic content filtering is a dead end.** Even with bug fixes (reduce F3C scope, lower F2A threshold, accept F4A as correct) useful-recall might rise to maybe 80% — but garbage-recall stays around ~50% because the topic-dependent 40% is structurally uncapturable. Further threshold-tuning is a rabbit hole. Strategy shift: no algorithmic content filtering, instead rely on the recall strength of Reddit's native relevance and only dedup the unambiguously redundant (crossposts).
 
 ## Production-Direction Decision (2026-05-27)
 
-Für sub-restricted Content-Search (`src/reddit/search_subreddit.py` Production-Migration):
+For sub-restricted content search (`src/reddit/search_subreddit.py` production migration):
 
-- **4 discovered Subs × 5 top-relevance Posts pro L4-Query = 20 Posts pro Query**
-- **Title-Hash Crosspost-Dedup** als EINZIGE Filter-Layer über Reddit's Native-Relevance-Order
-- **KEIN algorithmisches Content-Scoring** jenseits dessen was Reddit selbst macht
-- **KEIN Reranking** nach Score / Engagement / Combined-Metric
-- **KEIN strukturelles Garbage-Filtering** (F1-F3 aus Probe 9 verworfen)
+- **4 discovered subs × 5 top-relevance posts per L4 query = 20 posts per query**
+- **Title-hash crosspost dedup** as the ONLY filter layer over Reddit's native-relevance order
+- **NO algorithmic content scoring** beyond what Reddit itself does
+- **NO reranking** by score / engagement / combined metric
+- **NO structural garbage filtering** (F1-F3 from Probe 9 rejected)
 
-Begründung: Probe 8 zeigt Reddit-Per-Sub-Relevance ist für gut formulierte L4 stark genug (9/10 HIT, 8 auf Rank 1). Probe 9 zeigt dass algorithmische Garbage-Entfernung mehr Useful zerstört als Garbage rettet. Pragmatische Position: 20 Posts pro Query ist ein eyeball-bares Pool für den Endnutzer, Garbage-Anteil im Pool ist tolerierbar als Trade-Off gegen Recall-Garantie.
+Rationale: Probe 8 shows Reddit's per-sub relevance is strong enough for well-formulated L4 (9/10 HIT, 8 at rank 1). Probe 9 shows algorithmic garbage removal destroys more useful than it saves in garbage. Pragmatic position: 20 posts per query is an eyeball-able pool for the end user, garbage share in the pool is tolerable as a trade-off against recall guarantee.
 
-Crosspost-Dedup-Logik-Design ist **Next-Session-Scope**. Open Question: nur Title-Hash, oder Content-Hash (für same-content/different-title)? Probe 5 hatte Dedup-Ratio 1.00 per post_id über die Sub-Listen — Title-Hash würde diese Zahl realistischer machen.
+Crosspost-dedup logic design is **next-session scope**. Open question: title-hash only, or content-hash (for same-content/different-title)? Probe 5 had a dedup ratio of 1.00 per post_id across the sub lists — title-hash would make this number more realistic.
 
-Referenz: `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + `dev/subreddit_discovery/eyeball_test_suite.md` + `dev/subreddit_discovery/eyeball_classification_report.md` + `dev/subreddit_discovery/09_garbage_filter_probe.py` (Negative-Result-Reference).
+Reference: `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + `dev/subreddit_discovery/eyeball_test_suite.md` + `dev/subreddit_discovery/eyeball_classification_report.md` + `dev/subreddit_discovery/09_garbage_filter_probe.py` (negative-result reference).

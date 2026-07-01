@@ -1,101 +1,101 @@
-# Meta-Tool Probe — Empirische Befunde + Subreddit-Discovery-Pivot (2026-05-26)
+# Meta-Tool Probe — Empirical Findings + Subreddit-Discovery Pivot (2026-05-26)
 
-Anschluss-Iteration an `2026-05-26_pivot_to_meta_tool.md`. Erste konkrete Probe-Runs des Meta-Tool-Konzepts in `dev/`. Aus den Befunden eine neue Architektur-Richtung: Subreddit-Discovery vor Search statt globale Search.
+Follow-up iteration to `2026-05-26_pivot_to_meta_tool.md`. First concrete probe runs of the meta-tool concept in `dev/`. From the findings, a new architecture direction: subreddit discovery before search instead of global search.
 
-## Was diese Phase gebaut hat
+## What This Phase Built
 
-Drei Probe-Skripte in `dev/api_limits/`:
+Three probe scripts in `dev/api_limits/`:
 
-- `01_probe_payload.py` — pro Tool max-payload pro Call
-- `02_probe_search_dedup.py` — search_posts mit allen 5 Sort-Modi, Dedup-Yield-Analyse
-- `03_inspect_full_post_body.py` — Single-Post-Inspection, verifiziert dass Reddit-API den vollen selftext liefert
+- `01_probe_payload.py` — per-tool max payload per call
+- `02_probe_search_dedup.py` — search_posts with all 5 sort modes, dedup-yield analysis
+- `03_inspect_full_post_body.py` — single-post inspection, verifies that the Reddit API delivers the full selftext
 
-Ein Probe-Skript in `dev/meta_tool_probe/`:
+One probe script in `dev/meta_tool_probe/`:
 
-- `01_index_and_search.py` — End-to-End: Fetch → Strip Metadata → MD-pro-Post → workflow.py index-dir → rag-cli search_hybrid
+- `01_index_and_search.py` — end-to-end: fetch → strip metadata → MD-per-post → workflow.py index-dir → rag-cli search_hybrid
 
-## Befund 1 — Reddit-API liefert volle Bodies (kein extra-Call nötig)
+## Finding 1 — Reddit API Delivers Full Bodies (No Extra Call Needed)
 
-`/search.json` Response enthält pro Post den vollen `selftext` plus ~108 Top-Level-Felder. Die `src/reddit/formatting.py` truncated client-seitig auf 300 Zeichen. Beim getesteten Post `1s2ci4f` ("Claude Code can now /dream") wurden 1330 Zeichen geliefert, davon werden 1030 (77%) vom Formatter unter den Tisch gekippt. Bedeutet: mit 5 search_posts-Calls bekommen wir alle Body-Inhalte von ~400 Posts ohne separaten Deep-Dive.
+The `/search.json` response contains the full `selftext` per post plus ~108 top-level fields. `src/reddit/formatting.py` truncated client-side to 300 characters. For the tested post `1s2ci4f` ("Claude Code can now /dream") 1330 characters were delivered, of which 1030 (77%) are dropped by the formatter. This means: with 5 search_posts calls we get all body content of ~400 posts without a separate deep-dive.
 
-Verifiziert in `dev/api_limits/03_inspect_full_post_body.py`.
+Verified in `dev/api_limits/03_inspect_full_post_body.py`.
 
-## Befund 2 — search_posts Multi-Mode Dedup-Yield
+## Finding 2 — search_posts Multi-Mode Dedup Yield
 
-5 Sort-Modi (relevance / hot / top / new / comments) ergeben ~407 unique Posts pro Query (Yield 62-95% von Theorie-Maximum 500). 8 von 10 Modus-Paaren haben null Overlap — die Modi sind nahezu disjunkt. `relevance` liefert den höchsten Eigenbeitrag (78% unique-to-this-mode), `top` den niedrigsten (61%).
+5 sort modes (relevance / hot / top / new / comments) yield ~407 unique posts per query (yield 62-95% of the theoretical maximum of 500). 8 of 10 mode-pairs have zero overlap — the modes are nearly disjoint. `relevance` delivers the highest own-contribution (78% unique-to-this-mode), `top` the lowest (61%).
 
-Konsequenz für Fan-out: 5 search_posts-Calls geben breitere Coverage als initial vermutet. Aggregierte Numbers in `dev/api_limits/02_probe_search_dedup_reports/2026-05-26_search_dedup.md`.
+Consequence for fan-out: 5 search_posts calls give broader coverage than initially assumed. Aggregated numbers in `dev/api_limits/02_probe_search_dedup_reports/2026-05-26_search_dedup.md`.
 
-## Befund 3 — Indexing-Cost ist der Bottleneck (Per-Query-Index unbrauchbar)
+## Finding 3 — Indexing Cost Is the Bottleneck (Per-Query Index Unusable)
 
-Empirischer Run bei LIMIT=5 (20 unique Posts, 119 Chunks):
+Empirical run at LIMIT=5 (20 unique posts, 119 chunks):
 
-| Stage | Dauer |
+| Stage | Duration |
 |---|---|
-| 1 — Fetch (5 API-Calls) | 10.7s |
+| 1 — Fetch (5 API calls) | 10.7s |
 | 2 — Write Markdown | <1s |
 | 3 — **Indexing (workflow.py index-dir)** | **128.3s** |
 | 4 — Search (search_hybrid) | 3.5s |
 | **Total Wallclock** | **~142s** |
 
-Per-Chunk-Rate: **1.08 Sekunden/Chunk**. Hochgerechnet auf LIMIT=100 (~400 Posts × 6 Chunks/Post = ~2400 Chunks): **~43 Minuten Indexing pro Query**. Selbst bei LIMIT=20 (~80 Posts × 6 Chunks ≈ 480 Chunks) noch ~9 Minuten.
+Per-chunk rate: **1.08 seconds/chunk**. Extrapolated to LIMIT=100 (~400 posts × 6 chunks/post = ~2400 chunks): **~43 minutes indexing per query**. Even at LIMIT=20 (~80 posts × 6 chunks ≈ 480 chunks) still ~9 minutes.
 
-Der Bottleneck liegt im Indexing-Stack (Embedding-Modell-Inferenz, Postgres-Inserts) — nicht in Reddit's API. Per-Query-frische-Collection damit für interaktive User-Queries unbrauchbar wie konzipiert.
+The bottleneck sits in the indexing stack (embedding-model inference, Postgres inserts) — not in Reddit's API. Fresh per-query collections are thus unusable for interactive user queries as conceived.
 
-## Befund 4 — Globale search_posts ist semantisch zu noisy
+## Finding 4 — Global search_posts Is Semantically Too Noisy
 
-Bei LIMIT=5 für Query `"context window claude code"` landen 20 Posts im Index, davon nur **5 inhaltlich on-topic** (zwei aus r/ClaudeAI, eines aus r/codex, plus zwei marginal-relevante Tool-Posts). Die restlichen 15 sind off-topic Keyword-Matches:
+At LIMIT=5 for query `"context window claude code"`, 20 posts land in the index, of which only **5 are on-topic content-wise** (two from r/ClaudeAI, one from r/codex, plus two marginally-relevant tool posts). The remaining 15 are off-topic keyword matches:
 
-- r/apolloapp × 3 (Blackout-Story 40KB plus zwei weitere)
-- r/apple, r/eurovision, r/PokemonScarletViolet, r/politics (27KB Protest-Post), r/LifeProTips (23KB), r/Music, r/news, r/WorldCup2026Tickets, r/NatureofPredators (sci-fi)
-- Ein Uber-COO-Artikel der "AI-Budget-Costs" diskutiert (marginal-tangential)
+- r/apolloapp × 3 (blackout story 40KB plus two more)
+- r/apple, r/eurovision, r/PokemonScarletViolet, r/politics (27KB protest post), r/LifeProTips (23KB), r/Music, r/news, r/WorldCup2026Tickets, r/NatureofPredators (sci-fi)
+- An Uber-COO article discussing "AI budget costs" (marginally tangential)
 
-Reddit's globale Search ranked stark nach Score-of-all-time und ignoriert thematischen Kontext — die größten off-topic Posts (apolloapp 40KB, politics 27KB, LifeProTips 23KB) dominieren das Pool-Volumen massiv. Bei LIMIT=100 wäre der absolute on-topic-Anteil größer (mehr relevante Posts dabei), aber das Signal-Noise-Verhältnis bleibt ungünstig — Reddit's global-search ist konzeptuell nicht das Tool für semantische Topic-Matching.
+Reddit's global search ranks heavily by all-time score and ignores thematic context — the largest off-topic posts (apolloapp 40KB, politics 27KB, LifeProTips 23KB) dominate pool volume. At LIMIT=100 the absolute on-topic share would be larger (more relevant posts included), but the signal-to-noise ratio remains unfavorable — Reddit's global search is conceptually not the tool for semantic topic matching.
 
-Beleg in `dev/meta_tool_probe/01_index_and_search_reports/2026-05-26_context_window_claude_code.md` plus der Liste der indexierten MDs unter `RAG/data/documents/reddit_meta_probe/`.
+Evidence in `dev/meta_tool_probe/01_index_and_search_reports/2026-05-26_context_window_claude_code.md` plus the list of indexed MDs under `RAG/data/documents/reddit_meta_probe/`.
 
-## Architektur-Implikation — Subreddit-Discovery vor Search
+## Architecture Implication — Subreddit Discovery Before Search
 
-Die natürliche Eingrenzung gegen den Noise ist **subreddit-restricted Search**. Dafür sind Subreddits in Reddit's Design konzipiert.
+The natural constraint against the noise is **subreddit-restricted search**. Subreddits are designed exactly for this in Reddit's design.
 
-Konkret als Sequenz:
+Concretely as a sequence:
 
-1. **Pro User-Query erst Subreddit-Discovery** — finde die für das Topic relevanten Subreddits. Methodisch entweder via `search_subreddits` (aktuell durch null-subscribers-Crash und unzuverlässige Trefferquote nicht prod-tauglich — siehe `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md`), via kuratierter Domain → Subreddit-Map, oder via dritter Ansatz noch zu konzipieren.
-2. **Pro Subreddit-Match angepasste Query** — die Suchquery wird im Kontext des Subreddits adaptiert. Im r/ClaudeCode muss nicht nach "claude" gesucht werden (offensichtlich) — die Query reduziert sich auf den spezifischen Aspekt. Im r/python die Search-Query "context window" allein matcht andere Posts als in r/ClaudeAI dieselbe Query.
-3. **Innerhalb relevanter Subreddits dann den Multi-Mode-Fan-out** (`search_subreddit` × 5 Modi oder `get_*_posts` Listings). Drastisch weniger Posts pro Query, drastisch kleinerer Indexing-Job.
+1. **Per user query, subreddit discovery first** — find the subreddits relevant to the topic. Methodically either via `search_subreddits` (currently not production-ready due to a null-subscribers crash and unreliable hit rate — see `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md`), via a curated domain → subreddit map, or via a third approach still to be conceived.
+2. **Per matched subreddit, adapted query** — the search query is adapted to the context of the subreddit. In r/ClaudeCode there's no need to search for "claude" (obviously) — the query reduces to the specific aspect. In r/python the search query "context window" alone matches different posts than the same query in r/ClaudeAI.
+3. **Within relevant subreddits, then the multi-mode fan-out** (`search_subreddit` × 5 modes or `get_*_posts` listings). Drastically fewer posts per query, drastically smaller indexing job.
 
-Trade-off-Vorteil dieses Ansatzes:
+Trade-off advantage of this approach:
 
-- Bei z.B. 3 relevanten Subreddits × 5 Modi × 100 Limit = 1500 Posts pre-dedup → ~600-900 unique
-- Davon erwartbar 80%+ on-topic (vs. ~25% bei globalem Search)
-- Indexing reduziert sich auf den thematisch fokussierten Subset
+- E.g. 3 relevant subreddits × 5 modes × 100 limit = 1500 posts pre-dedup → ~600-900 unique
+- Of those expectably 80%+ on-topic (vs. ~25% for global search)
+- Indexing reduces to the thematically focused subset
 
-Der kritische Engineering-Schritt für die nächste Session wird **Subreddit-Discovery**. Das ist nicht-trivial weil `search_subreddits` aktuell unzuverlässig ist.
+The critical engineering step for the next session is **subreddit discovery**. This is non-trivial because `search_subreddits` is currently unreliable.
 
-## Probe-Artefakte — Status auf `dev` gemerged
+## Probe Artifacts — Status Merged to `dev`
 
-- `dev/api_limits/01_probe_payload.py` + Report
-- `dev/api_limits/02_probe_search_dedup.py` + Report
+- `dev/api_limits/01_probe_payload.py` + report
+- `dev/api_limits/02_probe_search_dedup.py` + report
 - `dev/api_limits/03_inspect_full_post_body.py`
 - `dev/api_limits/DOCS.md`
-- `dev/meta_tool_probe/01_index_and_search.py` + Report (LIMIT=5 Lauf)
+- `dev/meta_tool_probe/01_index_and_search.py` + report (LIMIT=5 run)
 - `dev/meta_tool_probe/DOCS.md`
 
-Beobachtbares Artefakt-Reststand außerhalb des Repos:
+Observable artifact residue outside the repo:
 
-- `RAG/data/documents/reddit_meta_probe/` enthält die 20 MD-Files vom LIMIT=5-Lauf plus residuelle JSON-Sidecars vom abgebrochenen LIMIT=100-Run. Cleanup wenn nicht mehr gebraucht: `rm -rf <pfad>` plus `rag-cli delete --collection reddit_meta_probe`. Nicht-blockierend.
+- `RAG/data/documents/reddit_meta_probe/` contains the 20 MD files from the LIMIT=5 run plus residual JSON sidecars from the aborted LIMIT=100 run. Cleanup when no longer needed: `rm -rf <path>` plus `rag-cli delete --collection reddit_meta_probe`. Non-blocking.
 
-## Offene Fragen für die nächste Session
+## Open Questions for the Next Session
 
-- **Subreddit-Discovery-Mechanismus**: `search_subreddits` ist via null-subscribers-Crash + unzuverlässiger Trefferquote nicht direkt nutzbar. Alternativen: (a) fixen + nochmal probieren, (b) kuratierte Domain → Subreddit-Map als Initial-MVP, (c) LLM-Klassifikation einer User-Query → Subreddit-Vorschläge.
-- **Query-Adaption pro Subreddit**: nach welcher Logik wird die User-Query pro Subreddit angepasst? Manuell-template-basiert (im r/ClaudeCode entferne "claude"), LLM-basiert, oder fest-konfiguriert pro Subreddit?
-- **Indexing-Cost-Reduzierung**: parallel zur Subreddit-Discovery — Hypothesen warum 1s/Chunk so teuer ist (Embedding-Modell-Größe / Postgres-Inserts / Sequential vs Batch). Wenn der Stack ohne fundamentale Änderung 200-500ms/Chunk schafft, eröffnet das mittlere LIMIT-Werte (20-40) als praktikabel.
-- **Persistente Collection-Strategie als Alternative**: nicht-per-Query indexieren sondern für eine kuratierte Subreddit-Liste einmalig eine persistente RAG-Collection bauen + Daily-Update-Cron. User-Queries gehen dann nur durch RAG-Search (~3s Latenz statt 2-40min). Kein Per-Query-Freshness aber sub-Sekunden-UX.
+- **Subreddit-discovery mechanism**: `search_subreddits` is not directly usable due to null-subscribers crash + unreliable hit rate. Alternatives: (a) fix + retry, (b) curated domain → subreddit map as initial MVP, (c) LLM classification of a user query → subreddit suggestions.
+- **Query adaptation per subreddit**: by what logic is the user query adapted per subreddit? Manually template-based (in r/ClaudeCode remove "claude"), LLM-based, or fixed-configured per subreddit?
+- **Indexing-cost reduction**: parallel to subreddit discovery — hypotheses why 1s/chunk is so expensive (embedding-model size / Postgres inserts / sequential vs batch). If the stack achieves 200-500ms/chunk without a fundamental change, that opens medium LIMIT values (20-40) as practical.
+- **Persistent-collection strategy as an alternative**: not indexing per-query but building a persistent RAG collection once for a curated subreddit list + daily-update cron. User queries then only go through RAG search (~3s latency instead of 2-40min). No per-query freshness but sub-second UX.
 
-## Quellen
+## Sources
 
-- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` — erste Iteration
-- `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md` — Pivot zu Meta-Tool
-- `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md` — Per-Tool Max-Payload-Empirie
-- `dev/api_limits/02_probe_search_dedup_reports/2026-05-26_search_dedup.md` — 5-Modi-Yield
-- `dev/meta_tool_probe/01_index_and_search_reports/2026-05-26_context_window_claude_code.md` — End-to-End-Lauf
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` — first iteration
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md` — pivot to meta-tool
+- `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md` — per-tool max-payload empirics
+- `dev/api_limits/02_probe_search_dedup_reports/2026-05-26_search_dedup.md` — 5-mode yield
+- `dev/meta_tool_probe/01_index_and_search_reports/2026-05-26_context_window_claude_code.md` — end-to-end run
