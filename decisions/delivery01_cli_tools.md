@@ -10,10 +10,6 @@
 
 14→2 tool reduction driven by: `www.reddit.com` IP-block (8 read tools dead), explicit user decision to remove write tools (4 tools), collapse to research pipe only.
 
-## Recommendation (SOLL)
-
-Keep — 2 tools is the correct scope for the drilldown research pipe. No pagination, no consolidation needed at current usage scale.
-
 ## Offene Fragen
 
 None.

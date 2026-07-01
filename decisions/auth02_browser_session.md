@@ -10,10 +10,6 @@ Browser lifetime: Chrome is **stopped immediately after the token is minted** vi
 
 No benchmarks run.
 
-## Recommendation (SOLL)
-
-Pending — needs evaluation.
-
 ## Offene Fragen
 
 - Is pydoll stable enough for long-running MCP server sessions, or does the browser process degrade over time?

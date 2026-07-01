@@ -8,7 +8,7 @@ Forward-looking investigation framing — deferred to a fresh session. Consolida
 - Post fetch: `/r/{sub}/search`, **5 posts/sub** (`limit=5`), single sort mode (`sort=relevance`), `t=all`, `restrict_sr=true`, `type=link`, `raw_json=1`.
 - Comments: per post `/r/{sub}/comments/{id}`, `sort=top limit=1000` -> ~all t1 in one call -> top-10 by score kept.
 
-The 5-posts/sub cap is a deliberate **indexing-cost workaround, NOT an API limit** (user-confirmed). RAG indexing is the bottleneck: ~1.08s/chunk -> ~43 min/query at limit=100 (~2400 chunks); ~9 min even at limit=20. Source: `decisions/OldThemes/eval_suite/2026-05-26_meta_tool_indexing_findings.md` Befund 3.
+The 5-posts/sub cap is a deliberate **indexing-cost workaround, NOT an API limit** (user-confirmed). RAG indexing is the bottleneck: ~1.08s/chunk -> ~43 min/query at limit=100 (~2400 chunks); ~9 min even at limit=20. Source: `decisions/OldThemes/retrieval01_post_search/2026-05-26_meta_tool_indexing_findings.md` Befund 3.
 
 ## Levers identified (unused headroom)
 
@@ -34,7 +34,7 @@ Given the indexing bottleneck, what is the right fetch shape? Candidates: raise 
 ## Sources
 
 - `decisions/discovery01_search_subreddits.md`, `decisions/retrieval01_post_search.md`
-- `decisions/OldThemes/subreddit_discovery_2026-05-27.md`
-- `decisions/OldThemes/eval_suite/2026-05-26_pivot_to_meta_tool.md`, `.../2026-05-26_meta_tool_indexing_findings.md`
+- `decisions/OldThemes/discovery01_search_subreddits/subreddit_discovery_2026-05-27.md`
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md`, `.../2026-05-26_meta_tool_indexing_findings.md`
 - `dev/api_limits/`, `dev/subreddit_discovery/`, `dev/meta_tool_probe/`
 - `reddit-cli-reference`: `www_reddit_com_dev_api.md` (endpoint args + per-call limits)

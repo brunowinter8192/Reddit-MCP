@@ -58,7 +58,7 @@ Output: `dev/comments_probe/01_fetch_inspect_reports/<date>_claude_subs.md` (e.g
 Top-N stability probe on a single high-comment-count post (`r/ClaudeAI/1q3t579`, 442 comments).
 Measures whether one API call captures the genuine top-10-by-score comments, or whether
 `more`-stubs can hide a high-score comment. Uses OAuth Bearer auth (headed Chrome required —
-see `decisions/OldThemes/reddit_oauth_headed_auth/`).
+see `decisions/OldThemes/auth02_browser_session/`).
 
 Three steps: (1) single call with `sort=top, limit=1000`, (2) recursive morechildren expansion
 of all stubs until 0 remain, (3) sort complete set by score → true top 10 with initial/loaded

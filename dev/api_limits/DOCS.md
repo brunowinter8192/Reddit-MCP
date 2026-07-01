@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Probe suite that measures actual payload sizes, item counts, latencies, and crash behavior for Reddit-CLI's 10 read-only tools against a curated input stack. Re-run when any tool's output format or API behavior changes, or when fan-out budgets for the planned `reddit-cli ask` meta-tool need refreshing. Findings directly inform Fan-out sizing and tool-exclusion decisions for that meta-tool — see `decisions/OldThemes/eval_suite/2026-05-26_pivot_to_meta_tool.md`.
+Probe suite that measures actual payload sizes, item counts, latencies, and crash behavior for Reddit-CLI's 10 read-only tools against a curated input stack. Re-run when any tool's output format or API behavior changes, or when fan-out budgets for the planned `reddit-cli ask` meta-tool need refreshing. Findings directly inform Fan-out sizing and tool-exclusion decisions for that meta-tool — see `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md`.
 
 ## Modules
 

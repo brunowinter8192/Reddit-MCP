@@ -15,25 +15,24 @@ Pipeline (both paths): **empty-query guard** (returns error before token acquisi
 
 Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in `fetch_post_comments_md()` (in `fetch_posts.py`) and `write_new_posts()` (in `index_subreddits.py`) — see `decisions/retrieval02_comment_tree.md` IST.
 
-
 ## Evidenz
 
-**Probe 8 — Layer-4 Validation (`dev/subreddit_discovery/08_layer4_top5_per_sub.py`, Report `dev/subreddit_discovery/08_layer4_top5_per_sub_reports/`):**
-- 10 L4-Test-Queries × 4 discovered Subs × top-5 by Reddit-relevance = 40 API-Calls, 10 MD-Reports
-- 9/10 Gold-Posts HIT, 8 davon auf Rank 1 im primären Sub
-- Conclusion: Reddit's Per-Sub-Relevance-Order ist für gut formulierte L4-Queries stark genug — kein post-hoc Reranking nach Score/Engagement nötig
+**Probe 8 — Layer-4 validation (`dev/subreddit_discovery/08_layer4_top5_per_sub.py`, report `dev/subreddit_discovery/08_layer4_top5_per_sub_reports/`):**
+- 10 L4 test queries × 4 discovered subs × top-5 by Reddit relevance = 40 API calls, 10 MD reports
+- 9/10 gold posts HIT, 8 of them at rank 1 in the primary sub
+- Conclusion: Reddit's per-sub relevance order is strong enough for well-formulated L4 queries — no post-hoc reranking by score/engagement needed
 
-**Probe 9 — Structural Garbage Filter Negative-Result (`dev/subreddit_discovery/09_garbage_filter_probe.py`, Report `dev/subreddit_discovery/09_garbage_filter_probe_reports/`):**
-- 8 strukturelle Filter (no-body, upvote_ratio, score+comments-thresholds, title-patterns für Drama/Announcements, title-hash dedup) gegen 200 hand-klassifizierte Posts
-- Useful Recall: 68% (39/57 USEFUL überleben), Garbage Recall: 48% (48/100 erwischt)
-- Algorithmische Content-Filterung killt mehr USEFUL als sie GARBAGE rettet — Sackgasse für Production
-- Title-Hash-Dedup (F4A) funktioniert wie gewünscht für offensichtliche Crossposts, höchst-Score-Instance wird behalten
+**Probe 9 — structural garbage filter negative result (`dev/subreddit_discovery/09_garbage_filter_probe.py`, report `dev/subreddit_discovery/09_garbage_filter_probe_reports/`):**
+- 8 structural filters (no-body, upvote_ratio, score+comments thresholds, title patterns for drama/announcements, title-hash dedup) against 200 hand-classified posts
+- Useful recall: 68% (39/57 USEFUL survive); garbage recall: 48% (48/100 caught)
+- Algorithmic content filtering kills more USEFUL than it catches GARBAGE — dead end for production
+- Title-hash dedup (F4A) works as intended for obvious crossposts, highest-score instance is kept
 
-**Manuelle Eyeball-Klassifikation (`dev/subreddit_discovery/eyeball_classification_report.md`):** 57 USEFUL / 43 PARTIAL / 100 GARBAGE über 200 Posts. Garbage-Pattern-Aufteilung: ~40% topic-abhängig (semantisch), ~40% strukturell erkennbar, ~5% Crosspost-Duplikate.
+**Manual eyeball classification (`dev/subreddit_discovery/eyeball_classification_report.md`):** 57 USEFUL / 43 PARTIAL / 100 GARBAGE across 200 posts. Garbage pattern split: ~40% topic-dependent (semantic), ~40% structurally detectable, ~5% crosspost duplicates.
 
-**Probe 5 (`dev/subreddit_discovery/05_probe_content_search.py`):** Dedup-Ratio per post_id = 1.00 über 4 Subs × 7 Queries. Indiziert dass post_id-Dedup keine Duplikate findet — aber Probe 9 F4A zeigt: Title-Hash-Dedup findet sehr wohl Crossposts (gleicher Title, verschiedene post_ids zwischen Subs).
+**Probe 5 (`dev/subreddit_discovery/05_probe_content_search.py`):** Dedup ratio per post_id = 1.00 across 4 subs × 7 queries. Indicates post_id dedup finds no duplicates — but probe 9 F4A shows title-hash dedup does find crossposts (same title, different post_ids across subs).
 
-**02-Probe — End-to-End Indexing Duration (`dev/meta_tool_probe/02_index_5_per_sub.py`, Report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md`, Dataset: `reddit_posts`, Tupel 1: `claude code workflow tips` × 4 claude-Subs, 17 Posts / 69 Chunks):**
+**02-probe — end-to-end indexing duration (`dev/meta_tool_probe/02_index_5_per_sub.py`, report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md`, dataset: `reddit_posts`, tuple 1: `claude code workflow tips` × 4 claude subs, 17 posts / 69 chunks):**
 
 | Stage | Duration |
 |---|---|
@@ -42,29 +41,23 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 | Stage 3 index (chunk + embed 69 chunks) | 76.59s |
 | Stage 4 search (`rag-cli search_hybrid`) | 3.89s |
 
-- Fetch: 20 Posts (5 per Sub, alle unique IDs) → 17 nach F4A-Title-Hash-Dedup (3 Crossposts gedroppt)
-- Indexing Bottleneck: 76.6s für 17 Posts / 69 Chunks (~1.11s/Chunk Embedding-Latenz auf Qwen3-8B)
-- Extrapolation limit=5 Production: 4 Subs → 15–20 Posts → ~70–80 Chunks → ~75–90s Indexing
-- Gold-Post `1oivjvm` (Tupel 1, r/ClaudeAI): gefetcht, 27 Chunks indexiert, erscheint in RAG-Search Rank 2/3/7 von 12; Score-Range 0.9981–0.9999
-- F4A-Dedup: 3 Crossposts erkannt, higher-score-Instance behalten — Mechanismus funktioniert wie spezifiziert
-
-## Recommendation (SOLL)
-
-**Keep** — `index_subreddits` migrated to validated 5-per-sub + title-hash-dedup + persistent-collection pattern (see § Status Quo). 02-probe baseline measurement confirms expected indexing latency (~76s for 17 posts / 69 chunks at ~1.1s/chunk).
-
-Open observability item: Content-Hash layer for same-content/different-title reposts is NOT implemented — observe in production whether frequency justifies adding a third dedup layer. Currently: post_id + title-hash only.
+- Fetch: 20 posts (5 per sub, all unique IDs) → 17 after F4A title-hash dedup (3 crossposts dropped)
+- Indexing bottleneck: 76.6s for 17 posts / 69 chunks (~1.11s/chunk embedding latency on Qwen3-8B)
+- Extrapolation limit=5 production: 4 subs → 15–20 posts → ~70–80 chunks → ~75–90s indexing
+- Gold post `1oivjvm` (tuple 1, r/ClaudeAI): fetched, 27 chunks indexed, appears in RAG search at rank 2/3/7 of 12; score range 0.9981–0.9999
+- F4A dedup: 3 crossposts detected, higher-score instance kept — mechanism works as specified
 
 ## Offene Fragen
 
-- **Content-Hash vs Title-Hash für Dedup:** Title-Hash fängt offensichtliche Crossposts. Same-Content / Different-Title (Reposts mit Edits) bleibt offen. Empirisch in Production beobachten ob Häufigkeit Content-Hash-Layer rechtfertigt.
-- L4-Query-Wording-Robustness: Probe 8 T9 zeigt, dass wenn L4 weder Title noch Body matched, Reddit den Post nicht findet. Production-Frage: L4 LLM-vorverarbeiten zu 2-3 Wording-Varianten und Union der Pools? Probe noch ausstehend.
-- **Comments-Integration (in Planung):** Comments werden nicht im `index_subreddits` Pipeline mit-indexiert. Design steht (Top 10 by Score depth-agnostisch, tree-grouped MDs, Metadata-Reduktion auf Title only), Production-Migration pending — siehe `decisions/OldThemes/comments_integration/2026-05-28_probe_and_md_design.md` und `decisions/retrieval02_comment_tree.md` für Probe-Daten und Architektur. Pre-Migration-Step: aktuelle Test-Collection wipen, dann clean re-index mit Comments-enabled MDs.
+- **Content-hash vs title-hash for dedup:** title-hash catches obvious crossposts. Same-content / different-title (reposts with edits) stays open. Observe in production whether frequency justifies a content-hash layer.
+- **L4 query wording robustness:** probe 8 T9 shows that when L4 matches neither title nor body, Reddit does not find the post. Production question: LLM-preprocess L4 into 2-3 wording variants and union the pools? Probe still pending.
+- **Comments integration (planned):** comments are not co-indexed in the `index_subreddits` pipeline. Design is settled (top 10 by score, depth-agnostic, tree-grouped MDs, metadata reduction to title only), production migration pending — see `decisions/OldThemes/retrieval02_comment_tree/2026-05-28_probe_and_md_design.md` and `decisions/retrieval02_comment_tree.md` for probe data and architecture. Pre-migration step: wipe the current test collection, then clean re-index with comments-enabled MDs.
 
 ## Quellen
 
-- `dev/meta_tool_probe/02_index_5_per_sub.py` + Report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md` — End-to-End Indexing Duration Baseline
-- `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + Reports — Layer-4-Validation
-- `dev/subreddit_discovery/09_garbage_filter_probe.py` + Reports — Negative-Result Structural Filtering
-- `dev/subreddit_discovery/eyeball_test_suite.md` — 10 4-Layer-Tupel mit Gold-Posts
-- `dev/subreddit_discovery/eyeball_classification_report.md` — manuelle Klassifikation 200 Posts
-- `decisions/OldThemes/subreddit_discovery_2026-05-27.md` — vollständiger Process-Trail (Probes 1–9, 4-Layer-Methodology, Production-Direction-Decision)
+- `dev/meta_tool_probe/02_index_5_per_sub.py` + report `dev/meta_tool_probe/02_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md` — end-to-end indexing duration baseline
+- `dev/subreddit_discovery/08_layer4_top5_per_sub.py` + reports — Layer-4 validation
+- `dev/subreddit_discovery/09_garbage_filter_probe.py` + reports — negative-result structural filtering
+- `dev/subreddit_discovery/eyeball_test_suite.md` — 10 four-layer tuples with gold posts
+- `dev/subreddit_discovery/eyeball_classification_report.md` — manual classification of 200 posts
+- `decisions/OldThemes/discovery01_search_subreddits/subreddit_discovery_2026-05-27.md` — full process trail (probes 1–9, four-layer methodology, production-direction decision)

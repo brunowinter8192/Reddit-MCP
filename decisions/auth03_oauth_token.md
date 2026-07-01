@@ -18,10 +18,6 @@
 
 **External pattern:** disk-caching `token_v2` is the convergent approach (sigcli, ItamarZand88 and others). No un-cacheable gotcha found — `token_v2` is a standard JWT, not a single-use token.
 
-## Recommendation (SOLL)
-
-Keep — 24h TTL with 300s margin covers all realistic usage patterns. No background refresh needed. Re-mint happens at most once per 24h; Chrome runs headless (`--headless=new`), no window.
-
 ## Offene Fragen
 
 None — both prior open questions resolved:

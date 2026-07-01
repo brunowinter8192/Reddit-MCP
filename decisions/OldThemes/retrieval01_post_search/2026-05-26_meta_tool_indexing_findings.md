@@ -94,8 +94,8 @@ Beobachtbares Artefakt-Reststand außerhalb des Repos:
 
 ## Quellen
 
-- `decisions/OldThemes/eval_suite/2026-05-26_initial_scope.md` — erste Iteration
-- `decisions/OldThemes/eval_suite/2026-05-26_pivot_to_meta_tool.md` — Pivot zu Meta-Tool
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` — erste Iteration
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_pivot_to_meta_tool.md` — Pivot zu Meta-Tool
 - `dev/api_limits/01_probe_payload_reports/2026-05-26_max_payload.md` — Per-Tool Max-Payload-Empirie
 - `dev/api_limits/02_probe_search_dedup_reports/2026-05-26_search_dedup.md` — 5-Modi-Yield
 - `dev/meta_tool_probe/01_index_and_search_reports/2026-05-26_context_window_claude_code.md` — End-to-End-Lauf

@@ -28,7 +28,7 @@ Log file: `src/logs/reddit-cli.log` (relative to `cli.py`; created at runtime). 
 
 ### Why
 
-The open question in `decisions/retrieval02_comment_tree.md` — whether Top-10-by-Score is the right selection strategy, and whether comment-body truncation is needed — cannot be answered without real production data. The Pragmatik-Pivot (see `decisions/OldThemes/comments_integration/`) deferred this to after-production-data.
+The open question in `decisions/retrieval02_comment_tree.md` — whether Top-10-by-Score is the right selection strategy, and whether comment-body truncation is needed — cannot be answered without real production data. The Pragmatik-Pivot (see `decisions/OldThemes/retrieval02_comment_tree/`) deferred this to after-production-data.
 
 `md_bytes` is the best proxy for indexing cost and RAG chunk count per post, without requiring changes to the RAG workflow subprocess. `comments_fetched` vs `top10` shows how often the 10-comment cap is actually binding (high ratio = content-rich posts where more selection headroom might help; low ratio = sparse posts where cap doesn't matter).
 

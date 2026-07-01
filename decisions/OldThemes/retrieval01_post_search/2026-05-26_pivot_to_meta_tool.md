@@ -100,6 +100,6 @@ Für die nächste Eval-Session (wann auch immer): erstmal eine dev/-Probe-Implem
 
 ## Quellen
 
-- `decisions/OldThemes/eval_suite/2026-05-26_initial_scope.md` (erste Iteration, vorausgehend zu diesem Pivot)
+- `decisions/OldThemes/retrieval01_post_search/2026-05-26_initial_scope.md` (erste Iteration, vorausgehend zu diesem Pivot)
 - `decisions/eval01_methodology.md (RAG)` — Eval-Methodologie die wir 1:1 übernehmen
 - `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — Relevance-by-construction Argumentation

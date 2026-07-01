@@ -8,34 +8,30 @@
 
 ## Evidenz
 
-**Comments-Probe (`dev/comments_probe/01_fetch_inspect.py`, Report `dev/comments_probe/01_fetch_inspect_reports/2026-05-28_claude_subs.md`, Dataset: 35 Posts from `reddit_posts` Collection, alle aus den 4 claude-Subs):**
+**Comments probe (`dev/comments_probe/01_fetch_inspect.py`, report `dev/comments_probe/01_fetch_inspect_reports/2026-05-28_claude_subs.md`, dataset: 35 posts from `reddit_posts` collection, all from the 4 claude subs):**
 
 | Metric | Value |
 |---|---|
 | Posts probed | 35 |
 | Total `t1` comments fetched | 3329 |
-| Total `kind:"more"` stubs | 6 (in 6/35 Posts = 17%) |
-| Hidden-Estimate (sum of `more.data.count`) | 5 |
-| Posts with ZERO stubs | 29/35 (83%) — single Call hat alles geliefert |
-| Coverage range (`t1_total / num_comments_api`) | min 50.0% (Mini-Post-Rauschen), median 97.7%, max 103.0% (Reddit-Count-Inkonsistenz) |
-| Depth distribution | 71.6% bei depth 0-1, max-depth 9 (selten) |
-| morechildren-Test (1 Call gegen `r/ClaudeAI/1q3t579` Stub) | 3 child IDs sent → 3 t1 zurück, 0 nested Stubs |
+| Total `kind:"more"` stubs | 6 (in 6/35 posts = 17%) |
+| Hidden estimate (sum of `more.data.count`) | 5 |
+| Posts with ZERO stubs | 29/35 (83%) — single call delivered everything |
+| Coverage range (`t1_total / num_comments_api`) | min 50.0% (mini-post noise), median 97.7%, max 103.0% (Reddit count inconsistency) |
+| Depth distribution | 71.6% at depth 0-1, max depth 9 (rare) |
+| morechildren test (1 call against `r/ClaudeAI/1q3t579` stub) | 3 child IDs sent → 3 t1 back, 0 nested stubs |
 
-**Probe-Conclusion:** Stubs sind in der Praxis irrelevant (0.15% der Comment-Masse hinter Stubs verborgen). `/api/morechildren`-Expansion ist für die Production-Pipeline nicht nötig wenn `sort=top` + `limit=100` verwendet wird. Pragmatik-Pivot: keine weitere empirische Eval, direkt Production-Migration mit Bauch-Pick (Top 10 by Score depth-agnostisch, tree-grouped MD-Format).
+**Probe conclusion:** stubs are irrelevant in practice (0.15% of comment mass hidden behind stubs). `/api/morechildren` expansion is not needed for the production pipeline when `sort=top` + `limit=100` is used. Pragmatic pivot: no further empirical eval, straight to production migration with a gut pick (top 10 by score, depth-agnostic, tree-grouped MD format).
 
-Details zur Iteration v1→v2→v3 des MD-Formats und zum Pragmatik-Pivot: `decisions/OldThemes/comments_integration/2026-05-28_probe_and_md_design.md`.
-
-## Recommendation (SOLL)
-
-Pending — Pragma-Pick für Comments-Integration in `index_subreddits` ist designtechnisch crystallisiert (OldThemes-Referenz oben) aber noch nicht Production-Code. SOLL crystallisiert erst wenn (a) der Production-Code shipped ist AND (b) empirische Eval mit echten Production-Daten zeigt ob Top-10-by-Score / Depth-3-Cap / Tree-Grouping das richtige Setup ist.
+Details on the v1→v2→v3 MD-format iteration and the pragmatic pivot: `decisions/OldThemes/retrieval02_comment_tree/2026-05-28_probe_and_md_design.md`.
 
 ## Offene Fragen
 
-- (Comments-Integration in RAG) Content-Hash-Layer für Same-Content/Different-Title-Repost-Comments — deferred, beobachten ob in Production relevant
-- (Comments-Integration in RAG) Top-10-by-Score vs alternative Selection-Strategien (Score-Threshold, Engagement-Weighted, Recency-Mixed) — Production-Eval after first user data. **Empirical baseline now available:** per-post `comments_fetched`, `top10`, `md_bytes` land in `src/logs/reddit-cli.log` — run analysis against log after accumulating production data to inform truncation and selection-strategy decisions.
+- (Comments integration in RAG) Content-hash layer for same-content/different-title repost comments — deferred, observe whether relevant in production.
+- (Comments integration in RAG) Top-10-by-score vs alternative selection strategies (score threshold, engagement-weighted, recency-mixed) — production eval after first user data. **Empirical baseline now available:** per-post `comments_fetched`, `top10`, `md_bytes` land in `src/logs/reddit-cli.log` — run analysis against the log after accumulating production data to inform truncation and selection-strategy decisions.
 
 ## Quellen
 
-- `dev/comments_probe/01_fetch_inspect.py` + Report — Empirische Probe für Call-Pattern + Volume + Struktur
-- `decisions/OldThemes/comments_integration/2026-05-28_probe_and_md_design.md` — Probe-Findings + Pragmatik-Pivot + MD-Design-Iteration v1→v3
-- Reddit_reference Collection: `Endpoints.md` — `/comments/{article}` und `/api/morechildren` API-Semantik (max 100 children/call, serial-only)
+- `dev/comments_probe/01_fetch_inspect.py` + report — empirical probe for call pattern + volume + structure
+- `decisions/OldThemes/retrieval02_comment_tree/2026-05-28_probe_and_md_design.md` — probe findings + pragmatic pivot + MD-design iteration v1→v3
+- Reddit_reference collection: `Endpoints.md` — `/comments/{article}` and `/api/morechildren` API semantics (max 100 children/call, serial-only)
