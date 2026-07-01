@@ -45,7 +45,7 @@ MORECHILDREN_BATCH = 100
 FETCH_SLEEP = 1
 SENTINEL_FLAG_THRESHOLD = 5
 
-REPORT_DIR = Path(__file__).parent / "06_single_call_topn_stability_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 
 # Mint OAuth Bearer token once from browser session (async → sync boundary)
@@ -245,7 +245,7 @@ def build_top10_analysis(initial_comments, loaded_comments):
 def write_report(step1_stats, latency, kb, expandable_stubs, sentinel_stubs,
                  loaded_comments, api_calls, top10_table, analysis):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    report_path = REPORT_DIR / "2026-05-29_1q3t579.md"
+    report_path = REPORT_DIR / "06_2026-05-29_1q3t579.md"
 
     lines = []
 

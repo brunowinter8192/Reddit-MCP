@@ -11,7 +11,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 CLI = str(PROJECT_ROOT / "cli.py")
 VENV_PYTHON = sys.executable   # use whatever python runs this script
-REPORT_DIR = Path(__file__).parent / "01_payload_limits_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 QUERIES = [
     "claude",
@@ -82,7 +82,7 @@ def main() -> None:
     results.extend(probe_user_comments())
     results.extend(probe_post_comments())
     agg = aggregate_by_tool(results)
-    report_path = REPORT_DIR / f"{datetime.now().strftime('%Y-%m-%d')}_max_payload.md"
+    report_path = REPORT_DIR / f"01_{datetime.now().strftime('%Y-%m-%d')}_max_payload.md"
     write_report(results, agg, report_path)
     print(f"\nReport: {report_path}", flush=True)
 

@@ -11,7 +11,7 @@ REDDIT_BASE = "https://www.reddit.com"
 UA = "MCP-Reddit/1.0 (Read-Only)"
 
 POSTS_DIR = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/RAG/data/documents/reddit_posts")
-REPORT_DIR = Path(__file__).parent / "05_fetch_inspect_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 CLAUDE_SUBS = {"ClaudeAI", "ClaudeCode", "Anthropic", "claude"}
 
@@ -294,7 +294,7 @@ def extract_structural_example(fetch_results, stats):
 def write_report(test_posts, stats, mc, se):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     date_str = datetime.now().strftime("%Y-%m-%d")
-    report_path = REPORT_DIR / f"{date_str}_claude_subs.md"
+    report_path = REPORT_DIR / f"05_{date_str}_claude_subs.md"
 
     lines = []
 

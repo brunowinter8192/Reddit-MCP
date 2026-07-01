@@ -19,7 +19,7 @@ QUERIES_OBERBEGRIFF = [
     ("tshirts socks",    "fashion"),          # broaden — multi-concept query
 ]
 
-REPORT_DIR = Path(__file__).parent / "04_final_two_endpoint_dedup_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 DESC_PREVIEW = 140
 TOP_N = 10
 EP_SEARCH       = "/subreddits/search"
@@ -34,7 +34,7 @@ def main() -> None:
     run_ts = datetime.now()
     print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
     results = run_all_calls()
-    report_path = REPORT_DIR / f"{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = REPORT_DIR / f"04_{run_ts.strftime('%Y-%m-%d')}_initial.md"
     write_report(results, run_ts, report_path)
     n_ok = sum(1 for r in results if r["topic_status"] == 200 and r["name_status"] == 200)
     print(f"[DONE] {2 * len(results)} calls | {2 * n_ok} x HTTP 200 | report: {report_path}", flush=True)

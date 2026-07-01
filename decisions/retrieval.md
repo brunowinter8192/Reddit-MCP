@@ -24,12 +24,12 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 ## Evidenz
 
 ### Post search
-**Probe 8 — Layer-4 validation (`dev/discovery/08_layer4_top5_per_sub.py`, report `dev/discovery/08_layer4_top5_per_sub_reports/`):**
+**Probe 8 — Layer-4 validation (`dev/discovery/08_layer4_top5_per_sub.py`, report `dev/discovery/md/`):**
 - 10 L4 test queries × 4 discovered subs × top-5 by Reddit relevance = 40 API calls, 10 MD reports
 - 9/10 gold posts HIT, 8 of them at rank 1 in the primary sub
 - Conclusion: Reddit's per-sub relevance order is strong enough for well-formulated L4 queries — no post-hoc reranking by score/engagement needed
 
-**Probe 9 — structural garbage filter negative result (`dev/discovery/09_garbage_filter_probe.py`, report `dev/discovery/09_garbage_filter_probe_reports/`):**
+**Probe 9 — structural garbage filter negative result (`dev/discovery/09_garbage_filter_probe.py`, report `dev/discovery/md/`):**
 - 8 structural filters (no-body, upvote_ratio, score+comments thresholds, title patterns for drama/announcements, title-hash dedup) against 200 hand-classified posts
 - Useful recall: 68% (39/57 USEFUL survive); garbage recall: 48% (48/100 caught)
 - Algorithmic content filtering kills more USEFUL than it catches GARBAGE — dead end for production
@@ -39,7 +39,7 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 
 **Probe 5 (`dev/discovery/05_probe_content_search.py`):** dedup ratio per post_id = 1.00 across 4 subs × 7 queries. Indicates post_id dedup finds no duplicates — but probe 9 F4A shows title-hash dedup does find crossposts (same title, different post_ids across subs).
 
-**02-probe — end-to-end indexing duration (`dev/retrieval/04_index_5_per_sub.py`, report `dev/retrieval/04_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md`, dataset: `reddit_posts`, tuple 1: `claude code workflow tips` × 4 claude subs, 17 posts / 69 chunks):**
+**02-probe — end-to-end indexing duration (`dev/retrieval/04_index_5_per_sub.py`, report `dev/retrieval/md/04_2026-05-28_claude_code_workflow_tips.md`, dataset: `reddit_posts`, tuple 1: `claude code workflow tips` × 4 claude subs, 17 posts / 69 chunks):**
 
 | Stage | Duration |
 |---|---|
@@ -55,7 +55,7 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 - F4A dedup: 3 crossposts detected, higher-score instance kept — mechanism works as specified
 
 ### Comment tree
-**Comments probe (`dev/retrieval/05_fetch_inspect.py`, report `dev/retrieval/05_fetch_inspect_reports/2026-05-28_claude_subs.md`, dataset: 35 posts from `reddit_posts` collection, all from the 4 claude subs):**
+**Comments probe (`dev/retrieval/05_fetch_inspect.py`, report `dev/retrieval/md/05_2026-05-28_claude_subs.md`, dataset: 35 posts from `reddit_posts` collection, all from the 4 claude subs):**
 
 | Metric | Value |
 |---|---|
@@ -79,7 +79,7 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 
 ## Quellen
 
-- `dev/retrieval/04_index_5_per_sub.py` + report `dev/retrieval/04_index_5_per_sub_reports/2026-05-28_claude_code_workflow_tips.md` — end-to-end indexing duration baseline
+- `dev/retrieval/04_index_5_per_sub.py` + report `dev/retrieval/md/04_2026-05-28_claude_code_workflow_tips.md` — end-to-end indexing duration baseline
 - `dev/retrieval/05_fetch_inspect.py` + report — comment call-pattern + volume + structure probe
 - `dev/discovery/08_layer4_top5_per_sub.py` + reports — Layer-4 validation
 - `dev/discovery/09_garbage_filter_probe.py` + reports — negative-result structural filtering

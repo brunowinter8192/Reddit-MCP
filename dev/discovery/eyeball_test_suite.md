@@ -6,7 +6,7 @@ Bottom-up constructed test suite for intra-sub content search. Each tuple descri
 
 ## Methodology
 
-Reverse-engineered from `dev/discovery/07_pool_dump_for_eyeball_reports/claude_2026-05-27.md` (320 posts after body filter, picked subs: r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude). Posts selected by: substantial information, clear problem-answer relationship, diverse problem types. Memes/jokes/pure announcements explicitly excluded.
+Reverse-engineered from `dev/discovery/md/07_claude_2026-05-27.md` (320 posts after body filter, picked subs: r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude). Posts selected by: substantial information, clear problem-answer relationship, diverse problem types. Memes/jokes/pure announcements explicitly excluded.
 
 ## 4-Layer Model
 

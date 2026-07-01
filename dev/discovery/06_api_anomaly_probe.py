@@ -27,7 +27,7 @@ CONTROL_CASE = {"id": 5, "sub": "ClaudeAI", "query": "claude"}
 VARIANTS = ["V1", "V2", "V3", "V4", "V5", "V6", "V7"]
 TOTAL_CALLS = len(ANOMALY_CASES) * len(VARIANTS) + 1   # 28 anomaly + 1 control
 
-REPORT_DIR = Path(__file__).parent / "06_api_anomaly_probe_reports"
+REPORT_DIR = Path(__file__).parent / "md"
 
 
 # ORCHESTRATOR
@@ -40,7 +40,7 @@ def main() -> None:
 
     anomaly_results, control_result = run_all_calls()
 
-    report_path = REPORT_DIR / f"{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = REPORT_DIR / f"06_{run_ts.strftime('%Y-%m-%d')}_initial.md"
     write_report(anomaly_results, control_result, run_ts, report_path)
 
     n_ok = (sum(r["http_status"] == 200 for case in anomaly_results for r in case["variants"])

@@ -24,7 +24,7 @@ Verified in `dev/retrieval/inspect_full_post_body.py`.
 
 5 sort modes (relevance / hot / top / new / comments) yield ~407 unique posts per query (yield 62-95% of the theoretical maximum of 500). 8 of 10 mode-pairs have zero overlap — the modes are nearly disjoint. `relevance` delivers the highest own-contribution (78% unique-to-this-mode), `top` the lowest (61%).
 
-Consequence for fan-out: 5 search_posts calls give broader coverage than initially assumed. Aggregated numbers in `dev/retrieval/02_search_dedup_reports/2026-05-26_search_dedup.md`.
+Consequence for fan-out: 5 search_posts calls give broader coverage than initially assumed. Aggregated numbers in `dev/retrieval/md/02_2026-05-26_search_dedup.md`.
 
 ## Finding 3 — Indexing Cost Is the Bottleneck (Per-Query Index Unusable)
 
@@ -52,7 +52,7 @@ At LIMIT=5 for query `"context window claude code"`, 20 posts land in the index,
 
 Reddit's global search ranks heavily by all-time score and ignores thematic context — the largest off-topic posts (apolloapp 40KB, politics 27KB, LifeProTips 23KB) dominate pool volume. At LIMIT=100 the absolute on-topic share would be larger (more relevant posts included), but the signal-to-noise ratio remains unfavorable — Reddit's global search is conceptually not the tool for semantic topic matching.
 
-Evidence in `dev/retrieval/03_index_and_search_reports/2026-05-26_context_window_claude_code.md` plus the list of indexed MDs under `RAG/data/documents/reddit_meta_probe/`.
+Evidence in `dev/retrieval/md/03_2026-05-26_context_window_claude_code.md` plus the list of indexed MDs under `RAG/data/documents/reddit_meta_probe/`.
 
 ## Architecture Implication — Subreddit Discovery Before Search
 
@@ -60,7 +60,7 @@ The natural constraint against the noise is **subreddit-restricted search**. Sub
 
 Concretely as a sequence:
 
-1. **Per user query, subreddit discovery first** — find the subreddits relevant to the topic. Methodically either via `search_subreddits` (currently not production-ready due to a null-subscribers crash and unreliable hit rate — see `dev/retrieval/01_payload_limits_reports/2026-05-26_max_payload.md`), via a curated domain → subreddit map, or via a third approach still to be conceived.
+1. **Per user query, subreddit discovery first** — find the subreddits relevant to the topic. Methodically either via `search_subreddits` (currently not production-ready due to a null-subscribers crash and unreliable hit rate — see `dev/retrieval/md/01_2026-05-26_max_payload.md`), via a curated domain → subreddit map, or via a third approach still to be conceived.
 2. **Per matched subreddit, adapted query** — the search query is adapted to the context of the subreddit. In r/ClaudeCode there's no need to search for "claude" (obviously) — the query reduces to the specific aspect. In r/python the search query "context window" alone matches different posts than the same query in r/ClaudeAI.
 3. **Within relevant subreddits, then the multi-mode fan-out** (`search_subreddit` × 5 modes or `get_*_posts` listings). Drastically fewer posts per query, drastically smaller indexing job.
 
@@ -96,6 +96,6 @@ Observable artifact residue outside the repo:
 
 - `decisions/OldThemes/retrieval/2026-05-26_initial_scope.md` — first iteration
 - `decisions/OldThemes/retrieval/2026-05-26_pivot_to_meta_tool.md` — pivot to meta-tool
-- `dev/retrieval/01_payload_limits_reports/2026-05-26_max_payload.md` — per-tool max-payload empirics
-- `dev/retrieval/02_search_dedup_reports/2026-05-26_search_dedup.md` — 5-mode yield
-- `dev/retrieval/03_index_and_search_reports/2026-05-26_context_window_claude_code.md` — end-to-end run
+- `dev/retrieval/md/01_2026-05-26_max_payload.md` — per-tool max-payload empirics
+- `dev/retrieval/md/02_2026-05-26_search_dedup.md` — 5-mode yield
+- `dev/retrieval/md/03_2026-05-26_context_window_claude_code.md` — end-to-end run

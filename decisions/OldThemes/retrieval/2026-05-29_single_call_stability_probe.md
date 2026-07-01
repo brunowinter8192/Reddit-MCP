@@ -7,7 +7,7 @@ production decision question: is one `GET /r/{sub}/comments/{post_id}` call suff
 capture the genuine top-10-by-score comments, or can `more`-stubs hide a high-score comment?
 
 Probe: `dev/retrieval/06_single_call_topn_stability.py`
-Report: `dev/retrieval/06_single_call_topn_stability_reports/2026-05-29_1q3t579.md`
+Report: `dev/retrieval/md/06_2026-05-29_1q3t579.md`
 Auth: OAuth Bearer via headed Chrome (`token_v2` cookie — see `reddit_oauth_headed_auth/`).
 
 Three-step methodology:

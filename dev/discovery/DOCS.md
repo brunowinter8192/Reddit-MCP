@@ -11,7 +11,7 @@ No fix in production code — that decision is downstream of this investigation.
 ### Code Analysis
 
 - `src/reddit/search_subreddits.py:24` — wraps `GET /subreddits/search.json`, default sort=relevance, limit≤100.
-- `src/reddit/search_subreddits.py:52` — formatter crash: `f"Subscribers: {s.get('subscribers', 0):,}"` raises when `subscribers` is `None` (not absent) — explains CRASH entries in `dev/retrieval/01_payload_limits_reports/2026-05-26_max_payload.md`.
+- `src/reddit/search_subreddits.py:52` — formatter crash: `f"Subscribers: {s.get('subscribers', 0):,}"` raises when `subscribers` is `None` (not absent) — explains CRASH entries in `dev/retrieval/md/01_2026-05-26_max_payload.md`.
 - Direct-API pattern: `dev/retrieval/inspect_full_post_body.py` shows how to bypass `src/reddit/` formatters (inline constants, raw `requests.get`).
 
 ### External Research
@@ -48,7 +48,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/01_probe_endpoint_compare.py
 ```
 
-Writes report to `dev/discovery/01_probe_endpoint_compare_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `dev/discovery/md/01_<YYYY-MM-DD>_initial.md`.
 
 ### 02_probe_oberbegriff_top20.py
 
@@ -60,7 +60,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/02_probe_oberbegriff_top20.py
 ```
 
-Writes report to `02_probe_oberbegriff_top20_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `md/02_<YYYY-MM-DD>_initial.md`.
 
 ### 03_probe_native_relevance_top20.py
 
@@ -72,7 +72,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/03_probe_native_relevance_top20.py
 ```
 
-Writes report to `03_probe_native_relevance_top20_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `md/03_<YYYY-MM-DD>_initial.md`.
 
 ### 04_final_two_endpoint_dedup.py
 
@@ -84,7 +84,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/04_final_two_endpoint_dedup.py
 ```
 
-Writes report to `04_final_two_endpoint_dedup_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `md/04_<YYYY-MM-DD>_initial.md`.
 
 ### 05_probe_content_search.py
 
@@ -96,7 +96,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/05_probe_content_search.py
 ```
 
-Writes report to `05_probe_content_search_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `md/05_<YYYY-MM-DD>_initial.md`.
 
 ### 06_api_anomaly_probe.py
 
@@ -108,7 +108,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/06_api_anomaly_probe.py
 ```
 
-Writes report to `06_api_anomaly_probe_reports/<YYYY-MM-DD>_initial.md`.
+Writes report to `md/06_<YYYY-MM-DD>_initial.md`.
 
 ### 07_pool_dump_for_eyeball.py
 
@@ -120,7 +120,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/07_pool_dump_for_eyeball.py
 ```
 
-Writes 7 reports to `07_pool_dump_for_eyeball_reports/<query_slug>_<YYYY-MM-DD>.md`. Slugs: `claude`, `fastapi`, `btw`, `context_window`, `machine_learning`, `rust_async_tokio`, `tshirts_socks`.
+Writes 7 reports to `md/07_<query_slug>_<YYYY-MM-DD>.md`. Slugs: `claude`, `fastapi`, `btw`, `context_window`, `machine_learning`, `rust_async_tokio`, `tshirts_socks`.
 
 ### 08_layer4_top5_per_sub.py
 
@@ -132,7 +132,7 @@ Usage (from worktree root):
 /path/to/.venv/bin/python dev/discovery/08_layer4_top5_per_sub.py
 ```
 
-Writes 10 reports to `08_layer4_top5_per_sub_reports/tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
+Writes 10 reports to `md/08_tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
 
 ### 09_garbage_filter_probe.py
 
@@ -144,4 +144,4 @@ Usage (from worktree root):
 python3 dev/discovery/09_garbage_filter_probe.py
 ```
 
-Writes report to `09_garbage_filter_probe_reports/2026-05-27_initial.md`.
+Writes report to `md/09_2026-05-27_initial.md`.

@@ -18,7 +18,7 @@ Findings:
 - Literal multi-word queries (`rust async tokio`) return almost no results: `/subreddits/search` → 2, names → 1, autocomplete → 1. Term-splits (`rust` → 100, `tokio` → 54) are necessary.
 - `/api/search_reddit_names` has no subscriber/description output: useless as a primary endpoint for the meta-tool.
 
-Reference: `dev/discovery/01_probe_endpoint_compare.py` + `01_probe_endpoint_compare_reports/2026-05-27_initial.md`.
+Reference: `dev/discovery/01_probe_endpoint_compare.py` + `md/01_2026-05-27_initial.md`.
 
 ## Probe 2 — Umbrella Term + Subscriber Re-Sort
 
@@ -32,7 +32,7 @@ Findings:
   - `claude` × `agentic AI`: r/ClaudeAI at rank 10 (877k), but surrounded by r/Futurology (21M), r/technology (20M), r/ChatGPT (11M), r/developersIndia (1.5M), r/cybersecurity (1.4M).
 - Subscriber re-sort REJECTED. Instead: keep native API order.
 
-Reference: `dev/discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`.
+Reference: `dev/discovery/02_probe_oberbegriff_top20.py` + `md/02_2026-05-27_initial.md`.
 
 ## Probe 3 — Umbrella Term + Native Relevance Order
 
@@ -49,7 +49,7 @@ Findings by query:
 
 Conclusion: native order WINS for queries where umbrella term = literal (machine learning, /btw → claude) or the umbrella term is broad enough (LLM, fashion). Umbrella-term bug occurs when the umbrella term is too far from the literal query — `claude` as umbrella term for `claude` would have delivered r/claude at #1.
 
-Reference: `dev/discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`.
+Reference: `dev/discovery/03_probe_native_relevance_top20.py` + `md/03_2026-05-27_initial.md`.
 
 ## Architecture Conclusion
 
@@ -85,9 +85,9 @@ Implementation status: dev-only — `dev/discovery/04_final_two_endpoint_dedup.p
 
 ## Sources
 
-- `dev/discovery/01_probe_endpoint_compare.py` + `01_probe_endpoint_compare_reports/2026-05-27_initial.md`
-- `dev/discovery/02_probe_oberbegriff_top20.py` + `02_probe_oberbegriff_top20_reports/2026-05-27_initial.md`
-- `dev/discovery/03_probe_native_relevance_top20.py` + `03_probe_native_relevance_top20_reports/2026-05-27_initial.md`
+- `dev/discovery/01_probe_endpoint_compare.py` + `md/01_2026-05-27_initial.md`
+- `dev/discovery/02_probe_oberbegriff_top20.py` + `md/02_2026-05-27_initial.md`
+- `dev/discovery/03_probe_native_relevance_top20.py` + `md/03_2026-05-27_initial.md`
 - `Reddit_reference: Endpoints.md` (API documentation for the three discovery endpoints)
 
 ## Probe 5 — Content Search Pipeline Validation
@@ -134,7 +134,7 @@ Range: 81–400.
 
 Cause unclear — Reddit's sub-scoped search behavior for certain query strings (e.g. `/`-prefix, multi-word phrases) is opaque. Investigation via `curl` with variant query strings needed. → Open Question.
 
-Reference: `dev/discovery/05_probe_content_search.py` + `05_probe_content_search_reports/2026-05-27_initial.md`.
+Reference: `dev/discovery/05_probe_content_search.py` + `md/05_2026-05-27_initial.md`.
 
 ## Open Questions for Production
 
@@ -220,7 +220,7 @@ Recommendation: option B as an opt-in flag (`fallback_single_term=True`), defaul
 
 `type=link` and UA remain unchanged in both options.
 
-Reference: `dev/discovery/06_api_anomaly_probe.py` + `dev/discovery/06_api_anomaly_probe_reports/2026-05-27_initial.md` + `dev/discovery/05_probe_content_search_reports/2026-05-27_initial.md` (cross-evidence).
+Reference: `dev/discovery/06_api_anomaly_probe.py` + `dev/discovery/md/06_2026-05-27_initial.md` + `dev/discovery/md/05_2026-05-27_initial.md` (cross-evidence).
 
 ## Eyeball Methodology — 4-Layer Information-Need Model
 
