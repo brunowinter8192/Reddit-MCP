@@ -28,20 +28,20 @@ Production status quo: `browser.py` uses `Chrome(build_options())` + `await _bro
 
 ## Scripts
 
-### `01_bg_launch.py`
+### `bg_launch.py`
 
-Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen position, poll CDP, attach via `_setup_ws_address()` + `new_tab()`, 5s observation window. Token minted but focus steal observed — approach discarded.
+Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen position, poll CDP, attach via `_setup_ws_address()` + `new_tab()`, 5s observation window. Token minted but focus steal observed — approach discarded. Console-only, no report file.
 
 ```bash
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/01_bg_launch.py
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/bg_launch.py
 ```
 
-### `02_headless_new.py`
+### `headless_new.py`
 
-**Current solution probe:** `--headless=new` + stealth flags + session reuse. Standard pydoll `Chrome(options)` + `start()` flow — no extra plumbing. Confirms token_v2 minted in new headless mode.
+**Current solution probe:** `--headless=new` + stealth flags + session reuse. Standard pydoll `Chrome(options)` + `start()` flow — no extra plumbing. Confirms token_v2 minted in new headless mode. Console-only, no report file.
 
 ```bash
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/02_headless_new.py
+/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/bg_chrome_probe/headless_new.py
 ```
 
 Expected output: `✓ token_v2 obtained — length=1306, prefix=eyJhbGciOiJS...` + `RESULT: SUCCESS`.

@@ -12,7 +12,7 @@ Wiring B avoids both problems: no pydoll process management, clean CDP shutdown.
 
 ## What the Probe Showed
 
-**Script:** `dev/bg_chrome_probe/01_bg_launch.py`
+**Script:** `dev/bg_chrome_probe/bg_launch.py`
 
 **Run (2026-06-02):**
 - Chrome up on CDP port 9300 after 2s (within the 25s poll timeout)
@@ -39,7 +39,7 @@ User confirmed: Chrome windows appeared in the foreground despite `open -gj` + o
 
 **Hypothesis:** `--headless=new` (Chrome's new headless mode, introduced ~116) runs the full Blink+V8 engine with real JS — unlike old `--headless` (no-JS shell). The earlier no-token finding was on old headless only. Reddit may not block new headless if the UA string and webdriver flag are masked.
 
-**Script:** `dev/bg_chrome_probe/02_headless_new.py`
+**Script:** `dev/bg_chrome_probe/headless_new.py`
 
 **Flags tested:**
 - `--headless=new` — full engine, no window (added via `add_argument`, NOT via `options.headless=True` which adds old flag)
