@@ -96,12 +96,12 @@ get_read_token():
 **DELETE:** `decisions/retrieval03_user_data.md`, `decisions/retrieval04_inbox.md`, `decisions/write01_guardrails.md`, `decisions/write02_write_operations.md`
 
 **TRIM:**
-- `retrieval01_post_search.md` — remove "Other post-search and listing tools" IST paragraph
-- `retrieval02_comment_tree.md` — remove standalone `get_post_comments_workflow` IST paragraphs; keep pipe-comment Offene Fragen (truncation/selection-strategy deferred eval); remove only MIN_SCORE/DEPTH UX questions
-- `formatting01_output.md` — IST stripped to `time_ago()` + subreddit formatter
+- `retrieval01_post_search.md` — remove "Other post-search and listing tools" Current State paragraph
+- `retrieval02_comment_tree.md` — remove standalone `get_post_comments_workflow` Current State paragraphs; keep pipe-comment Open Questions (truncation/selection-strategy deferred eval); remove only MIN_SCORE/DEPTH UX questions
+- `formatting01_output.md` — Current State stripped to `time_ago()` + subreddit formatter
 
-**UPDATE IST / crystallize SOLL:**
+**UPDATE Current State / crystallize Target:**
 - `discovery01_search_subreddits.md` — OAuth + cached Bearer
-- `auth01_read_auth.md` — IST: OAuth Bearer (www.reddit.com blocked); crystallize SOLL
-- `auth03_oauth_token.md` — IST: disk cache + JWT exp + measured TTL; crystallize SOLL
-- `delivery01_cli_tools.md` — IST: 2 CLI subcommands (no server.py exists)
+- `auth01_read_auth.md` — Current State: OAuth Bearer (www.reddit.com blocked); crystallize Target
+- `auth03_oauth_token.md` — Current State: disk cache + JWT exp + measured TTL; crystallize Target
+- `delivery01_cli_tools.md` — Current State: 2 CLI subcommands (no server.py exists)

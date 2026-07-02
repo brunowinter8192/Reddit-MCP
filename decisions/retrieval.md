@@ -1,6 +1,6 @@
 # Retrieval
 
-## Status Quo (IST)
+## Current State
 
 ### Post search pipeline
 Two CLI paths share the same pipeline (`index_subreddits_workflow` in `src/reddit/index_subreddits.py`); they differ only in subreddit count and per-sub fetch limit:
@@ -14,14 +14,14 @@ Two CLI paths share the same pipeline (`index_subreddits_workflow` in `src/reddi
 
 Pipeline (both paths): **empty-query guard** (returns error before token acquisition if `query.split()[:3]` is empty) → **cached OAuth token** via `get_read_headers()` (disk cache `~/.reddit-cli/token_cache.json`, JWT `exp` check, 300s margin; Chrome mint only on miss/expiry — see `decisions/auth.md`) → per-sub fan-out with **keyword fallback** (`fetch_all_subs()` calls `keyword_fallback()` from `client.py` independently per subreddit: cap at 3 keywords, drop-from-back 3→2→1, triggers only on 0 results; `oauth.reddit.com/r/{sub}/search`, `sort=relevance, t=all, limit=<N>, restrict_sr=true, type=link, raw_json=1`, Bearer headers, 1s sleep between calls) → cross-batch dedup (post_id from `{sub}__{post_id}.md` filename stem + title-hash from `# title` line) → intra-batch F4A (title-hash, keep highest-score) → comments fetch per net-new post (see Comment tree below) → write net-new MDs (selftext passed through `strip_reddit_chrome_links()` from `src/reddit/text_cleaning.py` at render time in `build_markdown()`) → optional RAG index (skipped when `--skip-index`). Public `www.reddit.com` endpoint is IP-blocked; all reads are now via `oauth.reddit.com` with Bearer token.
 
-Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in `fetch_post_comments_md()` (in `fetch_posts.py`) and `write_new_posts()` (in `index_subreddits.py`) — see Comment tree IST below.
+Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in `fetch_post_comments_md()` (in `fetch_posts.py`) and `write_new_posts()` (in `index_subreddits.py`) — see Comment tree Current State below.
 
 ### Comment tree
 **`index_subreddits` comments stage (implemented 2026-05-29):** per net-new post: `GET oauth.reddit.com/r/{sub}/comments/{post_id}` with `sort=top, limit=1000, raw_json=1` (no depth, Bearer auth), 1s sleep between posts. `walk_comments()` (in `fetch_posts.py`) collects all `t1` at any depth (skips `more`-stubs). Noise-filtered before top-10 selection via `_is_noise()` in `render_comments_md()` (in `render_posts.py`): drops AutoModerator comments, comments whose body is `[deleted]` or `[removed]` (body check — deleted-account users whose text survives are kept), and bot-disclaimer bodies containing `"i am a bot"` or `"performed automatically"` (case-insensitive). Top 10 by score selected depth-agnostically from the filtered pool. Comment bodies also passed through `strip_reddit_chrome_links()` (in `src/reddit/text_cleaning.py`) at render time: removes `[username](reddit.com/user/...)` user-profile links (zero-content anchors), removes `[Nd ago](reddit.com/r/.../comment/...)` timestamp chrome links, and collapses `[real text](reddit.com/r/.../comment/...)` content-anchor comment-permalink links to anchor text only. Rendered as tree-grouped MD block (design-v3): depth-0 picks as `### u/author` threads (score used internally for top-10 selection but NOT rendered in the heading); picked depth-1/2 replies nested under their parent via `parent_id` match with `↳`/`↳↳` prefixes and `####`/`#####` headings; picked replies whose parent is not in top-10 rendered in `## Standalone replies` section (with their own picked children also nested). No `/api/morechildren` calls. `build_markdown()` (in `render_posts.py`) emits only `# title` + optional selftext (also stripped via `strip_reddit_chrome_links()`) + comments block — no metadata lines (post_id lives in filename). `read_existing_state()` (in `index_subreddits.py`) parses post_id from filename stem split on `__`.
 
 **Per-post logging (drilldown production pass):** `fetch_post_comments_md()` (in `fetch_posts.py`) logs `comments_fetched=N, top10=min(10,N)` at INFO after `collect_comments()` (in `fetch_posts.py`). `write_new_posts()` (in `index_subreddits.py`) logs `md_bytes=B` per post at INFO after `build_markdown()` (in `render_posts.py`). Sink: `src/logs/reddit-cli.log` (configured in `cli.py` `main()`).
 
-## Evidenz
+## Evidence
 
 ### Post search
 **Probe 8 — Layer-4 validation (`dev/discovery/08_layer4_top5_per_sub.py`, report `dev/discovery/md/`):**
@@ -70,14 +70,14 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 
 **Probe conclusion:** stubs are irrelevant in practice (0.15% of comment mass hidden behind stubs). `/api/morechildren` expansion is not needed for the production pipeline when `sort=top` + `limit=100` is used. Pragmatic pivot: no further empirical eval, straight to production migration with a gut pick (top 10 by score, depth-agnostic, tree-grouped MD format). Details on the v1→v2→v3 MD-format iteration: `decisions/OldThemes/retrieval/2026-05-28_probe_and_md_design.md`.
 
-## Offene Fragen
+## Open Questions
 
 - **Content-hash vs title-hash for post dedup:** title-hash catches obvious crossposts. Same-content / different-title (reposts with edits) stays open. Observe in production whether frequency justifies a content-hash layer.
 - **L4 query wording robustness:** probe 8 T9 shows that when L4 matches neither title nor body, Reddit does not find the post. Production question: LLM-preprocess L4 into 2-3 wording variants and union the pools? Probe still pending.
 - **Comment selection strategy:** top-10-by-score vs alternatives (score threshold, engagement-weighted, recency-mixed) — production eval after first user data. Empirical baseline available: per-post `comments_fetched`, `top10`, `md_bytes` land in `src/logs/reddit-cli.log`; run analysis against the log after accumulating production data to inform truncation and selection-strategy decisions.
 - **Content-hash layer for comments:** same-content/different-title repost comments — deferred, observe whether relevant in production.
 
-## Quellen
+## Sources
 
 - `dev/retrieval/04_index_5_per_sub.py` + report `dev/retrieval/md/04_2026-05-28_claude_code_workflow_tips.md` — end-to-end indexing duration baseline
 - `dev/retrieval/05_fetch_inspect.py` + report — comment call-pattern + volume + structure probe

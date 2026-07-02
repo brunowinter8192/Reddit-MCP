@@ -180,7 +180,7 @@ Implementation: nothing in this session. Source code stays untouched.
 
 ## Sources
 
-- `decisions/eval01_methodology.md (RAG)` — RAG eval methodology IST
+- `decisions/eval01_methodology.md (RAG)` — RAG eval methodology Current State
 - `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — methodology process
 - `decisions/OldThemes/eval_suite/process_2026-05-10.md (RAG)` — iteration that led to the harness
 - `dev/retrieval/A_retrieval_eval.py (RAG)` — eval-runner reference implementation

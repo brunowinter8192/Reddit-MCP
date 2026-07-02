@@ -1,6 +1,6 @@
 # Discovery 01 — search_subreddits
 
-## Status Quo (IST)
+## Current State
 
 OAuth endpoint: `oauth.reddit.com/subreddits/search` via `get_read_headers()` (cached Bearer token, see `decisions/auth.md`). Limit floor=5, sort=relevance (default). Single-endpoint production path.
 
@@ -8,7 +8,7 @@ OAuth endpoint: `oauth.reddit.com/subreddits/search` via `get_read_headers()` (c
 
 **None-guard:** `format_subreddits()` uses `s.get('subscribers') or 0` and `s.get('created_utc') or 0` — guards `null` values from private/quarantine/u_-subs (key present with `None`; `.get(key, default)` does not apply default).
 
-## Evidenz
+## Evidence
 
 Probes 1-3 in `dev/discovery/`. Process documented in `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md`.
 
@@ -19,7 +19,7 @@ Key empirical findings:
 - Subscriber re-sort destroys signal/noise ratio: `machine learning` query had r/MachineLearning at rank 15 behind r/Showerthoughts (34M) and r/nba (17M) — REJECTED (probe 2)
 - Reddit's native relevance order from `/subreddits/search` delivers clean top-10 for 5/7 queries (probe 3): high signal for `/btw`×claude (8/10), `context window`×LLM (8/10), `machine learning`×machine learning (9/10), `tshirts socks`×fashion (8/10); medium signal for `rust`×rust (homonym noise game vs language persists regardless of order)
 
-## Offene Fragen
+## Open Questions
 
 - **Post-selection before indexing.** ~90% of the 81–400 posts per query are low-quality/off-topic. The selection strategy (score threshold, top-N, combined metric) drives indexing latency and output quality. Needs empirical clarification.
 - **Persistent-DB policy.** Data stays persistent in the RAG DB. Purge schedule (every few weeks) + trigger still to be defined.
@@ -28,7 +28,7 @@ Key empirical findings:
 - **Score-vs-combined ranking.** Final ranking heuristic (raw `score` vs `score × engagement` vs `score / age`) not yet validated. Derivable empirically from probe 5 top-10 lists.
 - **Reddit tokenizer anomalies (probe 6, resolved):** not an API bug. Cases 1–3 (r/ClaudeAI × `/btw`, r/MachineLearning × `context window`, r/learnrust × `rust async tokio`) were transient — eventually-consistent sub index, caught up by probe 6. Case 4 (r/fashion × `tshirts socks`) is a sparse-sub corpus, not a bug — sibling subs (r/streetwear 12, r/malefashionadvice 56, r/femalefashionadvice 13) return non-zero with identical V1 params. Possible production option: opt-in multi-stage recall expansion flag (full query → single dominant term, never drop restrict_sr), default off. See `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md` § API Anomaly Investigation.
 
-## Quellen
+## Sources
 
 - `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md` — process documentation
 - `Reddit_reference: Endpoints.md` — three discovery endpoints API spec
