@@ -70,9 +70,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (76 LOC)
+### render_posts.py (78 LOC)
 
-**Purpose:** Pure MD rendering, no I/O. `render_comments_md()` noise-filters the comment pool (drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text), selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author` — score is used for selection but NOT rendered in the heading. `build_markdown()` assembles the final per-post MD: `# title` + optional selftext (also stripped) + comments block; no metadata lines.
+**Purpose:** Pure MD rendering, no I/O. `_is_noise()` (module-level predicate, extracted from `render_comments_md()`) drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text. `render_comments_md()` filters the comment pool via `_is_noise()`, selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author` — score is used for selection but NOT rendered in the heading. `build_markdown()` assembles the final per-post MD: `# title` + optional selftext (also stripped) + comments block; no metadata lines.
 **Reads:** nothing.
 **Writes:** nothing (returns strings).
 **Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`)
