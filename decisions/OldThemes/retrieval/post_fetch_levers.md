@@ -2,7 +2,7 @@
 
 Forward-looking investigation framing — deferred to a fresh session. Consolidates what is already known (OldThemes empirical findings + `reddit-cli-reference` endpoint docs) about how much MORE / better-aggregated Reddit data the tools could fetch, weighed against the RAG indexing-cost bottleneck that drove the current low fetch caps.
 
-## Current production state (IST, user-confirmed 2026-06-12)
+## Production state at time of assessment (2026-06-12)
 
 `index_subreddits` per query:
 - Post fetch: `/r/{sub}/search`, **5 posts/sub** (`limit=5`), single sort mode (`sort=relevance`), `t=all`, `restrict_sr=true`, `type=link`, `raw_json=1`.

@@ -53,15 +53,12 @@ Reddit/
 ├── requirements.txt
 ├── README.md                       → Setup & external docs
 ├── decisions/                      → Pipeline decision records
-│   ├── auth01_read_auth.md
-│   ├── auth02_browser_session.md
-│   ├── auth03_oauth_token.md
-│   ├── discovery01_search_subreddits.md
-│   ├── retrieval01_post_search.md
-│   ├── retrieval02_comment_tree.md
-│   └── delivery01_cli_tools.md
+│   ├── auth.md
+│   ├── delivery.md
+│   ├── discovery.md
+│   └── retrieval.md
 ├── skills/                         → Plugin skill definitions (Claude Code convention)
-│   └── reddit-search/
+│   └── reddit-cli-search/
 ├── src/
 │   └── reddit/                     → [DOCS.md](src/reddit/DOCS.md)
 └── dev/                            → Dev research
