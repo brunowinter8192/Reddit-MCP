@@ -9,7 +9,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import argparse
 from pathlib import Path
 
+# From index_subreddits.py: indexing pipeline orchestrator workflow
 from src.reddit.index_subreddits import index_subreddits_workflow
+# From search_subreddits.py: subreddit discovery workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
 
 

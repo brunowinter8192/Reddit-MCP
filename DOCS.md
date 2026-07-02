@@ -4,7 +4,7 @@ Reddit research pipe: `search_subreddits` (community discovery) + `index_subredd
 
 ## Entry Point
 
-- `cli.py` (75 LOC) — argparse dispatcher for 3 subcommands (`search_subreddits`, `index_subreddits`, `deep`); configures logging to `src/logs/reddit-cli.log`
+- `cli.py` (77 LOC) — argparse dispatcher for 3 subcommands (`search_subreddits`, `index_subreddits`, `deep`); configures logging to `src/logs/reddit-cli.log`
 - Wrapper: `~/.local/bin/reddit-cli` calls `cli.py`
 - Workflow functions return plain `str`; `cli.py` prints the string directly
 

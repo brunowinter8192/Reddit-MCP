@@ -68,7 +68,7 @@ def read_existing_state() -> tuple[set[str], set[int]]:
     title_hashes: set[int] = set()
     title_re = re.compile(r"^# (.+)$", re.MULTILINE)
     for md_path in RAG_DOC_DIR.glob("*.md"):
-        stem = md_path.stem  # "{sub}__{post_id}"
+        stem = md_path.stem
         if "__" in stem:
             post_ids.add(stem.split("__", 1)[1])
         text = md_path.read_text(encoding="utf-8")
