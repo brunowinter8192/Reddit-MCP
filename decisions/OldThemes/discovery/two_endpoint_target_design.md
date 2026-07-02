@@ -1,6 +1,6 @@
 # Two-Endpoint Discovery — Target Design (not migrated)
 
-Design worked out during the subreddit-discovery probes but NOT yet in production. Current production (`decisions/discovery.md` IST) uses a single `/subreddits/search` call. This file preserves the target shape for a later migration decision.
+Design worked out during the subreddit-discovery probes but NOT yet in production. See `decisions/discovery.md` for current production IST (single `/subreddits/search` call at time of writing). This file preserves the target shape for a later migration decision.
 
 ## Proposed architecture
 

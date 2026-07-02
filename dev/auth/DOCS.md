@@ -33,7 +33,7 @@ Production status quo: `browser.py` uses `Chrome(build_options())` + `await _bro
 Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen position, poll CDP, attach via `_setup_ws_address()` + `new_tab()`, 5s observation window. Token minted but focus steal observed — approach discarded. Console-only, no report file.
 
 ```bash
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/auth/bg_launch.py
+/path/to/.venv/bin/python dev/auth/bg_launch.py
 ```
 
 ### `headless_new.py`
@@ -41,7 +41,7 @@ Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen positio
 **Current solution probe:** `--headless=new` + stealth flags + session reuse. Standard pydoll `Chrome(options)` + `start()` flow — no extra plumbing. Confirms token_v2 minted in new headless mode. Console-only, no report file.
 
 ```bash
-/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/MCP/Reddit/.venv/bin/python dev/auth/headless_new.py
+/path/to/.venv/bin/python dev/auth/headless_new.py
 ```
 
 Expected output: `✓ token_v2 obtained — length=1306, prefix=eyJhbGciOiJS...` + `RESULT: SUCCESS`.
