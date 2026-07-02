@@ -1,4 +1,5 @@
 # INFRASTRUCTURE
+# From text_cleaning.py: strip reddit UI chrome links from markdown
 from src.reddit.text_cleaning import strip_reddit_chrome_links
 
 # FUNCTIONS

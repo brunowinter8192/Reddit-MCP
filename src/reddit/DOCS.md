@@ -24,7 +24,7 @@ from src.reddit.<module> import <name>_workflow
 
 ## Modules
 
-### browser.py (120 LOC)
+### browser.py (117 LOC)
 
 **Purpose:** Manages a persistent pydoll Chrome session for Reddit login; handles login persistence and anti-detection configuration.
 **Reads:** `REDDIT_HEADED` env var (headed window for manual login setup when set); session files in `~/.reddit-cli/session/`.
@@ -37,7 +37,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### client.py (90 LOC)
+### client.py (91 LOC)
 
 **Purpose:** Shared constants, cached OAuth token, and query helpers. Provides `OAUTH_BASE`, `MAX_LIMIT` to workflow modules; provides `get_read_token()`, `get_read_headers()` (disk-cached Bearer, JWT exp check, 300s margin), `get_authenticated_tab()`, `get_token_v2()`, `build_auth_headers()`, `keyword_fallback()`.
 **Reads:** `~/.reddit-cli/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
@@ -70,7 +70,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (78 LOC)
+### render_posts.py (79 LOC)
 
 **Purpose:** Pure MD rendering, no I/O. `_is_noise()` (module-level predicate, extracted from `render_comments_md()`) drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text. `render_comments_md()` filters the comment pool via `_is_noise()`, selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author` — score is used for selection but NOT rendered in the heading. `build_markdown()` assembles the final per-post MD: `# title` + optional selftext (also stripped) + comments block; no metadata lines.
 **Reads:** nothing.
@@ -80,7 +80,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### text_cleaning.py (35 LOC)
+### text_cleaning.py (32 LOC)
 
 **Purpose:** Shared text-cleaning utilities. `strip_reddit_chrome_links()` strips reddit UI chrome from markdown: removes `[username](reddit.com/user/...)` profile links (zero-content anchors), removes `[Nd ago](reddit.com/r/.../comment/...)` timestamp links, and collapses `[real text](reddit.com/r/.../comment/...)` content-anchor comment-permalink links to anchor text only. External links and reddit post links are untouched.
 **Reads:** nothing.

@@ -6,13 +6,14 @@ import logging
 import time
 from pathlib import Path
 
+# From browser.py: Chrome session lifecycle — get tab, ensure login, close browser
 from src.reddit.browser import get_browser_tab, ensure_logged_in, close_browser
 
 OAUTH_BASE       = "https://oauth.reddit.com"
 USER_AGENT       = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 MAX_LIMIT        = 100
 TOKEN_CACHE_PATH = Path.home() / ".reddit-cli" / "token_cache.json"
-TOKEN_MARGIN_S   = 300  # re-mint if fewer than 5 min remain
+TOKEN_MARGIN_S   = 300
 
 
 # FUNCTIONS
