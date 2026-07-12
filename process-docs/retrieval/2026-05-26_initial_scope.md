@@ -4,7 +4,7 @@ First session on eval-suite conception. Methodology is adapted from the RAG eval
 
 ## Model — RAG Eval Suite
 
-Architecture in `decisions/eval01_methodology.md (RAG)` + process in `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)`:
+Architecture + process adopted from the RAG project's eval-suite methodology:
 
 - **Relevance-by-construction** — queries are formulated FROM specific source chunks. Relevance is an input datum, not an approximation problem. No LLM judge needed.
 - **Ground-truth schema** (RAG) — per query: `query`, `type`, `expected_documents`, `expected_chunks: [{document, chunk_index, identifying_quote}]`, `expected_snippets`.
@@ -180,8 +180,6 @@ Implementation: nothing in this session. Source code stays untouched.
 
 ## Sources
 
-- `decisions/eval01_methodology.md (RAG)` — RAG eval methodology Current State
-- `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — methodology process
-- `decisions/OldThemes/eval_suite/process_2026-05-10.md (RAG)` — iteration that led to the harness
+- RAG project — eval-suite methodology + process history (external project)
 - `dev/retrieval/A_retrieval_eval.py (RAG)` — eval-runner reference implementation
 - `dev/retrieval/queries_test_db.json (RAG)` — ground-truth schema reference

@@ -1,6 +1,6 @@
 # Reddit Eval — Pivot to Meta-Tool + RAG Eval (2026-05-26, same session)
 
-Follow-up iteration to `2026-05-26_initial_scope.md`. The first file tried to construct a Reddit-native eval methodology (post_recall@K, target_recall@K, own schema). During the discussion it became clear that this is not the right approach. This file records the pivot.
+Follow-up iteration to the initial-scope eval attempt, which tried to construct a Reddit-native eval methodology (post_recall@K, target_recall@K, own schema). During the discussion it became clear that this is not the right approach. This file records the pivot.
 
 ## What Triggered the Pivot
 
@@ -15,7 +15,7 @@ Plus pragmatically: Reddit threads are short, the signal is spread across many t
 
 User-facing should be ONE tool: `reddit-cli ask "<question>"`. Internally it does a fan-out over the existing Reddit toolset and dumps all results into a RAG collection. The actual answer then comes from a RAG search against this freshly built collection.
 
-This means the Reddit-eval question is moot. We no longer measure "does `search_subreddit` find post X at rank K". We measure "does the top-K RAG answer contain the `identifying_quote`?" — and that is exactly the RAG eval methodology (see `decisions/eval01_methodology.md (RAG)`), not a new Reddit methodology.
+This means the Reddit-eval question is moot. We no longer measure "does `search_subreddit` find post X at rank K". We measure "does the top-K RAG answer contain the `identifying_quote`?" — and that is exactly the RAG eval methodology, not a new Reddit methodology.
 
 ## Architecture — Meta-Tool `reddit-cli ask`
 
@@ -71,7 +71,7 @@ Three small code adjustments that will be needed later (not this session):
 
 ## Eval Methodology Is Settled
 
-We fully align with `decisions/eval01_methodology.md (RAG)`. Concretely:
+We fully align with the RAG project's eval methodology. Concretely:
 
 - **Ground-truth schema**: identical to RAG's `expected_chunks` schema, except the source is not a PDF but a Reddit Markdown aggregation. `expected_chunks: [{document: "reddit_query_<hash>.md", chunk_index: N, identifying_quote: "..."}]`. Reddit-specific: the aggregation MD is created at eval-run time from the fresh fan-out fetch.
 - **Curation**: curator poses a question, runs the meta-tool once manually, identifies in the MD which chunks contain the "correct" answer, notes them as ground truth. Strict-construction becomes applicable again because the source is now the fan-out collection CHOSEN BY THE CURATOR, not "all Reddit threads about X".
@@ -100,6 +100,4 @@ For the next eval session (whenever that is): first a dev/ probe implementation 
 
 ## Sources
 
-- `decisions/OldThemes/retrieval/2026-05-26_initial_scope.md` (first iteration, preceding this pivot)
-- `decisions/eval01_methodology.md (RAG)` — eval methodology we adopt 1:1
-- `decisions/OldThemes/eval_suite/methodology_clarification_2026-05-24.md (RAG)` — relevance-by-construction argument
+- RAG project eval methodology — adopted 1:1 (eval-methodology + relevance-by-construction argument)

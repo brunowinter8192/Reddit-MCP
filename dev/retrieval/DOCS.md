@@ -8,7 +8,7 @@ Merged probe suite for the planned `reddit-cli ask` meta-tool's retrieval pipeli
 - **Phase meta_tool_probe** (scripts 03-04): end-to-end pipeline probes (fetch → write MD → index into RAG → search → report) at different fetch volumes, measuring per-stage wall-clock timing to find bottlenecks.
 - **Phase comments_probe** (scripts 05-06): empirical questions about the Reddit comments API — call pattern, comment volume, structural representation, top-N stability under `more`-stub hiding.
 
-Re-run when any tool's output format or API behavior changes, when fan-out budgets need refreshing, or when the comment-fetch/indexing pipeline changes. See `decisions/retrieval.md`.
+Re-run when any tool's output format or API behavior changes, when fan-out budgets need refreshing, or when the comment-fetch/indexing pipeline changes. See `process-docs/retrieval/retrieval_state_2026-07.md`.
 
 ## Modules
 
@@ -71,7 +71,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 
 *Phase: comments_probe.*
 
-**Purpose:** Empirical probe: fetches comment trees for 35 claude-sub posts, walks trees for t1/more stats, expands one more-stub via `/api/morechildren`, dumps structural field example, writes report MD. Answers call-pattern, comment-volume, and structural-representation questions for the comment-indexing design — see `decisions/retrieval.md`.
+**Purpose:** Empirical probe: fetches comment trees for 35 claude-sub posts, walks trees for t1/more stats, expands one more-stub via `/api/morechildren`, dumps structural field example, writes report MD. Answers call-pattern, comment-volume, and structural-representation questions for the comment-indexing design — see `process-docs/retrieval/retrieval_state_2026-07.md`.
 
 **Reads:** Module-level constants; Reddit `/r/{sub}/comments/{post_id}.json` API via `requests`.
 **Writes:** Timestamped report MD to `md/05_<YYYY-MM-DD>_claude_subs.md` (committed).
@@ -82,7 +82,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 
 *Phase: comments_probe.*
 
-**Purpose:** Top-N stability probe on a single high-comment-count post (`r/ClaudeAI/1q3t579`, 442 comments). Measures whether one API call captures the genuine top-10-by-score comments, or whether `more`-stubs can hide a high-score comment. Three steps: (1) single call with `sort=top, limit=1000`, (2) recursive morechildren expansion of all stubs until 0 remain, (3) sort complete set by score → true top 10 with initial/loaded labels + global safety margin of highest-scored loaded comment vs rank-10 cutoff. Uses OAuth Bearer auth (headed Chrome required — see `decisions/OldThemes/auth/oauth_read_migration.md`).
+**Purpose:** Top-N stability probe on a single high-comment-count post (`r/ClaudeAI/1q3t579`, 442 comments). Measures whether one API call captures the genuine top-10-by-score comments, or whether `more`-stubs can hide a high-score comment. Three steps: (1) single call with `sort=top, limit=1000`, (2) recursive morechildren expansion of all stubs until 0 remain, (3) sort complete set by score → true top 10 with initial/loaded labels + global safety margin of highest-scored loaded comment vs rank-10 cutoff. Uses OAuth Bearer auth (headed Chrome required — see `process-docs/auth/oauth_read_migration.md`).
 
 **Reads:** Module-level constants; Reddit OAuth `/r/{sub}/comments/{post_id}` API via `requests`; mints a Bearer token via headed-Chrome session.
 **Writes:** Report MD to `md/06_2026-05-29_1q3t579.md` (committed).

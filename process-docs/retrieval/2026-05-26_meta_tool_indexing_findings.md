@@ -1,6 +1,6 @@
 # Meta-Tool Probe — Empirical Findings + Subreddit-Discovery Pivot (2026-05-26)
 
-Follow-up iteration to `2026-05-26_pivot_to_meta_tool.md`. First concrete probe runs of the meta-tool concept in `dev/`. From the findings, a new architecture direction: subreddit discovery before search instead of global search.
+Follow-up iteration to the meta-tool pivot. First concrete probe runs of the meta-tool concept in `dev/`. From the findings, a new architecture direction: subreddit discovery before search instead of global search.
 
 ## What This Phase Built
 
@@ -94,8 +94,6 @@ Observable artifact residue outside the repo:
 
 ## Sources
 
-- `decisions/OldThemes/retrieval/2026-05-26_initial_scope.md` — first iteration
-- `decisions/OldThemes/retrieval/2026-05-26_pivot_to_meta_tool.md` — pivot to meta-tool
 - `dev/retrieval/md/01_2026-05-26_max_payload.md` — per-tool max-payload empirics
 - `dev/retrieval/md/02_2026-05-26_search_dedup.md` — 5-mode yield
 - `dev/retrieval/md/03_2026-05-26_context_window_claude_code.md` — end-to-end run

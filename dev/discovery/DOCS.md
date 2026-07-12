@@ -4,7 +4,7 @@
 
 The `reddit-cli ask` meta-tool needs a Subreddit-Discovery step before subreddit-restricted search to avoid the noise of global `search_posts`. The production wrapper `src/reddit/search_subreddits.py` calls only `/subreddits/search` (full-text title+description) and returns 0 or crashes for most queries in the 7-query test set. The empirical question: which Reddit API endpoint (or combination) actually delivers usable subreddit candidates for our query types?
 
-No fix in production code — that decision is downstream of this investigation. Reference: `decisions/OldThemes/retrieval/2026-05-26_meta_tool_indexing_findings.md`.
+No fix in production code — that decision is downstream of this investigation. Reference: `process-docs/retrieval/2026-05-26_meta_tool_indexing_findings.md`.
 
 ## Investigation
 
@@ -31,7 +31,7 @@ No fix in production code — that decision is downstream of this investigation.
 | Term-splitting multi-word queries to single terms recovers candidates via prefix endpoints | Unverified — probe ran; review report | — |
 | Umbrella-term-based discovery (broader umbrella term as `/subreddits/search` query) yields higher signal-to-noise in top-20 than literal-query discovery from probe 1 | Unverified — probe ran; review report | Probe 1 showed literal queries deliver 100–269 unique subs heavily contaminated by homonym noise (Tokio Hotel for "tokio", Claude Giroux for "claude") |
 | Reddit's native relevance order from `/subreddits/search` delivers cleaner top-20 signal than subscriber-sort | Unverified — probe ran; review report | Probe 2 result: subscriber-sort filled top-10 with mega-subs (r/funny, r/AskReddit, r/Showerthoughts) for queries like `fastapi`/`machine learning`/`tshirts socks`, burying the actual topic communities below rank 14 or entirely out of top-20 |
-| Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `decisions/OldThemes/discovery/subreddit_discovery_2026-05-27.md` |
+| Two-endpoint dedup (search + autocomplete_v2) with native order + no subscriber sort delivers the converged production architecture | Validated — probes 1-3 + reference impl in 04_*.py | See `process-docs/discovery/subreddit_discovery_2026-05-27.md` |
 | Content search via `/r/<sub>/search` inside manually-picked subs delivers usable post-recall after dedup (≥ N unique posts per query) for end-user content needs | Unverified — probe ran; review report | — |
 
 ## Scripts

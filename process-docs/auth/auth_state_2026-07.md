@@ -1,6 +1,8 @@
-# Authentication
+# Authentication — state snapshot (as of 2026-07)
 
-## Current State
+Snapshot of the auth path as of 2026-07; live values live in `src/reddit/client.py` + `src/reddit/browser.py` + `DOCS.md`.
+
+## Shape
 
 ### Read path
 All read operations use OAuth Bearer auth (`Authorization: Bearer {token_v2}`). `www.reddit.com` is IP-blocked host-wide (403); the UA-only path is dead, `auth.py` deleted. `search_subreddits` and `index_subreddits` both call `get_read_headers()` from `client.py`, which returns cached Bearer headers.
@@ -17,7 +19,7 @@ Browser lifetime: Chrome is **stopped immediately after the token is minted** vi
 
 - **Read path:** `www.reddit.com` 403 block observed in production — all public JSON endpoints unreachable without OAuth.
 - **OAuth token:** measured TTL 86400s = exactly 24h (2026-06-02, via JWT decode of a live-minted token: `iat`→`exp` = 86400s). Cache round-trip verified — `get_read_token()` returns the cached token without opening Chrome when the cache is valid. External pattern: disk-caching `token_v2` is the convergent approach (sigcli, ItamarZand88, and others); `token_v2` is a standard JWT, not a single-use token.
-- **Browser session / headless:** process trail in `decisions/OldThemes/auth/` — `background_chrome_launch.md` (launch wiring + `--headless=new` validation), `browser_cleanup_leak.md` (mint-path leak fix), `2026-05-29_headless_detection_token_blocker.md` (superseded old-`--headless` blocker).
+- **Browser session / headless:** measured launch wiring + `--headless=new` validation, the mint-path leak fix, and the superseded old-`--headless` token blocker (process trail in this area folder).
 
 ## Open Questions
 

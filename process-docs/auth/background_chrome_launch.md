@@ -63,4 +63,4 @@ No window, no focus steal (headless has no UI surface). Token mints. Startup fas
 - `src/reddit/index_subreddits.py`: `os.environ['REDDIT_HEADED'] = '1'` removed (was required only because old headless was broken).
 - Production-path validation: `get_read_token()` via `src/reddit/client.py` with cold cache → token minted, `length=1306`, `prefix=eyJhbGciOiJS`, Chrome process confirmed `--headless=new` in args, no window, clean exit.
 
-**Superseded finding:** `decisions/OldThemes/auth/2026-05-29_headless_detection_token_blocker.md` — "Headed required / headless blocks token_v2" — was true for OLD `--headless` only. `--headless=new` with stealth UA is not detected by Reddit's JS-blocking mechanism.
+**Superseded finding:** the earlier "Headed required / headless blocks token_v2" blocker was true for OLD `--headless` only. `--headless=new` with stealth UA is not detected by Reddit's JS-blocking mechanism.

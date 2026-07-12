@@ -76,7 +76,6 @@ score ≤ 3 vs cutoff 17).
 Caveat: this is one post. The margin is generous here (14 points). Production should sort by
 `score` on the initial result set and take top-10 — no expansion needed.
 
-This finding feeds `decisions/retrieval.md` Current State/Target. The conclusion:
-production can safely skip `morechildren` calls for top-10 retrieval. A Target update to
-`retrieval02_comment_tree.md` is pending (separate session, requires user green-light for
-src/ change).
+Conclusion: production can safely skip `morechildren` calls for top-10 retrieval. The
+corresponding pipeline change was pending at the time of this probe (separate session,
+requires user green-light for src/ change).

@@ -90,18 +90,3 @@ get_read_token():
 ### Measured TTL
 
 **86400s = exactly 24h** (measured 2026-06-02: live mint via headed Chrome, JWT decoded, `exp - iat = 86400`). Not short — 24h TTL makes disk caching unambiguously beneficial. Safety margin of 300s is conservative relative to the TTL.
-
-## Decision-File Plan
-
-**DELETE:** `decisions/retrieval03_user_data.md`, `decisions/retrieval04_inbox.md`, `decisions/write01_guardrails.md`, `decisions/write02_write_operations.md`
-
-**TRIM:**
-- `retrieval01_post_search.md` — remove "Other post-search and listing tools" Current State paragraph
-- `retrieval02_comment_tree.md` — remove standalone `get_post_comments_workflow` Current State paragraphs; keep pipe-comment Open Questions (truncation/selection-strategy deferred eval); remove only MIN_SCORE/DEPTH UX questions
-- `formatting01_output.md` — Current State stripped to `time_ago()` + subreddit formatter
-
-**UPDATE Current State / crystallize Target:**
-- `discovery01_search_subreddits.md` — OAuth + cached Bearer
-- `auth01_read_auth.md` — Current State: OAuth Bearer (www.reddit.com blocked); crystallize Target
-- `auth03_oauth_token.md` — Current State: disk cache + JWT exp + measured TTL; crystallize Target
-- `delivery01_cli_tools.md` — Current State: 2 CLI subcommands (no server.py exists)

@@ -1,6 +1,6 @@
 # Reddit Content Cleaning — Assessment
 
-Process doc for the corpus-cleaning decisions: Task A (comment noise filter) + Task B (chrome-link strip). Crystallized Current State → `decisions/retrieval.md` (comment filter), `decisions/retrieval.md` (chrome strip). This file = the investigation + evidence that produced them.
+Process doc for the corpus-cleaning decisions: Task A (comment noise filter) + Task B (chrome-link strip). This file = the investigation + evidence that produced them; the resulting pipeline behavior lives in the code + `DOCS.md`.
 
 ## Trigger
 
