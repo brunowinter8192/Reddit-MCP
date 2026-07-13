@@ -38,7 +38,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 
 *Phase: api_limits.*
 
-**Purpose:** One-shot diagnostic — calls Reddit's `/search.json` directly (no `src/reddit/*` intermediary) and prints the full raw post body plus all API-level fields for the first post with ≥500-char selftext. Verifies that the Reddit API delivers full selftext and shows exactly how many chars the current `formatting.py` 300-char truncation hides.
+**Purpose:** One-shot diagnostic — calls Reddit's `/search.json` directly (no `src/reddit/*` intermediary) and prints the full raw post body plus all API-level fields for the first post with ≥500-char selftext. Verifies that the Reddit API delivers full selftext; its own 300-char truncation-comparison block (`TRUNCATION_LIMIT` constant) is stale — `formatting.py` was deleted and `render_posts.py::build_markdown()` now renders `selftext` in full, untruncated.
 
 **Reads:** Optional CLI arg (query string); Reddit `/search.json` response via `requests`.
 **Writes:** stdout only — no report files, no `/tmp` output.
@@ -60,7 +60,7 @@ Re-run when any tool's output format or API behavior changes, when fan-out budge
 
 *Phase: meta_tool_probe.*
 
-**Purpose:** Five-stage end-to-end probe for one L4-query across 4 hardcoded subreddits (`ClaudeAI`, `ClaudeCode`, `Anthropic`, `claude`), limit=5 per sub. Measures per-stage wall-clock timing for the production-direction pipeline: per-sub fetch (`/r/<sub>/search.json sort=relevance`) → F4A title-hash crosspost dedup (keep highest-score on collision) → per-post Markdown → index into persistent `reddit_posts` RAG collection → `rag-cli search_hybrid` smoke → report. Hardcoded to Tupel 1 of `dev/discovery/eyeball_test_suite.md` (query: `claude code workflow tips`, gold post `1oivjvm`).
+**Purpose:** Five-stage end-to-end probe for one L4-query across 4 hardcoded subreddits (`ClaudeAI`, `ClaudeCode`, `Anthropic`, `claude`), limit=5 per sub. Measures per-stage wall-clock timing for the production-direction pipeline: per-sub fetch (`/r/<sub>/search.json sort=relevance`) → F4A title-hash crosspost dedup (keep highest-score on collision) → per-post Markdown → index into persistent `reddit_posts` RAG collection → `rag-cli search_hybrid` smoke → report. Hardcoded to Tupel 1 of `process-docs/discovery/eyeball_test_suite.md` (query: `claude code workflow tips`, gold post `1oivjvm`).
 
 **Reads:** `QUERY`, `SUBS`, `LIMIT`, `COLLECTION`, `GOLD_POST_ID` module-level constants; Reddit `/r/<sub>/search.json` API via `requests`; `workflow.py` stdout for chunk count; `rag-cli search_hybrid` stdout for search results.
 **Writes:** Per-post MDs to `/tmp/reddit_posts_probe_<unix_ts>/` (NOT committed); same MDs copied to `$RAG_ROOT/data/documents/reddit_posts/` (NOT committed, collection is persistent and re-purged each run); report MD to `md/04_<YYYY-MM-DD>_<query-slug>.md` (IS committed).

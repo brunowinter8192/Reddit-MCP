@@ -37,7 +37,7 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 - Algorithmic content filtering kills more USEFUL than it catches GARBAGE — dead end for production
 - Title-hash dedup (F4A) works as intended for obvious crossposts, highest-score instance is kept
 
-**Manual eyeball classification (`dev/discovery/eyeball_classification_report.md`):** 57 USEFUL / 43 PARTIAL / 100 GARBAGE across 200 posts. Garbage pattern split: ~40% topic-dependent (semantic), ~40% structurally detectable, ~5% crosspost duplicates.
+**Manual eyeball classification (the eyeball classification report):** 57 USEFUL / 43 PARTIAL / 100 GARBAGE across 200 posts. Garbage pattern split: ~40% topic-dependent (semantic), ~40% structurally detectable, ~5% crosspost duplicates.
 
 **Probe 5 (`dev/discovery/05_probe_content_search.py`):** dedup ratio per post_id = 1.00 across 4 subs × 7 queries. Indicates post_id dedup finds no duplicates — but probe 9 F4A shows title-hash dedup does find crossposts (same title, different post_ids across subs).
 
@@ -85,6 +85,6 @@ Per-sub log: `keyword_level=N, posts_found=M, unique_so_far=K`. Per-post logs in
 - `dev/retrieval/05_fetch_inspect.py` + report — comment call-pattern + volume + structure probe
 - `dev/discovery/08_layer4_top5_per_sub.py` + reports — Layer-4 validation
 - `dev/discovery/09_garbage_filter_probe.py` + reports — negative-result structural filtering
-- `dev/discovery/eyeball_test_suite.md` — 10 four-layer tuples with gold posts
-- `dev/discovery/eyeball_classification_report.md` — manual classification of 200 posts
+- the eyeball test suite — 10 four-layer tuples with gold posts
+- the eyeball classification report — manual classification of 200 posts
 - Reddit_reference collection: `Endpoints.md` — `/comments/{article}` and `/api/morechildren` API semantics (max 100 children/call, serial-only)

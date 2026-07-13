@@ -10,7 +10,7 @@ import requests
 HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
-# Mirrors dev/discovery/eyeball_test_suite.md
+# Mirrors process-docs/discovery/eyeball_test_suite.md
 TUPLES = [
     {"id": 1,  "query": "claude code workflow tips",       "gold_post_id": "1oivjvm", "gold_sub": "ClaudeAI"},
     {"id": 2,  "query": "best claude code skills",          "gold_post_id": "1s51b5u", "gold_sub": "claude"},

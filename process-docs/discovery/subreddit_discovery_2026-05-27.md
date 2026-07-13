@@ -241,7 +241,7 @@ L3 was validated in Probes 1–4. L4 is the actual bottleneck — and Reddit's s
 
 Three in-place iterations on the same script `dev/discovery/07_pool_dump_for_eyeball.py`:
 
-1. **v1** — pool dump for 7 discovery test queries × 3-4 subs (from `picked_subs.md`). Sort=relevance, top-100 per sub. Output: 1 MD per query with metadata table + top-score list. **Problem**: body only a 300-char preview, score-DESC sort lost Reddit's per-sub relevance rank.
+1. **v1** — pool dump for 7 discovery test queries × 3-4 subs (from the manually-picked subs list). Sort=relevance, top-100 per sub. Output: 1 MD per query with metadata table + top-score list. **Problem**: body only a 300-char preview, score-DESC sort lost Reddit's per-sub relevance rank.
 2. **v2** — body filter: posts with empty selftext are dropped (embedding not possible). Per-sub contribution table gets an extra column `With body`. Drop rates: claude 20%, fastapi 3%, machine learning 20% — confirms that programmer subs are more text-heavy than meme-heavy subs.
 3. **v3** — per-post block output with full selftext (Reddit API delivers it in full, validated in Probe 3 `dev/retrieval/`). Filter metadata slim: score / comments / upvote_ratio / age / sub.
 4. **v4** — marker scheme `[gh: N]` for GitHub URLs in selftext, `[media: image|video|link|self+attached]` for attached media. Visibility for filter decisions, NOT auto-filter. Rationale: posts with a GH link + sparse selftext (e.g. tool releases with a demo video) are gold and must not die from a no-body filter; and self-posts with an attached image (e.g. the "Iran Thinking" screenshot posts where selftext is just "vibes shifted") should remain explicitly recognizable.
@@ -250,7 +250,7 @@ Iterations were not versioned — same file `07_…py`, new runs overwrite the 7
 
 ## Probe 8 — Layer-4 Validation Findings
 
-Eyeball test suite `dev/discovery/eyeball_test_suite.md` formulates: 10 tuples from bottom-up eyeballing of the claude.md pool, each with L1/L2/L3/L4 + gold post. Probe 8 (`08_layer4_top5_per_sub.py`) runs per tuple L4 against the 4 discovered subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with sort=relevance, limit=5 → 40 API calls, 10 MD reports.
+The eyeball test suite formulates: 10 tuples from bottom-up eyeballing of the claude.md pool, each with L1/L2/L3/L4 + gold post. Probe 8 (`08_layer4_top5_per_sub.py`) runs per tuple L4 against the 4 discovered subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with sort=relevance, limit=5 → 40 API calls, 10 MD reports.
 
 **Surprisingly strong result: 9/10 tuples HIT, 8 of them at rank 1 in the primary sub.**
 
@@ -273,7 +273,7 @@ Eyeball test suite `dev/discovery/eyeball_test_suite.md` formulates: 10 tuples f
 
 ## Eyeball Classification — Pool Quality (Probe 8 Output)
 
-Manual classification of the 200 posts (10 tuples × 20) against L1/L2 in `dev/discovery/eyeball_classification_report.md`. Labels USEFUL / PARTIAL / GARBAGE. Result:
+Manual classification of the 200 posts (10 tuples × 20) against L1/L2, recorded in the eyeball classification report. Labels USEFUL / PARTIAL / GARBAGE. Result:
 
 - **57 USEFUL (28.5%)** — substantial content, would be indexed
 - **43 PARTIAL (21.5%)** — tangentially relevant, indexing possible as recall boost but not core
@@ -344,4 +344,4 @@ Rationale: Probe 8 shows Reddit's per-sub relevance is strong enough for well-fo
 
 Crosspost-dedup logic design is **next-session scope**. Open question: title-hash only, or content-hash (for same-content/different-title)? Probe 5 had a dedup ratio of 1.00 per post_id across the sub lists — title-hash would make this number more realistic.
 
-Reference: `dev/discovery/08_layer4_top5_per_sub.py` + `dev/discovery/eyeball_test_suite.md` + `dev/discovery/eyeball_classification_report.md` + `dev/discovery/09_garbage_filter_probe.py` (negative-result reference).
+Reference: `dev/discovery/08_layer4_top5_per_sub.py` + the eyeball test suite + the eyeball classification report + `dev/discovery/09_garbage_filter_probe.py` (negative-result reference).
