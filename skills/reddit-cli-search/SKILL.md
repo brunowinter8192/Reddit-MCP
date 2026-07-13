@@ -1,6 +1,6 @@
 ---
 name: reddit-cli-search
-description: "Reddit community research via the drilldown pipe (search_subreddits → index_subreddits → rag-cli search_hybrid). Use when the user asks to find Reddit communities for a topic ('finde subreddits zu X'), index and search Reddit posts and comments ('was sagt reddit zu Y', 'index reddit posts über Z'), or retrieve indexed community knowledge. Do NOT use for: posting to Reddit, reading individual posts by ID, or user profile lookups."
+description: ""
 allowed-tools: Bash
 ---
 
