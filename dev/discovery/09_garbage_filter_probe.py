@@ -23,7 +23,7 @@ TUPEL_QUERIES = {
     10: "claude code design judgment",
 }
 
-# Labels from eyeball_classification_report.md (U=USEFUL, P=PARTIAL, G=GARBAGE; ⭐=gold-post)
+# Labels from process-docs/discovery/eyeball_classification_report.md (U=USEFUL, P=PARTIAL, G=GARBAGE; ⭐=gold-post)
 GROUND_TRUTH = {
     1: {
         "ClaudeAI":   ["U\u2605", "U",  "U",  "U",  "U"],

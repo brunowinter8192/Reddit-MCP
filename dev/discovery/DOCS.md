@@ -88,7 +88,7 @@ Writes report to `md/04_<YYYY-MM-DD>_initial.md`.
 
 ### 05_probe_content_search.py
 
-Final pipeline-validation probe — runs content-search inside manually-picked subs from `picked_subs.md` (hardcoded), dedup posts by `id`, reports per-query yield and top-10 by score. Closes the discovery → content loop empirically. 25 calls total (one per picked sub across 7 queries). Uses `/r/<sub>/search.json` with `restrict_sr=true`.
+Final pipeline-validation probe — runs content-search inside manually-picked subs from `process-docs/discovery/picked_subs.md` (hardcoded), dedup posts by `id`, reports per-query yield and top-10 by score. Closes the discovery → content loop empirically. 25 calls total (one per picked sub across 7 queries). Uses `/r/<sub>/search.json` with `restrict_sr=true`.
 
 Usage (from worktree root):
 
@@ -112,7 +112,7 @@ Writes report to `md/06_<YYYY-MM-DD>_initial.md`.
 
 ### 07_pool_dump_for_eyeball.py
 
-Full post-pool dump for all 7 queries across the manually-picked subs from `picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, as per-post blocks: sub, score, comments, upvote_ratio, age_days, permalink, full selftext (no truncation). Filters out posts with no body (link/image posts) — only text posts with non-empty selftext are included. Exposes `[gh: N]` and `[media: ...]` markers per post for filter-relevance: `[gh: N]` counts unique GitHub URLs in selftext; `[media: ...]` identifies attached images/video/links (image, video, self+attached, link:domain). Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
+Full post-pool dump for all 7 queries across the manually-picked subs from `process-docs/discovery/picked_subs.md`. Generates one MD per query (7 total) containing every post in the pool sorted by score desc, as per-post blocks: sub, score, comments, upvote_ratio, age_days, permalink, full selftext (no truncation). Filters out posts with no body (link/image posts) — only text posts with non-empty selftext are included. Exposes `[gh: N]` and `[media: ...]` markers per post for filter-relevance: `[gh: N]` counts unique GitHub URLs in selftext; `[media: ...]` identifies attached images/video/links (image, video, self+attached, link:domain). Enables human eyeball-selection of the 10 most relevant posts per query, from which a reduction heuristic (score-threshold, combined-metric, per-sub-quota) will be derived. 25 calls total (V1 baseline params, identical to Probe 5). Dedup by post ID within each query.
 
 Usage (from worktree root):
 
@@ -124,7 +124,7 @@ Writes 7 reports to `md/07_<query_slug>_<YYYY-MM-DD>.md`. Slugs: `claude`, `fast
 
 ### 08_layer4_top5_per_sub.py
 
-Layer-4 validation probe against `eyeball_test_suite.md`. For each of 10 test tuples, fetches the Reddit relevance top-5 in each of the 4 claude-Subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with `limit=5, sort=relevance`. Gold-post is marked ⭐ when it appears in the top-5. Outputs one MD per tuple (10 total) with all 4 subs × 5 posts, plus `[gh: N]` / `[media: ...]` markers inherited from Probe 7. 40 calls total (10 tuples × 4 subs). Answers: "Does the L4 query surface the gold post at top-5 in the expected sub?"
+Layer-4 validation probe against `process-docs/discovery/eyeball_test_suite.md`. For each of 10 test tuples, fetches the Reddit relevance top-5 in each of the 4 claude-Subs (r/ClaudeAI, r/ClaudeCode, r/Anthropic, r/claude) with `limit=5, sort=relevance`. Gold-post is marked ⭐ when it appears in the top-5. Outputs one MD per tuple (10 total) with all 4 subs × 5 posts, plus `[gh: N]` / `[media: ...]` markers inherited from Probe 7. 40 calls total (10 tuples × 4 subs). Answers: "Does the L4 query surface the gold post at top-5 in the expected sub?"
 
 Usage (from worktree root):
 
@@ -136,7 +136,7 @@ Writes 10 reports to `md/08_tupel_<N>_<slug>_<YYYY-MM-DD>.md`.
 
 ### 09_garbage_filter_probe.py
 
-Topic-independent structural garbage filter pipeline applied to the 200 posts from Probe 8. No API calls — parses the 10 existing MDs. Applies 8 filters in tier-order (F1A: no-body marker; F2A: upvote_ratio < 0.70; F2B: score < 5 AND comments < 5; F3A-F3D: title regex patterns; F4A: title-hash crosspost dedup within tupel). First-fires rule: each post is labeled by the first matching filter. Measures True-Positives (garbage correctly dropped) and False-Positives (USEFUL/PARTIAL falsely dropped) against the 200-post ground-truth from `eyeball_classification_report.md`.
+Topic-independent structural garbage filter pipeline applied to the 200 posts from Probe 8. No API calls — parses the 10 existing MDs. Applies 8 filters in tier-order (F1A: no-body marker; F2A: upvote_ratio < 0.70; F2B: score < 5 AND comments < 5; F3A-F3D: title regex patterns; F4A: title-hash crosspost dedup within tupel). First-fires rule: each post is labeled by the first matching filter. Measures True-Positives (garbage correctly dropped) and False-Positives (USEFUL/PARTIAL falsely dropped) against the 200-post ground-truth from `process-docs/discovery/eyeball_classification_report.md`.
 
 Usage (from worktree root):
 
