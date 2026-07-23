@@ -11,7 +11,7 @@ allowed-tools: Bash
 ```bash
 reddit-cli search_subreddits "topic"                    # 1. discover communities
 reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + comments
-rag-cli search_hybrid "query" reddit-cli-posts              # 3. retrieve
+rag-cli search "query" reddit-cli-posts              # 3. retrieve
 ```
 
 Run steps 1 → 2 → 3 in order. **Step 1 (`search_subreddits`) is MANDATORY — never skip it, not even when you think you already know the subreddits.** Always discover live first, then pick 3-5 from the actual returned results.
@@ -60,15 +60,15 @@ Fetches the 50 most relevant posts for the query within one subreddit and indexe
 | subreddit | str | yes | One subreddit name without r/ prefix |
 | --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
 
-## Retrieve — rag-cli search_hybrid
+## Retrieve — rag-cli search
 
 After indexing completes:
 
 ```bash
-rag-cli search_hybrid "claude code workflow tips" reddit-cli-posts
+rag-cli search "claude code workflow tips" reddit-cli-posts
 ```
 
-Runs hybrid vector + keyword search over all indexed posts and comments. Use the same or closely related terms as the indexing query.
+Runs dense vector search + cross-encoder reranking over all indexed posts and comments. Use the same or closely related terms as the indexing query.
 
 ## Querying
 
