@@ -21,7 +21,7 @@ PICKS = [
     ("tshirts socks",    ["streetwear", "malefashionadvice", "femalefashionadvice", "fashion"]),
 ]
 
-REPORT_DIR  = Path(__file__).parent / "md"
+REPORT_DIR  = Path(__file__).parent / "raw"
 TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)  # 25
 
 GH_PATTERN  = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)

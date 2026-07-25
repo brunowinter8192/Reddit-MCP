@@ -265,7 +265,7 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
                   "get_user_posts", "get_user_comments", "get_post_comments"]
     lines = [f"# API Payload Probe — {now}", "",
              "## Run Configuration", "",
-             f"- Probe-Skript: `dev/retrieval/01_payload_limits.py`",
+             f"- Probe script: `dev/retrieval/01_payload_limits.py`",
              f"- Run-Date: {now}",
              f"- Queries ({len(QUERIES)}): {', '.join(repr(q) for q in QUERIES)}",
              f"- Subreddits ({len(SUBREDDITS)}): {', '.join(SUBREDDITS)}",

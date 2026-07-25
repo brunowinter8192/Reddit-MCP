@@ -69,7 +69,7 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 **Purpose:** Full post-pool dump per query for human eyeball selection: every text post (non-empty selftext) sorted by score, full selftext, `[gh: N]` GitHub-URL and `[media: ...]` attachment markers (25 calls).
 **Reads:** `/r/<sub>/search.json` via `requests`; picked subs hardcoded.
-**Writes:** 7 report MDs to `md/07_<query_slug>_<date>.md`.
+**Writes:** 7 raw corpus dumps to `raw/07_<query_slug>_<date>.md`.
 **Called by:** run manually (dev entry point).
 **Calls out:** `requests`.
 
@@ -97,3 +97,4 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ## Gotchas
 - Probes 01-08 hit the public `www.reddit.com` JSON endpoints, which are now IP-blocked (403) — re-running them requires porting to `oauth.reddit.com` + Bearer headers first.
+- `raw/` holds probe 07's raw post-pool dumps (data, not analysis); `md/` holds every other probe's analysis reports — kept apart per the report-vs-data split.

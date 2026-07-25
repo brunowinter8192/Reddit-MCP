@@ -2,7 +2,7 @@
 
 ## Run Configuration
 
-- Probe-Skript: `dev/retrieval/02_search_dedup.py`
+- Probe script: `dev/retrieval/02_search_dedup.py`
 - Run-Date: 2026-05-26 21:04
 - Queries (7): 'claude', 'fastapi', 'context window', '/btw', 'machine learning', 'rust async tokio', 'tshirts socks'
 - Sort modes (5): relevance, hot, top, new, comments

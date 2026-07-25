@@ -198,7 +198,7 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
     lines: list[str] = [
         f"# search_posts Cross-Mode Dedup Probe — {now}", "",
         "## Run Configuration", "",
-        f"- Probe-Skript: `dev/retrieval/02_search_dedup.py`",
+        f"- Probe script: `dev/retrieval/02_search_dedup.py`",
         f"- Run-Date: {now}",
         f"- Queries ({len(QUERIES)}): {', '.join(repr(q) for q in QUERIES)}",
         f"- Sort modes ({len(SORT_MODES)}): {', '.join(SORT_MODES)}",
