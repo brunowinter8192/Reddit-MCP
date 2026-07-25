@@ -25,7 +25,7 @@ reddit-cli search_subreddits "rust programming" --sort-by activity
 
 Returns subreddit names, subscriber counts, and descriptions. Pick 3-5 communities most relevant to the research question and pass them to `index_subreddits`.
 
-**Noisy or no relevant hits → query again with different terms.** The global search is noisy; a reformulated query surfaces different subs. Repeat until you have relevant communities before moving on.
+**Noisy or no relevant hits → query again with different terms.** Repeat until you have relevant communities before moving on.
 
 | arg | type | default | description |
 |---|---|---|---|
