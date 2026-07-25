@@ -22,7 +22,5 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 **Called by:** `~/.local/bin/reddit-cli` wrapper.
 **Calls out:** `src.reddit.search_subreddits`, `src.reddit.index_subreddits` (workflow functions).
 
-## Documentation Tree
-
-- [src/DOCS.md](src/DOCS.md) — `src/` package hub → reddit domain
-- `process-docs/retrieval/crosspost_research.md` — crosspost dedup research (rationale for client-side title-hash dedup in `dedup_f4a()`, `index_subreddits.py`)
+## Gotchas
+- Logging is configured in `cli.py` `main()` only — importing workflow modules outside the CLI produces no log sink.

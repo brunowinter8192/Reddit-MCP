@@ -1,47 +1,24 @@
 # dev/auth/
 
-## Problem
+## Role
+Probes for launching Chrome without focus steal while still minting the `token_v2` cookie. Validated `--headless=new` + stealth UA (now production in `src/reddit/browser.py`); the `open -gj` pre-launch wiring was probed and discarded. Backs `process-docs/auth/`.
 
-Chrome launched via pydoll's default `subprocess.Popen` activates on macOS (steals focus, visible window). The project requires a headed Chrome session (headless blocked by Reddit — no JS → no `token_v2` cookie). Goal: launch Chrome in the background (no focus steal, no visible window) while still rendering so the token mints.
+## Modules
 
-Production status quo: `browser.py` uses `Chrome(build_options())` + `await _browser.start()`, which pops a foreground Chrome window.
+### bg_launch.py (133 LOC)
 
-## Investigation
+**Purpose:** Superseded Wiring-B probe — pre-launch Chrome via `open -gj` + off-screen position, poll CDP readiness, attach pydoll via `_setup_ws_address()` + `new_tab()`, mint `token_v2`. Discarded: token minted but Chrome self-activated in the foreground.
+**Reads:** CDP `/json/version` on the debug port; Reddit via the attached tab; session dir `~/.reddit-cli/session/`.
+**Writes:** prints probe result to stdout.
+**Called by:** run manually (dev entry point).
+**Calls out:** `pydoll`; stdlib `subprocess`, `asyncio`.
 
-### Code Analysis
+---
 
-| File | Finding |
-|---|---|
-| `src/reddit/browser.py:69` | `_browser = Chrome(build_options()); _tab = await _browser.start()` — default Popen launch, no background handling |
-| `pydoll/browser/managers/browser_process_manager.py:18` | `process_creator` param exists but not propagated through `Chrome.__init__` |
-| `pydoll/browser/chromium/base.py:105` | `self._browser_process_manager = BrowserProcessManager()` — hardcoded, no injection point |
-| `pydoll/browser/chromium/base.py:137` | `Browser.connect(ws_address)` — attach to already-running browser, no process management |
-| `pydoll/browser/options.py:95` | `add_argument()` — off-screen position injected here |
+### headless_new.py (100 LOC)
 
-### Hypotheses
-
-| Hypothesis | Status | Evidence |
-|---|---|---|
-| Wiring A: inject `process_creator` into pydoll | Excluded | `Chrome.__init__` hardcodes `BrowserProcessManager()`, no injection path without monkey-patch; `open` exit breaks Popen tracking |
-| Wiring B: `open -gj` + `_setup_ws_address()` + `new_tab()` | Excluded — focus steal | Token minted but user confirmed Chrome windows appeared in foreground; macOS Chrome self-activates regardless of LaunchServices flags |
-| `--headless=new` + stealth flags | **Confirmed** | Token minted (length=1306, JWT), no window (headless), clean shutdown, standard pydoll `start()` flow |
-
-## Scripts
-
-### `bg_launch.py`
-
-Wiring B probe (superseded): launch Chrome via `open -g -j` + off-screen position, poll CDP, attach via `_setup_ws_address()` + `new_tab()`, 5s observation window. Token minted but focus steal observed — approach discarded. Console-only, no report file.
-
-```bash
-/path/to/.venv/bin/python dev/auth/bg_launch.py
-```
-
-### `headless_new.py`
-
-**Current solution probe:** `--headless=new` + stealth flags + session reuse. Standard pydoll `Chrome(options)` + `start()` flow — no extra plumbing. Confirms token_v2 minted in new headless mode. Console-only, no report file.
-
-```bash
-/path/to/.venv/bin/python dev/auth/headless_new.py
-```
-
-Expected output: `✓ token_v2 obtained — length=1306, prefix=eyJhbGciOiJS...` + `RESULT: SUCCESS`.
+**Purpose:** Validated-solution probe — `--headless=new` + `--disable-blink-features=AutomationControlled` + stealth UA + session reuse, standard pydoll `Chrome(options)` + `start()` flow. Confirms `token_v2` mints in new headless mode (no window, full Blink+V8).
+**Reads:** Reddit via the pydoll tab; session dir `~/.reddit-cli/session/`.
+**Writes:** prints `token_v2` length/prefix + `RESULT: SUCCESS|FAILURE` to stdout.
+**Called by:** run manually (dev entry point).
+**Calls out:** `pydoll`; stdlib `asyncio`.

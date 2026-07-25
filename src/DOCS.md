@@ -1,11 +1,14 @@
 # src/
 
-Package root for the Reddit CLI domain. Contains the `reddit` domain package and the top-level package marker.
+## Role
+Package root for the Reddit CLI domain. Holds only the package marker; all logic lives in `src/reddit/` (see `src/reddit/DOCS.md`). No reason to touch this level.
 
-## Documentation Tree
+## Public Interface
+`__init__.py` is empty — package marker only. Entry path: `cli.py` imports `src.reddit.<module>` directly.
 
-- [reddit/DOCS.md](reddit/DOCS.md) — Reddit API: search_subreddits + index_subreddits, OAuth token cache, headless Chrome session
+## Modules
 
-## __init__.py
+### __init__.py (0 LOC)
 
-**Purpose:** Package marker making `src/` importable as a Python package. Empty file — no logic.
+**Purpose:** Package marker making `src/` importable. Empty — no logic.
+**Called by:** Python import machinery (`cli.py` imports `src.reddit.*`).
