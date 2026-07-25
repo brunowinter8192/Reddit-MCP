@@ -32,9 +32,6 @@ from src.reddit.<module> import <name>_workflow
 **Called by:** `client.py`
 **Calls out:** `pydoll`
 
-**Gotcha — headless mode requires `--headless=new`, NOT `options.headless = True`:**
-`options.headless = True` adds old `--headless` (no-JS shell) — Reddit detects it and never sets `token_v2`. `--headless=new` (Chrome ≥112) runs the full Blink+V8 engine: real JS, real cookies, no window. UA override (`STEALTH_UA`) is also required — `--headless=new` sends `HeadlessChrome` in UA string without it, which Reddit uses as secondary detection. When `REDDIT_HEADED` is set neither flag is added (manual login setup only).
-
 ---
 
 ### client.py (91 LOC)
@@ -54,9 +51,6 @@ from src.reddit.<module> import <name>_workflow
 **Writes:** nothing (returns data to caller).
 **Called by:** `index_subreddits.py`
 **Calls out:** `requests`
-
-**Gotchas:**
-- `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
 
 ---
 
@@ -98,19 +92,14 @@ from src.reddit.<module> import <name>_workflow
 **Called by:** `cli.py`
 **Calls out:** `requests`
 
-**Gotchas:**
-- `s.get('subscribers') or 0` — Reddit returns `null` for private/quarantine/u_-subs; `or 0` handles key-present-but-None case that `.get(key, default)` misses.
-
 ---
 
-## API Endpoints
+## State
+- `~/.reddit-cli/token_cache.json` — owned by `client.py` (`get_read_token()`/`get_read_headers()`); read by both workflows on every call, rewritten on cache miss/expiry.
+- `~/.reddit-cli/session/` — owned by `browser.py`; pydoll Chrome profile dir, persists Reddit login across mints.
+- `RAG/data/documents/reddit-cli-posts/` — owned by `index_subreddits.py` (dedup reads via `read_existing_state()`, writes via `write_new_posts()`); external to this package once written (consumed by `rag-cli`).
 
-### OAuth (Bearer via `https://oauth.reddit.com`, cached token from `client.py`)
-
-| CLI Command | HTTP Method | Endpoint | Module |
-|---|---|---|---|
-| search_subreddits | GET | `/subreddits/search` | search_subreddits.py |
-| index_subreddits | GET | `/r/{sub}/search` (per sub, limit=5) | fetch_posts.py |
-| index_subreddits | GET | `/r/{sub}/comments/{id}` (per post) | fetch_posts.py |
-| deep | GET | `/r/{sub}/search` (1 sub, limit=50) | fetch_posts.py |
-| deep | GET | `/r/{sub}/comments/{id}` (per post) | fetch_posts.py |
+## Gotchas
+- **browser.py** — headless mode requires `--headless=new`, NOT `options.headless = True`. `options.headless = True` adds old `--headless` (no-JS shell) — Reddit detects it and never sets `token_v2`. `--headless=new` (Chrome ≥112) runs the full Blink+V8 engine: real JS, real cookies, no window. UA override (`STEALTH_UA`) is also required — `--headless=new` sends `HeadlessChrome` in UA string without it, which Reddit uses as secondary detection. When `REDDIT_HEADED` is set neither flag is added (manual login setup only).
+- **fetch_posts.py** — `_fetch` closure in `fetch_all_subs()` uses `_sub=sub` default-arg to capture per-iteration sub value (avoids late-binding closure bug).
+- **search_subreddits.py** — `s.get('subscribers') or 0`: Reddit returns `null` for private/quarantine/u_-subs; `or 0` handles key-present-but-None case that `.get(key, default)` misses.
