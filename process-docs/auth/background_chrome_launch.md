@@ -1,4 +1,4 @@
-# Background Chrome Launch — Investigation
+# Background Chrome Launch — Investigation (2026-06-02)
 
 ## Approach Chosen
 

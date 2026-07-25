@@ -2,7 +2,7 @@
 
 ## Context
 
-After completing the `index_subreddits` production migration (Reddit-6l2, same session), comments indexing is the next pipeline step. Rather than evaluating empirically, after the first probe run a pragmatic decision was made: implement a gut pick, iterate once real production data exists.
+After completing the `index_subreddits` production migration (same session), comments indexing is the next pipeline step. Rather than evaluating empirically, after the first probe run a pragmatic decision was made: implement a gut pick, iterate once real production data exists.
 
 ## Probe — `dev/retrieval/05_fetch_inspect.py`
 

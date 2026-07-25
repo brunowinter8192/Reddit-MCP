@@ -8,7 +8,7 @@ capture the genuine top-10-by-score comments, or can `more`-stubs hide a high-sc
 
 Probe: `dev/retrieval/06_single_call_topn_stability.py`
 Report: `dev/retrieval/md/06_2026-05-29_1q3t579.md`
-Auth: OAuth Bearer via headed Chrome (`token_v2` cookie — see `reddit_oauth_headed_auth/`).
+Auth: OAuth Bearer via headed Chrome (`token_v2` cookie — headed-auth investigation in the auth area).
 
 Three-step methodology:
 1. One call with `sort=top, limit=1000, raw_json=1` (depth omitted) → collect all `t1` comments

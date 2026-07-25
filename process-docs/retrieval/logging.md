@@ -1,4 +1,4 @@
-# Logging Activation — Decision Rationale
+# Logging Activation — Decision Rationale (2026-06-02)
 
 ## Prior State
 

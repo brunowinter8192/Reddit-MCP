@@ -1,4 +1,4 @@
-# Two-Endpoint Discovery — Target Design (not migrated)
+# Two-Endpoint Discovery — Target Design (not migrated as of 2026-07-01)
 
 Design worked out during the subreddit-discovery probes but NOT yet in production (as of writing, the production path was a single `/subreddits/search` call). This file preserves the target shape for a later migration decision.
 

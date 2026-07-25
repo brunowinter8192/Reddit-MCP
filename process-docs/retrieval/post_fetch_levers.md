@@ -1,6 +1,6 @@
 # Post-Fetch Levers vs RAG Indexing Cost (assessment 2026-06-12)
 
-Forward-looking investigation framing — deferred to a fresh session. Consolidates what is already known (OldThemes empirical findings + `reddit-cli-reference` endpoint docs) about how much MORE / better-aggregated Reddit data the tools could fetch, weighed against the RAG indexing-cost bottleneck that drove the current low fetch caps.
+Forward-looking investigation framing — deferred to a fresh session. Consolidates what was already known at assessment time (earlier empirical findings + `reddit-cli-reference` endpoint docs) about how much MORE / better-aggregated Reddit data the tools could fetch, weighed against the RAG indexing-cost bottleneck that drove the then-current low fetch caps.
 
 ## Production state at time of assessment (2026-06-12)
 

@@ -94,7 +94,7 @@ For a later session, not this one:
 
 ## What This Session Settled
 
-The OldThemes iteration on the eval suite is concluded. The direction stands. Implementation will be its own session (or several) — the dev/ probe pattern is likely the right entry point, src/ is touched only once the dev/ probe tool empirically shows it works.
+The earlier iteration on the eval suite is concluded. The direction stands. Implementation will be its own session (or several) — the dev/ probe pattern is likely the right entry point, src/ is touched only once the dev/ probe tool empirically shows it works.
 
 For the next eval session (whenever that is): first a dev/ probe implementation of the `ask` workflow (fan-out + aggregation), with a hardcoded subreddit set for a test domain (e.g. Claude/AI tools), against the example question `"What does /btw command do in Claude Code?"` from the first iteration. If the aggregation collects the original target post (`1tfjja8` with the identifying_quote about `/btw`), the architecture concept is validated. Then the RAG-indexing layer, then the larger eval suite with 10-20 curated queries.
 

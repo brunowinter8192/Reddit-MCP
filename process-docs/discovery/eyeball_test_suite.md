@@ -1,4 +1,4 @@
-# Eyeball Test Suite — 4-Layer Information-Need Tuples
+# Eyeball Test Suite — 4-Layer Information-Need Tuples (2026-05-27)
 
 ## Purpose
 
@@ -139,7 +139,7 @@ For each tuple: run the L4 query in the 4 discovered subs (`restrict_sr=true`, s
 
 - **HIT (Rank 1-10):** pipeline works for this information need without further filtering.
 - **HIT (Rank 11-100):** pipeline finds the post but the reduction heuristic must surface it.
-- **MISS:** Reddit's intra-sub search did not return the post. Possible causes: L4 query poorly formulated (test alternative wording), Reddit index gap (post exists but is not indexed), or API/UI tokenization discrepancy (see probe 6 OldThemes).
+- **MISS:** Reddit's intra-sub search did not return the post. Possible causes: L4 query poorly formulated (test alternative wording), Reddit index gap (post exists but is not indexed), or API/UI tokenization discrepancy (probe 6 investigated this).
 
 The validation-probe script (comes as the next dev/ iteration) reports per tuple the rank or MISS, plus the top-10 posts found instead of the gold post (for L4 refinement).
 

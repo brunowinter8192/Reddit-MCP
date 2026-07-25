@@ -1,4 +1,4 @@
-# Keyword Cap + Fallback — Decision Rationale
+# Keyword Cap + Fallback — Decision Rationale (2026-06-02)
 
 ## Pattern Origin
 

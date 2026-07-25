@@ -1,4 +1,4 @@
-# OAuth Read Migration + Lean-Down — Design Record
+# OAuth Read Migration + Lean-Down — Design Record (2026-06-02)
 
 ## Lean-Down Rationale
 
@@ -49,7 +49,7 @@ Params unchanged: `q`, `sort`, `limit`, `raw_json=1`. Pattern consistent with `i
 
 ### Rationale
 
-Currently `index_subreddits` mints a fresh token on every call via headed Chrome (`asyncio.run(_mint_token())`). After OAuth migration, `search_subreddits` also needs a token. Two OAuth consumers → Chrome window on every CLI call without a cache. Unacceptable UX.
+At design time (2026-06-02) `index_subreddits` minted a fresh token on every call via headed Chrome (`asyncio.run(_mint_token())`). After OAuth migration, `search_subreddits` also needs a token. Two OAuth consumers → Chrome window on every CLI call without a cache. Unacceptable UX.
 
 ### gh-search findings (Opus-run)
 

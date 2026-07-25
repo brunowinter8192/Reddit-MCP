@@ -1,4 +1,4 @@
-# Picked Subreddits per Query (Manual Caller-Simulation)
+# Picked Subreddits per Query (Manual Caller-Simulation, 2026-05-27)
 
 Manually picked from probe 3 native-order top-10 plus probe 1 union for queries where probe 3's Oberbegriff was suboptimal (claude, fastapi — picked literal-query-named subs from probe 1 data instead).
 

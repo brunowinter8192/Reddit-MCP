@@ -1,4 +1,4 @@
-# Eyeball Classification Report — Pool-Reduction-Baseline
+# Eyeball Classification Report — Pool-Reduction-Baseline (2026-05-27)
 
 ## Task
 
@@ -199,7 +199,7 @@ From the 100 GARBAGE posts: ~5 clear recurring patterns. If a filter covers thes
 | Memes & jokes (image-only posts) | ~15% | Marker `[media: image]` + very short body (< 100 chars) — or `is_self=False` + title as single sentence |
 | Tangent topics (different tools, unrelated workflows) | ~20% | Hard to capture with a pattern — semantic reranking (embedding-based) would be the robust lever here |
 | Pure announcements (release notes, model launches without analysis) | ~10% | Title startswith `Introducing` OR title contains version pattern (`v\d+\.\d+`, `\d+\.\d+ released`, `dropped`) + score-heavy body |
-| Duplicates / crossposts of gold posts | ~5% | Title-hash dedup across the 4 subs (was also one of our open questions from Bead Reddit-e3r) |
+| Duplicates / crossposts of gold posts | ~5% | Title-hash dedup across the 4 subs (also one of the earlier open questions on crosspost verification) |
 
 ## What the Data Says About the Pipeline
 
@@ -209,7 +209,7 @@ From the 100 GARBAGE posts: ~5 clear recurring patterns. If a filter covers thes
 
 **MISS tuple (T9) shows: L4 word choice is the central lever.** If L4 does not appear in the title/body of the gold post, Reddit does not find it. Implication for production: user L4 should be LLM-preprocessed into 2-3 wording variants, all run, union is the pool.
 
-**Cross-sub duplicates are real.** T8 had 2 crossposts of the gold post in r/claude (different post_ids, same title). Confirms the open question from Bead Reddit-e3r ("crosspost verification"). Filter via title-hash would help.
+**Cross-sub duplicates are real.** T8 had 2 crossposts of the gold post in r/claude (different post_ids, same title). Confirms the earlier open question on crosspost verification. Filter via title-hash would help.
 
 ## Recommendation for the Next Iteration
 

@@ -1,4 +1,4 @@
-# Browser Cleanup Leak — Investigation
+# Browser Cleanup Leak — Investigation (2026-06-19)
 
 ## Problem
 
