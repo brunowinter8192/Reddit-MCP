@@ -36,15 +36,17 @@ Returns subreddit names, subscriber counts, and descriptions. Pick 3-5 communiti
 
 ```bash
 reddit-cli index_subreddits "claude code workflow" ClaudeAI ClaudeCode python
+reddit-cli index_subreddits "claude api pricing" ClaudeAI --sort-by hot
 ```
 
-Fetches the most relevant posts from each subreddit plus their top comments, writes them to the `reddit-cli-posts` collection.
+Fetches posts from each subreddit plus their top comments, writes them to the `reddit-cli-posts` collection.
 
 | arg | type | required | description |
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
 | subreddits | list | yes | One or more subreddit names without r/ prefix |
 | --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
+| --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
 
 ## deep — single-subreddit deep-dive
 
@@ -52,13 +54,20 @@ Fetches the most relevant posts from each subreddit plus their top comments, wri
 reddit-cli deep "rate limiting strategies" learnpython
 ```
 
-Fetches the 50 most relevant posts for the query within one subreddit and indexes them into `reddit-cli-posts`. Same pipeline as `index_subreddits` (dedup, comments, RAG index).
+Fetches the 50 most relevant/hot posts for the query within one subreddit and indexes them into `reddit-cli-posts`. Same pipeline as `index_subreddits` (dedup, comments, RAG index, `--sort-by`).
 
 | arg | type | required | description |
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
 | subreddit | str | yes | One subreddit name without r/ prefix |
 | --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
+| --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
+
+### Choosing `--sort-by`
+
+- **`relevance` (default)** — topics with a stable factual base, where a 3-year-old answer is still correct (language/library semantics, conceptual how-tos, established practices). Highest topical precision: `relevance` finds the tightest keyword matches regardless of age.
+- **`hot`** — fast-moving topics where recency IS the quality criterion: consumer electronics, model versions, pricing, tooling. `relevance` ranks a perfect-topic-match from years ago above a report from weeks ago; `hot` weights recency-plus-engagement natively and surfaces the current state instead. The two modes return largely DIFFERENT posts, not a reshuffle of the same set.
+- **Caveat — low-traffic subreddits:** with too little engagement to weight on, `hot` degenerates toward pure chronology — thematically unrelated recent posts rise to the top alongside the on-topic ones. Costs precision. In high-traffic subs the effect is strong and clean, with no such noise. Prefer `relevance` in a low-traffic sub unless recency clearly matters more than precision for that query.
 
 ## Retrieve — rag-cli search
 

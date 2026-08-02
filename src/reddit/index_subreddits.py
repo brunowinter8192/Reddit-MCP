@@ -23,17 +23,17 @@ RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 # ORCHESTRATOR
 
 # Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
-def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False, limit: int = 5) -> str:
+def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False, limit: int = 5, sort_by: str = "relevance") -> str:
     if not query.split()[:3]:
         return "Empty query — provide 1-3 keywords."
-    logging.info(f"index_subreddits: query={query}, subreddits={subreddits}")
+    logging.info(f"index_subreddits: query={query}, subreddits={subreddits}, sort_by={sort_by}")
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
 
     t_index_start = time.time()
 
     headers = get_read_headers()
 
-    raw_posts = fetch_all_subs(query, subreddits, headers, limit)
+    raw_posts = fetch_all_subs(query, subreddits, headers, limit, sort_by)
     existing_post_ids, existing_title_hashes = read_existing_state()
     filtered, id_drops, hash_drops = filter_against_existing(
         raw_posts, existing_post_ids, existing_title_hashes
@@ -53,10 +53,11 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
                 f"Run details:\n"
                 f"- Query: {query}\n"
                 f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+                f"- Sort: {sort_by}\n"
                 f"- Duration: {index_duration}s"
             )
         total_mds, total_chunks = get_collection_stats()
-    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks)
+    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks, sort_by)
     return summary
 
 
@@ -141,6 +142,7 @@ def build_summary(
     new_chunks: int = 0,
     total_mds: int = 0,
     total_chunks: int = 0,
+    sort_by: str = "relevance",
 ) -> str:
     if skip_index:
         return (
@@ -153,6 +155,7 @@ def build_summary(
             f"Run details:\n"
             f"- Query: {query}\n"
             f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+            f"- Sort: {sort_by}\n"
             f"- Duration: {index_duration}s"
         )
     return (
@@ -165,6 +168,7 @@ def build_summary(
         f"Run details:\n"
         f"- Query: {query}\n"
         f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
+        f"- Sort: {sort_by}\n"
         f"- Indexing duration: {index_duration}s\n"
         f"- New chunks added this run: {new_chunks}"
     )
