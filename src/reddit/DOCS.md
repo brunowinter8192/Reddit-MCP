@@ -44,9 +44,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### fetch_posts.py (104 LOC)
+### fetch_posts.py (105 LOC)
 
-**Purpose:** OAuth network I/O for post and comment fetching. `fetch_all_subs(query, subreddits, headers, limit=LIMIT)` fans out across subreddits with `keyword_fallback()`; passes `limit` to `fetch_sub_posts()`. `fetch_sub_posts(sub, query, headers, limit=LIMIT)` hits `oauth.reddit.com/r/{sub}/search` with caller-controlled `limit` (default 5). `fetch_all_comments()` + `fetch_post_comments_md()` fetch and render comment trees per post. `collect_comments()` + `walk_comments()` extract the flat `t1` list from the raw API response. Both `except` blocks narrow to `requests.exceptions.RequestException` — structural bugs (e.g. `KeyError` on changed response shape) fly; transport/HTTP/JSON-decode failures degrade gracefully (logged + return empty).
+**Purpose:** OAuth network I/O for post and comment fetching. `fetch_all_subs(query, subreddits, headers, limit=LIMIT)` fans out across subreddits with `keyword_fallback()`; passes `limit` to `fetch_sub_posts()`. `fetch_sub_posts(sub, query, headers, limit=LIMIT)` hits `oauth.reddit.com/r/{sub}/search` with caller-controlled `limit` (default 5). `fetch_all_comments()` + `fetch_post_comments_md()` fetch and render comment trees per post. `collect_comments()` + `walk_comments()` extract the flat `t1` list (`id, parent_id, depth, score, author, body, created_utc`) from the raw API response. Both `except` blocks narrow to `requests.exceptions.RequestException` — structural bugs (e.g. `KeyError` on changed response shape) fly; transport/HTTP/JSON-decode failures degrade gracefully (logged + return empty).
 **Reads:** `oauth.reddit.com/r/{sub}/search` (1 call/sub, 1s sleep between subs); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep between posts).
 **Writes:** nothing (returns data to caller).
 **Called by:** `index_subreddits.py`
@@ -54,9 +54,9 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### index_subreddits.py (208 LOC)
+### index_subreddits.py (211 LOC)
 
-**Purpose:** Pipeline orchestrator + collection-side logic. `index_subreddits_workflow(query, subreddits, skip_index=False, limit=5)` coordinates: fetch (via `fetch_posts.py`, passing `limit`) → cross-batch dedup (`read_existing_state()` + `filter_against_existing()`) → intra-batch F4A (`dedup_f4a()`) → comment fetch (via `fetch_posts.py`) → write MDs (`write_new_posts()`, renders via `render_posts.py`) → optional RAG index (`run_index()` + `get_collection_stats()`). Used by both `index_subreddits` (limit=5, 1+ subs) and `deep` (limit=50, 1 sub) CLI subcommands. `build_summary()` is a pure string builder; `run_index()` + `get_collection_stats()` are called in the orchestrator's non-skip branch and passed as arguments. Empty query guard returns error before token acquisition. `run_index()` raises `RuntimeError` on non-zero exit from `rag-cli index`; the workflow catches it and returns a "INDEXING BLOCKED" summary string (staged posts + retry command) instead of calling `build_summary()` — the busy case ("busy"/"locked"/"in use" in stderr) is named distinctly from a general failure.
+**Purpose:** Pipeline orchestrator + collection-side logic. `index_subreddits_workflow(query, subreddits, skip_index=False, limit=5)` coordinates: fetch (via `fetch_posts.py`, passing `limit`) → cross-batch dedup (`read_existing_state()` + `filter_against_existing()`) → intra-batch F4A (`dedup_f4a()`) → comment fetch (via `fetch_posts.py`) → write MDs (`write_new_posts()`, renders via `render_posts.py`) → optional RAG index (`run_index()` + `get_collection_stats()`). Used by both `index_subreddits` (limit=5, 1+ subs) and `deep` (limit=50, 1 sub) CLI subcommands. `build_summary()` is a pure string builder; `run_index()` + `get_collection_stats()` are called in the orchestrator's non-skip branch and passed as arguments. Empty query guard returns error before token acquisition. `run_index()` raises `RuntimeError` on non-zero exit from `rag-cli index`; the workflow catches it and returns a "INDEXING BLOCKED" summary string (staged posts + retry command) instead of calling `build_summary()` — the busy case ("busy"/"locked"/"in use" in stderr) is named distinctly from a general failure. `write_new_posts()` names files `{sub}__{id}__{date}.md` when the post's `created_utc` is known, else falls back to the legacy `{sub}__{id}.md` (no date). `read_existing_state()` parses post_id as `stem.split("__")[1]` — works for both the 2-segment legacy form and the 3-segment dated form; must NOT be changed to `split("__", 1)` (that only strips the first `__`, leaving `id__date` as a bogus post_id on 3-segment files and defeating dedup).
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state via `read_existing_state()`).
 **Writes:** new `*.md` files to `RAG/data/documents/reddit-cli-posts/`; invokes `rag-cli index` subprocess (unless `--skip-index`); logs `md_bytes` per post and batch write count to `src/logs/reddit-cli.log`.
 **Called by:** `cli.py`
@@ -64,12 +64,12 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (79 LOC)
+### render_posts.py (93 LOC)
 
-**Purpose:** Pure MD rendering, no I/O. `_is_noise()` (module-level predicate, extracted from `render_comments_md()`) drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text. `render_comments_md()` filters the comment pool via `_is_noise()`, selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author` — score is used for selection but NOT rendered in the heading. `build_markdown()` assembles the final per-post MD: `# title` + optional selftext (also stripped) + comments block; no metadata lines.
+**Purpose:** Pure MD rendering, no I/O. `format_date(created_utc)` converts a unix timestamp to `YYYY-MM-DD` (UTC); falsy input (`None`/`0`/`""`) returns `""` — never renders the epoch date for missing/malformed timestamps. `_is_noise()` (module-level predicate, extracted from `render_comments_md()`) drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text. `render_comments_md()` filters the comment pool via `_is_noise()`, selects top-10 by score, then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author (YYYY-MM-DD)`, date suffix omitted when the comment carries no `created_utc` — score is used for selection but NOT rendered in the heading. `build_markdown()` assembles the final per-post MD: `# title` + `Posted: YYYY-MM-DD` (omitted if no `created_utc`) + optional selftext (also stripped) + comments block — 2026-05-28's metadata reduction stands for every other field, partially rolled back for the date only (2026-07 decision, time-sensitivity of Reddit content).
 **Reads:** nothing.
 **Writes:** nothing (returns strings).
-**Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`)
+**Called by:** `fetch_posts.py` (`render_comments_md`), `index_subreddits.py` (`build_markdown`, `format_date`)
 **Calls out:** `text_cleaning.py` (`strip_reddit_chrome_links`)
 
 ---

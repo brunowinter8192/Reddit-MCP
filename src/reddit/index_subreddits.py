@@ -11,8 +11,8 @@ from src.reddit.client import get_read_headers
 # From fetch_posts.py: network I/O — fan-out fetch and comment fetching
 from src.reddit.fetch_posts import fetch_all_comments, fetch_all_subs
 
-# From render_posts.py: pure MD rendering for posts
-from src.reddit.render_posts import build_markdown
+# From render_posts.py: pure MD rendering for posts + date formatting
+from src.reddit.render_posts import build_markdown, format_date
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/rag-cli")
 RAG_CLI     = Path.home() / ".local" / "bin" / "rag-cli"
@@ -62,15 +62,16 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
 
 # FUNCTIONS
 
-# Glob existing MDs; parse post_id from filename, title-hash from # heading; return two frozen sets
+# Glob existing MDs; parse post_id from filename (2-segment {sub}__{id} or 3-segment {sub}__{id}__{date}), title-hash from # heading; return two frozen sets
 def read_existing_state() -> tuple[set[str], set[int]]:
     post_ids:     set[str] = set()
     title_hashes: set[int] = set()
     title_re = re.compile(r"^# (.+)$", re.MULTILINE)
     for md_path in RAG_DOC_DIR.glob("*.md"):
         stem = md_path.stem
-        if "__" in stem:
-            post_ids.add(stem.split("__", 1)[1])
+        parts = stem.split("__")
+        if len(parts) >= 2:
+            post_ids.add(parts[1])
         text = md_path.read_text(encoding="utf-8")
         m_title = title_re.search(text)
         if m_title:
@@ -113,14 +114,16 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Write per-post MDs directly into RAG_DOC_DIR; log MD byte-size per post
+# Write per-post MDs directly into RAG_DOC_DIR; filename carries date when known ({sub}__{id}__{date}.md, else {sub}__{id}.md); log MD byte-size per post
 def write_new_posts(posts: list[dict]) -> None:
     for post in posts:
         sub  = post.get("subreddit", "unknown")
         pid  = post.get("id", "unknown")
         md   = build_markdown(post)
+        date = format_date(post.get("created_utc"))
+        filename = f"{sub}__{pid}__{date}.md" if date else f"{sub}__{pid}.md"
         logging.info(f"index_subreddits: r/{sub}/{pid}: md_bytes={len(md.encode('utf-8'))}")
-        (RAG_DOC_DIR / f"{sub}__{pid}.md").write_text(md, encoding="utf-8")
+        (RAG_DOC_DIR / filename).write_text(md, encoding="utf-8")
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 
