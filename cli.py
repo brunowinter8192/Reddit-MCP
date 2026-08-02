@@ -54,6 +54,10 @@ def build_parsers(sub):
     p.add_argument("subreddits", nargs='+', help="One or more subreddit names without r/ prefix")
     p.add_argument("--skip-index", dest="skip_index", action="store_true", default=False,
                    help="Write MDs but skip RAG indexing (inspect output before committing to index)")
+    p.add_argument("--sort-by", dest="sort_by",
+                   choices=["relevance", "hot"],
+                   default="relevance",
+                   help="Search sort mode: relevance (stable topics) or hot (fast-moving topics)")
 
     p = sub.add_parser("deep",
                        help="Single-subreddit deep-dive: 50 most relevant posts for a query.")
@@ -61,6 +65,10 @@ def build_parsers(sub):
     p.add_argument("subreddit", help="One subreddit name without r/ prefix")
     p.add_argument("--skip-index", dest="skip_index", action="store_true", default=False,
                    help="Write MDs but skip RAG indexing (inspect output before committing to index)")
+    p.add_argument("--sort-by", dest="sort_by",
+                   choices=["relevance", "hot"],
+                   default="relevance",
+                   help="Search sort mode: relevance (stable topics) or hot (fast-moving topics)")
 
 
 # Dispatch subcommands
@@ -68,9 +76,9 @@ def dispatch(args):
     if args.cmd == "search_subreddits":
         return search_subreddits_workflow(args.query, args.sort_by, args.limit)
     if args.cmd == "index_subreddits":
-        return index_subreddits_workflow(args.query, args.subreddits, skip_index=args.skip_index)
+        return index_subreddits_workflow(args.query, args.subreddits, skip_index=args.skip_index, sort_by=args.sort_by)
     if args.cmd == "deep":
-        return index_subreddits_workflow(args.query, [args.subreddit], skip_index=args.skip_index, limit=50)
+        return index_subreddits_workflow(args.query, [args.subreddit], skip_index=args.skip_index, limit=50, sort_by=args.sort_by)
 
 
 if __name__ == "__main__":
