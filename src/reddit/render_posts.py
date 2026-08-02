@@ -13,6 +13,13 @@ def format_date(created_utc) -> str:
     return datetime.datetime.fromtimestamp(created_utc, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
 
 
+# Format a Reddit score as "N points"; only a genuinely absent (None) score returns "" — 0 is a real score, not missing
+def format_score(score) -> str:
+    if score is None:
+        return ""
+    return f"{score} points"
+
+
 # Detect noise comments — AutoModerator, deleted/removed, bot boilerplate
 def _is_noise(c: dict) -> bool:
     if c["author"] == "AutoModerator":
@@ -35,12 +42,12 @@ def render_comments_md(comments: list[dict]) -> str:
     if not comments:
         return ""
 
-    top10 = sorted(comments, key=lambda c: c["score"], reverse=True)[:10]
+    top10 = sorted(comments, key=lambda c: c.get("score") or 0, reverse=True)[:10]
     top10_fullids = {f"t1_{c['id']}" for c in top10}
 
     depth0_picks = sorted(
         [c for c in top10 if c["depth"] == 0],
-        key=lambda c: c["score"], reverse=True,
+        key=lambda c: c.get("score") or 0, reverse=True,
     )
     children_of: dict[str, list[dict]] = {}
     orphans: list[dict] = []
@@ -58,13 +65,15 @@ def render_comments_md(comments: list[dict]) -> str:
         heading = "#" * (3 + min(level, 2))
         prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
         date = format_date(c.get("created_utc"))
-        date_suffix = f" ({date})" if date else ""
-        lines.append(f"{heading} {prefix}u/{c['author']}{date_suffix}")
+        score = format_score(c.get("score"))
+        meta_bits = [b for b in (date, score) if b]
+        meta_suffix = f" ({', '.join(meta_bits)})" if meta_bits else ""
+        lines.append(f"{heading} {prefix}u/{c['author']}{meta_suffix}")
         lines.append("")
         lines.append(strip_reddit_chrome_links(c["body"].strip()))
         lines.append("")
         fullid = f"t1_{c['id']}"
-        for child in sorted(children_of.get(fullid, []), key=lambda x: x["score"], reverse=True):
+        for child in sorted(children_of.get(fullid, []), key=lambda x: x.get("score") or 0, reverse=True):
             render_node(child, level + 1)
 
     for c in depth0_picks:
@@ -72,18 +81,21 @@ def render_comments_md(comments: list[dict]) -> str:
 
     if orphans:
         lines += ["---", "", "## Standalone replies (parent not in top 10)", ""]
-        for c in sorted(orphans, key=lambda x: x["score"], reverse=True):
+        for c in sorted(orphans, key=lambda x: x.get("score") or 0, reverse=True):
             render_node(c, c["depth"])
 
     return "\n".join(lines)
 
 
-# Render one post dict as Markdown — title + date + selftext + comments block (design-v3: metadata-reduced except date)
+# Render one post dict as Markdown — title + date/score + selftext + comments block (design-v3: metadata-reduced except date/score)
 def build_markdown(post: dict) -> str:
     lines = [f"# {post.get('title', '')}"]
     date = format_date(post.get("created_utc"))
-    if date:
-        lines += ["", f"Posted: {date}"]
+    score = format_score(post.get("score"))
+    meta_bits = [f"Posted: {date}" if date else "", score]
+    meta_bits = [b for b in meta_bits if b]
+    if meta_bits:
+        lines += ["", " · ".join(meta_bits)]
     selftext = str(post.get("selftext", "")).strip()
     if selftext:
         lines += ["", "---", "", strip_reddit_chrome_links(selftext)]
