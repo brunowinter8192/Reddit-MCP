@@ -1,8 +1,17 @@
 # INFRASTRUCTURE
+import datetime
+
 # From text_cleaning.py: strip reddit UI chrome links from markdown
 from src.reddit.text_cleaning import strip_reddit_chrome_links
 
 # FUNCTIONS
+
+# Format a unix timestamp as ISO 8601 UTC date; missing/null/zero returns ""
+def format_date(created_utc) -> str:
+    if not created_utc:
+        return ""
+    return datetime.datetime.fromtimestamp(created_utc, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
+
 
 # Detect noise comments — AutoModerator, deleted/removed, bot boilerplate
 def _is_noise(c: dict) -> bool:
@@ -48,7 +57,9 @@ def render_comments_md(comments: list[dict]) -> str:
     def render_node(c: dict, level: int) -> None:
         heading = "#" * (3 + min(level, 2))
         prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
-        lines.append(f"{heading} {prefix}u/{c['author']}")
+        date = format_date(c.get("created_utc"))
+        date_suffix = f" ({date})" if date else ""
+        lines.append(f"{heading} {prefix}u/{c['author']}{date_suffix}")
         lines.append("")
         lines.append(strip_reddit_chrome_links(c["body"].strip()))
         lines.append("")
@@ -67,9 +78,12 @@ def render_comments_md(comments: list[dict]) -> str:
     return "\n".join(lines)
 
 
-# Render one post dict as Markdown — title + selftext + comments block (design-v3: no metadata)
+# Render one post dict as Markdown — title + date + selftext + comments block (design-v3: metadata-reduced except date)
 def build_markdown(post: dict) -> str:
     lines = [f"# {post.get('title', '')}"]
+    date = format_date(post.get("created_utc"))
+    if date:
+        lines += ["", f"Posted: {date}"]
     selftext = str(post.get("selftext", "")).strip()
     if selftext:
         lines += ["", "---", "", strip_reddit_chrome_links(selftext)]

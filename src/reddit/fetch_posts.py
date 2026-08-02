@@ -83,7 +83,7 @@ def collect_comments(raw_data: list) -> list[dict]:
     return walk_comments(children)
 
 
-# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body)
+# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body, created_utc)
 def walk_comments(children: list) -> list[dict]:
     result = []
     for item in children:
@@ -91,12 +91,13 @@ def walk_comments(children: list) -> list[dict]:
             continue
         data = item.get("data", {})
         result.append({
-            "id":        data.get("id", ""),
-            "parent_id": data.get("parent_id", ""),
-            "depth":     data.get("depth", 0),
-            "score":     data.get("score", 0),
-            "author":    data.get("author", "[deleted]"),
-            "body":      data.get("body", ""),
+            "id":           data.get("id", ""),
+            "parent_id":    data.get("parent_id", ""),
+            "depth":        data.get("depth", 0),
+            "score":        data.get("score", 0),
+            "author":       data.get("author", "[deleted]"),
+            "body":         data.get("body", ""),
+            "created_utc":  data.get("created_utc"),
         })
         replies = data.get("replies")
         if replies and isinstance(replies, dict):
