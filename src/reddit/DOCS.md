@@ -20,7 +20,7 @@ from src.reddit.<module> import <name>_workflow
 `cli.py` → `index_subreddits_workflow(query, subs, limit=5, sort_by="relevance", …)` → `get_read_headers()` (client.py, cached token) → `fetch_all_subs(…, limit=5, sort_by)` with per-sub `keyword_fallback()` (fetch_posts.py) → dedup → `fetch_all_comments()` (fetch_posts.py) → `write_new_posts()` → `run_index()` → `str`
 
 **deep:**
-`cli.py` → `index_subreddits_workflow(query, [subreddit], limit=50, …)` → same pipeline as `index_subreddits` with `fetch_all_subs(…, limit=50)` → `str`
+`cli.py` → `index_subreddits_workflow(query, [subreddit], limit=50, sort_by="relevance", …)` → same pipeline as `index_subreddits` with `fetch_all_subs(…, limit=50, sort_by)` → `str`
 
 ## Modules
 
