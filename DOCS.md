@@ -14,9 +14,9 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 
 ## Modules
 
-### cli.py (77 LOC)
+### cli.py (85 LOC)
 
-**Purpose:** argparse dispatcher for the 3 subcommands; configures logging.
+**Purpose:** argparse dispatcher for the 3 subcommands; configures logging. `--sort-by` exists on all 3 subcommands but with DIFFERENT choice sets: `relevance|activity` on `search_subreddits` (community search), `relevance|hot` on `index_subreddits`/`deep` (post search) — independent subparser namespaces, no collision.
 **Reads:** CLI args.
 **Writes:** stdout (workflow return string); log sink `src/logs/reddit-cli.log`.
 **Called by:** `~/.local/bin/reddit-cli` wrapper.
