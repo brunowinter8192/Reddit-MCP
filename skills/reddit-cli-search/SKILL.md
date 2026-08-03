@@ -45,7 +45,6 @@ Fetches posts from each subreddit plus their top comments, writes them to the `r
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
 | subreddits | list | yes | One or more subreddit names without r/ prefix |
-| --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
 | --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
 
 ## deep — single-subreddit deep-dive
@@ -60,7 +59,6 @@ Fetches the 50 most relevant/hot posts for the query within one subreddit and in
 |---|---|---|---|
 | query | str | yes | Search terms — most important keyword first |
 | subreddit | str | yes | One subreddit name without r/ prefix |
-| --skip-index | flag | no | Write MDs but skip RAG indexing (for inspection) |
 | --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
 
 ### Choosing `--sort-by`
