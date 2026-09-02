@@ -14,6 +14,21 @@ from src.reddit.index_subreddits import index_subreddits_workflow
 # From search_subreddits.py: subreddit discovery workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
 
+HELP_TEXT = (
+    "This CLI has no help text. Invoke the skill reddit-cli-search via "
+    "the Skill tool and follow it exactly. Do not guess flags."
+)
+
+
+# Parser that redirects all help/usage/error output to the skill pointer
+class NoHelpParser(argparse.ArgumentParser):
+    def error(self, message):
+        self.exit(2, HELP_TEXT + "\n")
+
+    def print_help(self, file=None):
+        print(HELP_TEXT, file=file or sys.stderr)
+        self.exit(2)
+
 
 # ORCHESTRATOR
 
@@ -26,7 +41,7 @@ def main():
         format="%(asctime)s %(levelname)s %(message)s",
         handlers=[logging.FileHandler(log_dir / "reddit-cli.log")],
     )
-    parser = argparse.ArgumentParser(
+    parser = NoHelpParser(
         prog="cli.py",
         description="Reddit CLI — search_subreddits + index_subreddits (drilldown pipe)."
     )
