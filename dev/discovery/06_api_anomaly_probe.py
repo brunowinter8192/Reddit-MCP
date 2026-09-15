@@ -157,17 +157,9 @@ def parse_posts(body: dict) -> list[dict]:
     return posts
 
 
-# Write full markdown report to path
-def write_report(anomaly_results: list[dict], control_result: dict,
-                 run_ts: datetime, path: Path) -> None:
+# Section 1 — Summary table
+def build_summary_table_lines(anomaly_results: list[dict], control_result: dict) -> list[str]:
     L: list[str] = [
-        "# API Anomaly Variant Matrix — Probe 6",
-        f"Run: {run_ts.strftime('%Y-%m-%d %H:%M:%S')}",
-        f"Total API calls: {TOTAL_CALLS} (4 anomaly cases × 7 variants + 1 control)", "",
-    ]
-
-    # Section 1 — Summary table
-    L += [
         "## Summary Table",
         "",
         "Rows: anomaly cases. Columns: V1–V7 raw post count. Control (case 5) in separate row.",
@@ -183,9 +175,12 @@ def write_report(anomaly_results: list[dict], control_result: dict,
     L.append(f"| 5 (ctrl) | r/{ctrl['sub']} | `{ctrl['query']}` (V1 only) | "
              f"{ctrl['raw_count']} | — | — | — | — | — | — |")
     L.append("")
+    return L
 
-    # Section 2 — Per-case detail tables
-    L += ["## Per-Case Detail", ""]
+
+# Section 2 — Per-case detail tables
+def build_per_case_detail_lines(anomaly_results: list[dict], control_result: dict) -> list[str]:
+    L: list[str] = ["## Per-Case Detail", ""]
     for case in anomaly_results:
         L += [
             f"### Case {case['id']}: r/{case['sub']} × `{case['query']}`",
@@ -203,6 +198,7 @@ def write_report(anomaly_results: list[dict], control_result: dict,
         L.append("")
 
     # Control case detail
+    ctrl = control_result
     L += [
         f"### Case 5 (control): r/{ctrl['sub']} × `{ctrl['query']}` — V1 only",
         "",
@@ -213,6 +209,20 @@ def write_report(anomaly_results: list[dict], control_result: dict,
     top3_str = top3_str.replace("|", "\\|")
     L.append(f"| V1 | {ctrl['http_status']} | {ctrl['raw_count']} | {top3_str} |")
     L.append("")
+    return L
+
+
+# Write full markdown report to path
+def write_report(anomaly_results: list[dict], control_result: dict,
+                 run_ts: datetime, path: Path) -> None:
+    L: list[str] = [
+        "# API Anomaly Variant Matrix — Probe 6",
+        f"Run: {run_ts.strftime('%Y-%m-%d %H:%M:%S')}",
+        f"Total API calls: {TOTAL_CALLS} (4 anomaly cases × 7 variants + 1 control)", "",
+    ]
+
+    L += build_summary_table_lines(anomaly_results, control_result)
+    L += build_per_case_detail_lines(anomaly_results, control_result)
 
     # Section 3 — Conclusion
     L += ["## Conclusion", ""]
@@ -221,120 +231,145 @@ def write_report(anomaly_results: list[dict], control_result: dict,
     path.write_text("\n".join(L))
 
 
-# Derive cause conclusion from variant results; return list of markdown lines
-def build_conclusion(anomaly_results: list[dict]) -> list[str]:
-    lines: list[str] = []
-
-    # Separate transient (V1 recovers) from persistent (V1 still 0)
+# Separate transient (V1 recovers) from persistent (V1 still 0)
+def classify_cases(anomaly_results: list[dict]) -> tuple[list[dict], list[dict]]:
     transient: list[dict] = []
     persistent: list[dict] = []
     for case in anomaly_results:
         v1_count = next(r["raw_count"] for r in case["variants"] if r["variant"] == "V1")
         (transient if v1_count > 0 else persistent).append(case)
+    return transient, persistent
 
-    lines += ["### Case Classification", ""]
 
-    if transient:
-        labels = ", ".join(
-            f"Case {c['id']} (`r/{c['sub']}` × `{c['query']}`)" for c in transient
-        )
-        lines += [
-            f"**Transient anomalies (V1 baseline now returns >0):** {labels}",
-            "",
-            "These cases were not reproducible with the same Probe-5 baseline params.",
-            "The Probe-5 0-results were Reddit search-index state or time-of-day variation.",
-            "No specific param or UA is implicated — no production fix needed for these cases.",
-            "",
-        ]
+def build_transient_lines(transient: list[dict]) -> list[str]:
+    if not transient:
+        return []
+    labels = ", ".join(
+        f"Case {c['id']} (`r/{c['sub']}` × `{c['query']}`)" for c in transient
+    )
+    return [
+        f"**Transient anomalies (V1 baseline now returns >0):** {labels}",
+        "",
+        "These cases were not reproducible with the same Probe-5 baseline params.",
+        "The Probe-5 0-results were Reddit search-index state or time-of-day variation.",
+        "No specific param or UA is implicated — no production fix needed for these cases.",
+        "",
+    ]
 
-    if persistent:
-        lines += ["**Persistent anomalies (V1 still returns 0):**", ""]
-        for case in persistent:
-            vm = {r["variant"]: r for r in case["variants"]}
-            v2 = vm["V2"]["raw_count"]
-            v3 = vm["V3"]["raw_count"]
-            v5 = vm["V5"]["raw_count"]
-            v6 = vm["V6"]["raw_count"]
-            lines.append(f"**Case {case['id']}: `r/{case['sub']}` × `{case['query']}`**")
-            lines.append("")
-            if v2 == 0 and v3 > 0:
-                lines += [
-                    f"- `restrict_sr=true` is the cause: V2 (drop `type=link`, keep `restrict_sr`) → {v2}; "
-                    f"V3 (drop `restrict_sr`) → {v3}.",
-                    f"- UA is not the cause: V6 (browser UA + full params) → {v6}.",
-                    f"- Query mutation V5 (`{vm['V5']['query']}`) also recovers {v5} posts within "
-                    f"`restrict_sr=true` scope — genuine sub-scoped fix.",
-                    "- **Caveat:** V3/V4/V7 'recovery' drops `restrict_sr` → Reddit-wide search. "
-                    "Not a valid production fix.",
-                ]
-            elif v2 > 0 and v3 == 0:
-                lines.append(f"- `type=link` is the cause: V2 → {v2}; V3 → {v3}.")
-            elif v5 > 0:
-                lines.append(f"- Query form causes the issue: V5 mutation (`{vm['V5']['query']}`) "
-                             f"recovers {v5} posts; param-drop variants still fail.")
-            elif v6 > 0:
-                lines.append(f"- Browser UA is the cause: V6 → {v6}.")
-            else:
-                lines.append("- No single-param change resolves the issue — see next-steps below.")
-            lines.append("")
 
-    if not persistent and not transient:
-        lines += [
-            "**No variant recovered posts for any anomaly case.**",
-            "",
-            "Candidates for next investigation:",
-            "- GraphQL / shreddit API (different indexing path)",
-            "- OAuth-authenticated calls (logged-in user vs. anonymous)",
-            "- Subreddit mod-controlled search opt-out",
-            "",
-        ]
-        return lines
+def build_persistent_classification_lines(persistent: list[dict]) -> list[str]:
+    if not persistent:
+        return []
+    lines: list[str] = ["**Persistent anomalies (V1 still returns 0):**", ""]
+    for case in persistent:
+        vm = {r["variant"]: r for r in case["variants"]}
+        v2 = vm["V2"]["raw_count"]
+        v3 = vm["V3"]["raw_count"]
+        v5 = vm["V5"]["raw_count"]
+        v6 = vm["V6"]["raw_count"]
+        lines.append(f"**Case {case['id']}: `r/{case['sub']}` × `{case['query']}`**")
+        lines.append("")
+        if v2 == 0 and v3 > 0:
+            lines += [
+                f"- `restrict_sr=true` is the cause: V2 (drop `type=link`, keep `restrict_sr`) → {v2}; "
+                f"V3 (drop `restrict_sr`) → {v3}.",
+                f"- UA is not the cause: V6 (browser UA + full params) → {v6}.",
+                f"- Query mutation V5 (`{vm['V5']['query']}`) also recovers {v5} posts within "
+                f"`restrict_sr=true` scope — genuine sub-scoped fix.",
+                "- **Caveat:** V3/V4/V7 'recovery' drops `restrict_sr` → Reddit-wide search. "
+                "Not a valid production fix.",
+            ]
+        elif v2 > 0 and v3 == 0:
+            lines.append(f"- `type=link` is the cause: V2 → {v2}; V3 → {v3}.")
+        elif v5 > 0:
+            lines.append(f"- Query form causes the issue: V5 mutation (`{vm['V5']['query']}`) "
+                         f"recovers {v5} posts; param-drop variants still fail.")
+        elif v6 > 0:
+            lines.append(f"- Browser UA is the cause: V6 → {v6}.")
+        else:
+            lines.append("- No single-param change resolves the issue — see next-steps below.")
+        lines.append("")
+    return lines
 
-    lines += ["### Conclusion Statement", ""]
 
+def build_no_recovery_lines() -> list[str]:
+    return [
+        "**No variant recovered posts for any anomaly case.**",
+        "",
+        "Candidates for next investigation:",
+        "- GraphQL / shreddit API (different indexing path)",
+        "- OAuth-authenticated calls (logged-in user vs. anonymous)",
+        "- Subreddit mod-controlled search opt-out",
+        "",
+    ]
+
+
+def build_conclusion_statement_lines(persistent: list[dict]) -> list[str]:
+    lines: list[str] = []
     if not persistent:
         lines.append(
             "All 4 anomaly cases were transient — no persistent API anomaly confirmed. "
             "Probe-5 0-results were Reddit index state variation. No production change required."
         )
-    else:
-        for case in persistent:
-            vm = {r["variant"]: r for r in case["variants"]}
-            v2 = vm["V2"]["raw_count"]
-            v3 = vm["V3"]["raw_count"]
-            v5 = vm["V5"]["raw_count"]
-            v6 = vm["V6"]["raw_count"]
-            v5_sample = vm["V5"]["top3_titles"][0][:80] if vm["V5"]["top3_titles"] else ""
-            if v2 == 0 and v3 > 0:
-                lines += [
-                    f"`restrict_sr=true` combined with multi-word query `{case['query']}` causes 0 results "
-                    f"in `r/{case['sub']}`. Evidence: V2 (drop `type=link`, keep `restrict_sr`) → {v2}; "
-                    f"V3 (drop `restrict_sr`) → {v3}; V6 (browser UA + full params) → {v6}. "
-                    "`type=link` and UA are not causal.",
-                    "",
-                    f"Production fix: **query normalization** — if `restrict_sr=true` + multi-word query "
-                    f"returns 0, retry with dominant single term. V5 confirms: single-term "
-                    f"`{vm['V5']['query']}` returns {v5} posts "
-                    + (f"(sample: \"{v5_sample}\")." if v5_sample else "."),
-                    "",
-                    "Do NOT drop `restrict_sr` as fallback — it converts the call to Reddit-wide search, "
-                    "defeating sub-scoped content retrieval.",
-                ]
-            else:
-                lines.append(f"Case {case['id']}: cause not isolatable by single-param drop — "
-                             "see classification section above.")
+        return lines
 
-    # Unresolved persistent cases (no variant worked at all)
+    for case in persistent:
+        vm = {r["variant"]: r for r in case["variants"]}
+        v2 = vm["V2"]["raw_count"]
+        v3 = vm["V3"]["raw_count"]
+        v5 = vm["V5"]["raw_count"]
+        v6 = vm["V6"]["raw_count"]
+        v5_sample = vm["V5"]["top3_titles"][0][:80] if vm["V5"]["top3_titles"] else ""
+        if v2 == 0 and v3 > 0:
+            lines += [
+                f"`restrict_sr=true` combined with multi-word query `{case['query']}` causes 0 results "
+                f"in `r/{case['sub']}`. Evidence: V2 (drop `type=link`, keep `restrict_sr`) → {v2}; "
+                f"V3 (drop `restrict_sr`) → {v3}; V6 (browser UA + full params) → {v6}. "
+                "`type=link` and UA are not causal.",
+                "",
+                f"Production fix: **query normalization** — if `restrict_sr=true` + multi-word query "
+                f"returns 0, retry with dominant single term. V5 confirms: single-term "
+                f"`{vm['V5']['query']}` returns {v5} posts "
+                + (f"(sample: \"{v5_sample}\")." if v5_sample else "."),
+                "",
+                "Do NOT drop `restrict_sr` as fallback — it converts the call to Reddit-wide search, "
+                "defeating sub-scoped content retrieval.",
+            ]
+        else:
+            lines.append(f"Case {case['id']}: cause not isolatable by single-param drop — "
+                         "see classification section above.")
+    return lines
+
+
+# Unresolved persistent cases (no variant worked at all)
+def build_unresolved_lines(persistent: list[dict]) -> list[str]:
     no_recovery = [c for c in persistent if all(r["raw_count"] == 0 for r in c["variants"])]
-    if no_recovery:
-        case_labels = ", ".join(f"Case {c['id']} (r/{c['sub']})" for c in no_recovery)
-        lines += [
-            "",
-            f"**No recovery for:** {case_labels}. Next investigation steps:",
-            "- GraphQL / shreddit API (different search index)",
-            "- OAuth-authenticated calls (logged-in user context)",
-            "- Subreddit search-settings inspection (mod-controlled opt-out)",
-        ]
+    if not no_recovery:
+        return []
+    case_labels = ", ".join(f"Case {c['id']} (r/{c['sub']})" for c in no_recovery)
+    return [
+        "",
+        f"**No recovery for:** {case_labels}. Next investigation steps:",
+        "- GraphQL / shreddit API (different search index)",
+        "- OAuth-authenticated calls (logged-in user context)",
+        "- Subreddit search-settings inspection (mod-controlled opt-out)",
+    ]
+
+
+# Derive cause conclusion from variant results; return list of markdown lines
+def build_conclusion(anomaly_results: list[dict]) -> list[str]:
+    transient, persistent = classify_cases(anomaly_results)
+
+    lines: list[str] = ["### Case Classification", ""]
+    lines += build_transient_lines(transient)
+    lines += build_persistent_classification_lines(persistent)
+
+    if not persistent and not transient:
+        return lines + build_no_recovery_lines()
+
+    lines += ["### Conclusion Statement", ""]
+    lines += build_conclusion_statement_lines(persistent)
+    lines += build_unresolved_lines(persistent)
 
     lines.append("")
     return lines

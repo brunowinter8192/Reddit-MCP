@@ -264,33 +264,15 @@ def parse_search_results(output: str) -> list[dict]:
     return results
 
 
-# Build and write the probe report (timings table, dedup stats, chunk count, search results, gold check)
-def stage5_report(
-    posts: list[dict],
-    fetch_stats: dict,
-    idx_stats: dict,
-    results: list[dict],
-    timings: dict[str, float],
-    path: Path,
-) -> None:
-    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+# Parse "{sub}__{post_id}.md" document name into (sub, post_id)
+def doc_to_ids(doc: str) -> tuple[str, str]:
+    stem  = doc.replace(".md", "")
+    parts = stem.split("__", 1)
+    return (parts[0], parts[1]) if len(parts) == 2 else ("?", stem)
 
-    gold_post = next((p for p in posts if p.get("id") == GOLD_POST_ID), None)
-    gold_in_mds = gold_post is not None
-    gold_line = (
-        f"YES — r/{gold_post['subreddit']} / `{GOLD_POST_ID}`"
-        if gold_in_mds
-        else f"NO — `{GOLD_POST_ID}` not in fetched set"
-    )
 
-    post_lookup = {p["id"]: p for p in posts}
-
-    def doc_to_ids(doc: str) -> tuple[str, str]:
-        stem  = doc.replace(".md", "")
-        parts = stem.split("__", 1)
-        return (parts[0], parts[1]) if len(parts) == 2 else ("?", stem)
-
-    lines: list[str] = [
+def build_config_and_stats_lines(fetch_stats: dict, idx_stats: dict, timings: dict, gold_line: str, now: str) -> list[str]:
+    return [
         f"# 02-Probe — Index 5-per-Sub Run ({now})", "",
         "## Run Configuration", "",
         f"- Query: `{QUERY}`",
@@ -324,12 +306,19 @@ def stage5_report(
         "|---|---|---|---|",
     ]
 
+
+def build_search_results_lines(results: list[dict], post_lookup: dict) -> list[str]:
+    lines: list[str] = []
     for r in results:
         sub, pid = doc_to_ids(r["document"])
         post      = post_lookup.get(pid, {})
         title     = (post.get("title") or "?")[:70]
         lines.append(f"| {r['rank']} | {r['score']:.6f} | {r['document']} | {title} |")
+    return lines
 
+
+def build_observations_lines(results: list[dict]) -> list[str]:
+    lines: list[str] = []
     if results:
         scores    = [r["score"] for r in results]
         gold_hits = [r for r in results if GOLD_POST_ID in r["document"]]
@@ -345,6 +334,34 @@ def stage5_report(
             f"- {distinct} distinct document(s) in top-{len(results)} "
             f"({'high diversity' if distinct >= 6 else 'low diversity — few posts dominate chunks'})"
         )
+    return lines
+
+
+# Build and write the probe report (timings table, dedup stats, chunk count, search results, gold check)
+def stage5_report(
+    posts: list[dict],
+    fetch_stats: dict,
+    idx_stats: dict,
+    results: list[dict],
+    timings: dict[str, float],
+    path: Path,
+) -> None:
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+
+    gold_post = next((p for p in posts if p.get("id") == GOLD_POST_ID), None)
+    gold_in_mds = gold_post is not None
+    gold_line = (
+        f"YES — r/{gold_post['subreddit']} / `{GOLD_POST_ID}`"
+        if gold_in_mds
+        else f"NO — `{GOLD_POST_ID}` not in fetched set"
+    )
+
+    post_lookup = {p["id"]: p for p in posts}
+
+    lines: list[str] = []
+    lines += build_config_and_stats_lines(fetch_stats, idx_stats, timings, gold_line, now)
+    lines += build_search_results_lines(results, post_lookup)
+    lines += build_observations_lines(results)
 
     path.write_text("\n".join(lines), encoding="utf-8")
     print(f"  Gold-post `{GOLD_POST_ID}` in fetched set: {gold_in_mds}", flush=True)

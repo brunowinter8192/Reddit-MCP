@@ -33,16 +33,16 @@ def _is_noise(c: dict) -> bool:
     return False
 
 
-# Render top-10-by-score comments as tree-grouped MD block (design-v3)
-def render_comments_md(comments: list[dict]) -> str:
-    if not comments:
-        return ""
+# Filter noise then select top-10-by-score from the remaining comment pool
+def _select_top10(comments: list[dict]) -> list[dict]:
+    filtered = [c for c in comments if not _is_noise(c)]
+    if not filtered:
+        return []
+    return sorted(filtered, key=lambda c: c.get("score") or 0, reverse=True)[:10]
 
-    comments = [c for c in comments if not _is_noise(c)]
-    if not comments:
-        return ""
 
-    top10 = sorted(comments, key=lambda c: c.get("score") or 0, reverse=True)[:10]
+# Split top10 into depth-0 picks, parent->children map, and orphans (picked parent not in top10)
+def _group_comments(top10: list[dict]) -> tuple[list[dict], dict[str, list[dict]], list[dict]]:
     top10_fullids = {f"t1_{c['id']}" for c in top10}
 
     depth0_picks = sorted(
@@ -58,31 +58,46 @@ def render_comments_md(comments: list[dict]) -> str:
             children_of.setdefault(c["parent_id"], []).append(c)
         else:
             orphans.append(c)
+    return depth0_picks, children_of, orphans
+
+
+# Recursively append one comment + its picked children to lines (heading level + prefix by depth)
+def _render_node(c: dict, level: int, children_of: dict[str, list[dict]], lines: list[str]) -> None:
+    heading = "#" * (3 + min(level, 2))
+    prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
+    date = format_date(c.get("created_utc"))
+    score = format_score(c.get("score"))
+    meta_bits = [b for b in (date, score) if b]
+    meta_suffix = f" ({', '.join(meta_bits)})" if meta_bits else ""
+    lines.append(f"{heading} {prefix}u/{c['author']}{meta_suffix}")
+    lines.append("")
+    lines.append(strip_reddit_chrome_links(c["body"].strip()))
+    lines.append("")
+    fullid = f"t1_{c['id']}"
+    for child in sorted(children_of.get(fullid, []), key=lambda x: x.get("score") or 0, reverse=True):
+        _render_node(child, level + 1, children_of, lines)
+
+
+# Render top-10-by-score comments as tree-grouped MD block (design-v3)
+def render_comments_md(comments: list[dict]) -> str:
+    if not comments:
+        return ""
+
+    top10 = _select_top10(comments)
+    if not top10:
+        return ""
+
+    depth0_picks, children_of, orphans = _group_comments(top10)
 
     lines: list[str] = ["## Top Comments (10 score-sorted, tree-grouped)", ""]
 
-    def render_node(c: dict, level: int) -> None:
-        heading = "#" * (3 + min(level, 2))
-        prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
-        date = format_date(c.get("created_utc"))
-        score = format_score(c.get("score"))
-        meta_bits = [b for b in (date, score) if b]
-        meta_suffix = f" ({', '.join(meta_bits)})" if meta_bits else ""
-        lines.append(f"{heading} {prefix}u/{c['author']}{meta_suffix}")
-        lines.append("")
-        lines.append(strip_reddit_chrome_links(c["body"].strip()))
-        lines.append("")
-        fullid = f"t1_{c['id']}"
-        for child in sorted(children_of.get(fullid, []), key=lambda x: x.get("score") or 0, reverse=True):
-            render_node(child, level + 1)
-
     for c in depth0_picks:
-        render_node(c, 0)
+        _render_node(c, 0, children_of, lines)
 
     if orphans:
         lines += ["---", "", "## Standalone replies (parent not in top 10)", ""]
         for c in sorted(orphans, key=lambda x: x.get("score") or 0, reverse=True):
-            render_node(c, c["depth"])
+            _render_node(c, c["depth"], children_of, lines)
 
     return "\n".join(lines)
 

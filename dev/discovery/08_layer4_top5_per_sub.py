@@ -152,20 +152,14 @@ def derive_media_marker(post: dict) -> str | None:
     return f"[media: link: {domain}]" if domain else "[media: link]"
 
 
-# Write one MD report for a single tuple (all 4 subs, top-5 each, gold marked)
-def write_tuple_report(tr: dict, run_ts: datetime) -> None:
-    tupel    = tr["tuple"]
-    date_str = run_ts.strftime("%Y-%m-%d")
-    path     = REPORT_DIR / f"08_tupel_{tupel['id']}_{query_slug(tupel['query'])}_{date_str}.md"
-
+def build_tuple_header_lines(tupel: dict, gold_found: dict | None) -> list[str]:
     gold_post_id = tupel["gold_post_id"]
     gold_sub     = tupel["gold_sub"]
-    gold_found   = tr["gold_found"]
     gold_url     = f"https://reddit.com/r/{gold_sub}/comments/{gold_post_id}/"
     gold_status  = (f"YES (rank {gold_found['rank']} in r/{gold_found['sub']})"
                     if gold_found else "NO")
 
-    L: list[str] = [
+    return [
         f'# Layer-4 Validation — Tupel {tupel["id"]}: "{tupel["query"]}"',
         "",
         f"Query: `{tupel['query']}`",
@@ -176,31 +170,48 @@ def write_tuple_report(tr: dict, run_ts: datetime) -> None:
         "",
     ]
 
+
+def build_post_rank_lines(post: dict, rank: int, gold_post_id: str) -> list[str]:
+    is_gold     = (post["post_id"] == gold_post_id)
+    rank_header = f"### Rank {rank}" + (" — ⭐ GOLD-POST" if is_gold else "")
+    link        = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
+    ratio       = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
+    gh_count    = count_github_urls(post["selftext"])
+    media_mrk   = derive_media_marker(post)
+    markers     = (([f"[gh: {gh_count}]"] if gh_count > 0 else [])
+                   + ([media_mrk] if media_mrk else []))
+    marker_str  = (" " + " ".join(markers)) if markers else ""
+    meta        = (f"**r/{post['subreddit']}** · score={post['score']} · "
+                   f"comments={post['num_comments']} · upvote_ratio={ratio} · "
+                   f"age={post['age_days']}d{marker_str}"
+                   + (f" · [permalink]({link})" if link else ""))
+    body        = post["selftext"] if post["selftext"] else "(no body — link/image post)"
+    return [rank_header, meta, "", f"**{post['title']}**", "", body, "", "---", ""]
+
+
+def build_sub_section_lines(sub: str, res: dict, gold_post_id: str) -> list[str]:
+    posts = res["posts"]
+    L: list[str] = [f"## r/{sub} (top 5 by Reddit relevance)", ""]
+
+    if not posts:
+        L += ["*(no results)*", ""]
+        return L
+
+    for rank, post in enumerate(posts, 1):
+        L += build_post_rank_lines(post, rank, gold_post_id)
+    return L
+
+
+# Write one MD report for a single tuple (all 4 subs, top-5 each, gold marked)
+def write_tuple_report(tr: dict, run_ts: datetime) -> None:
+    tupel    = tr["tuple"]
+    date_str = run_ts.strftime("%Y-%m-%d")
+    path     = REPORT_DIR / f"08_tupel_{tupel['id']}_{query_slug(tupel['query'])}_{date_str}.md"
+
+    L: list[str] = build_tuple_header_lines(tupel, tr["gold_found"])
+
     for sub in SUBS:
-        res   = tr["sub_results"][sub]
-        posts = res["posts"]
-        L += [f"## r/{sub} (top 5 by Reddit relevance)", ""]
-
-        if not posts:
-            L += ["*(no results)*", ""]
-            continue
-
-        for rank, post in enumerate(posts, 1):
-            is_gold     = (post["post_id"] == gold_post_id)
-            rank_header = f"### Rank {rank}" + (" — ⭐ GOLD-POST" if is_gold else "")
-            link        = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
-            ratio       = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
-            gh_count    = count_github_urls(post["selftext"])
-            media_mrk   = derive_media_marker(post)
-            markers     = (([f"[gh: {gh_count}]"] if gh_count > 0 else [])
-                           + ([media_mrk] if media_mrk else []))
-            marker_str  = (" " + " ".join(markers)) if markers else ""
-            meta        = (f"**r/{post['subreddit']}** · score={post['score']} · "
-                           f"comments={post['num_comments']} · upvote_ratio={ratio} · "
-                           f"age={post['age_days']}d{marker_str}"
-                           + (f" · [permalink]({link})" if link else ""))
-            body        = post["selftext"] if post["selftext"] else "(no body — link/image post)"
-            L += [rank_header, meta, "", f"**{post['title']}**", "", body, "", "---", ""]
+        L += build_sub_section_lines(sub, tr["sub_results"][sub], tupel["gold_post_id"])
 
     path.write_text("\n".join(L))
 

@@ -5,7 +5,7 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ## Modules
 
-### 01_probe_endpoint_compare.py (266 LOC)
+### 01_probe_endpoint_compare.py (311 LOC)
 
 **Purpose:** Compare three subreddit-discovery endpoints (`/subreddits/search`, `/api/search_reddit_names`, `/api/subreddit_autocomplete_v2`) across 7 test queries + term-splits (48 calls, 1s sleep). Bypasses `src/reddit/` formatters.
 **Reads:** Reddit public JSON endpoints via `requests`; module-level query constants.
@@ -55,7 +55,7 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ---
 
-### 06_api_anomaly_probe.py (344 LOC)
+### 06_api_anomaly_probe.py (379 LOC)
 
 **Purpose:** Variant-matrix probe isolating the probe-5 0-result anomalies: 4 anomaly cases × 7 param/UA variants + 1 control (29 calls). Result: 3 cases transient (index catch-up), 1 case a genuinely sparse sub corpus — no API bug.
 **Reads:** `/r/<sub>/search.json` via `requests`.
@@ -65,7 +65,7 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ---
 
-### 07_pool_dump_for_eyeball.py (256 LOC)
+### 07_pool_dump_for_eyeball.py (264 LOC)
 
 **Purpose:** Full post-pool dump per query for human eyeball selection: every text post (non-empty selftext) sorted by score, full selftext, `[gh: N]` GitHub-URL and `[media: ...]` attachment markers (25 calls).
 **Reads:** `/r/<sub>/search.json` via `requests`; picked subs hardcoded.
@@ -75,7 +75,7 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ---
 
-### 08_layer4_top5_per_sub.py (228 LOC)
+### 08_layer4_top5_per_sub.py (239 LOC)
 
 **Purpose:** L4 validation against `process-docs/discovery/eyeball_test_suite.md`: per tuple, Reddit relevance top-5 in each of the 4 claude subs, gold post marked ⭐ (40 calls). Result: 9/10 HIT, 8 at rank 1.
 **Reads:** `/r/<sub>/search.json` via `requests`.
@@ -85,12 +85,42 @@ Probe suite for subreddit discovery and intra-sub content search: endpoint compa
 
 ---
 
-### 09_garbage_filter_probe.py (443 LOC)
+### 09_garbage_filter_probe.py (28 LOC)
 
-**Purpose:** Structural garbage-filter pipeline over the 200 probe-8 posts (no API calls — parses the 10 probe-8 MDs): 8 filters, first-fires labeling, TP/FP measured against the eyeball classification ground truth. Negative result: 48% garbage recall at 68% useful recall — algorithmic content filtering rejected.
-**Reads:** `md/08_*.md` reports; ground truth from `process-docs/discovery/eyeball_classification_report.md`.
-**Writes:** report MD to `md/09_2026-05-27_initial.md`.
+**Purpose:** Entry point for the structural garbage-filter pipeline over the 200 probe-8 posts: parse, filter, report, print `[DONE]` summary.
+**Reads:** nothing directly — delegates to `garbage_filter_parse.py`.
+**Writes:** nothing directly — delegates to `garbage_filter_report.py`.
 **Called by:** run manually (dev entry point).
+**Calls out:** `garbage_filter_parse.py`, `garbage_filter_filters.py`, `garbage_filter_report.py`.
+
+---
+
+### garbage_filter_parse.py (167 LOC)
+
+**Purpose:** Parses the 10 probe-8 tupel MDs into 200 per-post dicts, attaching ground-truth labels from `process-docs/discovery/eyeball_classification_report.md`.
+**Reads:** `md/08_tupel_*.md` reports.
+**Writes:** nothing (returns dicts).
+**Called by:** `09_garbage_filter_probe.py`.
+**Calls out:** stdlib only.
+
+---
+
+### garbage_filter_filters.py (67 LOC)
+
+**Purpose:** Applies the 8-filter pipeline (F1A–F3D per-post, F4A per-tupel crosspost dedup) to the parsed post dicts, first-fires labeling.
+**Reads:** nothing (operates on passed-in post dicts).
+**Writes:** nothing (mutates `post['filter']` in place, returns list).
+**Called by:** `09_garbage_filter_probe.py`.
+**Calls out:** stdlib only.
+
+---
+
+### garbage_filter_report.py (222 LOC)
+
+**Purpose:** Builds the full markdown report (pipeline spec, aggregate results, per-tupel results, false positives/negatives) from the filtered posts. Negative result documented: 48% garbage recall at 68% useful recall — algorithmic content filtering rejected.
+**Reads:** nothing (operates on passed-in post dicts).
+**Writes:** nothing (returns report string; caller writes to `md/09_2026-05-27_initial.md`).
+**Called by:** `09_garbage_filter_probe.py`.
 **Calls out:** stdlib only.
 
 ---
