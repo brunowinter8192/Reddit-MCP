@@ -26,7 +26,6 @@ TOP_N = 20
 
 # ORCHESTRATOR
 
-# Run 7 calls, write report, print [DONE] summary
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -40,7 +39,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 7 calls in QUERIES_OBERBEGRIFF order; sleep 1s between; log each
 def run_all_calls() -> list[dict]:
     results = []
     total = len(QUERIES_OBERBEGRIFF)
@@ -59,7 +57,6 @@ def run_all_calls() -> list[dict]:
     return results
 
 
-# Call /subreddits/search for one oberbegriff; return result dict with sorted top-20
 def call_search(query_label: str, oberbegriff: str) -> dict:
     t0 = time.time()
     try:
@@ -94,7 +91,6 @@ def call_search(query_label: str, oberbegriff: str) -> dict:
         }
 
 
-# Parse response children into item dicts, sort by subscribers desc (None → 0)
 def parse_and_sort(body: dict) -> list[dict]:
     children = body.get("data", {}).get("children", [])
     items = []
@@ -104,7 +100,7 @@ def parse_and_sort(body: dict) -> list[dict]:
         preview = (desc[:DESC_PREVIEW] + "...") if len(desc) > DESC_PREVIEW else desc
         items.append({
             "display_name": d.get("display_name", ""),
-            "subscribers": d.get("subscribers"),   # may be None
+            "subscribers": d.get("subscribers"),
             "description": preview,
             "nsfw": d.get("over18", False),
         })
@@ -112,7 +108,6 @@ def parse_and_sort(body: dict) -> list[dict]:
     return items
 
 
-# Write full markdown report to path
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = [
         "# Subreddit Discovery — Oberbegriff Top-20 Probe",

@@ -21,14 +21,12 @@ OBSERVATION_SECS = 5
 
 # FUNCTIONS
 
-# Kill stale Chrome processes bound to CDP_PORT or our session dir
 def kill_stale_chrome():
     subprocess.run(["pkill", "-f", f"remote-debugging-port={CDP_PORT}"], capture_output=True)
     subprocess.run(["pkill", "-f", f"user-data-dir={SESSION_DIR}"], capture_output=True)
     time.sleep(1)
 
 
-# Launch Chrome via open -gj (background, no focus steal) with off-screen window position
 def launch_chrome_background():
     subprocess.Popen(
         [
@@ -48,7 +46,6 @@ def launch_chrome_background():
     logging.info(f"launch_chrome_background: open -gj dispatched, port={CDP_PORT}")
 
 
-# Poll CDP /json/version until Chrome is up; return WebSocket debugger URL
 def wait_for_cdp(port=CDP_PORT, timeout=25) -> str:
     url = f"http://127.0.0.1:{port}/json/version"
     logging.info(f"wait_for_cdp: polling {url}")
@@ -64,14 +61,12 @@ def wait_for_cdp(port=CDP_PORT, timeout=25) -> str:
     raise TimeoutError(f"Chrome CDP not up on port {port} after {timeout}s")
 
 
-# Build minimal ChromiumOptions (no headless, no binary launch — connect-only)
 def build_options() -> ChromiumOptions:
     options = ChromiumOptions()
     options.headless = False
     return options
 
 
-# Extract token_v2 cookie value from tab
 async def get_token_v2(tab) -> str:
     cookies = await tab.get_cookies()
     for cookie in cookies:
@@ -85,8 +80,6 @@ async def get_token_v2(tab) -> str:
 async def bg_launch_workflow(ws_url: str):
     logging.info("bg_launch_workflow: attaching to Chrome via CDP")
     browser = Chrome(build_options(), connection_port=CDP_PORT)
-    # browser.connect() does tabs[0] which fails when Chrome started with -j (no initial page).
-    # Use _setup_ws_address() directly, then create a fresh page tab via CDP.
     await browser._setup_ws_address(ws_url)
     logging.info("bg_launch_workflow: CDP connection established; opening Reddit tab")
     tab = await browser.new_tab(url=REDDIT_URL)

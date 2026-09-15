@@ -31,7 +31,6 @@ DESC_PREVIEW = 120
 
 # ORCHESTRATOR
 
-# Run all 48 calls, write report, print [DONE] summary
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -45,7 +44,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 48 API calls in QUERIES × ENDPOINTS order; sleep 1s between; log each
 def run_all_calls() -> list[dict]:
     results = []
     call_n = 0
@@ -66,7 +64,6 @@ def run_all_calls() -> list[dict]:
     return results
 
 
-# Call one endpoint for one search string; return result dict
 def call_endpoint(endpoint: str, search_string: str, query_label: str) -> dict:
     t0 = time.time()
     try:
@@ -100,7 +97,6 @@ def call_endpoint(endpoint: str, search_string: str, query_label: str) -> dict:
         }
 
 
-# Parse API response body into list of item dicts based on endpoint type
 def parse_items(endpoint: str, body: dict) -> list[dict]:
     if endpoint == EP_NAMES:
         return [{"display_name": n, "subscribers": "n/a", "description": "n/a", "nsfw": "n/a"}
@@ -113,7 +109,7 @@ def parse_items(endpoint: str, body: dict) -> list[dict]:
         preview = (desc[:DESC_PREVIEW] + "...") if len(desc) > DESC_PREVIEW else desc
         items.append({
             "display_name": d.get("display_name", ""),
-            "subscribers": d.get("subscribers"),   # may be None — kept as-is, never crashes
+            "subscribers": d.get("subscribers"),
             "description": preview,
             "nsfw": d.get("over18", False),
         })
@@ -135,7 +131,6 @@ def build_summary_table_lines(results: list[dict], run_ts: datetime) -> list[str
     return L
 
 
-# Render one endpoint's result block; adds newly-seen names to all_names
 def build_endpoint_result_lines(ep_r: dict | None, endpoint: str, search_string: str, all_names: set[str]) -> list[str]:
     q_param = "q" if endpoint == EP_SEARCH else "query"
     L: list[str] = [f"##### Endpoint: {endpoint}?{q_param}={search_string}", ""]
@@ -198,7 +193,6 @@ def build_query_detail_lines(query_label: str, search_strings: list[str], q_resu
     return L
 
 
-# Write full markdown report to path
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = build_summary_table_lines(results, run_ts)
     L += ["", "## Per-Query Detail", ""]
@@ -212,7 +206,6 @@ def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     path.write_text("\n".join(L))
 
 
-# Zero-result rate per endpoint (200-OK calls only)
 def zero_result_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     for ep in ENDPOINTS:
@@ -224,7 +217,6 @@ def zero_result_observations(results: list[dict]) -> list[str]:
     return obs
 
 
-# Queries where all strings × all endpoints yield 0
 def all_zero_query_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     for query_label, search_strings in QUERIES:
@@ -235,7 +227,6 @@ def all_zero_query_observations(results: list[dict]) -> list[str]:
     return obs
 
 
-# Multi-word full-string vs term-splits
 def multiword_split_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     for query_label, search_strings in QUERIES:
@@ -257,7 +248,6 @@ def multiword_split_observations(results: list[dict]) -> list[str]:
     return obs
 
 
-# Name overlap between endpoint pairs for same search-string
 def endpoint_overlap_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     all_strings = sorted({s for _, strings in QUERIES for s in strings})
@@ -279,7 +269,6 @@ def endpoint_overlap_observations(results: list[dict]) -> list[str]:
     return obs
 
 
-# Non-200 HTTP responses and endpoint exceptions
 def non_200_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     for r in results:
@@ -293,7 +282,6 @@ def non_200_observations(results: list[dict]) -> list[str]:
     return obs
 
 
-# Derive factual observations from results; return list of markdown bullet strings
 def build_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
     obs += zero_result_observations(results)

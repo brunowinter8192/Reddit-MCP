@@ -1,7 +1,6 @@
 # INFRASTRUCTURE
 import re
 
-# Tier-3 compiled patterns
 RE_F3A   = re.compile(r'^Introducing\b', re.IGNORECASE)
 RE_F3B_1 = re.compile(
     r'\bv?\d+\.\d+(?:\.\d+)?\s+(?:released|dropped|launched|just|out)\b', re.IGNORECASE
@@ -22,7 +21,6 @@ RE_F3D = re.compile(
 
 # FUNCTIONS
 
-# Apply full filter pipeline (F1A-F3D per-post, then F4A per-tupel); mutates post['filter']
 def apply_filter_pipeline(posts: list[dict]) -> list[dict]:
     for post in posts:
         post['filter'] = apply_tiers_1_to_3(post)
@@ -47,7 +45,6 @@ def apply_filter_pipeline(posts: list[dict]) -> list[dict]:
     return posts
 
 
-# Apply tier 1-3 filters in order; return first-firing filter name or None
 def apply_tiers_1_to_3(post: dict) -> str | None:
     if post['has_no_body_marker']:
         return 'F1A'

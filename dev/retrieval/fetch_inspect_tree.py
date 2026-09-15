@@ -17,7 +17,6 @@ STRUCTURAL_FIELDS = [
 
 # FUNCTIONS
 
-# Recursively walk comment tree, accumulate t1/more stats at each depth
 def walk_tree(children, depth=0):
     t1_total = 0
     t1_by_depth = {}
@@ -60,7 +59,6 @@ def walk_tree(children, depth=0):
     }
 
 
-# Compute per-post stats dict from one fetch result entry
 def compute_post_stats(r):
     raw_data = r["raw_data"]
     post_children = raw_data[0].get("data", {}).get("children", [])
@@ -84,12 +82,10 @@ def compute_post_stats(r):
     }
 
 
-# Compute stats for all fetch results
 def compute_all_stats(fetch_results):
     return [compute_post_stats(r) for r in fetch_results]
 
 
-# Find first more-stub in tree via DFS (top-level items checked before recursing)
 def find_first_more_stub(children):
     for item in children:
         if item.get("kind") == "more":
@@ -144,7 +140,6 @@ def call_morechildren(post_id, child_ids):
     }
 
 
-# Call /api/morechildren on the post with the most stubs
 def expand_one_stub(fetch_results, stats):
     candidate = select_expand_candidate(stats)
     chosen_post = f"r/{candidate['sub']}/{candidate['post_id']}"
@@ -193,7 +188,6 @@ def expand_one_stub(fetch_results, stats):
         }
 
 
-# Extract first 3 top-level comments from the smallest post for structural inspection
 def extract_structural_example(fetch_results, stats):
     candidates = [s for s in stats if s["t1_total"] > 0]
     if not candidates:

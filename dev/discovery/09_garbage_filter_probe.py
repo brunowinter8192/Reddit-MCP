@@ -7,7 +7,6 @@ from garbage_filter_report import REPORT_DIR, REPORT_PATH, build_report
 
 # ORCHESTRATOR
 
-# Parse 200 posts from 10 MDs, apply filter pipeline, write report, print [DONE]
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     posts = parse_all_mds()

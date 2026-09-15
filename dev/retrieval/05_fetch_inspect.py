@@ -40,7 +40,6 @@ def run_probe():
 
 # FUNCTIONS
 
-# Parse filenames to (sub, post_id) pairs filtered to CLAUDE_SUBS
 def discover_test_posts():
     posts = []
     for md in sorted(POSTS_DIR.glob("*.md")):
@@ -52,7 +51,6 @@ def discover_test_posts():
     return posts
 
 
-# Fetch comment tree for one post, return (raw_data, latency, kb)
 def fetch_one_post(sub, post_id):
     url = f"{REDDIT_BASE}/r/{sub}/comments/{post_id}.json"
     headers = {"User-Agent": UA}
@@ -65,7 +63,6 @@ def fetch_one_post(sub, post_id):
     return resp.json(), latency, kb
 
 
-# Fetch all test posts with FETCH_SLEEP between calls
 def fetch_all_posts(test_posts):
     results = []
     for i, (sub, post_id) in enumerate(test_posts):

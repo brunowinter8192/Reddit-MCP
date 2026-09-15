@@ -14,7 +14,6 @@ TRUNCATION_LIMIT = 300
 
 # ORCHESTRATOR
 
-# Fetch posts, select first with substantial selftext, print full diagnostic
 def main() -> None:
     query = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_QUERY
     post = select_post(query)
@@ -23,7 +22,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Fetch posts for query at given limit; return list of post-data dicts
 def fetch_posts(query: str, limit: int) -> list[dict]:
     params = {"q": query, "sort": "relevance", "limit": limit, "raw_json": 1}
     response = requests.get(SEARCH_URL, headers=HEADERS, params=params, timeout=10)
@@ -32,23 +30,19 @@ def fetch_posts(query: str, limit: int) -> list[dict]:
     return [child["data"] for child in children]
 
 
-# Select first post with selftext >= MIN_SELFTEXT chars; fall back to longest
 def select_post(query: str) -> dict:
     posts = fetch_posts(query, 5)
     for post in posts:
         if len(post.get("selftext", "").strip()) >= MIN_SELFTEXT:
             return post
-    # No match in first 5 — retry with limit=25
     posts = fetch_posts(query, 25)
     substantial = [p for p in posts if len(p.get("selftext", "").strip()) >= MIN_SELFTEXT]
     if substantial:
         return substantial[0]
-    # Still no match — return longest selftext
     print("[NOTE: no post with ≥500-char selftext found; showing longest available]")
     return max(posts, key=lambda p: len(p.get("selftext", "")))
 
 
-# Print full diagnostic for the selected post
 def print_diagnostic(post: dict, query: str) -> None:
     selftext = post.get("selftext", "")
     title = post.get("title", "")

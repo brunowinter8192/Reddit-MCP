@@ -13,7 +13,6 @@ BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
 HEADERS    = {"User-Agent": BLAND_UA}
 API_BASE   = "https://www.reddit.com"
 
-# 4 anomaly cases — sub × query pairs that returned 0 in Probe 5
 ANOMALY_CASES = [
     {"id": 1, "sub": "ClaudeAI",       "query": "/btw",             "v5_query": "btw"},
     {"id": 2, "sub": "MachineLearning", "query": "context window",   "v5_query": '"context window"'},
@@ -21,18 +20,16 @@ ANOMALY_CASES = [
     {"id": 4, "sub": "fashion",        "query": "tshirts socks",    "v5_query": "tshirts"},
 ]
 
-# Control case — V1 only; should return many results
 CONTROL_CASE = {"id": 5, "sub": "ClaudeAI", "query": "claude"}
 
 VARIANTS = ["V1", "V2", "V3", "V4", "V5", "V6", "V7"]
-TOTAL_CALLS = len(ANOMALY_CASES) * len(VARIANTS) + 1   # 28 anomaly + 1 control
+TOTAL_CALLS = len(ANOMALY_CASES) * len(VARIANTS) + 1
 
 REPORT_DIR = Path(__file__).parent / "md"
 
 
 # ORCHESTRATOR
 
-# Run 29 API calls (4 cases × 7 variants + 1 control), write report, print [DONE]
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -50,7 +47,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all anomaly variants then control; return (anomaly_results, control_result)
 def run_all_calls() -> tuple[list[dict], dict]:
     call_n = 0
     anomaly_results = []
@@ -75,7 +71,6 @@ def run_all_calls() -> tuple[list[dict], dict]:
             time.sleep(1)
         anomaly_results.append({**case, "variants": variant_results})
 
-    # Control: V1 only
     call_n += 1
     ctrl_query, ctrl_params, ctrl_ua = build_variant(CONTROL_CASE, "V1")
     ctrl_posts, ctrl_status, ctrl_latency = fetch_sub_search(
@@ -97,7 +92,6 @@ def run_all_calls() -> tuple[list[dict], dict]:
     return anomaly_results, control_result
 
 
-# Build (query_string, params_dict, user_agent) for a given case and variant ID
 def build_variant(case: dict, vid: str) -> tuple[str, dict, str]:
     base_query = case.get("query", "")
     v5_query   = case.get("v5_query", base_query)
@@ -130,7 +124,6 @@ def build_variant(case: dict, vid: str) -> tuple[str, dict, str]:
     raise ValueError(f"Unknown variant: {vid}")
 
 
-# Fetch /r/<sub>/search.json with given params and UA; return (posts, http_status, latency_s)
 def fetch_sub_search(sub: str, query: str, params: dict, ua: str) -> tuple[list[dict], int, float]:
     t0 = time.time()
     try:
@@ -144,7 +137,6 @@ def fetch_sub_search(sub: str, query: str, params: dict, ua: str) -> tuple[list[
         return [], -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into post dicts (title only needed for top-3 display)
 def parse_posts(body: dict) -> list[dict]:
     posts = []
     for child in body.get("data", {}).get("children", []):
@@ -157,7 +149,6 @@ def parse_posts(body: dict) -> list[dict]:
     return posts
 
 
-# Section 1 — Summary table
 def build_summary_table_lines(anomaly_results: list[dict], control_result: dict) -> list[str]:
     L: list[str] = [
         "## Summary Table",
@@ -178,7 +169,6 @@ def build_summary_table_lines(anomaly_results: list[dict], control_result: dict)
     return L
 
 
-# Section 2 — Per-case detail tables
 def build_per_case_detail_lines(anomaly_results: list[dict], control_result: dict) -> list[str]:
     L: list[str] = ["## Per-Case Detail", ""]
     for case in anomaly_results:
@@ -197,7 +187,6 @@ def build_per_case_detail_lines(anomaly_results: list[dict], control_result: dic
             )
         L.append("")
 
-    # Control case detail
     ctrl = control_result
     L += [
         f"### Case 5 (control): r/{ctrl['sub']} × `{ctrl['query']}` — V1 only",
@@ -212,7 +201,6 @@ def build_per_case_detail_lines(anomaly_results: list[dict], control_result: dic
     return L
 
 
-# Write full markdown report to path
 def write_report(anomaly_results: list[dict], control_result: dict,
                  run_ts: datetime, path: Path) -> None:
     L: list[str] = [
@@ -224,14 +212,12 @@ def write_report(anomaly_results: list[dict], control_result: dict,
     L += build_summary_table_lines(anomaly_results, control_result)
     L += build_per_case_detail_lines(anomaly_results, control_result)
 
-    # Section 3 — Conclusion
     L += ["## Conclusion", ""]
     L.extend(build_conclusion(anomaly_results))
 
     path.write_text("\n".join(L))
 
 
-# Separate transient (V1 recovers) from persistent (V1 still 0)
 def classify_cases(anomaly_results: list[dict]) -> tuple[list[dict], list[dict]]:
     transient: list[dict] = []
     persistent: list[dict] = []
@@ -341,7 +327,6 @@ def build_conclusion_statement_lines(persistent: list[dict]) -> list[str]:
     return lines
 
 
-# Unresolved persistent cases (no variant worked at all)
 def build_unresolved_lines(persistent: list[dict]) -> list[str]:
     no_recovery = [c for c in persistent if all(r["raw_count"] == 0 for r in c["variants"])]
     if not no_recovery:
@@ -356,7 +341,6 @@ def build_unresolved_lines(persistent: list[dict]) -> list[str]:
     ]
 
 
-# Derive cause conclusion from variant results; return list of markdown lines
 def build_conclusion(anomaly_results: list[dict]) -> list[str]:
     transient, persistent = classify_cases(anomaly_results)
 

@@ -6,7 +6,6 @@ MD_DIR = Path(__file__).parent / "md"
 
 NO_BODY_MARKER = "(no body — link/image post)"
 
-# Labels from process-docs/discovery/eyeball_classification_report.md (U=USEFUL, P=PARTIAL, G=GARBAGE; ⭐=gold-post)
 GROUND_TRUTH = {
     1: {
         "ClaudeAI":   ["U★", "U",  "U",  "U",  "U"],
@@ -70,7 +69,6 @@ GROUND_TRUTH = {
     },
 }
 
-# Meta-line parse patterns (middle dot U+00B7 used as field separator in MD output)
 _DOT        = '·'
 META_RE     = re.compile(
     r'score=(-?\d+)\s*' + _DOT + r'\s*comments=(\d+)\s*' + _DOT
@@ -82,7 +80,6 @@ POST_ID_RE   = re.compile(r'/comments/([^/]+)/')
 
 # FUNCTIONS
 
-# Read all 10 tupel MDs; return list of 200 post dicts with gt_label attached
 def parse_all_mds() -> list[dict]:
     posts = []
     for path in sorted(MD_DIR.glob("08_tupel_*.md")):
@@ -90,7 +87,6 @@ def parse_all_mds() -> list[dict]:
     return posts
 
 
-# Parse one tupel MD into per-post dicts; splits by sub-section then by rank block
 def parse_md_file(path: Path) -> list[dict]:
     text     = path.read_text()
     hdr      = re.search(r'Tupel (\d+): "([^"]+)"', text)
@@ -138,7 +134,6 @@ def parse_md_file(path: Path) -> list[dict]:
     return posts
 
 
-# Extract score/comments/upvote_ratio/age_days/permalink/post_id from one meta line
 def parse_meta(line: str) -> dict:
     m            = META_RE.search(line)
     score        = int(m.group(1)) if m else 0
@@ -159,7 +154,6 @@ def parse_meta(line: str) -> dict:
     }
 
 
-# Strip outer ** bold markers from title line produced by write_tuple_report
 def extract_title(line: str) -> str:
     s = line.strip()
     if s.startswith('**') and s.endswith('**') and len(s) >= 4:
