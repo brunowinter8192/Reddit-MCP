@@ -11,7 +11,6 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 CLI = str(PROJECT_ROOT / "cli.py")
-# Worktree: .venv lives in main repo (3 levels above worktree root); fall back to sys.executable
 _venv = PROJECT_ROOT / ".venv" / "bin" / "python"
 if not _venv.exists():
     _venv = PROJECT_ROOT.parent.parent.parent / ".venv" / "bin" / "python"
@@ -36,7 +35,6 @@ LIMIT = 100
 
 # ORCHESTRATOR
 
-# Run full dedup probe matrix, aggregate, write report
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     TMP_DIR.mkdir(parents=True, exist_ok=True)
@@ -50,7 +48,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Execute one search_posts CLI call; write raw output to /tmp; sleep 1s rate cushion
 def run_call(query: str, sort_mode: str) -> dict:
     cmd = [VENV_PYTHON, CLI, "search_posts", query,
            "--sort-by", sort_mode, "--limit", str(LIMIT)]
@@ -69,12 +66,10 @@ def run_call(query: str, sort_mode: str) -> dict:
     }
 
 
-# Extract post IDs from CLI output using ID-line pattern
 def parse_post_ids(output: str) -> list[str]:
     return re.findall(r"^ID: (\S+)", output, re.MULTILINE)
 
 
-# Probe all 5 sort modes for one query; return 5 result dicts
 def probe_one_query(query: str) -> list[dict]:
     print(f"  query={query!r}", flush=True)
     results = []
@@ -106,7 +101,6 @@ def probe_one_query(query: str) -> list[dict]:
     return results
 
 
-# Run probe for all 7 queries
 def probe_all_queries() -> list[dict]:
     all_results = []
     for q in QUERIES:
@@ -114,7 +108,6 @@ def probe_all_queries() -> list[dict]:
     return all_results
 
 
-# Per-query dedup stats: union, all-5 intersection, pairwise overlaps, exclusive contribution
 def aggregate_per_query(results: list[dict]) -> dict:
     per_query: dict[str, dict] = {}
     for q in QUERIES:
@@ -126,11 +119,9 @@ def aggregate_per_query(results: list[dict]) -> dict:
             len(set.intersection(*[s for s in all_sets if s]))
             if sum(1 for s in all_sets if s) == 5 else 0
         )
-        # 10 pairwise overlaps
         pair_overlaps: dict[tuple[str, str], int] = {}
         for a, b in itertools.combinations(SORT_MODES, 2):
             pair_overlaps[(a, b)] = len(mode_sets[a] & mode_sets[b])
-        # Exclusive contribution per mode
         unique_per_mode: dict[str, int] = {}
         for m in SORT_MODES:
             others = set().union(*[s for k, s in mode_sets.items() if k != m])
@@ -146,7 +137,6 @@ def aggregate_per_query(results: list[dict]) -> dict:
     return per_query
 
 
-# Per-mode aggregates across queries (excluding total-0 queries from means)
 def aggregate_per_mode(results: list[dict], per_query: dict) -> dict:
     per_mode: dict[str, dict] = {}
     for m in SORT_MODES:
@@ -169,7 +159,6 @@ def aggregate_per_mode(results: list[dict], per_query: dict) -> dict:
     return per_mode
 
 
-# Aggregate summary stats (avg/max/min union, zero-result queries)
 def aggregate_summary(results: list[dict], per_query: dict) -> dict:
     union_vals = [per_query[q]["union_count"] for q in QUERIES]
     nonzero_unions = [(q, v) for q, v in zip(QUERIES, union_vals) if v > 0]
@@ -189,7 +178,6 @@ def aggregate_summary(results: list[dict], per_query: dict) -> dict:
     }
 
 
-# Compute per-query dedup stats and per-mode aggregates across queries
 def aggregate_results(results: list[dict]) -> dict:
     per_query = aggregate_per_query(results)
     per_mode = aggregate_per_mode(results, per_query)
@@ -275,7 +263,6 @@ def build_aggregate_lines(agg: dict) -> list[str]:
         "",
     ]
 
-    # Fan-out implications — compute inline
     best_mode = max(SORT_MODES, key=lambda m: pm[m]["avg_unique_to_mode"])
     worst_mode = min(SORT_MODES, key=lambda m: pm[m]["avg_unique_to_mode"])
     avg_u = sm["avg_union_excl_zero"]
@@ -298,7 +285,6 @@ def build_aggregate_lines(agg: dict) -> list[str]:
     return lines
 
 
-# Generate and write the full markdown report
 def write_report(results: list[dict], agg: dict, path: Path) -> None:
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
 

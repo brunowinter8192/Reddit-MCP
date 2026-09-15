@@ -10,7 +10,6 @@ import requests
 HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
-# Mirrors process-docs/discovery/picked_subs.md
 PICKS = [
     ("claude",           ["ClaudeAI", "ClaudeCode", "Anthropic", "claude"]),
     ("fastapi",          ["FastAPI", "Python", "learnpython"]),
@@ -22,14 +21,13 @@ PICKS = [
 ]
 
 REPORT_DIR  = Path(__file__).parent / "raw"
-TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)  # 25
+TOTAL_CALLS = sum(len(subs) for _, subs in PICKS)
 
 GH_PATTERN  = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)
 
 
 # ORCHESTRATOR
 
-# Run 25 calls, build per-query post pools, write 7 MD reports, print summary + [DONE]
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -48,7 +46,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 25 calls sequentially; filter no-body posts; dedup per query; return result dicts
 def run_all_queries(run_ts: datetime) -> list[dict]:
     call_n = 0
     results = []
@@ -98,7 +95,6 @@ def run_all_queries(run_ts: datetime) -> list[dict]:
     return results
 
 
-# Fetch /r/<sub>/search.json with V1 baseline params; return (posts, raw_count, http_status, latency_s)
 def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, int, float]:
     t0 = time.time()
     try:
@@ -113,7 +109,6 @@ def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, int, float]
         return [], 0, -1, round(time.time() - t0, 2)
 
 
-# Parse data.children; skip posts with no body; return (filtered_posts, raw_count)
 def parse_posts(body: dict) -> tuple[list[dict], int]:
     now_ts = datetime.now().timestamp()
     children = body.get("data", {}).get("children", [])
@@ -148,12 +143,10 @@ def parse_posts(body: dict) -> tuple[list[dict], int]:
     return posts, raw_count
 
 
-# Count unique GitHub URLs in text (deduplicated); returns 0 for empty text
 def count_github_urls(text: str) -> int:
     return len(set(GH_PATTERN.findall(text)))
 
 
-# Derive media marker string for meta line; returns None for plain self-posts
 def derive_media_marker(post: dict) -> str | None:
     if post["is_self"]:
         if post["has_media_metadata"] or post["has_gallery_data"]:
@@ -223,7 +216,6 @@ def build_post_block_lines(post: dict, i: int) -> list[str]:
     ]
 
 
-# Write one MD report for a single query's post pool (per-post block format, body-only posts)
 def write_query_report(qr: dict, run_ts: datetime) -> None:
     date_str = run_ts.strftime("%Y-%m-%d")
     path = REPORT_DIR / f"07_{qr['slug']}_{date_str}.md"
@@ -237,7 +229,6 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
     path.write_text("\n".join(L))
 
 
-# Print stdout summary table (query, raw, with-body, pool, dropped, gh-posts, media-posts)
 def print_summary(query_results: list[dict]) -> None:
     print("", flush=True)
     print(f"{'Query':<25} {'Raw':>6} {'W.body':>8} {'Pool':>6} {'Dropped':>9} {'GH':>5} {'Media':>7}", flush=True)
@@ -255,7 +246,6 @@ def print_summary(query_results: list[dict]) -> None:
     print("", flush=True)
 
 
-# Convert query label to filesystem-safe slug (lowercase, /+whitespace → underscore)
 def query_slug(label: str) -> str:
     return re.sub(r'[/\s]+', '_', label.lower()).strip('_')
 

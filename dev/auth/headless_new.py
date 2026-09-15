@@ -12,7 +12,6 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 SESSION_DIR = str(Path.home() / ".reddit-cli" / "session")
 REDDIT_URL = "https://www.reddit.com/"
 
-# Realistic macOS Chrome UA — avoids "HeadlessChrome" UA string that Reddit can detect
 STEALTH_UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -22,16 +21,12 @@ STEALTH_UA = (
 
 # FUNCTIONS
 
-# Kill any stale Chrome holding our session dir
 def kill_stale_chrome():
     subprocess.run(["pkill", "-f", f"user-data-dir={SESSION_DIR}"], capture_output=True)
 
 
-# Build ChromiumOptions for --headless=new stealth mode
 def build_headless_options() -> ChromiumOptions:
     options = ChromiumOptions()
-    # --headless=new: full V8 + Blink engine, real JS execution, no window
-    # Must NOT use options.headless=True — that adds old --headless (no-JS shell mode)
     options.add_argument("--headless=new")
     options.add_argument(f"--user-data-dir={SESSION_DIR}")
     options.add_argument("--window-size=1280,720")
@@ -49,7 +44,6 @@ def build_headless_options() -> ChromiumOptions:
     return options
 
 
-# Extract token_v2 cookie value; return empty string if absent
 async def get_token_v2(tab) -> str:
     cookies = await tab.get_cookies()
     for cookie in cookies:

@@ -10,7 +10,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 CLI = str(PROJECT_ROOT / "cli.py")
-VENV_PYTHON = sys.executable   # use whatever python runs this script
+VENV_PYTHON = sys.executable
 REPORT_DIR = Path(__file__).parent / "md"
 
 QUERIES = [
@@ -38,9 +38,8 @@ USERS = [
 ]
 
 POSTS = [
-    ("claudeai", "1tfjja8"),   # ~52 comments — context tools post
-    ("claudeai", "1tob45x"),   # ~188 comments — leaderboard post
-    # third post fetched dynamically from r/rag at runtime
+    ("claudeai", "1tfjja8"),
+    ("claudeai", "1tob45x"),
 ]
 
 COMMENT_FILTER_VARIANTS = [
@@ -66,7 +65,6 @@ ITEM_PATTERNS = {
 
 # ORCHESTRATOR
 
-# Run full probe matrix, aggregate results, write report
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     print(f"Probe start: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
@@ -89,7 +87,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Execute one CLI call; sleep 1s rate cushion after each
 def run_call(tool: str, args: list[str]) -> dict:
     cmd = [VENV_PYTHON, CLI, tool] + args
     t0 = time.time()
@@ -101,7 +98,6 @@ def run_call(tool: str, args: list[str]) -> dict:
             "output_size_bytes": len(proc.stdout.encode("utf-8"))}
 
 
-# Parse item count from tool output using tool-specific regex patterns
 def count_items(tool: str, output: str) -> tuple[int, str]:
     if not output.strip():
         return 0, "empty output"
@@ -118,7 +114,6 @@ def count_items(tool: str, output: str) -> tuple[int, str]:
     return header_count, ""
 
 
-# Assemble result row from a completed run_call
 def build_result(tool: str, input_id: str, requested: int, call: dict) -> dict:
     base = {"tool": tool, "input_id": input_id, "requested_limit": requested,
             "output_size_bytes": call["output_size_bytes"],
@@ -138,7 +133,6 @@ def build_result(tool: str, input_id: str, requested: int, call: dict) -> dict:
             "effective_cap_hit": count >= requested}
 
 
-# Run a tool across a list of (input_id, extra_args) pairs at given limit
 def _probe_tool(tool: str, argsets: list[tuple[str, list[str]]], requested: int) -> list[dict]:
     print(f"probe_{tool} ...", flush=True)
     results = []
@@ -151,54 +145,44 @@ def _probe_tool(tool: str, argsets: list[tuple[str, list[str]]], requested: int)
     return results
 
 
-# Probe search_posts: 7 queries × --limit 100
 def probe_search_posts() -> list[dict]:
     return _probe_tool("search_posts", [(f"q={q!r}", [q]) for q in QUERIES], 100)
 
 
-# Probe search_subreddit: 7 queries × 2 subreddits × --limit 100
 def probe_search_subreddit() -> list[dict]:
     return _probe_tool("search_subreddit",
                        [(f"{s}/q={q!r}", [s, q]) for s in ("claudeai", "python") for q in QUERIES], 100)
 
 
-# Probe search_subreddits: 7 queries × --limit 100 (crash-tolerant via build_result)
 def probe_search_subreddits() -> list[dict]:
     return _probe_tool("search_subreddits", [(f"q={q!r}", [q]) for q in QUERIES], 100)
 
 
-# Probe get_hot_posts: 5 subreddits × --limit 100
 def probe_hot_posts() -> list[dict]:
     return _probe_tool("get_hot_posts", [(f"sub={s}", [s]) for s in SUBREDDITS], 100)
 
 
-# Probe get_top_posts: 5 subreddits × --time-filter month × --limit 100
 def probe_top_posts() -> list[dict]:
     return _probe_tool("get_top_posts",
                        [(f"sub={s}", [s, "--time-filter", "month"]) for s in SUBREDDITS], 100)
 
 
-# Probe get_rising_posts: 5 subreddits × --limit 100
 def probe_rising_posts() -> list[dict]:
     return _probe_tool("get_rising_posts", [(f"sub={s}", [s]) for s in SUBREDDITS], 100)
 
 
-# Probe get_new_posts: 5 subreddits × --limit 100
 def probe_new_posts() -> list[dict]:
     return _probe_tool("get_new_posts", [(f"sub={s}", [s]) for s in SUBREDDITS], 100)
 
 
-# Probe get_user_posts: 3 users × --limit 100
 def probe_user_posts() -> list[dict]:
     return _probe_tool("get_user_posts", [(f"user={u}", [u]) for u in USERS], 100)
 
 
-# Probe get_user_comments: 3 users × --limit 100
 def probe_user_comments() -> list[dict]:
     return _probe_tool("get_user_comments", [(f"user={u}", [u]) for u in USERS], 100)
 
 
-# Fetch first post_id from r/rag for the dynamic low-traffic 3rd probe post
 def _fetch_dynamic_post() -> tuple[str, str] | None:
     call = run_call("get_new_posts", ["rag", "--limit", "25"])
     if call["returncode"] != 0:
@@ -207,14 +191,12 @@ def _fetch_dynamic_post() -> tuple[str, str] | None:
     return ("rag", ids[0]) if ids else None
 
 
-# Convert filter-variant flags dict to a readable label string
 def _variant_label(flags: dict) -> str:
     if not flags:
         return "default"
     return "+".join(k.lstrip("-") + (f"={v}" if v is not None else "") for k, v in flags.items())
 
 
-# Probe get_post_comments: 3 posts × 4 filter variants × --limit 500
 def probe_post_comments() -> list[dict]:
     print("probe_post_comments ...", flush=True)
     third = _fetch_dynamic_post()
@@ -238,7 +220,6 @@ def probe_post_comments() -> list[dict]:
     return results
 
 
-# Compute per-tool aggregate statistics across all result rows
 def aggregate_by_tool(results: list[dict]) -> dict:
     by_tool: dict[str, list] = {}
     for r in results:
@@ -350,7 +331,6 @@ def build_fanout_implications_lines(results: list[dict]) -> list[str]:
               "(MIN_SCORE=3 + depth=5 combined). Use probe returned_count as budget baseline.", ""]
 
 
-# Generate and write the full markdown report
 def write_report(results: list[dict], agg: dict, path: Path) -> None:
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
 

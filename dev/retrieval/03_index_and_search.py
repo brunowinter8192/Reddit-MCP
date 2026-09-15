@@ -34,12 +34,11 @@ SELFTEXT_BUCKETS = [(0, 0), (1, 200), (201, 500), (501, 1000),
 BUCKET_LABELS = ["0 (image/link-only)", "1–200", "201–500", "501–1000",
                  "1001–2000", "2001–5000", "5000+"]
 
-GROUND_TRUTH_POST = "1tfjja8"   # canonical context-window post, implicit recall signal
+GROUND_TRUTH_POST = "1tfjja8"
 
 
 # ORCHESTRATOR
 
-# Emit a timing line to stdout
 def _t(label: str, elapsed: float | None = None) -> None:
     if elapsed is None:
         print(f"[TIMING] {label}: start", flush=True)
@@ -47,7 +46,6 @@ def _t(label: str, elapsed: float | None = None) -> None:
         print(f"[TIMING] {label}: done in {elapsed:.2f}s", flush=True)
 
 
-# Run all 5 stages: fetch → markdown → index → search → report
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -90,7 +88,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Fetch one sort mode; 1s sleep; return list of raw post dicts
 def fetch_one_mode(sort_mode: str) -> list[dict]:
     params = {"q": QUERY, "sort": sort_mode, "limit": LIMIT, "raw_json": 1}
     resp = requests.get(SEARCH_URL, headers=HEADERS, params=params, timeout=15)
@@ -100,7 +97,6 @@ def fetch_one_mode(sort_mode: str) -> list[dict]:
     return posts
 
 
-# Fetch all 5 sort modes; dedup by post id; return stripped post dicts
 def stage1_fetch() -> list[dict]:
     seen: dict[str, dict] = {}
     for mode in SORT_MODES:
@@ -114,7 +110,6 @@ def stage1_fetch() -> list[dict]:
     return list(seen.values())
 
 
-# Render one stripped post as Markdown (selftext verbatim, no truncation)
 def build_markdown(post: dict) -> str:
     created = datetime.fromtimestamp(
         float(post.get("created_utc") or 0), tz=timezone.utc
@@ -136,7 +131,6 @@ def build_markdown(post: dict) -> str:
     return "\n".join(lines)
 
 
-# Write per-post MDs to /tmp/reddit_meta_probe_<ts>/; return the dir path
 def stage2_write_markdown(posts: list[dict]) -> Path:
     tmp_dir = Path(f"/tmp/reddit_meta_probe_{int(time.time())}")
     tmp_dir.mkdir(parents=True, exist_ok=True)
@@ -147,7 +141,6 @@ def stage2_write_markdown(posts: list[dict]) -> Path:
     return tmp_dir
 
 
-# Run a subprocess; raise RuntimeError on non-zero unless tolerant=True
 def run_subprocess(cmd: list[str], cwd: Path, tolerant: bool = False) -> str:
     result = subprocess.run(cmd, capture_output=True, text=True, cwd=str(cwd))
     if result.returncode != 0 and not tolerant:
@@ -158,24 +151,19 @@ def run_subprocess(cmd: list[str], cwd: Path, tolerant: bool = False) -> str:
     return result.stdout
 
 
-# Clear RAG state, copy MDs, run index-dir --force; return stats dict
 def stage3_index(tmp_dir: Path) -> dict:
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
-    # Delete existing collection — tolerant, may not exist on first run
     del_out = run_subprocess(
         [str(RAG_CLI), "delete", "--collection", COLLECTION],
         cwd=RAG_ROOT, tolerant=True,
     )
     print(f"  rag-cli delete: {del_out.strip() or '(no output)'}", flush=True)
-    # Remove old MDs from target dir
     for f in RAG_DOC_DIR.glob("*.md"):
         f.unlink()
-    # Copy new MDs
     md_files = list(tmp_dir.glob("*.md"))
     for f in md_files:
         shutil.copy(f, RAG_DOC_DIR / f.name)
     print(f"  Copied {len(md_files)} MDs to {RAG_DOC_DIR}", flush=True)
-    # Index — --force bypasses indexed_files hash-skip after delete
     t0 = time.time()
     stdout = run_subprocess(
         [str(RAG_PYTHON), "workflow.py", "index-dir",
@@ -189,13 +177,11 @@ def stage3_index(tmp_dir: Path) -> dict:
     return {"duration_s": duration, "chunks": chunks, "files": len(md_files)}
 
 
-# Parse total chunk count from workflow.py index-dir stdout
 def parse_index_stats(stdout: str) -> int:
     m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
     return int(m.group(1)) if m else 0
 
 
-# Run rag-cli search_hybrid; return raw stdout
 def stage4_search() -> str:
     t0 = time.time()
     stdout = run_subprocess(
@@ -208,7 +194,6 @@ def stage4_search() -> str:
     return stdout
 
 
-# Parse rag-cli search_hybrid stdout into structured result list
 def parse_search_results(output: str) -> list[dict]:
     pattern = re.compile(
         r"--- Result (\d+) \(score: ([\d.]+)\) ---\n"
@@ -228,7 +213,6 @@ def parse_search_results(output: str) -> list[dict]:
     return results
 
 
-# Count posts per selftext length bucket
 def selftext_distribution(posts: list[dict]) -> list[int]:
     counts = [0] * len(SELFTEXT_BUCKETS)
     for post in posts:
@@ -240,14 +224,12 @@ def selftext_distribution(posts: list[dict]) -> list[int]:
     return counts
 
 
-# Parse "{sub}__{post_id}.md" document name into (sub, post_id)
 def doc_to_ids(doc: str) -> tuple[str, str]:
     stem = doc.replace(".md", "")
     parts = stem.split("__", 1)
     return (parts[0], parts[1]) if len(parts) == 2 else ("?", stem)
 
 
-# Group results by post_id for the coverage table
 def group_results_by_post(results: list[dict]) -> dict[str, list[dict]]:
     post_chunks: dict[str, list[dict]] = defaultdict(list)
     for r in results:
@@ -367,7 +349,6 @@ def build_observations_lines(results: list[dict], distinct: int) -> list[str]:
     return lines
 
 
-# Build and write the full probe report
 def stage5_report(
     posts: list[dict], idx_stats: dict, results: list[dict], path: Path
 ) -> None:

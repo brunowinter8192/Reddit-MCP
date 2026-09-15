@@ -14,7 +14,7 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 
 ## Modules
 
-### cli.py (100 LOC)
+### cli.py (94 LOC)
 
 **Purpose:** argparse dispatcher for the 3 subcommands; configures logging. `--sort-by` exists on all 3 subcommands but with DIFFERENT choice sets: `relevance|activity` on `search_subreddits` (community search), `relevance|hot` on `index_subreddits`/`deep` (post search) — independent subparser namespaces, no collision.
 **Reads:** CLI args.
@@ -22,6 +22,5 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 **Called by:** `~/.local/bin/reddit-cli` wrapper.
 **Calls out:** `src.reddit.search_subreddits`, `src.reddit.index_subreddits` (workflow functions).
 
-## Gotchas
-- Logging is configured in `cli.py` `main()` only — importing workflow modules outside the CLI produces no log sink.
-- Help/usage output is deliberately disabled. The top-level parser is a `NoHelpParser(argparse.ArgumentParser)` subclass overriding `error()` and `print_help()`; both print a fixed sentence pointing at the `reddit-cli-search` skill and exit 2, never argparse's usage/flag listing. `add_subparsers()` propagates `parser_class=type(self)` automatically, so every subcommand (present and future) inherits the same behavior with no per-subcommand wiring. This is intentional — the CLI's normal `--help` was leaking undocumented flags (e.g. `--skip-index`) that let agents bypass the mandatory skill pipe.
+## State
+- `src/logs/reddit-cli.log` — configured and owned by `cli.py` `main()` (the only logging init point in the project); read by no code, written to by any `logging.info`/`logging.warning` call in `src/reddit/` during a CLI invocation.

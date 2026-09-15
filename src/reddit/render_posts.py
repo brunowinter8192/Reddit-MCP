@@ -1,26 +1,22 @@
 # INFRASTRUCTURE
 import datetime
 
-# From text_cleaning.py: strip reddit UI chrome links from markdown
 from src.reddit.text_cleaning import strip_reddit_chrome_links
 
 # FUNCTIONS
 
-# Format a unix timestamp as ISO 8601 UTC date; missing/null/zero returns ""
 def format_date(created_utc) -> str:
     if not created_utc:
         return ""
     return datetime.datetime.fromtimestamp(created_utc, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
 
 
-# Format a Reddit score as "N points"; only a genuinely absent (None) score returns "" — 0 is a real score, not missing
 def format_score(score) -> str:
     if score is None:
         return ""
     return f"{score} points"
 
 
-# Detect noise comments — AutoModerator, deleted/removed, bot boilerplate
 def _is_noise(c: dict) -> bool:
     if c["author"] == "AutoModerator":
         return True
@@ -33,7 +29,6 @@ def _is_noise(c: dict) -> bool:
     return False
 
 
-# Filter noise then select top-10-by-score from the remaining comment pool
 def _select_top10(comments: list[dict]) -> list[dict]:
     filtered = [c for c in comments if not _is_noise(c)]
     if not filtered:
@@ -41,7 +36,6 @@ def _select_top10(comments: list[dict]) -> list[dict]:
     return sorted(filtered, key=lambda c: c.get("score") or 0, reverse=True)[:10]
 
 
-# Split top10 into depth-0 picks, parent->children map, and orphans (picked parent not in top10)
 def _group_comments(top10: list[dict]) -> tuple[list[dict], dict[str, list[dict]], list[dict]]:
     top10_fullids = {f"t1_{c['id']}" for c in top10}
 
@@ -61,7 +55,6 @@ def _group_comments(top10: list[dict]) -> tuple[list[dict], dict[str, list[dict]
     return depth0_picks, children_of, orphans
 
 
-# Recursively append one comment + its picked children to lines (heading level + prefix by depth)
 def _render_node(c: dict, level: int, children_of: dict[str, list[dict]], lines: list[str]) -> None:
     heading = "#" * (3 + min(level, 2))
     prefix  = ("↳↳ " if level >= 2 else "↳ " if level == 1 else "")
@@ -78,7 +71,6 @@ def _render_node(c: dict, level: int, children_of: dict[str, list[dict]], lines:
         _render_node(child, level + 1, children_of, lines)
 
 
-# Render top-10-by-score comments as tree-grouped MD block (design-v3)
 def render_comments_md(comments: list[dict]) -> str:
     if not comments:
         return ""
@@ -102,7 +94,6 @@ def render_comments_md(comments: list[dict]) -> str:
     return "\n".join(lines)
 
 
-# Render one post dict as Markdown — title + date/score + selftext + comments block (design-v3: metadata-reduced except date/score)
 def build_markdown(post: dict) -> str:
     lines = [f"# {post.get('title', '')}"]
     date = format_date(post.get("created_utc"))

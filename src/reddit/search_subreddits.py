@@ -2,7 +2,6 @@
 import logging
 import requests
 
-# From client.py: OAuth base, limit cap, cached auth headers, keyword fallback
 from src.reddit.client import OAUTH_BASE, MAX_LIMIT, get_read_headers, keyword_fallback
 
 
@@ -28,7 +27,6 @@ def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: in
 
 # FUNCTIONS
 
-# Fetch subreddit search results via OAuth
 def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
     url = f"{OAUTH_BASE}/subreddits/search"
     logging.info(f"GET {url}")
@@ -43,7 +41,6 @@ def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
     return response.json()
 
 
-# Format subreddit search results into readable text
 def format_subreddits(raw_data: dict) -> str:
     subreddits = raw_data.get("data", {}).get("children", [])
 

@@ -9,7 +9,6 @@ import requests
 HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
-# Source: process-docs/discovery/picked_subs.md
 PICKS = [
     ("claude",           ["ClaudeAI", "ClaudeCode", "Anthropic", "claude"]),
     ("fastapi",          ["FastAPI", "Python", "learnpython"]),
@@ -28,7 +27,6 @@ TOTAL_CALLS  = sum(len(subs) for _, subs in PICKS)
 
 # ORCHESTRATOR
 
-# Run all 25 calls, dedup posts per query, write report, print [DONE]
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -42,7 +40,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all queries sequentially; return list of per-query result dicts
 def run_all_queries() -> list[dict]:
     call_n = 0
     results = []
@@ -84,7 +81,6 @@ def run_all_queries() -> list[dict]:
     return results
 
 
-# Fetch /r/<sub>/search for one query; return (posts, http_status, latency_s)
 def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
     t0 = time.time()
     try:
@@ -99,7 +95,6 @@ def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
         return [], -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into post dicts
 def parse_posts(body: dict) -> list[dict]:
     posts = []
     for child in body.get("data", {}).get("children", []):
@@ -121,7 +116,6 @@ def parse_posts(body: dict) -> list[dict]:
     return posts
 
 
-# Write full markdown report to path
 def write_report(query_results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = [
         "# Content Search Inside Picked Subs — Probe 5",
@@ -164,7 +158,6 @@ def write_report(query_results: list[dict], run_ts: datetime, path: Path) -> Non
     path.write_text("\n".join(L))
 
 
-# Derive factual observations from query_results; return list of markdown bullets
 def build_observations(query_results: list[dict]) -> list[str]:
     obs: list[str] = []
 

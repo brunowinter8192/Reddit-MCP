@@ -26,7 +26,6 @@ TOP_N = 20
 
 # ORCHESTRATOR
 
-# Run 7 calls, write report, print [DONE] summary
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -40,7 +39,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 7 calls in QUERIES_OBERBEGRIFF order; sleep 1s between; log each
 def run_all_calls() -> list[dict]:
     results = []
     total = len(QUERIES_OBERBEGRIFF)
@@ -58,7 +56,6 @@ def run_all_calls() -> list[dict]:
     return results
 
 
-# Call /subreddits/search for one oberbegriff; return first 20 in API-returned order (no sort)
 def call_search(query_label: str, oberbegriff: str) -> dict:
     t0 = time.time()
     try:
@@ -90,7 +87,6 @@ def call_search(query_label: str, oberbegriff: str) -> dict:
         }
 
 
-# Parse response children into item dicts; preserve API-returned order (no sort)
 def parse_items(body: dict) -> list[dict]:
     children = body.get("data", {}).get("children", [])
     items = []
@@ -100,14 +96,13 @@ def parse_items(body: dict) -> list[dict]:
         preview = (desc[:DESC_PREVIEW] + "...") if len(desc) > DESC_PREVIEW else desc
         items.append({
             "display_name": d.get("display_name", ""),
-            "subscribers": d.get("subscribers"),   # may be None
+            "subscribers": d.get("subscribers"),
             "description": preview,
             "nsfw": d.get("over18", False),
         })
     return items
 
 
-# Write full markdown report to path
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = [
         "# Subreddit Discovery — Native Relevance Top-20 Probe",

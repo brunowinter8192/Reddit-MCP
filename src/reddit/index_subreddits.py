@@ -5,13 +5,10 @@ import subprocess
 import time
 from pathlib import Path
 
-# From client.py: OAuth read path with token cache
 from src.reddit.client import get_read_headers
 
-# From fetch_posts.py: network I/O — fan-out fetch and comment fetching
 from src.reddit.fetch_posts import fetch_all_comments, fetch_all_subs
 
-# From render_posts.py: pure MD rendering for posts + date formatting
 from src.reddit.render_posts import build_markdown, format_date
 
 RAG_ROOT    = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/rag-cli")
@@ -22,7 +19,6 @@ RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 
 # ORCHESTRATOR
 
-# Fan-out fetch across N subreddits, dedup against existing collection, index net-new posts
 def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False, limit: int = 5, sort_by: str = "relevance") -> str:
     if not query.split()[:3]:
         return "Empty query — provide 1-3 keywords."
@@ -63,7 +59,6 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
 
 # FUNCTIONS
 
-# Glob existing MDs; parse post_id from filename (2-segment {sub}__{id} or 3-segment {sub}__{id}__{date}), title-hash from # heading; return two frozen sets
 def read_existing_state() -> tuple[set[str], set[int]]:
     post_ids:     set[str] = set()
     title_hashes: set[int] = set()
@@ -80,7 +75,6 @@ def read_existing_state() -> tuple[set[str], set[int]]:
     return post_ids, title_hashes
 
 
-# Drop posts whose id or title-hash already exists in collection; return (survivors, id_drops, hash_drops)
 def filter_against_existing(
     posts: list[dict],
     existing_post_ids: set[str],
@@ -100,7 +94,6 @@ def filter_against_existing(
     return survivors, id_drops, hash_drops
 
 
-# Group by hash(title.lower().strip()); keep highest-score per group; return (survivors, dropped)
 def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     hash_groups: dict[int, list[dict]] = {}
     for post in posts:
@@ -115,7 +108,6 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Write per-post MDs directly into RAG_DOC_DIR; filename carries date when known ({sub}__{id}__{date}.md, else {sub}__{id}.md); log MD byte-size per post
 def write_new_posts(posts: list[dict]) -> None:
     for post in posts:
         sub  = post.get("subreddit", "unknown")
@@ -128,7 +120,6 @@ def write_new_posts(posts: list[dict]) -> None:
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 
-# Pure string builder for run summary; no I/O or side effects
 def build_summary(
     new_posts: list[dict],
     raw_posts: list[dict],
@@ -174,7 +165,6 @@ def build_summary(
     )
 
 
-# Run rag-cli index (incremental — hash skip-logic, no --force); return new chunk count from stdout; raise RuntimeError on failure
 def run_index() -> int:
     result = subprocess.run(
         [str(RAG_CLI), "index", "--collection", COLLECTION],
@@ -193,13 +183,11 @@ def run_index() -> int:
     return parse_chunk_count(result.stdout)
 
 
-# Parse chunk count from rag-cli index stdout (Done: N files indexed (M chunks))
 def parse_chunk_count(stdout: str) -> int:
     m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
     return int(m.group(1)) if m else 0
 
 
-# Return (md_count, total_chunks) from collection dir glob and rag-cli list_collections
 def get_collection_stats() -> tuple[int, int]:
     md_count = len(list(RAG_DOC_DIR.glob("*.md")))
     try:

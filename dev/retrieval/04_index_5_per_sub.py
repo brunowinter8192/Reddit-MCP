@@ -32,7 +32,6 @@ KEEP_FIELDS = {"id", "subreddit", "title", "selftext", "author", "score",
 
 # ORCHESTRATOR
 
-# Emit a timing line to stdout
 def _t(label: str, elapsed: float | None = None) -> None:
     if elapsed is None:
         print(f"[TIMING] {label}: start", flush=True)
@@ -40,7 +39,6 @@ def _t(label: str, elapsed: float | None = None) -> None:
         print(f"[TIMING] {label}: done in {elapsed:.2f}s", flush=True)
 
 
-# Run all 5 stages: fetch → markdown → index → search → report
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     timings: dict[str, float] = {}
@@ -89,7 +87,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Fetch /r/<sub>/search.json with limit=5 sort=relevance; return raw child data list
 def fetch_sub_search(sub: str) -> list[dict]:
     url    = f"{API_BASE}/r/{sub}/search.json"
     params = {"q": QUERY, "sort": "relevance", "t": "all",
@@ -103,7 +100,6 @@ def fetch_sub_search(sub: str) -> list[dict]:
         return []
 
 
-# 4-sub loop: fetch, ID-dedup, F4A title-hash dedup; return (posts, fetch_stats)
 def stage1_fetch() -> tuple[list[dict], dict]:
     seen: dict[str, dict] = {}
     pre_dedup_total = 0
@@ -144,7 +140,6 @@ def stage1_fetch() -> tuple[list[dict], dict]:
     return posts_after_f4a, fetch_stats
 
 
-# Group by hash(title.lower().strip()); keep highest-score per group; return (survivors, dropped)
 def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     hash_groups: dict[int, list[dict]] = {}
     for post in posts:
@@ -159,7 +154,6 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     return survivors, dropped
 
 
-# Render one stripped post as Markdown (selftext verbatim, no truncation)
 def build_markdown(post: dict) -> str:
     created = datetime.fromtimestamp(
         float(post.get("created_utc") or 0), tz=timezone.utc
@@ -181,7 +175,6 @@ def build_markdown(post: dict) -> str:
     return "\n".join(lines)
 
 
-# Write per-post MDs to /tmp/reddit_posts_probe_<ts>/; return the dir path
 def stage2_write_markdown(posts: list[dict]) -> Path:
     tmp_dir = Path(f"/tmp/reddit_posts_probe_{int(time.time())}")
     tmp_dir.mkdir(parents=True, exist_ok=True)
@@ -192,7 +185,6 @@ def stage2_write_markdown(posts: list[dict]) -> Path:
     return tmp_dir
 
 
-# Run a subprocess; raise RuntimeError on non-zero unless tolerant=True
 def run_subprocess(cmd: list[str], cwd: Path, tolerant: bool = False) -> str:
     result = subprocess.run(cmd, capture_output=True, text=True, cwd=str(cwd))
     if result.returncode != 0 and not tolerant:
@@ -203,7 +195,6 @@ def run_subprocess(cmd: list[str], cwd: Path, tolerant: bool = False) -> str:
     return result.stdout
 
 
-# Clear RAG state, copy MDs, run index-dir --force; return stats dict
 def stage3_index(tmp_dir: Path) -> dict:
     RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
     del_out = run_subprocess(
@@ -227,13 +218,11 @@ def stage3_index(tmp_dir: Path) -> dict:
     return {"chunks": chunks, "files": len(md_files)}
 
 
-# Parse total chunk count from workflow.py index-dir stdout
 def parse_index_stats(stdout: str) -> int:
     m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
     return int(m.group(1)) if m else 0
 
 
-# Run rag-cli search_hybrid; return raw stdout
 def stage4_search() -> str:
     stdout = run_subprocess(
         [str(RAG_CLI), "search_hybrid", QUERY, COLLECTION],
@@ -244,7 +233,6 @@ def stage4_search() -> str:
     return stdout
 
 
-# Parse rag-cli search_hybrid stdout into structured result list
 def parse_search_results(output: str) -> list[dict]:
     pattern = re.compile(
         r"--- Result (\d+) \(score: ([\d.]+)\) ---\n"
@@ -264,7 +252,6 @@ def parse_search_results(output: str) -> list[dict]:
     return results
 
 
-# Parse "{sub}__{post_id}.md" document name into (sub, post_id)
 def doc_to_ids(doc: str) -> tuple[str, str]:
     stem  = doc.replace(".md", "")
     parts = stem.split("__", 1)
@@ -337,7 +324,6 @@ def build_observations_lines(results: list[dict]) -> list[str]:
     return lines
 
 
-# Build and write the probe report (timings table, dedup stats, chunk count, search results, gold check)
 def stage5_report(
     posts: list[dict],
     fetch_stats: dict,

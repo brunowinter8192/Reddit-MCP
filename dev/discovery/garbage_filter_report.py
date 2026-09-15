@@ -28,7 +28,6 @@ TIER_FILTERS = {
 
 # FUNCTIONS
 def build_pipeline_spec_lines() -> list[str]:
-    # §1 Pipeline Spec
     return [
         "# Probe 9 — Structural Garbage Filter Pipeline",
         "",
@@ -90,7 +89,6 @@ def group_by_tupel(posts: list[dict]) -> dict[int, list[dict]]:
 
 
 def build_aggregate_results_lines(posts: list[dict]) -> list[str]:
-    # §2 Aggregate Results
     filter_posts, survived = group_by_filter(posts)
 
     all_dropped                     = [p for p in posts if p['filter']]
@@ -131,7 +129,6 @@ def build_aggregate_results_lines(posts: list[dict]) -> list[str]:
 
 
 def build_per_tupel_lines(posts: list[dict]) -> list[str]:
-    # §3 Per-Tupel Results
     tupel_groups = group_by_tupel(posts)
 
     L: list[str] = ["## 3. Per-Tupel Results", ""]
@@ -169,7 +166,6 @@ def build_per_tupel_lines(posts: list[dict]) -> list[str]:
 
 
 def build_false_positives_lines(posts: list[dict]) -> list[str]:
-    # §4 False Positives Detail
     L: list[str] = ["## 4. False Positives Detail", ""]
     fps = [p for p in posts if p['filter'] and p['gt_label'] in ('U', 'P')]
     if not fps:
@@ -189,7 +185,6 @@ def build_false_positives_lines(posts: list[dict]) -> list[str]:
 
 
 def build_false_negatives_lines(posts: list[dict]) -> list[str]:
-    # §5 False Negatives Summary
     tupel_groups = group_by_tupel(posts)
 
     L: list[str] = [
@@ -211,7 +206,6 @@ def build_false_negatives_lines(posts: list[dict]) -> list[str]:
     return L
 
 
-# Build complete MD report string from annotated posts list
 def build_report(posts: list[dict]) -> str:
     L: list[str] = []
     L += build_pipeline_spec_lines()

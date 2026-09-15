@@ -10,13 +10,13 @@ HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
 QUERIES_OBERBEGRIFF = [
-    ("claude",           "claude"),            # literal — r/claude exists
-    ("fastapi",          "fastapi"),           # literal — r/FastAPI exists
-    ("/btw",             "claude"),            # broaden — no r/btw community
-    ("context window",   "LLM"),              # broaden — no r/context_window community
-    ("machine learning", "machine learning"),  # literal
-    ("rust async tokio", "rust"),             # broaden — full phrase too narrow
-    ("tshirts socks",    "fashion"),          # broaden — multi-concept query
+    ("claude",           "claude"),
+    ("fastapi",          "fastapi"),
+    ("/btw",             "claude"),
+    ("context window",   "LLM"),
+    ("machine learning", "machine learning"),
+    ("rust async tokio", "rust"),
+    ("tshirts socks",    "fashion"),
 ]
 
 REPORT_DIR = Path(__file__).parent / "md"
@@ -28,7 +28,6 @@ EP_AUTOCOMPLETE = "/api/subreddit_autocomplete_v2"
 
 # ORCHESTRATOR
 
-# Run 14 API calls (7 queries × 2 endpoints), dedup-merge, write report
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -42,7 +41,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 14 calls sequentially, sleep 1s between each, log each call
 def run_all_calls() -> list[dict]:
     results = []
     call_n = 0
@@ -78,7 +76,6 @@ def run_all_calls() -> list[dict]:
     return results
 
 
-# Fetch one endpoint; return (items, http_status, latency_s)
 def fetch_endpoint(url: str, params: dict) -> tuple[list[dict], int, float]:
     t0 = time.time()
     try:
@@ -88,7 +85,6 @@ def fetch_endpoint(url: str, params: dict) -> tuple[list[dict], int, float]:
         return [], -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into item dicts, preserving API-returned order
 def parse_children(body: dict) -> list[dict]:
     items = []
     for child in body.get("data", {}).get("children", []):
@@ -97,14 +93,13 @@ def parse_children(body: dict) -> list[dict]:
         preview = (desc[:DESC_PREVIEW] + "...") if len(desc) > DESC_PREVIEW else desc
         items.append({
             "display_name": d.get("display_name", ""),
-            "subscribers": d.get("subscribers"),   # may be None
+            "subscribers": d.get("subscribers"),
             "description": preview,
             "nsfw": d.get("over18", False),
         })
     return items
 
 
-# Dedup-merge topic (native order first) + name (append unique additions); return (top_n, n_unique_to_name)
 def dedup_merge(topic_items: list[dict], name_items: list[dict]) -> tuple[list[dict], int]:
     topic_lower = {item["display_name"].lower() for item in topic_items}
     name_lower  = {item["display_name"].lower() for item in name_items}
@@ -125,7 +120,6 @@ def dedup_merge(topic_items: list[dict], name_items: list[dict]) -> tuple[list[d
     return merged[:TOP_N], n_unique_to_name
 
 
-# Write full markdown report to path
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = [
         "# Final Two-Endpoint Dedup Top-10 Probe",

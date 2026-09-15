@@ -10,7 +10,6 @@ import requests
 HEADERS  = {"User-Agent": "MCP-Reddit/1.0 (Read-Only)"}
 API_BASE = "https://www.reddit.com"
 
-# Mirrors process-docs/discovery/eyeball_test_suite.md
 TUPLES = [
     {"id": 1,  "query": "claude code workflow tips",       "gold_post_id": "1oivjvm", "gold_sub": "ClaudeAI"},
     {"id": 2,  "query": "best claude code skills",          "gold_post_id": "1s51b5u", "gold_sub": "claude"},
@@ -26,14 +25,13 @@ TUPLES = [
 SUBS = ["ClaudeAI", "ClaudeCode", "Anthropic", "claude"]
 
 REPORT_DIR  = Path(__file__).parent / "md"
-TOTAL_CALLS = len(TUPLES) * len(SUBS)  # 40
+TOTAL_CALLS = len(TUPLES) * len(SUBS)
 
 GH_PATTERN = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.IGNORECASE)
 
 
 # ORCHESTRATOR
 
-# Run 40 calls (10 tuples × 4 subs, limit=5 each), write 10 MD reports, print summary + [DONE]
 def main() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     run_ts = datetime.now()
@@ -56,7 +54,6 @@ def main() -> None:
 
 # FUNCTIONS
 
-# Run all 40 calls; detect gold post in returned top-5; return list of per-tuple result dicts
 def run_all_tuples() -> list[dict]:
     call_n = 0
     results = []
@@ -87,7 +84,6 @@ def run_all_tuples() -> list[dict]:
     return results
 
 
-# Fetch /r/<sub>/search.json with limit=5 sort=relevance; return (posts, http_status, latency_s)
 def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
     t0 = time.time()
     try:
@@ -101,7 +97,6 @@ def fetch_sub_search(sub: str, query: str) -> tuple[list[dict], int, float]:
         return [], -1, round(time.time() - t0, 2)
 
 
-# Parse data.children into post dicts; no body filter; includes post_id field
 def parse_posts(body: dict) -> list[dict]:
     now_ts = datetime.now().timestamp()
     posts = []
@@ -132,12 +127,10 @@ def parse_posts(body: dict) -> list[dict]:
     return posts
 
 
-# Count unique GitHub URLs in text (deduplicated)
 def count_github_urls(text: str) -> int:
     return len(set(GH_PATTERN.findall(text)))
 
 
-# Derive media marker string; returns None for plain self-posts without attached media
 def derive_media_marker(post: dict) -> str | None:
     if post["is_self"]:
         if post["has_media_metadata"] or post["has_gallery_data"]:
@@ -202,7 +195,6 @@ def build_sub_section_lines(sub: str, res: dict, gold_post_id: str) -> list[str]
     return L
 
 
-# Write one MD report for a single tuple (all 4 subs, top-5 each, gold marked)
 def write_tuple_report(tr: dict, run_ts: datetime) -> None:
     tupel    = tr["tuple"]
     date_str = run_ts.strftime("%Y-%m-%d")
@@ -216,7 +208,6 @@ def write_tuple_report(tr: dict, run_ts: datetime) -> None:
     path.write_text("\n".join(L))
 
 
-# Print stdout summary: per tuple — HIT/MISS + sub + rank
 def print_summary(tuple_results: list[dict]) -> None:
     print("", flush=True)
     print(f"{'T':>2}  {'Query':<38} {'top-5?':<6}  Sub + Rank", flush=True)
@@ -230,7 +221,6 @@ def print_summary(tuple_results: list[dict]) -> None:
     print("", flush=True)
 
 
-# Convert query label to filesystem-safe slug (lowercase, non-alphanumeric → underscore)
 def query_slug(label: str) -> str:
     return re.sub(r'[^a-z0-9]+', '_', label.lower()).strip('_')
 

@@ -9,9 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import argparse
 from pathlib import Path
 
-# From index_subreddits.py: indexing pipeline orchestrator workflow
 from src.reddit.index_subreddits import index_subreddits_workflow
-# From search_subreddits.py: subreddit discovery workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
 
 HELP_TEXT = (
@@ -20,7 +18,6 @@ HELP_TEXT = (
 )
 
 
-# Parser that redirects all help/usage/error output to the skill pointer
 class NoHelpParser(argparse.ArgumentParser):
     def error(self, message):
         self.exit(2, HELP_TEXT + "\n")
@@ -32,7 +29,6 @@ class NoHelpParser(argparse.ArgumentParser):
 
 # ORCHESTRATOR
 
-# Build argument parser, dispatch subcommand, print result
 def main():
     log_dir = Path(__file__).parent / "src" / "logs"
     log_dir.mkdir(parents=True, exist_ok=True)
@@ -54,7 +50,6 @@ def main():
 
 # FUNCTIONS
 
-# Register subcommands
 def build_parsers(sub):
     p = sub.add_parser("search_subreddits", help="Find subreddit communities by topic.")
     p.add_argument("query", help="Topic to find subreddits for")
@@ -86,7 +81,6 @@ def build_parsers(sub):
                    help="Search sort mode: relevance (stable topics) or hot (fast-moving topics)")
 
 
-# Dispatch subcommands
 def dispatch(args):
     if args.cmd == "search_subreddits":
         return search_subreddits_workflow(args.query, args.sort_by, args.limit)

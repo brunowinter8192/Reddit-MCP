@@ -26,7 +26,6 @@ _tab = None
 
 # FUNCTIONS
 
-# Build Chrome options with session persistence and anti-detection
 def build_options() -> ChromiumOptions:
     options = ChromiumOptions()
     if not os.environ.get("REDDIT_HEADED"):
@@ -58,7 +57,6 @@ def build_options() -> ChromiumOptions:
     return options
 
 
-# Kill stale Chrome processes using our session dir
 def kill_stale_chrome():
     logging.info("kill_stale_chrome: killing stale Chrome processes")
     subprocess.run(
@@ -67,7 +65,6 @@ def kill_stale_chrome():
     )
 
 
-# Get or create the global browser and tab
 async def get_browser_tab():
     global _browser, _tab
     if _browser is None:
@@ -78,7 +75,6 @@ async def get_browser_tab():
     return _tab
 
 
-# Check if Reddit session is active
 async def check_login(tab) -> bool:
     logging.info("check_login: verifying Reddit session")
     await tab.go_to(FEED_URL, timeout=15)
@@ -86,7 +82,6 @@ async def check_login(tab) -> bool:
     return not any(marker in current.lower() for marker in LOGIN_REDIRECT_MARKERS)
 
 
-# Wait for manual login in headed browser
 async def wait_for_login(tab):
     await tab.go_to(LOGIN_URL, timeout=15)
     logging.info("Waiting for manual Reddit login...")
@@ -101,14 +96,12 @@ async def wait_for_login(tab):
     raise TimeoutError(f"Reddit login not completed within {LOGIN_TIMEOUT}s")
 
 
-# Ensure tab is logged in, trigger manual login if needed
 async def ensure_logged_in(tab):
     logging.info("ensure_logged_in: checking session state")
     if not await check_login(tab):
         await wait_for_login(tab)
 
 
-# Cleanup browser on shutdown
 async def close_browser():
     global _browser, _tab
     if _browser is not None:

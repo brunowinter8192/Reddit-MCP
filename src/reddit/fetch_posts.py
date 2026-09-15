@@ -4,10 +4,8 @@ import time
 
 import requests
 
-# From client.py: OAuth base URL and keyword-fallback retry helper
 from src.reddit.client import OAUTH_BASE, keyword_fallback
 
-# From render_posts.py: render fetched comment tree as MD block
 from src.reddit.render_posts import render_comments_md
 
 LIMIT = 5
@@ -15,7 +13,6 @@ LIMIT = 5
 
 # FUNCTIONS
 
-# Fetch top-N per sort_by from each sub with keyword fallback; 1s sleep between calls; return raw post list
 def fetch_all_subs(query: str, subreddits: list[str], headers: dict, limit: int = LIMIT, sort_by: str = "relevance") -> list[dict]:
     seen: dict[str, dict] = {}
     for sub in subreddits:
@@ -35,7 +32,6 @@ def fetch_all_subs(query: str, subreddits: list[str], headers: dict, limit: int 
     return list(seen.values())
 
 
-# Fetch /r/<sub>/search sort=sort_by limit=N via OAuth; return raw child data list
 def fetch_sub_posts(sub: str, query: str, headers: dict, limit: int = LIMIT, sort_by: str = "relevance") -> list[dict]:
     url    = f"{OAUTH_BASE}/r/{sub}/search"
     params = {"q": query, "sort": sort_by, "t": "all",
@@ -49,7 +45,6 @@ def fetch_sub_posts(sub: str, query: str, headers: dict, limit: int = LIMIT, sor
         return []
 
 
-# Fetch top comments for each post; attach _comments_md; 1s sleep between calls
 def fetch_all_comments(posts: list[dict], headers: dict) -> list[dict]:
     result = []
     for i, post in enumerate(posts):
@@ -62,7 +57,6 @@ def fetch_all_comments(posts: list[dict], headers: dict) -> list[dict]:
     return result
 
 
-# Fetch comment tree for one post via OAuth; return rendered MD block or ""
 def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
     url    = f"{OAUTH_BASE}/r/{sub}/comments/{post_id}"
     params = {"sort": "top", "limit": 1000, "raw_json": 1}
@@ -77,13 +71,11 @@ def fetch_post_comments_md(sub: str, post_id: str, headers: dict) -> str:
         return ""
 
 
-# Extract flat comment list from raw two-element API response
 def collect_comments(raw_data: list) -> list[dict]:
     children = raw_data[1].get("data", {}).get("children", [])
     return walk_comments(children)
 
 
-# Recursively walk t1 children; skip more-stubs; return flat list with (id, parent_id, depth, score, author, body, created_utc)
 def walk_comments(children: list) -> list[dict]:
     result = []
     for item in children:

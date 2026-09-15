@@ -1,6 +1,6 @@
 # INFRASTRUCTURE
 import os
-os.environ['REDDIT_HEADED'] = '1'  # Must precede client.py import — headed required for token_v2
+os.environ['REDDIT_HEADED'] = '1'
 
 import asyncio
 import importlib.util
@@ -12,8 +12,6 @@ import requests
 
 from single_call_stability_report import write_report
 
-# Production OAuth auth — POC for Read-path migration (user-authorised src import)
-# Loaded via importlib to satisfy dev/ hook while reusing production auth unchanged.
 _PROJECT_ROOT = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(_PROJECT_ROOT))
 
@@ -46,7 +44,6 @@ MORECHILDREN_BATCH = 100
 FETCH_SLEEP = 1
 
 
-# Mint OAuth Bearer token once from browser session (async → sync boundary)
 async def _mint_token() -> str:
     tab = await _get_authenticated_tab()
     return await _get_token_v2(tab)
@@ -68,7 +65,6 @@ def run_probe():
 
 # FUNCTIONS
 
-# Fetch the target post comment tree in one call
 def fetch_target_post(headers):
     url = f"{OAUTH_BASE}/r/{SUB}/comments/{POST_ID}"
     t0 = time.monotonic()
@@ -80,7 +76,6 @@ def fetch_target_post(headers):
     return resp.json(), latency, kb
 
 
-# Extract comments, expandable stubs, and sentinel stubs from the initial call
 def parse_initial_tree(raw_data):
     post_listing = raw_data[0].get("data", {}).get("children", [])
     num_comments = post_listing[0].get("data", {}).get("num_comments", 0) if post_listing else 0
@@ -99,7 +94,6 @@ def parse_initial_tree(raw_data):
     return comments, expandable_stubs, sentinel_stubs, stats
 
 
-# Recursively walk a children list; returns (comments, expandable_stubs, sentinel_stubs)
 def walk_and_collect(children, label="initial"):
     comments = []
     expandable_stubs = []
@@ -143,7 +137,6 @@ def walk_and_collect(children, label="initial"):
     return comments, expandable_stubs, sentinel_stubs
 
 
-# Serially expand all stubs until none remain; returns (loaded_comments, api_calls)
 def expand_all_stubs(initial_stubs, headers):
     loaded_comments = []
     api_calls = 0
@@ -183,7 +176,6 @@ def expand_all_stubs(initial_stubs, headers):
     return loaded_comments, api_calls
 
 
-# Single morechildren GET; returns (t1_items, more_items) from things list
 def call_morechildren_batch(child_ids, headers):
     url = f"{OAUTH_BASE}/api/morechildren"
     params = {
@@ -202,7 +194,6 @@ def call_morechildren_batch(child_ids, headers):
     return t1_items, more_items
 
 
-# Sort all comments by score, build top-10 table and global safety-margin analysis
 def build_top10_analysis(initial_comments, loaded_comments):
     all_comments = initial_comments + loaded_comments
     sorted_comments = sorted(all_comments, key=lambda c: c["score"], reverse=True)
@@ -210,7 +201,6 @@ def build_top10_analysis(initial_comments, loaded_comments):
     top10 = sorted_comments[:10]
     rank10_score = top10[9]["score"] if len(top10) >= 10 else None
 
-    # Global highest-scored loaded comment across the full ranked list
     highest_loaded_rank = None
     highest_loaded_score = None
     for rank, c in enumerate(sorted_comments, 1):
@@ -221,7 +211,7 @@ def build_top10_analysis(initial_comments, loaded_comments):
 
     margin = None
     if highest_loaded_score is not None and rank10_score is not None:
-        margin = rank10_score - highest_loaded_score  # positive = loaded is safely below rank-10
+        margin = rank10_score - highest_loaded_score
 
     all_initial_top10 = all(c["label"] == "initial" for c in top10)
 

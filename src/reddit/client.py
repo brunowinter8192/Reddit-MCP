@@ -6,7 +6,6 @@ import logging
 import time
 from pathlib import Path
 
-# From browser.py: Chrome session lifecycle — get tab, ensure login, close browser
 from src.reddit.browser import get_browser_tab, ensure_logged_in, close_browser
 
 OAUTH_BASE       = "https://oauth.reddit.com"
@@ -18,14 +17,12 @@ TOKEN_MARGIN_S   = 300
 
 # FUNCTIONS
 
-# Get authenticated browser tab (ready for API calls)
 async def get_authenticated_tab():
     tab = await get_browser_tab()
     await ensure_logged_in(tab)
     return tab
 
 
-# Extract token_v2 (Bearer token) from browser cookies
 async def get_token_v2(tab) -> str:
     cookies = await tab.get_cookies()
     for cookie in cookies:
@@ -34,7 +31,6 @@ async def get_token_v2(tab) -> str:
     raise ValueError("token_v2 cookie not found — not logged in?")
 
 
-# Build auth headers for Reddit OAuth API
 def build_auth_headers(token: str) -> dict:
     return {
         "Authorization": f"Bearer {token}",
@@ -42,7 +38,6 @@ def build_auth_headers(token: str) -> dict:
     }
 
 
-# Return cached Bearer token, minting fresh via headed Chrome if expired or missing
 def get_read_token() -> str:
     if TOKEN_CACHE_PATH.exists():
         try:
@@ -65,12 +60,10 @@ def get_read_token() -> str:
     return token
 
 
-# Return Bearer auth headers using cached token
 def get_read_headers() -> dict:
     return build_auth_headers(get_read_token())
 
 
-# Mint token via headed Chrome browser session
 async def _mint_token() -> str:
     try:
         tab = await get_authenticated_tab()
@@ -79,7 +72,6 @@ async def _mint_token() -> str:
         await close_browser()
 
 
-# Cap query at 3 keywords; retry with fewer on 0 results; return (results, kw_level=0 if empty)
 def keyword_fallback(query: str, fetch_fn) -> tuple[list, int]:
     keywords = query.split()[:3]
     if not keywords:

@@ -11,7 +11,6 @@ REPORT_DIR = Path(__file__).parent / "md"
 
 # FUNCTIONS
 def build_run_config_lines(test_posts):
-    # Section 1: Run Configuration
     return [
         "# Reddit Comments API Probe — Claude Subs",
         "",
@@ -30,7 +29,6 @@ def build_run_config_lines(test_posts):
 
 
 def build_stats_table_lines(stats):
-    # Section 2: Per-Post Stats Table
     lines = [
         "## 2. Per-Post Stats Table",
         "",
@@ -58,7 +56,6 @@ def compute_aggregate_stats(stats):
 
 
 def build_aggregate_lines(stats, agg):
-    # Section 3: Aggregate Stats
     lines = [
         "## 3. Aggregate Stats",
         "",
@@ -83,7 +80,6 @@ def build_aggregate_lines(stats, agg):
 
 
 def build_morechildren_lines(mc):
-    # Section 4: morechildren Expansion
     lines = ["## 4. /api/morechildren Expansion Result", ""]
     if mc.get("skipped"):
         lines.append(f"**Skipped:** {mc.get('reason', 'N/A')}")
@@ -128,7 +124,6 @@ def build_morechildren_lines(mc):
 
 
 def build_structural_example_lines(se):
-    # Section 5: Structural Example
     lines = ["## 5. Structural Example", ""]
     if se.get("skipped"):
         lines.append(f"**Skipped:** {se.get('reason', 'N/A')}")
@@ -203,7 +198,6 @@ def build_morechildren_finding_lines(mc):
 
 
 def build_findings_lines(stats, mc, posts_with_more, total_hidden_est, coverages):
-    # Section 6: Findings
     lines = ["## 6. Findings", ""]
     coverage_lines, coverage_100_all = build_coverage_summary_lines(stats, posts_with_more, total_hidden_est)
     lines += coverage_lines
@@ -228,7 +222,6 @@ def build_findings_lines(stats, mc, posts_with_more, total_hidden_est, coverages
     return lines
 
 
-# Write markdown report to REPORT_DIR
 def write_report(test_posts, stats, mc, se):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     date_str = datetime.now().strftime("%Y-%m-%d")

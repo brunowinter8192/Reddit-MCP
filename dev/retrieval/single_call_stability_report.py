@@ -9,7 +9,6 @@ SENTINEL_FLAG_THRESHOLD = 5
 
 # FUNCTIONS
 def build_header_lines(sub: str, post_id: str) -> list[str]:
-    # Header
     return [
         "# Reddit Comments — Single-Call Top-N Stability Probe",
         "",
@@ -20,7 +19,6 @@ def build_header_lines(sub: str, post_id: str) -> list[str]:
 
 
 def build_step1_lines(step1_stats: dict, latency: float, kb: float) -> list[str]:
-    # Step 1
     num_comments = step1_stats["num_comments_api"]
     t1_count = step1_stats["t1_count"]
     exp_stubs = step1_stats["expandable_stub_count"]
@@ -46,7 +44,6 @@ def build_step1_lines(step1_stats: dict, latency: float, kb: float) -> list[str]
 
 
 def build_sentinel_warning_lines(sentinel_stubs: list[dict], sent_stubs: int) -> list[str]:
-    # Sentinel stub warning block
     large_sentinels = [s for s in sentinel_stubs if s["count"] > SENTINEL_FLAG_THRESHOLD]
     lines = [
         "### Limitation — Sentinel Stubs",
@@ -77,8 +74,7 @@ def build_sentinel_warning_lines(sentinel_stubs: list[dict], sent_stubs: int) ->
 
 
 def build_step2_lines(exp_stubs: int, api_calls: int, loaded_comments: list[dict]) -> list[str]:
-    # Step 2
-    total_api_calls = 1 + api_calls  # 1 initial + N morechildren
+    total_api_calls = 1 + api_calls
     return [
         "## Step 2 — Full Tree Expansion",
         "",
@@ -111,7 +107,6 @@ def build_top10_table_lines(top10_table: list[dict]) -> list[str]:
 
 
 def build_safety_margin_lines(analysis: dict) -> list[str]:
-    # Safety margin analysis
     all_init = analysis["all_initial_top10"]
     hl_rank = analysis["highest_loaded_rank"]
     hl_score = analysis["highest_loaded_score"]
@@ -141,7 +136,6 @@ def build_safety_margin_lines(analysis: dict) -> list[str]:
 
 
 def build_conclusion_lines(analysis: dict) -> list[str]:
-    # Conclusion
     all_init = analysis["all_initial_top10"]
     hl_rank = analysis["highest_loaded_rank"]
     hl_score = analysis["highest_loaded_score"]
@@ -179,7 +173,6 @@ def build_conclusion_lines(analysis: dict) -> list[str]:
     return lines
 
 
-# Write the markdown report to the fixed report path
 def write_report(sub, post_id, step1_stats, latency, kb, expandable_stubs, sentinel_stubs,
                  loaded_comments, api_calls, top10_table, analysis):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)

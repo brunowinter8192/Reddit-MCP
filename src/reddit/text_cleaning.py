@@ -17,7 +17,6 @@ _CHROME_ANCHOR = re.compile(
 
 # FUNCTIONS
 
-# Collapse comment permalink with content anchor to anchor text only
 def _collapse_comment_link(m: re.Match) -> str:
     anchor = m.group(1)
     if _CHROME_ANCHOR.match(anchor.strip()):
@@ -25,7 +24,6 @@ def _collapse_comment_link(m: re.Match) -> str:
     return anchor
 
 
-# Strip reddit UI chrome links from markdown text
 def strip_reddit_chrome_links(text: str) -> str:
     text = _USER_LINK.sub("", text)
     text = _COMMENT_PERMALINK.sub(_collapse_comment_link, text)

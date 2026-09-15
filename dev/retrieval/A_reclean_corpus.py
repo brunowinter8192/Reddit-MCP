@@ -1,28 +1,10 @@
 # INFRASTRUCTURE
-"""
-Reclean existing corpus MDs: strip reddit UI chrome links in place.
-Loads strip_reddit_chrome_links from src/reddit/text_cleaning.py (single source of truth,
-no regex duplication) via importlib path-load to satisfy dev/ isolation convention.
-
-Usage (from reddit-cli repo root):
-  # dry-run (default) — report changes without writing:
-  .venv/bin/python dev/retrieval/A_reclean_corpus.py
-
-  # apply — back up corpus dir then overwrite changed files:
-  .venv/bin/python dev/retrieval/A_reclean_corpus.py --apply
-
-Flags:
-  --apply       Write changes to disk (backs up corpus dir first)
-  --corpus DIR  Override default corpus path
-"""
 import argparse
 import importlib.util
 import re
 import shutil
 from pathlib import Path
 
-# Load strip_reddit_chrome_links from src/reddit/text_cleaning.py by path
-# (avoids from-src import while keeping single regex source of truth)
 _ROOT = Path(__file__).resolve().parents[2]
 _spec = importlib.util.spec_from_file_location(
     "text_cleaning", _ROOT / "src" / "reddit" / "text_cleaning.py"
@@ -40,7 +22,6 @@ DEFAULT_CORPUS = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/r
 
 # FUNCTIONS
 
-# Count each removal/collapse type for one file's before text
 def _count_changes(before: str) -> dict:
     user_removed = len(_USER_LINK.findall(before))
     ts_removed = sum(
@@ -54,7 +35,6 @@ def _count_changes(before: str) -> dict:
     return {"user": user_removed, "ts": ts_removed, "collapsed": collapsed}
 
 
-# Scan corpus dir, return list of changed-file dicts
 def _scan_corpus(corpus_dir: Path) -> list[dict]:
     results = []
     for path in sorted(corpus_dir.glob("*.md")):
@@ -70,7 +50,6 @@ def _scan_corpus(corpus_dir: Path) -> list[dict]:
     return results
 
 
-# Print first differing line as before/after sample
 def _print_sample(entry: dict) -> None:
     for o, c in zip(entry["original"].splitlines(), entry["cleaned"].splitlines()):
         if o != c:
@@ -79,7 +58,6 @@ def _print_sample(entry: dict) -> None:
             break
 
 
-# Safety: confirm external links and reddit-POST links (no /comment/) are unchanged
 def _safety_check_all(changed: list[dict]) -> dict:
     ext_pat  = re.compile(r'\[[^\]]*\]\((?!https?://(?:www\.)?reddit\.com)[^)]+\)')
     post_pat = re.compile(r'\[[^\]]*\]\(https?://(?:www\.)?reddit\.com/r/[^)]+/comments/[^)]+\)')
@@ -102,7 +80,6 @@ def _safety_check_all(changed: list[dict]) -> dict:
     }
 
 
-# Alnum accounting: chars removed are only from stripped/collapsed link patterns
 def _alnum_check_all(changed: list[dict]) -> bool:
     ok = True
     for e in changed:
@@ -126,7 +103,6 @@ def _alnum_check_all(changed: list[dict]) -> bool:
     return ok
 
 
-# Run dry-run: scan, print report, return changed list
 def run_dry_run(corpus_dir: Path) -> list[dict]:
     changed = _scan_corpus(corpus_dir)
 
@@ -160,7 +136,6 @@ def run_dry_run(corpus_dir: Path) -> list[dict]:
     return changed
 
 
-# Apply: back up corpus dir, overwrite changed files
 def run_apply(corpus_dir: Path, changed: list[dict]) -> None:
     backup_dir = corpus_dir.parent / (corpus_dir.name + "_backup")
     if backup_dir.exists():
