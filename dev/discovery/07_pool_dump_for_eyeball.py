@@ -168,11 +168,7 @@ def derive_media_marker(post: dict) -> str | None:
     return f"[media: link: {domain}]" if domain else "[media: link]"
 
 
-# Write one MD report for a single query's post pool (per-post block format, body-only posts)
-def write_query_report(qr: dict, run_ts: datetime) -> None:
-    date_str = run_ts.strftime("%Y-%m-%d")
-    path = REPORT_DIR / f"07_{qr['slug']}_{date_str}.md"
-
+def build_query_header_lines(qr: dict, date_str: str) -> list[str]:
     n_raw       = qr["n_raw"]
     n_with_body = qr["n_with_body"]
     n_pool      = qr["n_pool"]
@@ -197,34 +193,46 @@ def write_query_report(qr: dict, run_ts: datetime) -> None:
     for s in qr["sub_stats"]:
         status_note = f" (HTTP {s['http_status']})" if s["http_status"] != 200 else ""
         L.append(f"| r/{s['sub']} | {s['raw']}{status_note} | {s['with_body']} | {s['contribution']} |")
+    return L
 
+
+def build_post_block_lines(post: dict, i: int) -> list[str]:
+    link  = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
+    ratio = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
+    gh_count     = count_github_urls(post["selftext"])
+    media_marker = derive_media_marker(post)
+    markers = []
+    if gh_count > 0:
+        markers.append(f"[gh: {gh_count}]")
+    if media_marker:
+        markers.append(media_marker)
+    marker_str = (" " + " ".join(markers)) if markers else ""
+    meta  = (f"**r/{post['subreddit']}** · score={post['score']} · "
+             f"comments={post['num_comments']} · upvote_ratio={ratio} · "
+             f"age={post['age_days']}d{marker_str}" + (f" · [permalink]({link})" if link else ""))
+    return [
+        f"### Post {i}",
+        meta,
+        "",
+        f"**{post['title']}**",
+        "",
+        post["selftext"],
+        "",
+        "---",
+        "",
+    ]
+
+
+# Write one MD report for a single query's post pool (per-post block format, body-only posts)
+def write_query_report(qr: dict, run_ts: datetime) -> None:
+    date_str = run_ts.strftime("%Y-%m-%d")
+    path = REPORT_DIR / f"07_{qr['slug']}_{date_str}.md"
+
+    L: list[str] = build_query_header_lines(qr, date_str)
     L += ["", "## Full Pool (sorted by score desc)", ""]
 
     for i, post in enumerate(qr["pool"], 1):
-        link  = f"https://reddit.com{post['permalink']}" if post["permalink"] else ""
-        ratio = f"{post['upvote_ratio']:.2f}" if post["upvote_ratio"] is not None else "—"
-        gh_count     = count_github_urls(post["selftext"])
-        media_marker = derive_media_marker(post)
-        markers = []
-        if gh_count > 0:
-            markers.append(f"[gh: {gh_count}]")
-        if media_marker:
-            markers.append(media_marker)
-        marker_str = (" " + " ".join(markers)) if markers else ""
-        meta  = (f"**r/{post['subreddit']}** · score={post['score']} · "
-                 f"comments={post['num_comments']} · upvote_ratio={ratio} · "
-                 f"age={post['age_days']}d{marker_str}" + (f" · [permalink]({link})" if link else ""))
-        L += [
-            f"### Post {i}",
-            meta,
-            "",
-            f"**{post['title']}**",
-            "",
-            post["selftext"],
-            "",
-            "---",
-            "",
-        ]
+        L += build_post_block_lines(post, i)
 
     path.write_text("\n".join(L))
 

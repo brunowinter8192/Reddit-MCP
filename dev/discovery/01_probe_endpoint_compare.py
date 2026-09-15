@@ -120,8 +120,7 @@ def parse_items(endpoint: str, body: dict) -> list[dict]:
     return items
 
 
-# Write full markdown report to path
-def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
+def build_summary_table_lines(results: list[dict], run_ts: datetime) -> list[str]:
     L: list[str] = [
         "# Subreddit Discovery — Endpoint Comparison Probe",
         f"Run: {run_ts.strftime('%Y-%m-%d %H:%M:%S')}",
@@ -133,85 +132,112 @@ def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     for r in results:
         L.append(f"| {r['query_label']} | {r['search_string']} | {r['endpoint']}"
                  f" | {r['n_results']} | {r['latency_s']} | {r['http_status']} |")
+    return L
+
+
+# Render one endpoint's result block; adds newly-seen names to all_names
+def build_endpoint_result_lines(ep_r: dict | None, endpoint: str, search_string: str, all_names: set[str]) -> list[str]:
+    q_param = "q" if endpoint == EP_SEARCH else "query"
+    L: list[str] = [f"##### Endpoint: {endpoint}?{q_param}={search_string}", ""]
+
+    if ep_r is None or ep_r["http_status"] == -1:
+        err = (ep_r or {}).get("error", "no result")
+        L += [f"Error: {err}", ""]
+        return L
+    if ep_r["http_status"] != 200:
+        L += [f"HTTP {ep_r['http_status']}", ""]
+        return L
+    if not ep_r["items"]:
+        L += ["_(0 results)_", ""]
+        return L
+
+    if endpoint == EP_NAMES:
+        L += ["| # | r/<name> |", "|---|---|"]
+        for i, item in enumerate(ep_r["items"], 1):
+            L.append(f"| {i} | r/{item['display_name']} |")
+            all_names.add(item["display_name"])
+        L += ["", "_Note: this endpoint returns names only — subscriber/description data not included._", ""]
+    else:
+        L += ["| # | r/<name> | subscribers | NSFW | description (≤120 chars) |",
+              "|---|---|---|---|---|"]
+        for i, item in enumerate(ep_r["items"], 1):
+            subs = item["subscribers"] if item["subscribers"] is not None else "None"
+            nsfw = "yes" if item["nsfw"] else "no"
+            desc = (item["description"] or "").replace("|", "\\|")
+            L.append(f"| {i} | r/{item['display_name']} | {subs} | {nsfw} | {desc} |")
+            if item["display_name"]:
+                all_names.add(item["display_name"])
+        L.append("")
+    return L
+
+
+def build_search_string_lines(search_string: str, s_results: list[dict], all_names: set[str]) -> list[str]:
+    L: list[str] = [f'#### Search-String: "{search_string}"', ""]
+    for endpoint in ENDPOINTS:
+        ep_r = next((r for r in s_results if r["endpoint"] == endpoint), None)
+        L += build_endpoint_result_lines(ep_r, endpoint, search_string, all_names)
+    return L
+
+
+def build_query_detail_lines(query_label: str, search_strings: list[str], q_results: list[dict]) -> list[str]:
+    all_names: set[str] = set()
+    L: list[str] = [f'### Query: "{query_label}"', ""]
+
+    for search_string in search_strings:
+        s_results = [r for r in q_results if r["search_string"] == search_string]
+        L += build_search_string_lines(search_string, s_results, all_names)
+
+    L += [f'#### Union across all variants of query "{query_label}"', ""]
+    if all_names:
+        L.append("Sorted list of unique subreddit names found across all 3 endpoints × all search-strings for this query:")
+        for name in sorted(all_names, key=str.lower):
+            L.append(f"- r/{name}")
+    else:
+        L.append("_(no subreddits found across any endpoint or search-string)_")
+    L.append("")
+    return L
+
+
+# Write full markdown report to path
+def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
+    L: list[str] = build_summary_table_lines(results, run_ts)
     L += ["", "## Per-Query Detail", ""]
 
     for query_label, search_strings in QUERIES:
-        all_names: set[str] = set()
-        L += [f'### Query: "{query_label}"', ""]
         q_results = [r for r in results if r["query_label"] == query_label]
-
-        for search_string in search_strings:
-            L += [f'#### Search-String: "{search_string}"', ""]
-            s_results = [r for r in q_results if r["search_string"] == search_string]
-
-            for endpoint in ENDPOINTS:
-                q_param = "q" if endpoint == EP_SEARCH else "query"
-                L += [f"##### Endpoint: {endpoint}?{q_param}={search_string}", ""]
-                ep_r = next((r for r in s_results if r["endpoint"] == endpoint), None)
-
-                if ep_r is None or ep_r["http_status"] == -1:
-                    err = (ep_r or {}).get("error", "no result")
-                    L += [f"Error: {err}", ""]
-                    continue
-                if ep_r["http_status"] != 200:
-                    L += [f"HTTP {ep_r['http_status']}", ""]
-                    continue
-                if not ep_r["items"]:
-                    L += ["_(0 results)_", ""]
-                    continue
-
-                if endpoint == EP_NAMES:
-                    L += ["| # | r/<name> |", "|---|---|"]
-                    for i, item in enumerate(ep_r["items"], 1):
-                        L.append(f"| {i} | r/{item['display_name']} |")
-                        all_names.add(item["display_name"])
-                    L += ["", "_Note: this endpoint returns names only — subscriber/description data not included._", ""]
-                else:
-                    L += ["| # | r/<name> | subscribers | NSFW | description (≤120 chars) |",
-                          "|---|---|---|---|---|"]
-                    for i, item in enumerate(ep_r["items"], 1):
-                        subs = item["subscribers"] if item["subscribers"] is not None else "None"
-                        nsfw = "yes" if item["nsfw"] else "no"
-                        desc = (item["description"] or "").replace("|", "\\|")
-                        L.append(f"| {i} | r/{item['display_name']} | {subs} | {nsfw} | {desc} |")
-                        if item["display_name"]:
-                            all_names.add(item["display_name"])
-                    L.append("")
-
-        L += [f'#### Union across all variants of query "{query_label}"', ""]
-        if all_names:
-            L.append("Sorted list of unique subreddit names found across all 3 endpoints × all search-strings for this query:")
-            for name in sorted(all_names, key=str.lower):
-                L.append(f"- r/{name}")
-        else:
-            L.append("_(no subreddits found across any endpoint or search-string)_")
-        L.append("")
+        L += build_query_detail_lines(query_label, search_strings, q_results)
 
     L += ["## Observations", ""]
     L.extend(build_observations(results))
     path.write_text("\n".join(L))
 
 
-# Derive factual observations from results; return list of markdown bullet strings
-def build_observations(results: list[dict]) -> list[str]:
+# Zero-result rate per endpoint (200-OK calls only)
+def zero_result_observations(results: list[dict]) -> list[str]:
     obs: list[str] = []
-
-    # Zero-result rate per endpoint (200-OK calls only)
     for ep in ENDPOINTS:
         ep_rows = [r for r in results if r["endpoint"] == ep and r["http_status"] == 200]
         zero = [r["search_string"] for r in ep_rows if r["n_results"] == 0]
         if zero:
             obs.append(f"- `{ep}` returned 0 results for {len(zero)}/{len(ep_rows)} "
                        f"search-string(s): {', '.join(repr(s) for s in zero)}.")
+    return obs
 
-    # Queries where all strings × all endpoints yield 0
+
+# Queries where all strings × all endpoints yield 0
+def all_zero_query_observations(results: list[dict]) -> list[str]:
+    obs: list[str] = []
     for query_label, search_strings in QUERIES:
         q_rows = [r for r in results if r["query_label"] == query_label and r["http_status"] == 200]
         if q_rows and all(r["n_results"] == 0 for r in q_rows):
             obs.append(f"- Query `\"{query_label}\"` returned 0 across all endpoints and "
                        f"all search-strings ({', '.join(repr(s) for s in search_strings)}).")
+    return obs
 
-    # Multi-word full-string vs term-splits
+
+# Multi-word full-string vs term-splits
+def multiword_split_observations(results: list[dict]) -> list[str]:
+    obs: list[str] = []
     for query_label, search_strings in QUERIES:
         if " " not in query_label or len(search_strings) == 1:
             continue
@@ -228,8 +254,12 @@ def build_observations(results: list[dict]) -> list[str]:
                        f"term-splits recovered {split_total} result(s) total.")
         elif full_total == 0 and split_total == 0:
             obs.append(f"- Multi-word string `\"{query_label}\"` and all its term-splits yielded 0.")
+    return obs
 
-    # Name overlap between endpoint pairs for same search-string
+
+# Name overlap between endpoint pairs for same search-string
+def endpoint_overlap_observations(results: list[dict]) -> list[str]:
+    obs: list[str] = []
     all_strings = sorted({s for _, strings in QUERIES for s in strings})
     for s in all_strings:
         name_sets: dict[str, set[str]] = {}
@@ -246,8 +276,12 @@ def build_observations(results: list[dict]) -> list[str]:
                         tail = "..." if len(overlap) > 3 else ""
                         obs.append(f"- For `\"{s}\"`, `{ep_a}` and `{ep_b}` share "
                                    f"{len(overlap)} name(s): {sample}{tail}.")
+    return obs
 
-    # Non-200 HTTP responses
+
+# Non-200 HTTP responses and endpoint exceptions
+def non_200_observations(results: list[dict]) -> list[str]:
+    obs: list[str] = []
     for r in results:
         if r["http_status"] not in (200, -1):
             obs.append(f"- `{r['endpoint']}` returned HTTP {r['http_status']} "
@@ -256,6 +290,17 @@ def build_observations(results: list[dict]) -> list[str]:
         if r["http_status"] == -1:
             obs.append(f"- `{r['endpoint']}` raised exception for `\"{r['search_string']}\"`"
                        f": {r['error']}")
+    return obs
+
+
+# Derive factual observations from results; return list of markdown bullet strings
+def build_observations(results: list[dict]) -> list[str]:
+    obs: list[str] = []
+    obs += zero_result_observations(results)
+    obs += all_zero_query_observations(results)
+    obs += multiword_split_observations(results)
+    obs += endpoint_overlap_observations(results)
+    obs += non_200_observations(results)
 
     if not obs:
         obs.append("- All 48 calls returned HTTP 200 with results; review per-query tables above.")

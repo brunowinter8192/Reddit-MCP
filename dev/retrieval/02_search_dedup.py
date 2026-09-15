@@ -114,9 +114,8 @@ def probe_all_queries() -> list[dict]:
     return all_results
 
 
-# Compute per-query dedup stats and per-mode aggregates across queries
-def aggregate_results(results: list[dict]) -> dict:
-    # Per-query aggregation
+# Per-query dedup stats: union, all-5 intersection, pairwise overlaps, exclusive contribution
+def aggregate_per_query(results: list[dict]) -> dict:
     per_query: dict[str, dict] = {}
     for q in QUERIES:
         rows = [r for r in results if r["query"] == q]
@@ -144,8 +143,11 @@ def aggregate_results(results: list[dict]) -> dict:
             "unique_per_mode": unique_per_mode,
             "total_requested": LIMIT * len(SORT_MODES),
         }
+    return per_query
 
-    # Per-mode aggregates across queries (excluding total-0 queries from means)
+
+# Per-mode aggregates across queries (excluding total-0 queries from means)
+def aggregate_per_mode(results: list[dict], per_query: dict) -> dict:
     per_mode: dict[str, dict] = {}
     for m in SORT_MODES:
         mode_rows = [r for r in results if r["sort_mode"] == m]
@@ -164,8 +166,11 @@ def aggregate_results(results: list[dict]) -> dict:
             "avg_unique_to_mode": avg_unique,
             "unique_yield_pct": unique_yield_pct,
         }
+    return per_mode
 
-    # Aggregate summary stats
+
+# Aggregate summary stats (avg/max/min union, zero-result queries)
+def aggregate_summary(results: list[dict], per_query: dict) -> dict:
     union_vals = [per_query[q]["union_count"] for q in QUERIES]
     nonzero_unions = [(q, v) for q, v in zip(QUERIES, union_vals) if v > 0]
     zero_queries = [q for q, v in zip(QUERIES, union_vals) if v == 0]
@@ -174,27 +179,27 @@ def aggregate_results(results: list[dict]) -> dict:
     min_q, min_v = min(nonzero_unions, key=lambda x: x[1]) if nonzero_unions else ("—", 0)
 
     return {
-        "per_query": per_query,
-        "per_mode": per_mode,
-        "summary": {
-            "avg_union_excl_zero": avg_union,
-            "max_union": max_v,
-            "max_union_query": max_q,
-            "min_union_excl_zero": min_v,
-            "min_union_query": min_q,
-            "zero_result_queries": zero_queries,
-            "total_calls": len(results),
-        },
+        "avg_union_excl_zero": avg_union,
+        "max_union": max_v,
+        "max_union_query": max_q,
+        "min_union_excl_zero": min_v,
+        "min_union_query": min_q,
+        "zero_result_queries": zero_queries,
+        "total_calls": len(results),
     }
 
 
-# Generate and write the full markdown report
-def write_report(results: list[dict], agg: dict, path: Path) -> None:
-    now = datetime.now().strftime("%Y-%m-%d %H:%M")
-    pq = agg["per_query"]
-    pm = agg["per_mode"]
-    sm = agg["summary"]
+# Compute per-query dedup stats and per-mode aggregates across queries
+def aggregate_results(results: list[dict]) -> dict:
+    per_query = aggregate_per_query(results)
+    per_mode = aggregate_per_mode(results, per_query)
+    summary = aggregate_summary(results, per_query)
+    return {"per_query": per_query, "per_mode": per_mode, "summary": summary}
 
+
+def build_config_lines(agg: dict, now: str) -> list[str]:
+    sm = agg["summary"]
+    pq = agg["per_query"]
     lines: list[str] = [
         f"# search_posts Cross-Mode Dedup Probe — {now}", "",
         "## Run Configuration", "",
@@ -217,8 +222,12 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
             f" | {mc.get('new',0)} | {mc.get('comments',0)}"
             f" | {d['union_count']} | {d['intersection_all_5']} | {pct}% |"
         )
+    return lines
 
-    lines += ["", "## Cross-Mode Overlap per Query", ""]
+
+def build_overlap_lines(agg: dict) -> list[str]:
+    pq = agg["per_query"]
+    lines: list[str] = ["", "## Cross-Mode Overlap per Query", ""]
     for q in QUERIES:
         d = pq[q]
         lines += [f"### {q!r}", "",
@@ -232,8 +241,12 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
             + " | ".join(f"{m}={d['unique_per_mode'][m]}" for m in SORT_MODES),
             "",
         ]
+    return lines
 
-    lines += [
+
+def build_mode_contribution_lines(agg: dict) -> list[str]:
+    pm = agg["per_mode"]
+    lines: list[str] = [
         "## Exclusive Contribution per Mode (aggregated across queries)", "",
         "| Sort mode | Calls returning >0 | Avg unique-to-this-mode | Avg returned | Unique yield % |",
         "|---|---|---|---|---|",
@@ -244,9 +257,14 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
             f"| {m} | {d['calls_returning']} | {d['avg_unique_to_mode']}"
             f" | {d['avg_returned']} | {d['unique_yield_pct']}% |"
         )
+    return lines
 
+
+def build_aggregate_lines(agg: dict) -> list[str]:
+    pm = agg["per_mode"]
+    sm = agg["summary"]
     zero_str = ", ".join(repr(q) for q in sm["zero_result_queries"]) or "none"
-    lines += [
+    lines: list[str] = [
         "", "## Aggregate", "",
         "| Metric | Value |",
         "|---|---|",
@@ -277,6 +295,18 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
         "fan-out budget for those queries should fall back to subreddit-level feed tools.",
         "",
     ]
+    return lines
+
+
+# Generate and write the full markdown report
+def write_report(results: list[dict], agg: dict, path: Path) -> None:
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+
+    lines: list[str] = []
+    lines += build_config_lines(agg, now)
+    lines += build_overlap_lines(agg)
+    lines += build_mode_contribution_lines(agg)
+    lines += build_aggregate_lines(agg)
 
     path.write_text("\n".join(lines))
 

@@ -240,12 +240,25 @@ def selftext_distribution(posts: list[dict]) -> list[int]:
     return counts
 
 
-# Build and write the full probe report
-def stage5_report(
-    posts: list[dict], idx_stats: dict, results: list[dict], path: Path
-) -> None:
-    now = datetime.now().strftime("%Y-%m-%d %H:%M")
-    post_lookup = {p["id"]: p for p in posts}
+# Parse "{sub}__{post_id}.md" document name into (sub, post_id)
+def doc_to_ids(doc: str) -> tuple[str, str]:
+    stem = doc.replace(".md", "")
+    parts = stem.split("__", 1)
+    return (parts[0], parts[1]) if len(parts) == 2 else ("?", stem)
+
+
+# Group results by post_id for the coverage table
+def group_results_by_post(results: list[dict]) -> dict[str, list[dict]]:
+    post_chunks: dict[str, list[dict]] = defaultdict(list)
+    for r in results:
+        stem = r["document"].replace(".md", "")
+        parts = stem.split("__", 1)
+        pid = parts[1] if len(parts) == 2 else stem
+        post_chunks[pid].append(r)
+    return post_chunks
+
+
+def build_config_and_stats_lines(posts: list[dict], idx_stats: dict, now: str) -> list[str]:
     dist = selftext_distribution(posts)
     nonempty_count = sum(
         1 for p in posts if str(p.get("selftext", "")).strip()
@@ -256,19 +269,6 @@ def stage5_report(
     total_md_bytes = sum(
         len(build_markdown(p).encode("utf-8")) for p in posts
     )
-
-    # Group results by post_id for coverage table
-    post_chunks: dict[str, list[dict]] = defaultdict(list)
-    for r in results:
-        stem = r["document"].replace(".md", "")
-        parts = stem.split("__", 1)
-        pid = parts[1] if len(parts) == 2 else stem
-        post_chunks[pid].append(r)
-
-    def doc_to_ids(doc: str) -> tuple[str, str]:
-        stem = doc.replace(".md", "")
-        parts = stem.split("__", 1)
-        return (parts[0], parts[1]) if len(parts) == 2 else ("?", stem)
 
     lines: list[str] = [
         f"# Meta-Tool Probe — Index + Search Run ({now})", "",
@@ -300,7 +300,11 @@ def stage5_report(
         f"- Avg chunks per post: {round(idx_stats['chunks'] / max(idx_stats['files'], 1), 1)}",
         "", "## RAG Search Results (top 12)", "",
     ]
+    return lines
 
+
+def build_search_results_lines(results: list[dict], post_lookup: dict) -> list[str]:
+    lines: list[str] = []
     for r in results:
         sub, pid = doc_to_ids(r["document"])
         post = post_lookup.get(pid, {})
@@ -318,9 +322,12 @@ def stage5_report(
             f"> {content_quoted}",
             "",
         ]
+    return lines
 
+
+def build_coverage_lines(post_chunks: dict[str, list[dict]], post_lookup: dict, results: list[dict]) -> list[str]:
     distinct = len(post_chunks)
-    lines.append(f"*{len(results)} results from {distinct} distinct post(s)*")
+    lines: list[str] = [f"*{len(results)} results from {distinct} distinct post(s)*"]
     lines += [
         "", "## Distinct Post Coverage", "",
         "| Post (subreddit / id) | Chunks in top-12 | Min rank |",
@@ -332,8 +339,11 @@ def stage5_report(
         sub = post.get("subreddit", "?")
         min_rank = min(r["rank"] for r in chunks)
         lines.append(f"| r/{sub} / {pid} | {len(chunks)} | {min_rank} |")
+    return lines
 
-    lines += ["", "## Observations", ""]
+
+def build_observations_lines(results: list[dict], distinct: int) -> list[str]:
+    lines: list[str] = ["", "## Observations", ""]
     if results:
         scores = [r["score"] for r in results]
         lines.append(f"- Score range top-12: {min(scores):.6f} – {max(scores):.6f}")
@@ -354,6 +364,22 @@ def stage5_report(
             )
         avg_score = round(statistics.mean(scores), 6)
         lines.append(f"- Avg score: {avg_score}")
+    return lines
+
+
+# Build and write the full probe report
+def stage5_report(
+    posts: list[dict], idx_stats: dict, results: list[dict], path: Path
+) -> None:
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+    post_lookup = {p["id"]: p for p in posts}
+    post_chunks = group_results_by_post(results)
+
+    lines: list[str] = []
+    lines += build_config_and_stats_lines(posts, idx_stats, now)
+    lines += build_search_results_lines(results, post_lookup)
+    lines += build_coverage_lines(post_chunks, post_lookup, results)
+    lines += build_observations_lines(results, len(post_chunks))
 
     path.write_text("\n".join(lines), encoding="utf-8")
 

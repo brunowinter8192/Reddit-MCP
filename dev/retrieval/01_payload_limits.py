@@ -257,12 +257,12 @@ def aggregate_by_tool(results: list[dict]) -> dict:
     }
 
 
-# Generate and write the full markdown report
-def write_report(results: list[dict], agg: dict, path: Path) -> None:
-    now = datetime.now().strftime("%Y-%m-%d %H:%M")
-    tool_order = ["search_posts", "search_subreddit", "search_subreddits",
-                  "get_hot_posts", "get_top_posts", "get_rising_posts", "get_new_posts",
-                  "get_user_posts", "get_user_comments", "get_post_comments"]
+TOOL_ORDER = ["search_posts", "search_subreddit", "search_subreddits",
+              "get_hot_posts", "get_top_posts", "get_rising_posts", "get_new_posts",
+              "get_user_posts", "get_user_comments", "get_post_comments"]
+
+
+def build_config_and_summary_lines(results: list[dict], agg: dict, now: str) -> list[str]:
     lines = [f"# API Payload Probe — {now}", "",
              "## Run Configuration", "",
              f"- Probe script: `dev/retrieval/01_payload_limits.py`",
@@ -275,14 +275,18 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
              "## Summary", "",
              "| Tool | Calls | Avg returned | Max | Min | Avg size (KB) | Avg latency (s) | Crashes |",
              "|---|---|---|---|---|---|---|---|"]
-    for t in tool_order:
+    for t in TOOL_ORDER:
         if t not in agg:
             continue
         a = agg[t]
         lines.append(f"| {t} | {a['calls']} | {a['avg_returned']} | {a['max_returned']}"
                      f" | {a['min_returned']} | {a['avg_size_kb']} | {a['avg_latency']} | {a['crashes']} |")
-    lines += ["", "## Per-Tool Detail", ""]
-    for t in tool_order:
+    return lines
+
+
+def build_per_tool_detail_lines(results: list[dict]) -> list[str]:
+    lines: list[str] = ["", "## Per-Tool Detail", ""]
+    for t in TOOL_ORDER:
         rows = [r for r in results if r["tool"] == t]
         if not rows:
             continue
@@ -295,13 +299,16 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
                          f" | {'✓' if r['effective_cap_hit'] else '✗'}"
                          f" | {r['output_size_bytes']} | {r['latency_seconds']} | {note} |")
         lines.append("")
-    # Verified findings
+    return lines
+
+
+def build_verified_findings_lines(results: list[dict]) -> list[str]:
     rising = [r for r in results if r["tool"] == "get_rising_posts"]
     rising_max = max((r["returned_count"] for r in rising), default=0)
     sub_rows = [r for r in results if r["tool"] == "search_subreddits"]
     crash_rows = [r for r in sub_rows if "CRASH" in r["notes"]]
     delta_rows = [r for r in results if r["tool"] == "get_post_comments" and "post_total=" in r["notes"]]
-    lines += ["## Verified Findings", "",
+    lines = ["## Verified Findings", "",
               "### 1. get_rising_posts — API hard cap at 25", "",
               f"All {len(rising)} calls `--limit 100`. Max returned: **{rising_max}**. "
               f"All ≤ 25: **{all(r['returned_count'] <= 25 for r in rising)}**.", "",
@@ -324,13 +331,16 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
     if crash_rows:
         lines.append(f"Crashing inputs: {', '.join(r['input_id'] for r in crash_rows)}")
         lines.append("")
-    # Fan-out implications
+    return lines
+
+
+def build_fanout_implications_lines(results: list[dict]) -> list[str]:
     feed_counts = [r["returned_count"] for r in results if r["tool"] in
                    ("get_hot_posts", "get_top_posts", "get_rising_posts", "get_new_posts")]
     search_counts = [r["returned_count"] for r in results if r["tool"] == "search_posts"]
     avg_feed = round(statistics.mean(feed_counts), 1) if feed_counts else 0
     avg_search = round(statistics.mean(search_counts), 1) if search_counts else 0
-    lines += ["## Implikationen für Meta-Tool Fan-out", "",
+    return ["## Implikationen für Meta-Tool Fan-out", "",
               f"1. **Feed payload**: avg {avg_feed} posts/call. "
               f"5 subreddits × 4 listing tools ≈ {round(avg_feed * 20)} posts pre-dedup (rising capped at 25).",
               f"2. **Search payload**: avg {avg_search} posts per `search_posts --limit 100`.",
@@ -338,6 +348,18 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
               "4. **search_subreddits blocked**: crashes on subset of queries — exclude or wrap before meta-tool.",
               "5. **Comment retrieval rate**: `num_comments` metadata overstates retrievable comments "
               "(MIN_SCORE=3 + depth=5 combined). Use probe returned_count as budget baseline.", ""]
+
+
+# Generate and write the full markdown report
+def write_report(results: list[dict], agg: dict, path: Path) -> None:
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+
+    lines: list[str] = []
+    lines += build_config_and_summary_lines(results, agg, now)
+    lines += build_per_tool_detail_lines(results)
+    lines += build_verified_findings_lines(results)
+    lines += build_fanout_implications_lines(results)
+
     path.write_text("\n".join(lines))
 
 

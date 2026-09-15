@@ -64,7 +64,7 @@ from src.reddit.<module> import <name>_workflow
 
 ---
 
-### render_posts.py (105 LOC)
+### render_posts.py (120 LOC)
 
 **Purpose:** Pure MD rendering, no I/O. `format_date(created_utc)` converts a unix timestamp to `YYYY-MM-DD` (UTC); falsy input (`None`/`0`/`""`) returns `""` — never renders the epoch date for missing/malformed timestamps. `format_score(score)` renders `"N points"`; only `None` (genuinely absent) returns `""` — `0` is a real score (net-zero votes), not treated as missing, unlike `format_date`'s blanket falsy check. `_is_noise()` (module-level predicate, extracted from `render_comments_md()`) drops AutoModerator, `[deleted]`/`[removed]` bodies, bot-disclaimer text. `render_comments_md()` filters the comment pool via `_is_noise()`, selects top-10 by score (`c.get("score") or 0` at every sort site — tolerates a comment dict with `score: None`), then passes each body through `strip_reddit_chrome_links()` before rendering into depth-0 threads with nested replies (design-v3 tree-grouped format). Comment headings render as `### u/author (YYYY-MM-DD, N points)`; date and score are independent optional bits joined with `, ` inside one parenthesis, whichever (or neither) is present. `build_markdown()` assembles the final per-post MD: `# title` + `Posted: YYYY-MM-DD · N points` (either bit independently omitted if absent, whole line omitted if both absent) + optional selftext (also stripped) + comments block — 2026-05-28's metadata reduction stands for every other field, partially rolled back for date (2026-07) and score (2026-08, selection-vs-rendering gap: score drove ranking but was invisible to the reader).
 **Reads:** nothing.
