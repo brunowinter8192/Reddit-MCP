@@ -25,7 +25,7 @@ Each script is self-contained: launch or attach Chrome → mint `token_v2` → p
 
 **Purpose:** Validated-solution probe — `--headless=new` + `--disable-blink-features=AutomationControlled` + stealth UA + session reuse, standard pydoll `Chrome(options)` + `start()` flow. Confirms `token_v2` mints in new headless mode (no window, full Blink+V8).
 **Reads:** Reddit via the pydoll tab; session dir `~/.reddit-cli/session/`.
-**Writes:** prints `token_v2` length/prefix + `RESULT: SUCCESS|FAILURE` to stdout.
+**Writes:** prints `token_v2` length/prefix + `RESULT: SUCCESS|FAILED` to stdout.
 **Called by:** run manually (dev entry point).
 **Calls out:** `pydoll`; stdlib `asyncio`.
 
