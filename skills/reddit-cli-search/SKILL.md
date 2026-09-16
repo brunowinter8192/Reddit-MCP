@@ -6,80 +6,80 @@ allowed-tools: Bash
 
 # Reddit Research — Skill
 
-## The Pipe
+## Die Pipe
 
 ```bash
-reddit-cli search_subreddits "topic"                    # 1. discover communities
-reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. index top posts + comments
-rag-cli search "query" reddit-cli-posts              # 3. retrieve
+reddit-cli search_subreddits "topic"                    # 1. Communities entdecken
+reddit-cli index_subreddits "query" sub1 sub2 sub3      # 2. Top-Posts und Kommentare indexieren
+rag-cli search "query" reddit-cli-posts              # 3. Abrufen
 ```
 
-Run steps 1 → 2 → 3 in order. **Step 1 (`search_subreddits`) is MANDATORY — never skip it, not even when you think you already know the subreddits.** Always discover live first, then pick 3-5 from the actual returned results.
+Die Schritte 1, 2 und 3 laufen in dieser Reihenfolge. **Schritt 1 mit `search_subreddits` ist zwingend, du überspringst ihn nie, auch dann nicht wenn du die Subreddits zu kennen glaubst.** Entdecke immer zuerst live und wähle dann 3 bis 5 aus den tatsächlich zurückgegebenen Ergebnissen.
 
-## search_subreddits — discover communities
+## search_subreddits — Communities entdecken
 
 ```bash
 reddit-cli search_subreddits "machine learning"
 reddit-cli search_subreddits "rust programming" --sort-by activity
 ```
 
-Returns subreddit names, subscriber counts, and descriptions. Pick 3-5 communities most relevant to the research question and pass them to `index_subreddits`.
+Das Command liefert Subreddit-Namen, Abonnentenzahlen und Beschreibungen. Wähle die 3 bis 5 Communities aus, die für deine Forschungsfrage am relevantesten sind, und übergib sie an `index_subreddits`.
 
-**Noisy or no relevant hits → query again with different terms.** Repeat until you have relevant communities before moving on.
+**Sind die Treffer verrauscht oder unpassend, formulierst du die Query neu.** Wiederhole das, bis du relevante Communities hast, und gehe erst danach weiter.
 
-| arg | type | default | description |
+| Argument | Typ | Standard | Beschreibung |
 |---|---|---|---|
-| query | str | required | Topic keyword(s) |
-| --sort-by | relevance/activity | relevance | Sort order |
+| query | str | erforderlich | Ein oder mehrere Themen-Keywords |
+| --sort-by | relevance/activity | relevance | Sortierreihenfolge |
 
-## index_subreddits — index posts + comments
+## index_subreddits — Posts und Kommentare indexieren
 
 ```bash
 reddit-cli index_subreddits "claude code workflow" ClaudeAI ClaudeCode python
 reddit-cli index_subreddits "claude api pricing" ClaudeAI --sort-by hot
 ```
 
-Fetches posts from each subreddit plus their top comments, writes them to the `reddit-cli-posts` collection.
+Das Command holt Posts aus jedem Subreddit samt ihrer Top-Kommentare und schreibt sie in die Collection `reddit-cli-posts`.
 
-| arg | type | required | description |
+| Argument | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
-| query | str | yes | Search terms — most important keyword first |
-| subreddits | list | yes | One or more subreddit names without r/ prefix |
-| --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
+| query | str | ja | Suchbegriffe, das wichtigste Keyword zuerst |
+| subreddits | list | ja | Ein oder mehrere Subreddit-Namen ohne das Präfix r/ |
+| --sort-by | relevance/hot | nein, Standard ist relevance | Sortiermodus der Suche, siehe unten |
 
-## deep — single-subreddit deep-dive
+## deep — Deep-Dive in ein einzelnes Subreddit
 
 ```bash
 reddit-cli deep "rate limiting strategies" learnpython
 ```
 
-Fetches the 50 most relevant/hot posts for the query within one subreddit and indexes them into `reddit-cli-posts`. Same pipeline as `index_subreddits` (dedup, comments, RAG index, `--sort-by`).
+Das Command holt die 50 relevantesten beziehungsweise heißesten Posts zur Query innerhalb eines Subreddits und indexiert sie nach `reddit-cli-posts`. Es nutzt dieselbe Pipeline wie `index_subreddits`, also Deduplizierung, Kommentare, RAG-Index und `--sort-by`.
 
-| arg | type | required | description |
+| Argument | Typ | Erforderlich | Beschreibung |
 |---|---|---|---|
-| query | str | yes | Search terms — most important keyword first |
-| subreddit | str | yes | One subreddit name without r/ prefix |
-| --sort-by | relevance/hot | no (default relevance) | Search sort mode — see below |
+| query | str | ja | Suchbegriffe, das wichtigste Keyword zuerst |
+| subreddit | str | ja | Ein Subreddit-Name ohne das Präfix r/ |
+| --sort-by | relevance/hot | nein, Standard ist relevance | Sortiermodus der Suche, siehe unten |
 
-### Choosing `--sort-by`
+### Die Wahl von `--sort-by`
 
-- **`relevance` (default)** — topics with a stable factual base, where a 3-year-old answer is still correct (language/library semantics, conceptual how-tos, established practices). Highest topical precision: `relevance` finds the tightest keyword matches regardless of age.
-- **`hot`** — fast-moving topics where recency IS the quality criterion: consumer electronics, model versions, pricing, tooling. `relevance` ranks a perfect-topic-match from years ago above a report from weeks ago; `hot` weights recency-plus-engagement natively and surfaces the current state instead. The two modes return largely DIFFERENT posts, not a reshuffle of the same set.
-- **Caveat — low-traffic subreddits:** with too little engagement to weight on, `hot` degenerates toward pure chronology — thematically unrelated recent posts rise to the top alongside the on-topic ones. Costs precision. In high-traffic subs the effect is strong and clean, with no such noise. Prefer `relevance` in a low-traffic sub unless recency clearly matters more than precision for that query.
+- **`relevance`, der Standard** passt zu Themen mit stabiler Faktenlage, bei denen eine drei Jahre alte Antwort immer noch korrekt ist. Das sind Sprach- und Bibliothekssemantik, konzeptionelle How-tos und etablierte Praktiken. Die thematische Präzision ist hier am höchsten, weil `relevance` die engsten Keyword-Treffer findet, unabhängig vom Alter.
+- **`hot`** passt zu schnelllebigen Themen, bei denen Aktualität selbst das Qualitätskriterium ist. Das sind Consumer-Elektronik, Modellversionen, Preise und Tooling. `relevance` stellt einen perfekten Themen-Treffer von vor Jahren über einen Bericht von vor Wochen, `hot` gewichtet Aktualität plus Engagement von Haus aus und zeigt stattdessen den heutigen Stand. Die beiden Modi liefern weitgehend verschiedene Posts und nicht dieselbe Menge in neuer Reihenfolge.
+- **Vorsicht bei Subreddits mit wenig Traffic.** Wo zu wenig Engagement zum Gewichten da ist, verkommt `hot` zu reiner Chronologie, und thematisch unverwandte neue Posts steigen neben den passenden nach oben. Das kostet Präzision. In Subreddits mit viel Traffic ist der Effekt stark und sauber, ohne dieses Rauschen. Bevorzuge `relevance` in einem Subreddit mit wenig Traffic, es sei denn Aktualität zählt für diese Query eindeutig mehr als Präzision.
 
-## Retrieve — rag-cli search
+## Abrufen mit rag-cli search
 
-After indexing completes:
+Sobald das Indexieren fertig ist:
 
 ```bash
 rag-cli search "claude code workflow tips" reddit-cli-posts
 ```
 
-Runs dense vector search + cross-encoder reranking over all indexed posts and comments. Use the same or closely related terms as the indexing query.
+Das Command führt eine dichte Vektorsuche mit Cross-Encoder-Reranking über alle indexierten Posts und Kommentare aus. Nutze dieselben oder eng verwandte Begriffe wie bei der Indexierungs-Query.
 
-## Querying
+## Queries formulieren
 
-- **Short queries, 1-3 keywords** — most important keyword first.
-- **Don't stack 4+ keywords** — pick the 2-3 most distinctive terms.
-- **Try synonyms as separate queries**, not combined: `"rate limiting"` then `"API throttling"`, not both at once.
-- **When no results:** change abstraction level or try a broader term. After 2-3 reformulations with distinct terms, report NOT FOUND with queries attempted.
+- **Halte Queries kurz, mit 1 bis 3 Keywords**, und stelle das wichtigste Keyword nach vorne.
+- **Stapele nicht 4 oder mehr Keywords**, sondern wähle die 2 bis 3 markantesten Begriffe.
+- **Probiere Synonyme als getrennte Queries**, also erst `"rate limiting"` und dann `"API throttling"`, niemals beides zusammen.
+- **Bleiben die Ergebnisse leer**, wechsele die Abstraktionsebene oder nimm einen breiteren Begriff. Nach 2 bis 3 Umformulierungen mit unterschiedlichen Begriffen meldest du NOT FOUND zusammen mit den versuchten Queries.
