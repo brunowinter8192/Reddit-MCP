@@ -13,8 +13,8 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 01_payload_limits.py (347 LOC)
 
-**Purpose:** Sequential probe of 10 (since removed) read-only reddit-cli tools across a curated input stack (~66 calls, 1s sleep): returned-count, output-size, latency, crashes per call.
-**Reads:** module-level constants (`QUERIES`, `SUBREDDITS`, `USERS`, `POSTS`, `COMMENT_FILTER_VARIANTS`); reddit-cli output via subprocess.
+**Purpose:** Sequential probe of 10 since-removed read-only tools over a curated input stack (~66 calls): returned-count, output-size, latency, crashes.
+**Reads:** module-level probe input constants; reddit-cli output via subprocess.
 **Writes:** report MD to `md/01_<date>_max_payload.md`.
 **Called by:** run manually (dev entry point).
 **Calls out:** stdlib only (`subprocess`, `statistics`, ...).
@@ -33,7 +33,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### inspect_full_post_body.py (90 LOC)
 
-**Purpose:** One-shot diagnostic — calls `/search.json` directly and prints the full raw post body + all API fields for the first post with ≥500-char selftext; verifies the API delivers full selftext. Its truncation-comparison block is stale (`formatting.py` deleted; `render_posts.py` renders selftext in full).
+**Purpose:** One-shot diagnostic printing the full raw body and API fields of the first long-selftext post; verifies full selftext delivery. Truncation-comparison block is stale.
 **Reads:** optional CLI query arg; Reddit `/search.json` via `requests`.
 **Writes:** stdout only.
 **Called by:** run manually (dev entry point).
@@ -43,8 +43,8 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 03_index_and_search.py (369 LOC)
 
-**Purpose:** Five-stage end-to-end probe for one query across all 5 sort modes: fetch `/search.json` → strip → per-post MD → index into a temp RAG collection → `rag-cli search_hybrid` → report, with `[TIMING]` lines per stage.
-**Reads:** `QUERY`, `SORT_MODES`, `LIMIT` constants; Reddit API via `requests`; RAG toolchain stdout.
+**Purpose:** Five-stage end-to-end probe for one query across 5 sort modes: fetch, strip, per-post MD, index into a temp RAG collection, search, report with per-stage timing.
+**Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + ephemeral RAG doc dir (not committed); report MD to `md/03_<date>_<query-slug>.md`.
 **Called by:** run manually (dev entry point; project `.venv` Python).
 **Calls out:** `requests`; `workflow.py index-dir` + `rag-cli` via subprocess (RAG project).
@@ -53,8 +53,8 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 04_index_5_per_sub.py (357 LOC)
 
-**Purpose:** Five-stage end-to-end probe for one L4 query across the 4 hardcoded claude subs, limit=5/sub: per-sub fetch → F4A title-hash dedup → MD → index into `reddit_posts` → search smoke + gold-post check (eyeball-suite tuple 1, gold `1oivjvm`).
-**Reads:** `QUERY`, `SUBS`, `LIMIT`, `COLLECTION`, `GOLD_POST_ID` constants; Reddit API via `requests`; RAG toolchain stdout.
+**Purpose:** Five-stage end-to-end probe for one L4 query across 4 claude subs, 5 posts each: fetch, dedup, MD, index, search smoke plus gold-post check.
+**Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + `reddit_posts` RAG doc dir (not committed); report MD to `md/04_<date>_<query-slug>.md`.
 **Called by:** run manually (dev entry point; project `.venv` Python).
 **Calls out:** `requests`; `workflow.py index-dir` + `rag-cli` via subprocess (RAG project).
@@ -93,7 +93,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 06_single_call_topn_stability.py (233 LOC)
 
-**Purpose:** Top-N stability probe on one 442-comment post: single call (`sort=top, limit=1000`) vs full morechildren expansion → is the true top-10-by-score fully in the initial call? (Result: yes, safety margin 14 points.) OAuth Bearer auth via browser mint.
+**Purpose:** Top-N stability probe on one 442-comment post: single call versus full expansion. Result: true top-10 is fully in the initial call (margin 14 points).
 **Reads:** module-level constants; OAuth `/r/{sub}/comments/{post_id}` via `requests`; browser-session token mint.
 **Writes:** nothing directly — delegates to `single_call_stability_report.py`.
 **Called by:** run manually (dev entry point; sets `REDDIT_HEADED=1` internally).
@@ -103,7 +103,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### single_call_stability_report.py (191 LOC)
 
-**Purpose:** Builds the full markdown report (step 1 single-call result, sentinel-stub warning, step 2 expansion, step 3 top-10 stability + safety margin, conclusion) for the top-N stability probe.
+**Purpose:** Builds the full markdown report (single-call result, expansion, top-10 stability, safety margin, conclusion) for the top-N stability probe.
 **Reads:** nothing (operates on passed-in stats/result dicts).
 **Writes:** report MD to `md/06_2026-05-29_1q3t579.md`.
 **Called by:** `06_single_call_topn_stability.py`.
@@ -113,8 +113,8 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### A_reclean_corpus.py (169 LOC)
 
-**Purpose:** Reclean existing corpus MDs — strips reddit UI chrome links in place. Dry-run default; `--apply` overwrites after backing up the corpus dir. `--corpus DIR` overrides the default corpus path.
-**Reads:** corpus MDs at `DEFAULT_CORPUS`; `src/reddit/text_cleaning.py` via importlib path-load (single regex source).
+**Purpose:** Reclean existing corpus MDs by stripping reddit UI chrome links in place. Dry-run default; `--apply` overwrites after a backup.
+**Reads:** corpus MDs at the default corpus path; `src/reddit/text_cleaning.py` via importlib path-load (single regex source).
 **Writes:** overwrites changed corpus MDs (`--apply`); dry-run prints a change report.
 **Called by:** run manually (dev entry point).
 **Calls out:** stdlib only.
@@ -123,4 +123,4 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ## State
 - `md/` — one report MD per probe run, named `<NN>_<date>_*.md`; overwritten on re-run.
-- `DEFAULT_CORPUS` (in `A_reclean_corpus.py`) — points at the live `reddit-cli-posts` RAG corpus; `--apply` mutates it in place after a backup copy.
+- Default corpus path (in `A_reclean_corpus.py`) — points at the live `reddit-cli-posts` RAG corpus; `--apply` mutates it in place after a backup copy.

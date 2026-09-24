@@ -10,17 +10,17 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 
 ## Flow
 
-`~/.local/bin/reddit-cli` → `cli.py` argparse → dispatches to a `*_workflow()` in `src/reddit/` → workflow returns a plain `str` → `cli.py` prints it directly.
+`~/.local/bin/reddit-cli` → `cli.py` argparse → dispatches to a workflow in `src/reddit/` → workflow returns a plain `str` → `cli.py` prints it directly.
 
 ## Modules
 
 ### cli.py (94 LOC)
 
-**Purpose:** argparse dispatcher for the 3 subcommands; configures logging. `--sort-by` exists on all 3 subcommands but with DIFFERENT choice sets: `relevance|activity` on `search_subreddits` (community search), `relevance|hot` on `index_subreddits`/`deep` (post search) — independent subparser namespaces, no collision.
+**Purpose:** argparse dispatcher for the 3 subcommands; configures logging.
 **Reads:** CLI args.
 **Writes:** stdout (workflow return string); log sink `src/logs/reddit-cli.log`.
 **Called by:** `~/.local/bin/reddit-cli` wrapper.
 **Calls out:** `src.reddit.search_subreddits`, `src.reddit.index_subreddits` (workflow functions).
 
 ## State
-- `src/logs/reddit-cli.log` — configured and owned by `cli.py` `main()` (the only logging init point in the project); read by no code, written to by any `logging.info`/`logging.warning` call in `src/reddit/` during a CLI invocation.
+- `src/logs/reddit-cli.log` — configured and owned by `cli.py` (the only logging init point in the project); read by no code, written to by any `logging.info`/`logging.warning` call in `src/reddit/` during a CLI invocation.
