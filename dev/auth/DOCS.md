@@ -13,7 +13,7 @@ Each script is self-contained: launch or attach Chrome → mint `token_v2` → p
 
 ### bg_launch.py (126 LOC)
 
-**Purpose:** Superseded Wiring-B probe — pre-launch Chrome via `open -gj` + off-screen position, poll CDP readiness, attach pydoll via `_setup_ws_address()` + `new_tab()`, mint `token_v2`. Discarded: token minted but Chrome self-activated in the foreground.
+**Purpose:** Superseded probe: pre-launch Chrome via `open -gj`, attach pydoll, mint `token_v2`. Discarded: Chrome self-activated in the foreground.
 **Reads:** CDP `/json/version` on the debug port; Reddit via the attached tab; session dir `~/.reddit-cli/session/`.
 **Writes:** prints probe result to stdout.
 **Called by:** run manually (dev entry point).
@@ -23,7 +23,7 @@ Each script is self-contained: launch or attach Chrome → mint `token_v2` → p
 
 ### headless_new.py (94 LOC)
 
-**Purpose:** Validated-solution probe — `--headless=new` + `--disable-blink-features=AutomationControlled` + stealth UA + session reuse, standard pydoll `Chrome(options)` + `start()` flow. Confirms `token_v2` mints in new headless mode (no window, full Blink+V8).
+**Purpose:** Validated probe: new headless mode with stealth UA and session reuse confirms `token_v2` mints without a window.
 **Reads:** Reddit via the pydoll tab; session dir `~/.reddit-cli/session/`.
 **Writes:** prints `token_v2` length/prefix + `RESULT: SUCCESS|FAILED` to stdout.
 **Called by:** run manually (dev entry point).
