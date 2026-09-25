@@ -48,7 +48,7 @@ Two probes split entry from report: `05_fetch_inspect.py` → `fetch_inspect_tre
 **Purpose:** Five-stage end-to-end probe for one query across all sort modes: fetch, strip, per-post MD, index into a temp RAG collection, search, report with per-stage timing.
 **Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + ephemeral RAG doc dir (not committed); report MD to `md/03_<date>_<query-slug>.md`.
-**Called by:** run manually (dev entry point; project `.venv` Python).
+**Called by:** run manually (dev entry point, run with the project venv Python).
 **Calls out:** `requests`; `workflow.py index-dir` + `rag-cli` via subprocess (RAG project).
 
 ---
@@ -58,7 +58,7 @@ Two probes split entry from report: `05_fetch_inspect.py` → `fetch_inspect_tre
 **Purpose:** Five-stage end-to-end probe for one L4 query across the claude subs, few posts each: fetch, dedup, MD, index, search smoke plus gold-post check.
 **Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + `reddit_posts` RAG doc dir (not committed); report MD to `md/04_<date>_<query-slug>.md`.
-**Called by:** run manually (dev entry point; project `.venv` Python).
+**Called by:** run manually (dev entry point, run with the project venv Python).
 **Calls out:** `requests`; `workflow.py index-dir` + `rag-cli` via subprocess (RAG project).
 
 ---

@@ -1,4 +1,4 @@
-# reddit-cli/
+# ./
 
 ## Role
 
