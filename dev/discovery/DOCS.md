@@ -93,9 +93,9 @@ entry → `garbage_filter_parse.py` (parse probe-8 MDs) → `garbage_filter_filt
 
 ---
 
-### 09_garbage_filter_probe.py (40 LOC)
+### 09_garbage_filter_probe.py (39 LOC)
 
-**Purpose:** Entry point for the structural garbage-filter pipeline over the probe-8 posts: parse, filter, report, print `[DONE]` summary.
+**Purpose:** Entry point for the structural garbage-filter pipeline over the probe-8 posts: parse, filter, summarize, report, print `[DONE]` from the same summary.
 **Reads:** nothing directly — delegates to `garbage_filter_parse.py`.
 **Writes:** nothing directly — delegates to `garbage_filter_report.py`.
 **Called by:** run manually (dev entry point).
@@ -123,9 +123,9 @@ entry → `garbage_filter_parse.py` (parse probe-8 MDs) → `garbage_filter_filt
 
 ---
 
-### garbage_filter_report.py (216 LOC)
+### garbage_filter_report.py (234 LOC)
 
-**Purpose:** Builds the full markdown report from the filtered posts. Documents the negative result: filtering rejected.
+**Purpose:** Computes the shared count summary from the filtered posts and builds the full markdown report from it. Documents the negative result: filtering rejected.
 **Reads:** nothing (operates on passed-in post dicts).
 **Writes:** nothing (returns report string; caller writes to `md/09_2026-05-27_initial.md`).
 **Called by:** `09_garbage_filter_probe.py`.

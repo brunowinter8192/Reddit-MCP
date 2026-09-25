@@ -27,11 +27,30 @@ TIER_FILTERS = {
 
 
 # FUNCTIONS
-def build_pipeline_spec_lines() -> list[str]:
+def compute_summary(posts: list[dict]) -> dict:
+    total     = len(posts)
+    dropped   = sum(1 for p in posts if p['filter'])
+    survivors = [p for p in posts if not p['filter']]
+    label_totals = {l: sum(1 for p in posts if p['gt_label'] == l) for l in ('U', 'P', 'G')}
+    surv_labels  = {l: sum(1 for p in survivors if p['gt_label'] == l) for l in ('U', 'P', 'G')}
+    garbage_caught = label_totals['G'] - surv_labels['G']
+    return {
+        'total':           total,
+        'dropped':         dropped,
+        'survived':        total - dropped,
+        'label_totals':    label_totals,
+        'surv_labels':     surv_labels,
+        'garbage_caught':  garbage_caught,
+        'garbage_recall':  garbage_caught / label_totals['G'],
+        'useful_recall':   surv_labels['U'] / label_totals['U'],
+    }
+
+
+def build_pipeline_spec_lines(total: int) -> list[str]:
     return [
         "# Probe 9 — Structural Garbage Filter Pipeline",
         "",
-        "Generated: 2026-05-27 | Input: 200 posts (10 tupels × 4 subs × 5 ranks)",
+        f"Generated: 2026-05-27 | Input: {total} posts (10 tupels × 4 subs × 5 ranks)",
         "",
         "## 1. Pipeline Spec",
         "",
@@ -88,14 +107,13 @@ def group_by_tupel(posts: list[dict]) -> dict[int, list[dict]]:
     return tupel_groups
 
 
-def build_aggregate_results_lines(posts: list[dict]) -> list[str]:
+def build_aggregate_results_lines(posts: list[dict], summary: dict) -> list[str]:
     filter_posts, survived = group_by_filter(posts)
 
     all_dropped                     = [p for p in posts if p['filter']]
     all_n, all_tp, all_fp, all_prc  = filter_stats(all_dropped)
-    useful_surv  = sum(1 for p in survived if p['gt_label'] == 'U')
-    partial_surv = sum(1 for p in survived if p['gt_label'] == 'P')
-    garbage_surv = sum(1 for p in survived if p['gt_label'] == 'G')
+    lt = summary['label_totals']
+    sl = summary['surv_labels']
 
     L: list[str] = ["## 2. Aggregate Results", ""]
     L += [
@@ -117,12 +135,12 @@ def build_aggregate_results_lines(posts: list[dict]) -> list[str]:
     L += [
         "**Headline:**",
         "",
-        "- Posts total: 200",
-        "- Ground-truth: USEFUL=57 / PARTIAL=43 / GARBAGE=100",
-        f"- Posts after full filter: {200 - all_n}",
-        f"- Of surviving {200 - all_n}: USEFUL={useful_surv}, PARTIAL={partial_surv}, GARBAGE={garbage_surv}",
-        f"- **Garbage Recall** (garbage caught / 100): {(100 - garbage_surv) / 100:.0%} ({100 - garbage_surv}/100)",
-        f"- **Useful Recall** (useful survived / 57): {useful_surv / 57:.0%} ({useful_surv}/57)",
+        f"- Posts total: {summary['total']}",
+        f"- Ground-truth: USEFUL={lt['U']} / PARTIAL={lt['P']} / GARBAGE={lt['G']}",
+        f"- Posts after full filter: {summary['survived']}",
+        f"- Of surviving {summary['survived']}: USEFUL={sl['U']}, PARTIAL={sl['P']}, GARBAGE={sl['G']}",
+        f"- **Garbage Recall** (garbage caught / {lt['G']}): {summary['garbage_recall']:.0%} ({summary['garbage_caught']}/{lt['G']})",
+        f"- **Useful Recall** (useful survived / {lt['U']}): {summary['useful_recall']:.0%} ({sl['U']}/{lt['U']})",
         "",
     ]
     return L
@@ -184,7 +202,7 @@ def build_false_positives_lines(posts: list[dict]) -> list[str]:
     return L
 
 
-def build_false_negatives_lines(posts: list[dict]) -> list[str]:
+def build_false_negatives_lines(posts: list[dict], summary: dict) -> list[str]:
     tupel_groups = group_by_tupel(posts)
 
     L: list[str] = [
@@ -202,15 +220,15 @@ def build_false_negatives_lines(posts: list[dict]) -> list[str]:
         fn_g     = sum(1 for p in tp_posts if p['gt_label'] == 'G' and not p['filter'])
         total_fn += fn_g
         L.append(f"| {tid} | {TUPEL_QUERIES[tid]} | {fn_g} | {total_g} |")
-    L += [f"| **Total** | | **{total_fn}** | **100** |", ""]
+    L += [f"| **Total** | | **{total_fn}** | **{summary['label_totals']['G']}** |", ""]
     return L
 
 
-def build_report(posts: list[dict]) -> str:
+def build_report(posts: list[dict], summary: dict) -> str:
     L: list[str] = []
-    L += build_pipeline_spec_lines()
-    L += build_aggregate_results_lines(posts)
+    L += build_pipeline_spec_lines(summary['total'])
+    L += build_aggregate_results_lines(posts, summary)
     L += build_per_tupel_lines(posts)
     L += build_false_positives_lines(posts)
-    L += build_false_negatives_lines(posts)
+    L += build_false_negatives_lines(posts, summary)
     return "\n".join(L)
