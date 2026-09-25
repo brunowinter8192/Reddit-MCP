@@ -17,25 +17,8 @@ TOKEN_MARGIN_S   = 300
 
 # FUNCTIONS
 
-async def get_authenticated_tab():
-    tab = await get_browser_tab()
-    await ensure_logged_in(tab)
-    return tab
-
-
-async def get_token_v2(tab) -> str:
-    cookies = await tab.get_cookies()
-    for cookie in cookies:
-        if cookie.get("name") == "token_v2":
-            return cookie["value"]
-    raise ValueError("token_v2 cookie not found — not logged in?")
-
-
-def build_auth_headers(token: str) -> dict:
-    return {
-        "Authorization": f"Bearer {token}",
-        "User-Agent": USER_AGENT,
-    }
+def get_read_headers() -> dict:
+    return build_auth_headers(get_read_token())
 
 
 def get_read_token() -> str:
@@ -55,16 +38,33 @@ def get_read_token() -> str:
     return token
 
 
-def get_read_headers() -> dict:
-    return build_auth_headers(get_read_token())
-
-
 async def _mint_token() -> str:
     try:
         tab = await get_authenticated_tab()
         return await get_token_v2(tab)
     finally:
         await close_browser()
+
+
+async def get_authenticated_tab():
+    tab = await get_browser_tab()
+    await ensure_logged_in(tab)
+    return tab
+
+
+async def get_token_v2(tab) -> str:
+    cookies = await tab.get_cookies()
+    for cookie in cookies:
+        if cookie.get("name") == "token_v2":
+            return cookie["value"]
+    raise ValueError("token_v2 cookie not found — not logged in?")
+
+
+def build_auth_headers(token: str) -> dict:
+    return {
+        "Authorization": f"Bearer {token}",
+        "User-Agent": USER_AGENT,
+    }
 
 
 def keyword_fallback(query: str, fetch_fn) -> tuple[list, int]:

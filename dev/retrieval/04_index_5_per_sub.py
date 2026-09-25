@@ -32,60 +32,89 @@ KEEP_FIELDS = {"id", "subreddit", "title", "selftext", "author", "score",
 
 # ORCHESTRATOR
 
-def _t(label: str, elapsed: float | None = None) -> None:
+def main() -> None:
+    prepare_report_dir()
+    posts, fetch_stats, fetch_s = run_fetch_stage()
+    tmp_dir, write_s = run_write_stage(posts)
+    idx_stats, index_s = run_index_stage(tmp_dir)
+    results, search_s = run_search_stage()
+    timings = build_timings(fetch_s, write_s, index_s, search_s)
+    report_path = build_report_path()
+    run_report_stage(posts, fetch_stats, idx_stats, results, timings, report_path)
+    print_done(report_path)
+
+
+# FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def log_timing(label: str, elapsed: float | None = None) -> None:
     if elapsed is None:
         print(f"[TIMING] {label}: start", flush=True)
     else:
         print(f"[TIMING] {label}: done in {elapsed:.2f}s", flush=True)
 
 
-def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    timings: dict[str, float] = {}
-
-    _t("Stage 1 fetch")
+def run_fetch_stage() -> tuple[list[dict], dict, float]:
+    log_timing("Stage 1 fetch")
     t0 = time.time()
     print(f"=== Stage 1: Fetch ({len(SUBS)} subs, limit={LIMIT} each) ===", flush=True)
     posts, fetch_stats = stage1_fetch()
-    timings["fetch"] = round(time.time() - t0, 2)
-    _t("Stage 1 fetch", timings["fetch"])
+    seconds = round(time.time() - t0, 2)
+    log_timing("Stage 1 fetch", seconds)
+    return posts, fetch_stats, seconds
 
-    _t("Stage 2 write_markdown")
+
+def run_write_stage(posts: list[dict]) -> tuple[Path, float]:
+    log_timing("Stage 2 write_markdown")
     t0 = time.time()
     print(f"=== Stage 2: Write Markdown ({len(posts)} posts) ===", flush=True)
     tmp_dir = stage2_write_markdown(posts)
-    timings["md_write"] = round(time.time() - t0, 2)
-    _t("Stage 2 write_markdown", timings["md_write"])
+    seconds = round(time.time() - t0, 2)
+    log_timing("Stage 2 write_markdown", seconds)
+    return tmp_dir, seconds
 
-    _t("Stage 3 index")
+
+def run_index_stage(tmp_dir: Path) -> tuple[dict, float]:
+    log_timing("Stage 3 index")
     t0 = time.time()
     print(f"=== Stage 3: Index into RAG ({COLLECTION}) ===", flush=True)
     idx_stats = stage3_index(tmp_dir)
-    timings["index"] = round(time.time() - t0, 2)
-    _t("Stage 3 index", timings["index"])
+    seconds = round(time.time() - t0, 2)
+    log_timing("Stage 3 index", seconds)
+    return idx_stats, seconds
 
-    _t("Stage 4 search")
+
+def run_search_stage() -> tuple[list[dict], float]:
+    log_timing("Stage 4 search")
     t0 = time.time()
     print(f"=== Stage 4: Search ===", flush=True)
     search_raw = stage4_search()
     results = parse_search_results(search_raw)
-    timings["search"] = round(time.time() - t0, 2)
-    _t("Stage 4 search", timings["search"])
+    seconds = round(time.time() - t0, 2)
+    log_timing("Stage 4 search", seconds)
+    return results, seconds
 
+
+def build_timings(fetch_s: float, write_s: float, index_s: float, search_s: float) -> dict[str, float]:
+    return {"fetch": fetch_s, "md_write": write_s, "index": index_s, "search": search_s}
+
+
+def build_report_path() -> Path:
     query_slug = re.sub(r"[^\w]", "_", QUERY)[:40]
-    report_path = REPORT_DIR / f"04_{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
+    return REPORT_DIR / f"04_{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
 
-    _t("Stage 5 report")
+
+def run_report_stage(posts: list[dict], fetch_stats: dict, idx_stats: dict, results: list[dict], timings: dict[str, float], report_path: Path) -> None:
+    log_timing("Stage 5 report")
     t0 = time.time()
     print(f"=== Stage 5: Report → {report_path} ===", flush=True)
     stage5_report(posts, fetch_stats, idx_stats, results, timings, report_path)
     timings["report"] = round(time.time() - t0, 2)
-    _t("Stage 5 report", timings["report"])
+    log_timing("Stage 5 report", timings["report"])
 
-    print(f"Done. Report: {report_path}", flush=True)
-
-
-# FUNCTIONS
 
 def fetch_sub_search(sub: str) -> list[dict]:
     url    = f"{API_BASE}/r/{sub}/search.json"
@@ -351,6 +380,11 @@ def stage5_report(
 
     path.write_text("\n".join(lines), encoding="utf-8")
     print(f"  Gold-post `{GOLD_POST_ID}` in fetched set: {gold_in_mds}", flush=True)
+
+
+def print_done(report_path: Path) -> None:
+    print(f"Done. Report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

@@ -32,17 +32,25 @@ DESC_PREVIEW = 120
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+    prepare_report_dir()
+    run_ts = start_run()
     results = run_all_calls()
-    report_path = REPORT_DIR / f"01_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = build_report_path(run_ts)
     write_report(results, run_ts, report_path)
-    n_ok = sum(1 for r in results if r["http_status"] == 200)
-    print(f"[DONE] {len(results)} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+    print_done(results, report_path)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+    return run_ts
+
 
 def run_all_calls() -> list[dict]:
     results = []
@@ -193,6 +201,10 @@ def build_query_detail_lines(query_label: str, search_strings: list[str], q_resu
     return L
 
 
+def build_report_path(run_ts: datetime) -> Path:
+    return REPORT_DIR / f"01_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+
+
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = build_summary_table_lines(results, run_ts)
     L += ["", "## Per-Query Detail", ""]
@@ -293,6 +305,12 @@ def build_observations(results: list[dict]) -> list[str]:
     if not obs:
         obs.append("- All 48 calls returned HTTP 200 with results; review per-query tables above.")
     return obs
+
+
+def print_done(results: list[dict], report_path: Path) -> None:
+    n_ok = sum(1 for r in results if r["http_status"] == 200)
+    print(f"[DONE] {len(results)} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

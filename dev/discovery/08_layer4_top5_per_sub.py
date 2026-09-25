@@ -33,26 +33,25 @@ GH_PATTERN = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.I
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
-
+    prepare_report_dir()
+    run_ts = start_run()
     tuple_results = run_all_tuples()
-
-    for tr in tuple_results:
-        write_tuple_report(tr, run_ts)
-
+    write_tuple_reports(tuple_results, run_ts)
     print_summary(tuple_results)
-
-    n_ok = sum(
-        res["http_status"] == 200
-        for tr in tuple_results
-        for res in tr["sub_results"].values()
-    )
-    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | reports: {REPORT_DIR}", flush=True)
+    print_done(tuple_results)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
+    return run_ts
+
 
 def run_all_tuples() -> list[dict]:
     call_n = 0
@@ -195,6 +194,11 @@ def build_sub_section_lines(sub: str, res: dict, gold_post_id: str) -> list[str]
     return L
 
 
+def write_tuple_reports(tuple_results: list[dict], run_ts: datetime) -> None:
+    for tr in tuple_results:
+        write_tuple_report(tr, run_ts)
+
+
 def write_tuple_report(tr: dict, run_ts: datetime) -> None:
     tupel    = tr["tuple"]
     date_str = run_ts.strftime("%Y-%m-%d")
@@ -223,6 +227,16 @@ def print_summary(tuple_results: list[dict]) -> None:
 
 def query_slug(label: str) -> str:
     return re.sub(r'[^a-z0-9]+', '_', label.lower()).strip('_')
+
+
+def print_done(tuple_results: list[dict]) -> None:
+    n_ok = sum(
+        res["http_status"] == 200
+        for tr in tuple_results
+        for res in tr["sub_results"].values()
+    )
+    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | reports: {REPORT_DIR}", flush=True)
+
 
 
 if __name__ == "__main__":

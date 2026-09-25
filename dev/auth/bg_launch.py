@@ -19,7 +19,22 @@ CHROME_BINARY = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 OBSERVATION_SECS = 5
 
 
+# ORCHESTRATOR
+
+def main():
+    print_banner()
+    kill_stale_chrome()
+    launch_chrome_background()
+    ws_url = wait_for_cdp()
+    token = asyncio.run(run_probe(ws_url))
+    report_result(token)
+
+
 # FUNCTIONS
+
+def print_banner():
+    print("=== auth/bg_launch: Wiring B — open -gj + browser.connect() ===\n")
+
 
 def kill_stale_chrome():
     subprocess.run(["pkill", "-f", f"remote-debugging-port={CDP_PORT}"], capture_output=True)
@@ -61,6 +76,24 @@ def wait_for_cdp(port=CDP_PORT, timeout=25) -> str:
     raise TimeoutError(f"Chrome CDP not up on port {port} after {timeout}s")
 
 
+async def run_probe(ws_url: str):
+    browser, tab = await connect_tab(ws_url)
+    token = await get_token_v2(tab)
+    report_token(token)
+    await observe_window()
+    await close_browser(browser)
+    return token
+
+
+async def connect_tab(ws_url: str):
+    logging.info("run_probe: attaching to Chrome via CDP")
+    browser = Chrome(build_options(), connection_port=CDP_PORT)
+    await browser._setup_ws_address(ws_url)
+    logging.info("run_probe: CDP connection established; opening Reddit tab")
+    tab = await browser.new_tab(url=REDDIT_URL)
+    return browser, tab
+
+
 def build_options() -> ChromiumOptions:
     options = ChromiumOptions()
     options.headless = False
@@ -75,17 +108,7 @@ async def get_token_v2(tab) -> str:
     return ""
 
 
-# ORCHESTRATOR
-
-async def bg_launch_workflow(ws_url: str):
-    logging.info("bg_launch_workflow: attaching to Chrome via CDP")
-    browser = Chrome(build_options(), connection_port=CDP_PORT)
-    await browser._setup_ws_address(ws_url)
-    logging.info("bg_launch_workflow: CDP connection established; opening Reddit tab")
-    tab = await browser.new_tab(url=REDDIT_URL)
-
-    token = await get_token_v2(tab)
-
+def report_token(token: str) -> None:
     if token:
         prefix = token[:12]
         length = len(token)
@@ -93,29 +116,23 @@ async def bg_launch_workflow(ws_url: str):
     else:
         print("\n✗ token_v2 NOT found in cookies (session not logged in?)")
 
+
+async def observe_window() -> None:
     print(f"  Keeping browser alive {OBSERVATION_SECS}s — observe for focus steal / window pop...")
     await asyncio.sleep(OBSERVATION_SECS)
 
-    logging.info("bg_launch_workflow: closing browser via CDP")
+
+async def close_browser(browser) -> None:
+    logging.info("run_probe: closing browser via CDP")
     try:
         await browser.stop()
-        logging.info("bg_launch_workflow: browser.stop() succeeded")
+        logging.info("run_probe: browser.stop() succeeded")
     except Exception as exc:
-        logging.warning(f"bg_launch_workflow: browser.stop() raised {exc} — pkill fallback")
+        logging.warning(f"run_probe: browser.stop() raised {exc} — pkill fallback")
         subprocess.run(["pkill", "-f", f"remote-debugging-port={CDP_PORT}"], capture_output=True)
 
-    return token
 
-
-def main():
-    print("=== auth/bg_launch: Wiring B — open -gj + browser.connect() ===\n")
-
-    kill_stale_chrome()
-    launch_chrome_background()
-    ws_url = wait_for_cdp()
-
-    token = asyncio.run(bg_launch_workflow(ws_url))
-
+def report_result(token: str) -> None:
     if token:
         print("\nRESULT: SUCCESS — token_v2 minted via background Chrome")
     else:

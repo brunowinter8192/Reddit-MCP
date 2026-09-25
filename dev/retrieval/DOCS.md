@@ -7,13 +7,15 @@ Merged probe suite for the retrieval pipeline: payload/latency characterisation 
 No `__init__.py` — not a package. Each numbered script (plus `A_reclean_corpus.py` and `inspect_full_post_body.py`) is a standalone dev entry point, run directly (`python dev/retrieval/<name>.py`).
 
 ## Flow
-Most scripts are self-contained: fetch via `requests`/subprocess → build result dicts → write a report MD. Two probes split entry from report: `05_fetch_inspect.py` → `fetch_inspect_tree.py` (comment-tree analysis) + `fetch_inspect_report.py` (report build); `06_single_call_topn_stability.py` → `single_call_stability_report.py` (report build). `A_reclean_corpus.py` loads `src/reddit/text_cleaning.py` by path instead of fetching anything.
+Most scripts are self-contained: fetch via `requests`/subprocess → build result dicts → write a report MD.
+Two probes split entry from report: `05_fetch_inspect.py` → `fetch_inspect_tree.py` + `fetch_inspect_report.py`; `06_single_call_topn_stability.py` → `single_call_stability_report.py`.
+`A_reclean_corpus.py` loads `src/reddit/text_cleaning.py` by path instead of fetching anything.
 
 ## Modules
 
-### 01_payload_limits.py (347 LOC)
+### 01_payload_limits.py (369 LOC)
 
-**Purpose:** Sequential probe of 10 since-removed read-only tools over a curated input stack (~66 calls): returned-count, output-size, latency, crashes.
+**Purpose:** Sequential probe of since-removed read-only tools over a curated input stack: returned-count, output-size, latency, crashes.
 **Reads:** module-level probe input constants; reddit-cli output via subprocess.
 **Writes:** report MD to `md/01_<date>_max_payload.md`.
 **Called by:** run manually (dev entry point).
@@ -21,9 +23,9 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ---
 
-### 02_search_dedup.py (301 LOC)
+### 02_search_dedup.py (318 LOC)
 
-**Purpose:** Unique-post yield of `search_posts` across all 5 sort modes at limit=100 (35 calls): per-query union, pairwise mode overlaps, exclusive contribution per mode.
+**Purpose:** Unique-post yield of `search_posts` across all sort modes at the API maximum limit: per-query union, pairwise mode overlaps, exclusive contribution per mode.
 **Reads:** module-level constants; `search_posts` CLI output via subprocess.
 **Writes:** per-call raw output to `/tmp/api_limits_probe/` (not committed); report MD to `md/02_<date>_search_dedup.md`.
 **Called by:** run manually (dev entry point).
@@ -41,9 +43,9 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ---
 
-### 03_index_and_search.py (369 LOC)
+### 03_index_and_search.py (399 LOC)
 
-**Purpose:** Five-stage end-to-end probe for one query across 5 sort modes: fetch, strip, per-post MD, index into a temp RAG collection, search, report with per-stage timing.
+**Purpose:** Five-stage end-to-end probe for one query across all sort modes: fetch, strip, per-post MD, index into a temp RAG collection, search, report with per-stage timing.
 **Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + ephemeral RAG doc dir (not committed); report MD to `md/03_<date>_<query-slug>.md`.
 **Called by:** run manually (dev entry point; project `.venv` Python).
@@ -51,9 +53,9 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ---
 
-### 04_index_5_per_sub.py (357 LOC)
+### 04_index_5_per_sub.py (391 LOC)
 
-**Purpose:** Five-stage end-to-end probe for one L4 query across 4 claude subs, 5 posts each: fetch, dedup, MD, index, search smoke plus gold-post check.
+**Purpose:** Five-stage end-to-end probe for one L4 query across the claude subs, few posts each: fetch, dedup, MD, index, search smoke plus gold-post check.
 **Reads:** module-level probe constants; Reddit API via `requests`; RAG toolchain stdout.
 **Writes:** per-post MDs to `/tmp` + `reddit_posts` RAG doc dir (not committed); report MD to `md/04_<date>_<query-slug>.md`.
 **Called by:** run manually (dev entry point; project `.venv` Python).
@@ -63,7 +65,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 05_fetch_inspect.py (77 LOC)
 
-**Purpose:** Entry point for the comment-tree probe over 35 claude-sub posts — discovers test posts, fetches comment trees, delegates analysis and reporting.
+**Purpose:** Entry point for the comment-tree probe over claude-sub posts — discovers test posts, fetches comment trees, delegates analysis and reporting.
 **Reads:** module-level constants; `/r/{sub}/comments/{post_id}.json` via `requests`.
 **Writes:** nothing directly — delegates to `fetch_inspect_report.py`.
 **Called by:** run manually (dev entry point).
@@ -93,7 +95,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ### 06_single_call_topn_stability.py (233 LOC)
 
-**Purpose:** Top-N stability probe on one 442-comment post: single call versus full expansion. Result: true top-10 is fully in the initial call (margin 14 points).
+**Purpose:** Top-N stability probe on one large comment post: single call versus full expansion. Result: true top-10 is fully in the initial call.
 **Reads:** module-level constants; OAuth `/r/{sub}/comments/{post_id}` via `requests`; browser-session token mint.
 **Writes:** nothing directly — delegates to `single_call_stability_report.py`.
 **Called by:** run manually (dev entry point; sets `REDDIT_HEADED=1` internally).
@@ -111,7 +113,7 @@ Most scripts are self-contained: fetch via `requests`/subprocess → build resul
 
 ---
 
-### A_reclean_corpus.py (169 LOC)
+### A_reclean_corpus.py (179 LOC)
 
 **Purpose:** Reclean existing corpus MDs by stripping reddit UI chrome links in place. Dry-run default; `--apply` overwrites after a backup.
 **Reads:** corpus MDs at the default corpus path; `src/reddit/text_cleaning.py` via importlib path-load (single regex source).

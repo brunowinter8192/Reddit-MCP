@@ -20,19 +20,57 @@ _CHROME_ANCHOR     = _tc._CHROME_ANCHOR
 DEFAULT_CORPUS = Path("/Users/brunowinter2000/Documents/ai/Meta/ClaudeCode/cli/rag-cli/data/documents/reddit-cli-posts")
 
 
+# ORCHESTRATOR
+
+def reclean_workflow():
+    args = parse_args()
+    changed = run_dry_run(args.corpus)
+    if args.apply:
+        apply_changes(args.corpus, changed)
+    else:
+        print_dry_run_hint()
+
+
 # FUNCTIONS
 
-def _count_changes(before: str) -> dict:
-    user_removed = len(_USER_LINK.findall(before))
-    ts_removed = sum(
-        1 for m in _COMMENT_PERMALINK.finditer(before)
-        if _CHROME_ANCHOR.match(m.group(1).strip())
-    )
-    collapsed = sum(
-        1 for m in _COMMENT_PERMALINK.finditer(before)
-        if not _CHROME_ANCHOR.match(m.group(1).strip())
-    )
-    return {"user": user_removed, "ts": ts_removed, "collapsed": collapsed}
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Reclean reddit corpus MDs")
+    parser.add_argument("--apply", action="store_true", help="Write changes (backs up corpus first)")
+    parser.add_argument("--corpus", type=Path, default=DEFAULT_CORPUS)
+    return parser.parse_args()
+
+
+def run_dry_run(corpus_dir: Path) -> list[dict]:
+    changed = _scan_corpus(corpus_dir)
+
+    total_user = sum(e["counts"]["user"] for e in changed)
+    total_ts   = sum(e["counts"]["ts"]   for e in changed)
+    total_col  = sum(e["counts"]["collapsed"] for e in changed)
+
+    print(f"DRY-RUN — corpus: {corpus_dir}")
+    print(f"Files that would change: {len(changed)}")
+    print(f"  user-links removed:              {total_user}")
+    print(f"  timestamp comment-links removed: {total_ts}")
+    print(f"  content-anchor links collapsed:  {total_col}")
+    print()
+    for e in changed:
+        c = e["counts"]
+        print(f"  {e['path'].name}  (user={c['user']} ts={c['ts']} collapsed={c['collapsed']})")
+    print()
+
+    if changed:
+        print("=== Sample (first changed file) ===")
+        _print_sample(changed[0])
+        print()
+
+    safety = _safety_check_all(changed)
+    alnum_ok = _alnum_check_all(changed)
+    print("=== Safety ===")
+    print(f"  External links unchanged:        {safety['ext_ok']}  (count={safety['ext_count']})")
+    print(f"  Reddit-POST links unchanged:     {safety['post_ok']}  (count={safety['post_count']})")
+    print(f"  Alnum accounting correct:        {alnum_ok}")
+
+    return changed
 
 
 def _scan_corpus(corpus_dir: Path) -> list[dict]:
@@ -48,6 +86,19 @@ def _scan_corpus(corpus_dir: Path) -> list[dict]:
                 "counts": _count_changes(original),
             })
     return results
+
+
+def _count_changes(before: str) -> dict:
+    user_removed = len(_USER_LINK.findall(before))
+    ts_removed = sum(
+        1 for m in _COMMENT_PERMALINK.finditer(before)
+        if _CHROME_ANCHOR.match(m.group(1).strip())
+    )
+    collapsed = sum(
+        1 for m in _COMMENT_PERMALINK.finditer(before)
+        if not _CHROME_ANCHOR.match(m.group(1).strip())
+    )
+    return {"user": user_removed, "ts": ts_removed, "collapsed": collapsed}
 
 
 def _print_sample(entry: dict) -> None:
@@ -103,37 +154,9 @@ def _alnum_check_all(changed: list[dict]) -> bool:
     return ok
 
 
-def run_dry_run(corpus_dir: Path) -> list[dict]:
-    changed = _scan_corpus(corpus_dir)
-
-    total_user = sum(e["counts"]["user"] for e in changed)
-    total_ts   = sum(e["counts"]["ts"]   for e in changed)
-    total_col  = sum(e["counts"]["collapsed"] for e in changed)
-
-    print(f"DRY-RUN — corpus: {corpus_dir}")
-    print(f"Files that would change: {len(changed)}")
-    print(f"  user-links removed:              {total_user}")
-    print(f"  timestamp comment-links removed: {total_ts}")
-    print(f"  content-anchor links collapsed:  {total_col}")
+def apply_changes(corpus_dir: Path, changed: list[dict]) -> None:
     print()
-    for e in changed:
-        c = e["counts"]
-        print(f"  {e['path'].name}  (user={c['user']} ts={c['ts']} collapsed={c['collapsed']})")
-    print()
-
-    if changed:
-        print("=== Sample (first changed file) ===")
-        _print_sample(changed[0])
-        print()
-
-    safety = _safety_check_all(changed)
-    alnum_ok = _alnum_check_all(changed)
-    print("=== Safety ===")
-    print(f"  External links unchanged:        {safety['ext_ok']}  (count={safety['ext_count']})")
-    print(f"  Reddit-POST links unchanged:     {safety['post_ok']}  (count={safety['post_count']})")
-    print(f"  Alnum accounting correct:        {alnum_ok}")
-
-    return changed
+    run_apply(corpus_dir, changed)
 
 
 def run_apply(corpus_dir: Path, changed: list[dict]) -> None:
@@ -147,22 +170,9 @@ def run_apply(corpus_dir: Path, changed: list[dict]) -> None:
     print(f"Applied: {len(changed)} files updated.")
 
 
-# ORCHESTRATOR
-def reclean_workflow():
-    parser = argparse.ArgumentParser(description="Reclean reddit corpus MDs")
-    parser.add_argument("--apply", action="store_true", help="Write changes (backs up corpus first)")
-    parser.add_argument("--corpus", default=str(DEFAULT_CORPUS))
-    args = parser.parse_args()
-
-    corpus_dir = Path(args.corpus)
-    changed = run_dry_run(corpus_dir)
-
-    if args.apply:
-        print()
-        run_apply(corpus_dir, changed)
-    else:
-        print()
-        print("(dry-run — pass --apply to write changes)")
+def print_dry_run_hint() -> None:
+    print()
+    print("(dry-run — pass --apply to write changes)")
 
 
 if __name__ == "__main__":

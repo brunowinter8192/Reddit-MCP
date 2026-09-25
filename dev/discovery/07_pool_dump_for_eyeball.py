@@ -29,22 +29,25 @@ GH_PATTERN  = re.compile(r'\b(?:https?://)?(?:www\.)?github\.com/[\w\-./]+', re.
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
-
+    prepare_report_dir()
+    run_ts = start_run()
     query_results = run_all_queries(run_ts)
-
-    for qr in query_results:
-        write_query_report(qr, run_ts)
-
+    write_query_reports(query_results, run_ts)
     print_summary(query_results)
-
-    n_ok = sum(s["http_status"] == 200 for qr in query_results for s in qr["sub_stats"])
-    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | reports: {REPORT_DIR}", flush=True)
+    print_done(query_results)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
+    return run_ts
+
 
 def run_all_queries(run_ts: datetime) -> list[dict]:
     call_n = 0
@@ -216,6 +219,11 @@ def build_post_block_lines(post: dict, i: int) -> list[str]:
     ]
 
 
+def write_query_reports(query_results: list[dict], run_ts: datetime) -> None:
+    for qr in query_results:
+        write_query_report(qr, run_ts)
+
+
 def write_query_report(qr: dict, run_ts: datetime) -> None:
     date_str = run_ts.strftime("%Y-%m-%d")
     path = REPORT_DIR / f"07_{qr['slug']}_{date_str}.md"
@@ -248,6 +256,12 @@ def print_summary(query_results: list[dict]) -> None:
 
 def query_slug(label: str) -> str:
     return re.sub(r'[/\s]+', '_', label.lower()).strip('_')
+
+
+def print_done(query_results: list[dict]) -> None:
+    n_ok = sum(s["http_status"] == 200 for qr in query_results for s in qr["sub_stats"])
+    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | reports: {REPORT_DIR}", flush=True)
+
 
 
 if __name__ == "__main__":

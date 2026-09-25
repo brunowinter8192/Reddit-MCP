@@ -39,54 +39,79 @@ GROUND_TRUTH_POST = "1tfjja8"
 
 # ORCHESTRATOR
 
-def _t(label: str, elapsed: float | None = None) -> None:
+def main() -> None:
+    prepare_report_dir()
+    posts = run_fetch_stage()
+    tmp_dir = run_write_stage(posts)
+    idx_stats = run_index_stage(tmp_dir)
+    results = run_search_stage()
+    report_path = build_report_path()
+    run_report_stage(posts, idx_stats, results, report_path)
+    print_done(report_path)
+
+
+# FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def log_timing(label: str, elapsed: float | None = None) -> None:
     if elapsed is None:
         print(f"[TIMING] {label}: start", flush=True)
     else:
         print(f"[TIMING] {label}: done in {elapsed:.2f}s", flush=True)
 
 
-def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-
-    _t("Stage 1 fetch")
+def run_fetch_stage() -> list[dict]:
+    log_timing("Stage 1 fetch")
     t0 = time.time()
     print(f"=== Stage 1: Fetch ({len(SORT_MODES)} modes, limit={LIMIT}) ===", flush=True)
     posts = stage1_fetch()
-    _t("Stage 1 fetch", time.time() - t0)
+    log_timing("Stage 1 fetch", time.time() - t0)
+    return posts
 
-    _t("Stage 2 write_markdown")
+
+def run_write_stage(posts: list[dict]) -> Path:
+    log_timing("Stage 2 write_markdown")
     t0 = time.time()
     print(f"=== Stage 2: Write Markdown ({len(posts)} posts) ===", flush=True)
     tmp_dir = stage2_write_markdown(posts)
-    _t("Stage 2 write_markdown", time.time() - t0)
+    log_timing("Stage 2 write_markdown", time.time() - t0)
+    return tmp_dir
 
-    _t("Stage 3 index")
+
+def run_index_stage(tmp_dir: Path) -> dict:
+    log_timing("Stage 3 index")
     t0 = time.time()
     print(f"=== Stage 3: Index into RAG ({COLLECTION}) ===", flush=True)
     idx_stats = stage3_index(tmp_dir)
-    _t("Stage 3 index", time.time() - t0)
+    log_timing("Stage 3 index", time.time() - t0)
+    return idx_stats
 
-    _t("Stage 4 search")
+
+def run_search_stage() -> list[dict]:
+    log_timing("Stage 4 search")
     t0 = time.time()
     print(f"=== Stage 4: Search ===", flush=True)
     search_raw = stage4_search()
     results = parse_search_results(search_raw)
-    _t("Stage 4 search", time.time() - t0)
+    log_timing("Stage 4 search", time.time() - t0)
+    return results
 
+
+def build_report_path() -> Path:
     query_slug = re.sub(r"[^\w]", "_", QUERY)[:40]
-    report_path = REPORT_DIR / f"03_{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
+    return REPORT_DIR / f"03_{datetime.now().strftime('%Y-%m-%d')}_{query_slug}.md"
 
-    _t("Stage 5 report")
+
+def run_report_stage(posts: list[dict], idx_stats: dict, results: list[dict], report_path: Path) -> None:
+    log_timing("Stage 5 report")
     t0 = time.time()
     print(f"=== Stage 5: Report → {report_path} ===", flush=True)
     stage5_report(posts, idx_stats, results, report_path)
-    _t("Stage 5 report", time.time() - t0)
+    log_timing("Stage 5 report", time.time() - t0)
 
-    print(f"Done. Report: {report_path}", flush=True)
-
-
-# FUNCTIONS
 
 def fetch_one_mode(sort_mode: str) -> list[dict]:
     params = {"q": QUERY, "sort": sort_mode, "limit": LIMIT, "raw_json": 1}
@@ -363,6 +388,11 @@ def stage5_report(
     lines += build_observations_lines(results, len(post_chunks))
 
     path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def print_done(report_path: Path) -> None:
+    print(f"Done. Report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

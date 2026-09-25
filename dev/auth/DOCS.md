@@ -11,7 +11,7 @@ Each script is self-contained: launch or attach Chrome → mint `token_v2` → p
 
 ## Modules
 
-### bg_launch.py (126 LOC)
+### bg_launch.py (143 LOC)
 
 **Purpose:** Superseded probe: pre-launch Chrome via `open -gj`, attach pydoll, mint `token_v2`. Discarded: Chrome self-activated in the foreground.
 **Reads:** CDP `/json/version` on the debug port; Reddit via the attached tab; session dir `~/.reddit-cli/session/`.
@@ -21,7 +21,7 @@ Each script is self-contained: launch or attach Chrome → mint `token_v2` → p
 
 ---
 
-### headless_new.py (94 LOC)
+### headless_new.py (108 LOC)
 
 **Purpose:** Validated probe: new headless mode with stealth UA and session reuse confirms `token_v2` mints without a window.
 **Reads:** Reddit via the pydoll tab; session dir `~/.reddit-cli/session/`.
