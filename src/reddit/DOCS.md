@@ -34,7 +34,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### client.py (83 LOC)
+### client.py (78 LOC)
 
 **Purpose:** Shared constants, disk-cached OAuth Bearer token with expiry check, and query helpers for the workflow modules.
 **Reads:** `~/.reddit-cli/token_cache.json` (cached token); browser session via `browser.py` on cache miss.
@@ -44,7 +44,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### fetch_posts.py (97 LOC)
+### fetch_posts.py (89 LOC)
 
 **Purpose:** OAuth network I/O for posts and comments: searches across subreddits with keyword fallback, then fetches and renders comment trees per post.
 **Reads:** `oauth.reddit.com/r/{sub}/search` (1 call/sub, 1s sleep between subs); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep between posts).
@@ -54,7 +54,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### index_subreddits.py (203 LOC)
+### index_subreddits.py (192 LOC)
 
 **Purpose:** Pipeline orchestrator: fans out fetch, dedups, fetches comments, writes MDs, optionally indexes into RAG. Backs `index_subreddits` and `deep`.
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state).
@@ -64,7 +64,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### render_posts.py (111 LOC)
+### render_posts.py (102 LOC)
 
 **Purpose:** Pure MD rendering, no I/O: formats post/comment metadata and renders comments into the tree-grouped MD format.
 **Reads:** nothing.
@@ -84,7 +84,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### search_subreddits.py (55 LOC)
+### search_subreddits.py (62 LOC)
 
 **Purpose:** Searches subreddit communities by topic via `oauth.reddit.com/subreddits/search` with keyword fallback; one output line per sub.
 **Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).
