@@ -8,11 +8,24 @@ from garbage_filter_report import REPORT_DIR, REPORT_PATH, build_report
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    prepare_report_dir()
     posts = parse_all_mds()
     posts = apply_filter_pipeline(posts)
+    write_report_file(posts)
+    print_done(posts)
+
+
+# FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def write_report_file(posts: list[dict]) -> None:
     REPORT_PATH.write_text(build_report(posts))
 
+
+def print_done(posts: list[dict]) -> None:
     dropped         = sum(1 for p in posts if p['filter'])
     garbage_dropped = sum(1 for p in posts if p['filter'] and p['gt_label'] == 'G')
     useful_survived = sum(1 for p in posts if not p['filter'] and p['gt_label'] == 'U')

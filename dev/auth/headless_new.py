@@ -19,10 +19,42 @@ STEALTH_UA = (
 )
 
 
+# ORCHESTRATOR
+
+def main():
+    print_banner()
+    kill_stale_chrome()
+    token = asyncio.run(run_probe())
+    report_result(token)
+
+
 # FUNCTIONS
+
+def print_banner():
+    print("=== auth/headless_new: --headless=new stealth test ===\n")
+
 
 def kill_stale_chrome():
     subprocess.run(["pkill", "-f", f"user-data-dir={SESSION_DIR}"], capture_output=True)
+
+
+async def run_probe():
+    browser, tab = await start_and_navigate()
+    current_url = await tab.current_url
+    logging.info(f"run_probe: landed on {current_url}")
+    token = await get_token_v2(tab)
+    report_token(token, current_url)
+    await close_browser(browser)
+    return token
+
+
+async def start_and_navigate():
+    logging.info("run_probe: launching Chrome with --headless=new")
+    browser = Chrome(build_headless_options())
+    tab = await browser.start()
+    logging.info(f"run_probe: navigating to {REDDIT_URL}")
+    await tab.go_to(REDDIT_URL, timeout=20)
+    return browser, tab
 
 
 def build_headless_options() -> ChromiumOptions:
@@ -52,38 +84,20 @@ async def get_token_v2(tab) -> str:
     return ""
 
 
-# ORCHESTRATOR
-
-async def headless_new_workflow():
-    logging.info("headless_new_workflow: launching Chrome with --headless=new")
-    browser = Chrome(build_headless_options())
-    tab = await browser.start()
-
-    logging.info(f"headless_new_workflow: navigating to {REDDIT_URL}")
-    await tab.go_to(REDDIT_URL, timeout=20)
-
-    current_url = await tab.current_url
-    logging.info(f"headless_new_workflow: landed on {current_url}")
-
-    token = await get_token_v2(tab)
-
+def report_token(token: str, current_url: str) -> None:
     if token:
         print(f"\n✓ token_v2 obtained — length={len(token)}, prefix={token[:12]}...")
     else:
         print(f"\n✗ token_v2 NOT found — landed on {current_url}")
         print("  (Reddit may have served no-JS shell or login redirect)")
 
-    logging.info("headless_new_workflow: closing browser")
+
+async def close_browser(browser) -> None:
+    logging.info("run_probe: closing browser")
     await browser.stop()
 
-    return token
 
-
-def main():
-    print("=== auth/headless_new: --headless=new stealth test ===\n")
-    kill_stale_chrome()
-    token = asyncio.run(headless_new_workflow())
-
+def report_result(token: str) -> None:
     if token:
         print("\nRESULT: SUCCESS — --headless=new mints token_v2")
     else:

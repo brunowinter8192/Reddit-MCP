@@ -12,10 +12,41 @@ from pathlib import Path
 from src.reddit.index_subreddits import index_subreddits_workflow
 from src.reddit.search_subreddits import search_subreddits_workflow
 
+LOG_DIR = Path(__file__).parent / "src" / "logs"
+
 HELP_TEXT = (
     "This CLI has no help text. Invoke the skill reddit-cli-search via "
     "the Skill tool and follow it exactly. Do not guess flags."
 )
+
+
+# ORCHESTRATOR
+
+def main():
+    configure_logging()
+    args = build_parser().parse_args()
+    print(dispatch(args))
+
+
+# FUNCTIONS
+
+def configure_logging():
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s",
+        handlers=[logging.FileHandler(LOG_DIR / "reddit-cli.log")],
+    )
+
+
+def build_parser():
+    parser = NoHelpParser(
+        prog="cli.py",
+        description="Reddit CLI — search_subreddits + index_subreddits (drilldown pipe)."
+    )
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    build_parsers(sub)
+    return parser
 
 
 class NoHelpParser(argparse.ArgumentParser):
@@ -26,29 +57,6 @@ class NoHelpParser(argparse.ArgumentParser):
         print(HELP_TEXT, file=file or sys.stderr)
         self.exit(2)
 
-
-# ORCHESTRATOR
-
-def main():
-    log_dir = Path(__file__).parent / "src" / "logs"
-    log_dir.mkdir(parents=True, exist_ok=True)
-    logging.basicConfig(
-        level=logging.INFO,
-        format="%(asctime)s %(levelname)s %(message)s",
-        handlers=[logging.FileHandler(log_dir / "reddit-cli.log")],
-    )
-    parser = NoHelpParser(
-        prog="cli.py",
-        description="Reddit CLI — search_subreddits + index_subreddits (drilldown pipe)."
-    )
-    sub = parser.add_subparsers(dest="cmd", required=True)
-    build_parsers(sub)
-    args = parser.parse_args()
-    result = dispatch(args)
-    print(result)
-
-
-# FUNCTIONS
 
 def build_parsers(sub):
     p = sub.add_parser("search_subreddits", help="Find subreddit communities by topic.")
@@ -88,6 +96,7 @@ def dispatch(args):
         return index_subreddits_workflow(args.query, args.subreddits, skip_index=args.skip_index, sort_by=args.sort_by)
     if args.cmd == "deep":
         return index_subreddits_workflow(args.query, [args.subreddit], skip_index=args.skip_index, limit=50, sort_by=args.sort_by)
+    raise ValueError(f"unknown command: {args.cmd}")
 
 
 if __name__ == "__main__":

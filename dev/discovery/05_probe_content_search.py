@@ -28,17 +28,25 @@ TOTAL_CALLS  = sum(len(subs) for _, subs in PICKS)
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
+    prepare_report_dir()
+    run_ts = start_run()
     query_results = run_all_queries()
-    report_path = REPORT_DIR / f"05_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = build_report_path(run_ts)
     write_report(query_results, run_ts, report_path)
-    n_ok = sum(s["http_status"] == 200 for qr in query_results for s in qr["sub_stats"])
-    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+    print_done(query_results, report_path)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
+    return run_ts
+
 
 def run_all_queries() -> list[dict]:
     call_n = 0
@@ -114,6 +122,10 @@ def parse_posts(body: dict) -> list[dict]:
             "subreddit":    d.get("subreddit", ""),
         })
     return posts
+
+
+def build_report_path(run_ts: datetime) -> Path:
+    return REPORT_DIR / f"05_{run_ts.strftime('%Y-%m-%d')}_initial.md"
 
 
 def write_report(query_results: list[dict], run_ts: datetime, path: Path) -> None:
@@ -200,6 +212,12 @@ def build_observations(query_results: list[dict]) -> list[str]:
     if not obs:
         obs.append("- All 25 calls returned HTTP 200; review per-query tables above.")
     return obs
+
+
+def print_done(query_results: list[dict], report_path: Path) -> None:
+    n_ok = sum(s["http_status"] == 200 for qr in query_results for s in qr["sub_stats"])
+    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

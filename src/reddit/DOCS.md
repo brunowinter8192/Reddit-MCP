@@ -13,14 +13,9 @@ from src.reddit.<module> import <workflow>
 
 ## Flow
 
-**search_subreddits:**
-`cli.py` → search workflow → keyword fallback → cached-token headers (client.py) → `oauth.reddit.com/subreddits/search` → formatting → `str`
-
-**index_subreddits:**
-`cli.py` → index workflow (limit 5) → cached-token headers (client.py) → per-sub post fetch with keyword fallback (fetch_posts.py) → dedup → comment fetch (fetch_posts.py) → write MDs → RAG index → `str`
-
-**deep:**
-`cli.py` → index workflow with a single sub (limit 50) → same pipeline as `index_subreddits` → `str`
+`search_subreddits`: `cli.py` → search workflow → keyword fallback → cached-token headers (client.py) → `oauth.reddit.com/subreddits/search` → formatting → `str`.
+`index_subreddits`: `cli.py` → index workflow → cached-token headers → per-sub post fetch with keyword fallback (fetch_posts.py) → dedup → comment fetch → write MDs → RAG index → `str`.
+`deep`: same pipeline as `index_subreddits` for a single sub with a larger post budget.
 
 ## Modules
 
@@ -47,14 +42,14 @@ from src.reddit.<module> import <workflow>
 ### fetch_posts.py (89 LOC)
 
 **Purpose:** OAuth network I/O for posts and comments: searches across subreddits with keyword fallback, then fetches and renders comment trees per post.
-**Reads:** `oauth.reddit.com/r/{sub}/search` (1 call/sub, 1s sleep between subs); `oauth.reddit.com/r/{sub}/comments/{id}` (sort=top limit=1000, 1 call/post, 1s sleep between posts).
+**Reads:** `oauth.reddit.com/r/{sub}/search` (one call per sub); `oauth.reddit.com/r/{sub}/comments/{id}` (one call per post).
 **Writes:** nothing (returns data to caller).
 **Called by:** `index_subreddits.py`
 **Calls out:** `requests`
 
 ---
 
-### index_subreddits.py (192 LOC)
+### index_subreddits.py (211 LOC)
 
 **Purpose:** Pipeline orchestrator: fans out fetch, dedups, fetches comments, writes MDs, optionally indexes into RAG. Backs `index_subreddits` and `deep`.
 **Reads:** existing `*.md` filenames + `# title` lines in `RAG/data/documents/reddit-cli-posts/` (dedup state).
@@ -64,7 +59,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### render_posts.py (102 LOC)
+### render_posts.py (103 LOC)
 
 **Purpose:** Pure MD rendering, no I/O: formats post/comment metadata and renders comments into the tree-grouped MD format.
 **Reads:** nothing.
@@ -84,7 +79,7 @@ from src.reddit.<module> import <workflow>
 
 ---
 
-### search_subreddits.py (62 LOC)
+### search_subreddits.py (75 LOC)
 
 **Purpose:** Searches subreddit communities by topic via `oauth.reddit.com/subreddits/search` with keyword fallback; one output line per sub.
 **Reads:** `oauth.reddit.com/subreddits/search` (cached Bearer).

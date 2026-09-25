@@ -20,15 +20,13 @@ RAG_DOC_DIR = RAG_ROOT / "data" / "documents" / COLLECTION
 # ORCHESTRATOR
 
 def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: bool = False, limit: int = 5, sort_by: str = "relevance") -> str:
-    if not query.split()[:3]:
-        return "Empty query — provide 1-3 keywords."
-    logging.info(f"index_subreddits: query={query}, subreddits={subreddits}, sort_by={sort_by}")
-    RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
-
+    empty_message = check_query(query)
+    if empty_message:
+        return empty_message
+    log_start(query, subreddits, sort_by)
+    prepare_doc_dir()
     t_index_start = time.time()
-
     headers = get_read_headers()
-
     raw_posts = fetch_all_subs(query, subreddits, headers, limit, sort_by)
     existing_post_ids, existing_title_hashes = read_existing_state()
     filtered, id_drops, hash_drops = filter_against_existing(
@@ -37,17 +35,26 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     new_posts, f4a_drops = dedup_f4a(filtered)
     new_posts = fetch_all_comments(new_posts, headers)
     write_new_posts(new_posts)
-
-    index_duration = round(time.time() - t_index_start, 1)
-    new_chunks, total_mds, total_chunks = 0, 0, 0
-    if not skip_index:
-        new_chunks = run_index()
-        total_mds, total_chunks = get_collection_stats()
-    summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks, sort_by)
-    return summary
+    index_duration = elapsed_seconds(t_index_start)
+    new_chunks, total_mds, total_chunks = index_into_rag(skip_index)
+    return build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks, sort_by)
 
 
 # FUNCTIONS
+
+def check_query(query: str) -> str:
+    if not query.split()[:3]:
+        return "Empty query — provide 1-3 keywords."
+    return ""
+
+
+def log_start(query: str, subreddits: list[str], sort_by: str) -> None:
+    logging.info(f"index_subreddits: query={query}, subreddits={subreddits}, sort_by={sort_by}")
+
+
+def prepare_doc_dir() -> None:
+    RAG_DOC_DIR.mkdir(parents=True, exist_ok=True)
+
 
 def read_existing_state() -> tuple[set[str], set[int]]:
     post_ids:     set[str] = set()
@@ -110,6 +117,55 @@ def write_new_posts(posts: list[dict]) -> None:
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
 
 
+def elapsed_seconds(t_start: float) -> float:
+    return round(time.time() - t_start, 1)
+
+
+def index_into_rag(skip_index: bool) -> tuple[int, int, int]:
+    if skip_index:
+        return 0, 0, 0
+    new_chunks = run_index()
+    total_mds, total_chunks = get_collection_stats()
+    return new_chunks, total_mds, total_chunks
+
+
+def run_index() -> int:
+    result = subprocess.run(
+        [str(RAG_CLI), "index", "--collection", COLLECTION],
+        capture_output=True, text=True,
+    )
+    if result.returncode != 0:
+        stderr = result.stderr.strip()
+        busy = any(w in stderr.lower() for w in ("busy", "locked", "in use"))
+        reason = "RAG server busy or DB locked" if busy else f"rag-cli index failed (exit {result.returncode})"
+        raise RuntimeError(
+            f"INDEXING BLOCKED — {reason}.\n"
+            f"Posts fetched and staged as MD files (not lost).\n"
+            f"Retry when free: rag-cli index --collection {COLLECTION}\n"
+            f"Details: {stderr[:300]}"
+        )
+    return parse_chunk_count(result.stdout)
+
+
+def parse_chunk_count(stdout: str) -> int:
+    m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
+    if not m:
+        raise ValueError(f"rag-cli index output has no chunk count: {stdout[:300]}")
+    return int(m.group(1))
+
+
+def get_collection_stats() -> tuple[int, int]:
+    md_count = len(list(RAG_DOC_DIR.glob("*.md")))
+    result = subprocess.run(
+        [str(RAG_CLI), "list_collections"],
+        capture_output=True, text=True, cwd=str(RAG_ROOT),
+    )
+    m = re.search(rf"{re.escape(COLLECTION)}\s*\((\d+) chunks\)", result.stdout)
+    if not m:
+        raise ValueError(f"rag-cli list_collections output has no entry for {COLLECTION}: {result.stdout[:300]}")
+    return md_count, int(m.group(1))
+
+
 def build_summary(
     new_posts: list[dict],
     raw_posts: list[dict],
@@ -153,40 +209,3 @@ def build_summary(
         f"- Indexing duration: {index_duration}s\n"
         f"- New chunks added this run: {new_chunks}"
     )
-
-
-def run_index() -> int:
-    result = subprocess.run(
-        [str(RAG_CLI), "index", "--collection", COLLECTION],
-        capture_output=True, text=True,
-    )
-    if result.returncode != 0:
-        stderr = result.stderr.strip()
-        busy = any(w in stderr.lower() for w in ("busy", "locked", "in use"))
-        reason = "RAG server busy or DB locked" if busy else f"rag-cli index failed (exit {result.returncode})"
-        raise RuntimeError(
-            f"INDEXING BLOCKED — {reason}.\n"
-            f"Posts fetched and staged as MD files (not lost).\n"
-            f"Retry when free: rag-cli index --collection {COLLECTION}\n"
-            f"Details: {stderr[:300]}"
-        )
-    return parse_chunk_count(result.stdout)
-
-
-def parse_chunk_count(stdout: str) -> int:
-    m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
-    if not m:
-        raise ValueError(f"rag-cli index output has no chunk count: {stdout[:300]}")
-    return int(m.group(1))
-
-
-def get_collection_stats() -> tuple[int, int]:
-    md_count = len(list(RAG_DOC_DIR.glob("*.md")))
-    result = subprocess.run(
-        [str(RAG_CLI), "list_collections"],
-        capture_output=True, text=True, cwd=str(RAG_ROOT),
-    )
-    m = re.search(rf"{re.escape(COLLECTION)}\s*\((\d+) chunks\)", result.stdout)
-    if not m:
-        raise ValueError(f"rag-cli list_collections output has no entry for {COLLECTION}: {result.stdout[:300]}")
-    return md_count, int(m.group(1))

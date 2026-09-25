@@ -66,8 +66,26 @@ ITEM_PATTERNS = {
 # ORCHESTRATOR
 
 def main() -> None:
+    prepare_report_dir()
+    print_probe_start()
+    results = run_all_probes()
+    agg = aggregate_by_tool(results)
+    report_path = build_report_path()
+    write_report(results, agg, report_path)
+    print_report_path(report_path)
+
+
+# FUNCTIONS
+
+def prepare_report_dir() -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def print_probe_start() -> None:
     print(f"Probe start: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+
+
+def run_all_probes() -> list[dict]:
     results = []
     results.extend(probe_search_posts())
     results.extend(probe_search_subreddit())
@@ -79,13 +97,8 @@ def main() -> None:
     results.extend(probe_user_posts())
     results.extend(probe_user_comments())
     results.extend(probe_post_comments())
-    agg = aggregate_by_tool(results)
-    report_path = REPORT_DIR / f"01_{datetime.now().strftime('%Y-%m-%d')}_max_payload.md"
-    write_report(results, agg, report_path)
-    print(f"\nReport: {report_path}", flush=True)
+    return results
 
-
-# FUNCTIONS
 
 def run_call(tool: str, args: list[str]) -> dict:
     cmd = [VENV_PYTHON, CLI, tool] + args
@@ -331,6 +344,10 @@ def build_fanout_implications_lines(results: list[dict]) -> list[str]:
               "(MIN_SCORE=3 + depth=5 combined). Use probe returned_count as budget baseline.", ""]
 
 
+def build_report_path() -> Path:
+    return REPORT_DIR / f"01_{datetime.now().strftime('%Y-%m-%d')}_max_payload.md"
+
+
 def write_report(results: list[dict], agg: dict, path: Path) -> None:
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
 
@@ -341,6 +358,11 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
     lines += build_fanout_implications_lines(results)
 
     path.write_text("\n".join(lines))
+
+
+def print_report_path(report_path: Path) -> None:
+    print(f"\nReport: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

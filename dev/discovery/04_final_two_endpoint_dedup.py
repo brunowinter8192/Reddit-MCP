@@ -29,17 +29,25 @@ EP_AUTOCOMPLETE = "/api/subreddit_autocomplete_v2"
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+    prepare_report_dir()
+    run_ts = start_run()
     results = run_all_calls()
-    report_path = REPORT_DIR / f"04_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = build_report_path(run_ts)
     write_report(results, run_ts, report_path)
-    n_ok = sum(1 for r in results if r["topic_status"] == 200 and r["name_status"] == 200)
-    print(f"[DONE] {2 * len(results)} calls | {2 * n_ok} x HTTP 200 | report: {report_path}", flush=True)
+    print_done(results, report_path)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+    return run_ts
+
 
 def run_all_calls() -> list[dict]:
     results = []
@@ -120,6 +128,10 @@ def dedup_merge(topic_items: list[dict], name_items: list[dict]) -> tuple[list[d
     return merged[:TOP_N], n_unique_to_name
 
 
+def build_report_path(run_ts: datetime) -> Path:
+    return REPORT_DIR / f"04_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+
+
 def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
     L: list[str] = [
         "# Final Two-Endpoint Dedup Top-10 Probe",
@@ -144,6 +156,12 @@ def write_report(results: list[dict], run_ts: datetime, path: Path) -> None:
             L.append(f"| {i} | r/{item['display_name']} | {subs} | {nsfw} | {item['source']} | {desc} |")
         L.append("")
     path.write_text("\n".join(L))
+
+
+def print_done(results: list[dict], report_path: Path) -> None:
+    n_ok = sum(1 for r in results if r["topic_status"] == 200 and r["name_status"] == 200)
+    print(f"[DONE] {2 * len(results)} calls | {2 * n_ok} x HTTP 200 | report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

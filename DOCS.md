@@ -14,7 +14,7 @@ Root of the Reddit research pipe. Holds the single entry-point module `cli.py`; 
 
 ## Modules
 
-### cli.py (94 LOC)
+### cli.py (103 LOC)
 
 **Purpose:** argparse dispatcher for the 3 subcommands; configures logging.
 **Reads:** CLI args.

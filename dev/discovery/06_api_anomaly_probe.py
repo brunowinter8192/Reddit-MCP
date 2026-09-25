@@ -31,21 +31,25 @@ REPORT_DIR = Path(__file__).parent / "md"
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    run_ts = datetime.now()
-    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
-
+    prepare_report_dir()
+    run_ts = start_run()
     anomaly_results, control_result = run_all_calls()
-
-    report_path = REPORT_DIR / f"06_{run_ts.strftime('%Y-%m-%d')}_initial.md"
+    report_path = build_report_path(run_ts)
     write_report(anomaly_results, control_result, run_ts, report_path)
-
-    n_ok = (sum(r["http_status"] == 200 for case in anomaly_results for r in case["variants"])
-            + (1 if control_result["http_status"] == 200 else 0))
-    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+    print_done(anomaly_results, control_result, report_path)
 
 
 # FUNCTIONS
+
+def prepare_report_dir() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def start_run() -> datetime:
+    run_ts = datetime.now()
+    print(f"[START] {run_ts.strftime('%Y-%m-%d %H:%M:%S')} | {TOTAL_CALLS} calls planned", flush=True)
+    return run_ts
+
 
 def run_all_calls() -> tuple[list[dict], dict]:
     call_n = 0
@@ -199,6 +203,10 @@ def build_per_case_detail_lines(anomaly_results: list[dict], control_result: dic
     L.append(f"| V1 | {ctrl['http_status']} | {ctrl['raw_count']} | {top3_str} |")
     L.append("")
     return L
+
+
+def build_report_path(run_ts: datetime) -> Path:
+    return REPORT_DIR / f"06_{run_ts.strftime('%Y-%m-%d')}_initial.md"
 
 
 def write_report(anomaly_results: list[dict], control_result: dict,
@@ -357,6 +365,13 @@ def build_conclusion(anomaly_results: list[dict]) -> list[str]:
 
     lines.append("")
     return lines
+
+
+def print_done(anomaly_results: list[dict], control_result: dict, report_path: Path) -> None:
+    n_ok = (sum(r["http_status"] == 200 for case in anomaly_results for r in case["variants"])
+            + (1 if control_result["http_status"] == 200 else 0))
+    print(f"[DONE] {TOTAL_CALLS} calls | {n_ok} x HTTP 200 | report: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":

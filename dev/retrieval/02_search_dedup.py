@@ -36,17 +36,25 @@ LIMIT = 100
 # ORCHESTRATOR
 
 def main() -> None:
-    REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    TMP_DIR.mkdir(parents=True, exist_ok=True)
-    print(f"Probe start: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+    prepare_dirs()
+    print_probe_start()
     results = probe_all_queries()
     agg = aggregate_results(results)
-    report_path = REPORT_DIR / f"02_{datetime.now().strftime('%Y-%m-%d')}_search_dedup.md"
+    report_path = build_report_path()
     write_report(results, agg, report_path)
-    print(f"\nReport: {report_path}", flush=True)
+    print_report_path(report_path)
 
 
 # FUNCTIONS
+
+def prepare_dirs() -> None:
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    TMP_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def print_probe_start() -> None:
+    print(f"Probe start: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}", flush=True)
+
 
 def run_call(query: str, sort_mode: str) -> dict:
     cmd = [VENV_PYTHON, CLI, "search_posts", query,
@@ -285,6 +293,10 @@ def build_aggregate_lines(agg: dict) -> list[str]:
     return lines
 
 
+def build_report_path() -> Path:
+    return REPORT_DIR / f"02_{datetime.now().strftime('%Y-%m-%d')}_search_dedup.md"
+
+
 def write_report(results: list[dict], agg: dict, path: Path) -> None:
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
 
@@ -295,6 +307,11 @@ def write_report(results: list[dict], agg: dict, path: Path) -> None:
     lines += build_aggregate_lines(agg)
 
     path.write_text("\n".join(lines))
+
+
+def print_report_path(report_path: Path) -> None:
+    print(f"\nReport: {report_path}", flush=True)
+
 
 
 if __name__ == "__main__":
