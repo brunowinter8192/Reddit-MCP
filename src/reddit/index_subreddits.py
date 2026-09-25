@@ -41,17 +41,7 @@ def index_subreddits_workflow(query: str, subreddits: list[str], skip_index: boo
     index_duration = round(time.time() - t_index_start, 1)
     new_chunks, total_mds, total_chunks = 0, 0, 0
     if not skip_index:
-        try:
-            new_chunks = run_index()
-        except RuntimeError as exc:
-            return (
-                f"{exc}\n\n"
-                f"Run details:\n"
-                f"- Query: {query}\n"
-                f"- Subreddits ({len(subreddits)}): {', '.join(subreddits)}\n"
-                f"- Sort: {sort_by}\n"
-                f"- Duration: {index_duration}s"
-            )
+        new_chunks = run_index()
         total_mds, total_chunks = get_collection_stats()
     summary = build_summary(new_posts, raw_posts, id_drops, hash_drops, f4a_drops, index_duration, skip_index, query, subreddits, new_chunks, total_mds, total_chunks, sort_by)
     return summary
@@ -84,10 +74,10 @@ def filter_against_existing(
     id_drops   = 0
     hash_drops = 0
     for post in posts:
-        if post.get("id", "") in existing_post_ids:
+        if post["id"] in existing_post_ids:
             id_drops += 1
             continue
-        if hash(post.get("title", "").lower().strip()) in existing_title_hashes:
+        if hash(post["title"].lower().strip()) in existing_title_hashes:
             hash_drops += 1
             continue
         survivors.append(post)
@@ -97,12 +87,12 @@ def filter_against_existing(
 def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
     hash_groups: dict[int, list[dict]] = {}
     for post in posts:
-        h = hash(post.get("title", "").lower().strip())
+        h = hash(post["title"].lower().strip())
         hash_groups.setdefault(h, []).append(post)
     survivors = []
     dropped   = 0
     for group in hash_groups.values():
-        keeper = max(group, key=lambda p: p.get("score") or 0)
+        keeper = max(group, key=lambda p: p["score"])
         survivors.append(keeper)
         dropped += len(group) - 1
     return survivors, dropped
@@ -110,11 +100,11 @@ def dedup_f4a(posts: list[dict]) -> tuple[list[dict], int]:
 
 def write_new_posts(posts: list[dict]) -> None:
     for post in posts:
-        sub  = post.get("subreddit", "unknown")
-        pid  = post.get("id", "unknown")
+        sub  = post["subreddit"]
+        pid  = post["id"]
         md   = build_markdown(post)
-        date = format_date(post.get("created_utc"))
-        filename = f"{sub}__{pid}__{date}.md" if date else f"{sub}__{pid}.md"
+        date = format_date(post["created_utc"])
+        filename = f"{sub}__{pid}__{date}.md"
         logging.info(f"index_subreddits: r/{sub}/{pid}: md_bytes={len(md.encode('utf-8'))}")
         (RAG_DOC_DIR / filename).write_text(md, encoding="utf-8")
     logging.info(f"index_subreddits: wrote {len(posts)} new MDs to {RAG_DOC_DIR}")
@@ -185,19 +175,18 @@ def run_index() -> int:
 
 def parse_chunk_count(stdout: str) -> int:
     m = re.search(r"Done: \d+ files indexed \((\d+) chunks\)", stdout)
-    return int(m.group(1)) if m else 0
+    if not m:
+        raise ValueError(f"rag-cli index output has no chunk count: {stdout[:300]}")
+    return int(m.group(1))
 
 
 def get_collection_stats() -> tuple[int, int]:
     md_count = len(list(RAG_DOC_DIR.glob("*.md")))
-    try:
-        result = subprocess.run(
-            [str(RAG_CLI), "list_collections"],
-            capture_output=True, text=True, cwd=str(RAG_ROOT),
-        )
-        m = re.search(rf"{re.escape(COLLECTION)}\s*\((\d+) chunks\)", result.stdout)
-        total_chunks = int(m.group(1)) if m else 0
-    except Exception as exc:
-        logging.warning(f"index_subreddits: rag-cli list_collections failed: {exc}")
-        total_chunks = 0
-    return md_count, total_chunks
+    result = subprocess.run(
+        [str(RAG_CLI), "list_collections"],
+        capture_output=True, text=True, cwd=str(RAG_ROOT),
+    )
+    m = re.search(rf"{re.escape(COLLECTION)}\s*\((\d+) chunks\)", result.stdout)
+    if not m:
+        raise ValueError(f"rag-cli list_collections output has no entry for {COLLECTION}: {result.stdout[:300]}")
+    return md_count, int(m.group(1))
