@@ -13,7 +13,7 @@ def search_subreddits_workflow(query: str, sort_by: str = "relevance", limit: in
 
     def _fetch(kw_query: str) -> list:
         raw = fetch_subreddit_search(kw_query, sort_by, capped_limit)
-        return raw.get("data", {}).get("children", [])
+        return raw["data"]["children"]
 
     children, kw_level = keyword_fallback(query, _fetch)
     if kw_level == 0:
@@ -42,14 +42,21 @@ def fetch_subreddit_search(query: str, sort_by: str, limit: int) -> dict:
 
 
 def format_subreddits(raw_data: dict) -> str:
-    subreddits = raw_data.get("data", {}).get("children", [])
+    subreddits = raw_data["data"]["children"]
 
     if not subreddits:
         return "No subreddits found."
 
     lines = []
     for item in subreddits:
-        s = item.get("data", {})
-        lines.append(f"r/{s.get('display_name', 'N/A')} ({s.get('subscribers') or 0:,})")
+        s = item["data"]
+        lines.append(f"r/{s['display_name']} ({count_subscribers(s):,})")
 
     return "\n".join(lines)
+
+
+def count_subscribers(sub: dict) -> int:
+    if sub["subscribers"] is None:
+        logging.info(f"search_subreddits: r/{sub['display_name']} subscribers null, rendering 0")
+        return 0
+    return sub["subscribers"]
