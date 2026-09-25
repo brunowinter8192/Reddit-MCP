@@ -27,3 +27,10 @@ Unchanged: dropped 78, survived 122, per-filter TP/FP, precision, tier rollup, 3
 
 ## Verification
 Probe stdout: `posts=200 | dropped=78 | survived=122 | garbage_recall=45% (43/95) | useful_recall=70% (39/56)`, matching the report headline.
+
+## Process notes for a successor
+- Fastest way to locate the discrepancy: parse the per-sub label rows out of the hand classification tables and compare them programmatically to `GROUND_TRUTH`, then compare the hand `Counts:` lines to the table sums. Doing it by eye across 40 rows would have been slow.
+- Do not chase the parser first: it only indexes `GROUND_TRUTH[tupel][sub][rank-1]`, and the dict was already correct.
+- The regenerated report differs from the old one in exactly 5 lines (7 diff lines); anything more means an unintended change.
+- Recall metrics are now derived from `compute_summary`; if labels in `GROUND_TRUTH` change, only that dict needs editing.
+- Open point (not done): the hand classification itself was not re-audited, only its totals.
