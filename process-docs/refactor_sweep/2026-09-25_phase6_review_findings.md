@@ -20,5 +20,5 @@
 - A_reclean_corpus.py dry-run on an empty temp dir works; other dev probes need live Reddit and were checked by compile + diff review only.
 - Live: `cli.py search_subreddits "espresso machine"` OK. `deep "descaling frequency" espresso --skip-index --sort-by hot` OK with the output dir redirected to /tmp/scratch_p6 (the CLI has no output-dir option, so the run goes through `python -c` that sets `src.reddit.index_subreddits.RAG_DOC_DIR` and calls `cli.main()`); 13 MDs written to scratch, then removed. `cli.py bogus` still prints the help text.
 
-## Open from Phase 5
-The 12 espresso__*.md files from the Phase 5 live run may still sit in rag-cli/data/documents/reddit-cli-posts (never indexed; see the Phase 5 entry in this area). The count was checked at the end of this phase.
+## Phase 5 leftovers
+At the end of this phase `ls rag-cli/data/documents/reddit-cli-posts | grep -c '^espresso__'` returned 0: the 12 leftover files from the Phase 5 live run are gone (removed by someone else).
